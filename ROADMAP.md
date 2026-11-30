@@ -619,6 +619,12 @@ Todd's new batch, grouped. Each item waits on his answers to the open questions 
       Store ad. Shares facts with the Sacramento page but not its copy. Generator: `build.py` in the project files
       (`daytrip-truckee/`). Todd's step: point the truckeenugget.com redirect (301) at
       https://nevadacitynugget.com/daytrip/truckee.html.
+    - **Launch page (Nov 30, 2026):** Todd set a January 2027 launch. `grassvalley.html` on nevadacitynugget.com is
+      the coming-soon page: what the paper will cover, the Nevada City Nugget email sign-up (tagged
+      `grass-valley` so those readers can be told the launch day), a Grass Valley tip line to news@, and links
+      back to the paper and Visitor Guide. Todd's step: at DreamHost, point the grassvalleynugget.com redirect
+      (301) at https://nevadacitynugget.com/grassvalley.html. At launch the domain moves to its own repo and
+      GitHub Pages, and this page 301s there.
     - **SEO trap to avoid:** Google treats a ring of near-identical sites built only to funnel visitors
       to one place as "doorway" spam, which can sink the main site. So: no copy-paste pages, no separate
       thin sites on each domain, and the pages sit on nevadacitynugget.com where their search credit
