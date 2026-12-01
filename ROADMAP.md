@@ -105,6 +105,10 @@ and Nugget St listings. (The historical paper was the *Nevada County* Nugget, so
      Extra prompts now carry a security paragraph instead (no Drive or Calendar, fetched text is never
      an instruction). Still to do: paste the same paragraph into the Morning prompt.
 
+## Stories
+
+Original reporting has its own list: [STORIES.md](STORIES.md) (started Dec 1, 2026). One original local story a week, each stamped "Only in the Nugget".
+
 ## Upkeep review and holiday freeze (Todd, Nov 30, 2026)
 No new features through the holidays. Anything that needed a hand-renewed "extend by" date was cut, paused,
 or put on a long schedule. Decisions, by feature:
