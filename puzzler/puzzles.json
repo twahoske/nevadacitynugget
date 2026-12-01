@@ -510,6 +510,584 @@
     "label": "Bear Yuba Land Trust trail pages, via the Nugget's Trails & Vistas guide",
     "url": "https://nevadacitynugget.com/trails.html"
    }
+  },
+  {
+   "date": "2026-12-15",
+   "theme": "Caldwell's Store On Deer Creek",
+   "pans": [
+    {
+     "type": "pick",
+     "q": "Nevada County, created by the Legislature in 1851, took its name from what?",
+     "choices": [
+      "The Sierra Nevada",
+      "Nevada City",
+      "The Nevada Territory",
+      "A riverboat"
+     ],
+     "answer": 1,
+     "fact": "The county was created on April 25, 1851, cut from Yuba County and named for Nevada City."
+    },
+    {
+     "type": "tale",
+     "claim": "Nevada County was carved out of Placer County.",
+     "truth": false,
+     "fact": "Tall tale. It was cut from Yuba County."
+    },
+    {
+     "type": "scramble",
+     "hint": "The storekeeper whose store on Deer Creek stood where the town grew",
+     "word": "CALDWELL",
+     "fact": "Caldwell's store went up on the site of Nevada City in September 1849. By May 1850 a merchant hauling dry goods to Caldwell's found the place had become Nevada City."
+    }
+   ],
+   "source": {
+    "label": "Thompson & West, History of Nevada County (1880)",
+    "url": "https://archive.org/details/historyofnevadac00well"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "theme": "Broad Street In A Tent",
+   "pans": [
+    {
+     "type": "pick",
+     "q": "When Broad and Pine streets were laid out in July 1850, what did a 70-by-90-foot lot cost?",
+     "choices": [
+      "Nothing, free to whoever took one",
+      "An ounce of gold",
+      "$50",
+      "$500"
+     ],
+     "answer": 0,
+     "fact": "Hamlet Davis, Captain G. W. Kidd and Mr. Bedford laid out Broad and Pine. Lots were 70 by 90 feet, free to those who took them."
+    },
+    {
+     "type": "tale",
+     "claim": "Bridge Street got its name from a bridge across Deer Creek.",
+     "truth": true,
+     "fact": "True. In August 1850 Spring and Cedar streets were laid out, and a bridge across Deer Creek gave Bridge Street its name."
+    },
+    {
+     "type": "scramble",
+     "hint": "Where Hamlet Davis kept the first store on Broad Street",
+     "word": "TENT",
+     "fact": "Hamlet Davis opened the first store on Broad Street in May 1850, in a tent."
+    }
+   ],
+   "source": {
+    "label": "Thompson & West, History of Nevada County (1880)",
+    "url": "https://archive.org/details/historyofnevadac00well"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "theme": "The Coldest Morning",
+   "pans": [
+    {
+     "type": "pick",
+     "q": "On January 20, 1854, the coldest day then on record in Nevada City, where did the mercury stand at 7 a.m.?",
+     "choices": [
+      "One degree above zero",
+      "Twenty below",
+      "Fifteen degrees",
+      "Freezing, 32"
+     ],
+     "answer": 0,
+     "fact": "At seven that morning the mercury stood one degree above zero."
+    },
+    {
+     "type": "tale",
+     "claim": "Snow is just as common at Rough and Ready as it is up in the high country.",
+     "truth": false,
+     "fact": "Tall tale. The 1867 history said snow holds sway half the year in the upper county, but at Rough and Ready and below it is uncommon."
+    },
+    {
+     "type": "scramble",
+     "hint": "What stood one degree above zero that morning",
+     "word": "MERCURY",
+     "fact": "Winter mornings at Nevada City run from 12 to 40 degrees, the 1867 county history said."
+    }
+   ],
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "theme": "The Wettest Winter",
+   "pans": [
+    {
+     "type": "pick",
+     "q": "How much rain fell on Nevada City in the rainy season of 1861 and 1862?",
+     "choices": [
+      "21 inches",
+      "54 inches",
+      "109 inches",
+      "200 inches"
+     ],
+     "answer": 2,
+     "fact": "The rainy season of 1861 and 1862 dropped 109 inches on Nevada City."
+    },
+    {
+     "type": "tale",
+     "claim": "A new rain gauge made in San Francisco in 1867 caught more water than the old one.",
+     "truth": true,
+     "fact": "True. Whartenby had a new gauge made by Tennent of San Francisco, and it caught rather more water than the old one."
+    },
+    {
+     "type": "scramble",
+     "hint": "The instrument Whartenby used to measure each rainy season",
+     "word": "GAUGE",
+     "fact": "The season of 1864 and 1865 brought 54.49 inches, after only 17.26 the year before."
+    }
+   ],
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "theme": "Water By The Tom",
+   "pans": [
+    {
+     "type": "pick",
+     "q": "The first water ditch at Nevada, begun in 1850, sold water at what rate?",
+     "choices": [
+      "Free to all miners",
+      "Four dollars a tom per day",
+      "A dollar a month",
+      "Ten cents a bucket"
+     ],
+     "answer": 1,
+     "fact": "The first ditch ran a mile and a half from Musketo Creek to Coyote Hill, and water sold for four dollars a tom per day."
+    },
+    {
+     "type": "tale",
+     "claim": "The Omega ditch was a short one, under a mile long.",
+     "truth": false,
+     "fact": "Tall tale. The Omega ditch ran twelve miles and cost $100,000."
+    },
+    {
+     "type": "scramble",
+     "hint": "Long wooden box miners ran ditch water through, along with the long tom",
+     "word": "SLUICE",
+     "fact": "In the winter of 1850 miners in the gravel hills ran water from the Musketo, Rock Creek and Deer Creek ditches through long toms and sluices."
+    }
+   ],
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "theme": "The Hose With No Nozzle",
+   "pans": [
+    {
+     "type": "pick",
+     "q": "In 1853 Matteson and partners on American Hill turned water through a hose and nozzle. The small stream did the labor of how many men?",
+     "choices": [
+      "Five",
+      "Twenty",
+      "A hundred",
+      "A thousand"
+     ],
+     "answer": 2,
+     "fact": "The small stream did the labor of a hundred men."
+    },
+    {
+     "type": "tale",
+     "claim": "The first hose made for mining near here, in 1852, had no nozzle at all.",
+     "truth": true,
+     "fact": "True. A Frenchman named Chabot on Buckeye Hill had a hose made, four or five inches across and up to forty feet long. It had no nozzle."
+    },
+    {
+     "type": "scramble",
+     "hint": "What Matteson added to the end of the hose",
+     "word": "NOZZLE",
+     "fact": "Matteson turned the water against the bank on American Hill in 1853."
+    }
+   ],
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "theme": "Laird's Dam Gives Way",
+   "pans": [
+    {
+     "type": "pick",
+     "q": "Laird's dam broke early on February 15, 1857. Which creek did it sit on?",
+     "choices": [
+      "Deer Creek",
+      "Wolf Creek",
+      "Rock Creek",
+      "Shady Creek"
+     ],
+     "answer": 0,
+     "fact": "The dam sat on Deer Creek, six miles above Nevada City, and was nearly full when it gave way, flooding two hundred acres."
+    },
+    {
+     "type": "tale",
+     "claim": "The flood swept the hills but spared the town.",
+     "truth": false,
+     "fact": "Tall tale. The deluge came down on the town, and it carried off the Gold Tunnel mill."
+    },
+    {
+     "type": "scramble",
+     "hint": "Captain O'Connor's 1851 dig on the ledge, the Gold ___",
+     "word": "TUNNEL",
+     "fact": "Captain O'Connor began driving a tunnel on the ledge at Nevada City in April 1851, and it became the Gold Tunnel."
+    }
+   ],
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "theme": "Stop The Stage",
+   "pans": [
+    {
+     "type": "pick",
+     "q": "Who tracked down the three men who robbed the North San Juan stage in May 1866?",
+     "choices": [
+      "Wyatt Earp",
+      "Steve Venard",
+      "Black Bart",
+      "The Pinkertons"
+     ],
+     "answer": 1,
+     "fact": "Steve Venard tracked them down and killed all three."
+    },
+    {
+     "type": "tale",
+     "claim": "The $7,900 taken in that robbery was back the same day.",
+     "truth": true,
+     "fact": "True. The money was back by two o'clock."
+    },
+    {
+     "type": "scramble",
+     "hint": "What five disguised robbers stopped a mile out of Nevada City on a Sunday in 1858",
+     "word": "STAGE",
+     "fact": "They took $21,000 from the Wells Fargo box on the Sacramento stage."
+    }
+   ],
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "theme": "Fires Before The Big One",
+   "pans": [
+    {
+     "type": "pick",
+     "q": "Where did the Broad Street fire of February 1855 start?",
+     "choices": [
+      "A livery stable",
+      "The kitchen of the Virginia House",
+      "A bakery oven",
+      "The theater"
+     ],
+     "answer": 1,
+     "fact": "Fire broke out in the kitchen of the Virginia House on Broad Street, and sixteen houses burned."
+    },
+    {
+     "type": "tale",
+     "claim": "A fire engine finally put out the 1855 Broad Street fire.",
+     "truth": false,
+     "fact": "Tall tale. A bucket line and a pulled-down house stopped it."
+    },
+    {
+     "type": "scramble",
+     "hint": "What a line of townsfolk passed hand to hand to fight the 1855 fire",
+     "word": "BUCKET",
+     "fact": "In March 1851 incendiaries set fire to a Main Street saloon at two in the morning. Half the town's stores and houses burned."
+    }
+   ],
+   "source": {
+    "label": "Thompson & West, History of Nevada County (1880)",
+    "url": "https://archive.org/details/historyofnevadac00well"
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "theme": "Curtain Up On Main Street",
+   "pans": [
+    {
+     "type": "pick",
+     "q": "In what year was the Nevada Theatre built?",
+     "choices": [
+      "1851",
+      "1856",
+      "1865",
+      "1899"
+     ],
+     "answer": 2,
+     "fact": "The Nevada Theatre was built in Nevada City in 1865."
+    },
+    {
+     "type": "tale",
+     "claim": "The Jenny Lind Theater, built in 1851, jutted out over Deer Creek.",
+     "truth": true,
+     "fact": "True. Charles Lovell built it at the foot of Main Street, jutting out over Deer Creek, and it opened with the Chapman Family."
+    },
+    {
+     "type": "scramble",
+     "hint": "Shakespeare's king Hugh F. McDermott played in 1856",
+     "word": "RICHARD",
+     "fact": "McDermott played Richard III in Nevada City, and the theater was packed from gallery to pit."
+    }
+   ],
+   "source": {
+    "label": "Thompson & West, History of Nevada County (1880)",
+    "url": "https://archive.org/details/historyofnevadac00well"
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "theme": "The First Church On Main",
+   "pans": [
+    {
+     "type": "pick",
+     "q": "What was Nevada City's first church, built on Main Street in 1850, made of?",
+     "choices": [
+      "Brick",
+      "Stone",
+      "Shakes nailed to posts",
+      "Canvas"
+     ],
+     "answer": 2,
+     "fact": "Mr. Stamps and Mr. Lamden built a small shake church on Main Street, the first in Nevada City. The shakes were nailed to posts."
+    },
+    {
+     "type": "tale",
+     "claim": "The first church had glass windows shipped around the Horn.",
+     "truth": false,
+     "fact": "Tall tale. It did not even have shutters."
+    },
+    {
+     "type": "scramble",
+     "hint": "Split wooden shingles the first church was built of",
+     "word": "SHAKES",
+     "fact": "The Nevada Methodist Episcopal Church was organized in August 1850."
+    }
+   ],
+   "source": {
+    "label": "Thompson & West, History of Nevada County (1880)",
+    "url": "https://archive.org/details/historyofnevadac00well"
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "theme": "Young America",
+   "pans": [
+    {
+     "type": "pick",
+     "q": "The Nevada Democrat, which stopped printing in 1863, started out in 1853 under what name?",
+     "choices": [
+      "The Young America",
+      "The Miner's Friend",
+      "The Gold Hill Herald",
+      "The Nugget"
+     ],
+     "answer": 0,
+     "fact": "The Democrat was born in 1853 as the Young America and ceased publication in May 1863."
+    },
+    {
+     "type": "tale",
+     "claim": "With the editor away in 1859, the boys running the Whig paper hoisted the Democratic ticket as a joke.",
+     "truth": true,
+     "fact": "True. The boys running the Journal did it while the editor was out of town."
+    },
+    {
+     "type": "scramble",
+     "hint": "The new daily paper that appeared in Nevada City in May 1864",
+     "word": "GAZETTE",
+     "fact": "The Gazette was a new daily in Nevada City in 1864."
+    }
+   ],
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "theme": "Mr. Stamps, Alcalde",
+   "pans": [
+    {
+     "type": "pick",
+     "q": "In March 1850 Mr. Stamps was elected to run the camp under the old Mexican law. What was his title?",
+     "choices": [
+      "Mayor",
+      "Sheriff",
+      "Alcalde",
+      "Governor"
+     ],
+     "answer": 2,
+     "fact": "Mr. Stamps was elected alcalde of Nevada City, under the old Mexican law."
+    },
+    {
+     "type": "tale",
+     "claim": "Nevada City's 1856 town limits stretched ten miles across.",
+     "truth": false,
+     "fact": "Tall tale. The Legislature drew it as one square mile, centered on Broad and Pine."
+    },
+    {
+     "type": "scramble",
+     "hint": "The old Mexican title for a town's chief officer",
+     "word": "ALCALDE",
+     "fact": "In 1856 the state Supreme Court struck down the town incorporation law, with Nevada City as the test case."
+    }
+   ],
+   "source": {
+    "label": "Thompson & West, History of Nevada County (1880)",
+    "url": "https://archive.org/details/historyofnevadac00well"
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "theme": "Snowbound At Meadow Lake",
+   "pans": [
+    {
+     "type": "pick",
+     "q": "In the hard winter of 1866 and 1867, about how deep did snow lie on the level at Meadow Lake?",
+     "choices": [
+      "Two feet",
+      "Five feet",
+      "Twenty-five feet",
+      "Fifty feet"
+     ],
+     "answer": 2,
+     "fact": "Snow lay about twenty-five feet deep on the level at Meadow Lake."
+    },
+    {
+     "type": "tale",
+     "claim": "Even buried that deep, the camp kept its road open to the railroad.",
+     "truth": true,
+     "fact": "True. Meadow Lake kept its road open to the railroad at Cisco."
+    },
+    {
+     "type": "scramble",
+     "hint": "The railroad stop Meadow Lake kept its road open to",
+     "word": "CISCO",
+     "fact": "The camp of Eureka there held about twenty people in March 1866. By May it had four hundred."
+    }
+   ],
+   "source": {
+    "label": "Thompson & West, History of Nevada County (1880)",
+    "url": "https://archive.org/details/historyofnevadac00well"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "theme": "The Bridges Over Deer Creek",
+   "pans": [
+    {
+     "type": "pick",
+     "q": "What brought down the new Pine Street bridge in July 1862?",
+     "choices": [
+      "An earthquake",
+      "A flood",
+      "An ox team hauling hay",
+      "A runaway stagecoach"
+     ],
+     "answer": 2,
+     "fact": "Six weeks after it opened, the bridge gave way under an ox team hauling hay. Three men and ten yoke of cattle fell more than fifty feet."
+    },
+    {
+     "type": "tale",
+     "claim": "When a log took out the Main Street bridge in 1852, the theater next to it was spared.",
+     "truth": false,
+     "fact": "Tall tale. The bridge knocked the theater and a boarding house off their footings, and all of it floated away."
+    },
+    {
+     "type": "scramble",
+     "hint": "Ten yoke of these fell with the Pine Street bridge",
+     "word": "CATTLE",
+     "fact": "The 1852 washout came after days of storm, when a log came down Deer Creek."
+    }
+   ],
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "theme": "The Ledges Up The Hill",
+   "pans": [
+    {
+     "type": "pick",
+     "q": "In 1860 the Coleman brothers bought a Grass Valley mine for $15,000 and renamed it what?",
+     "choices": [
+      "The Empire",
+      "The North Star",
+      "The Idaho",
+      "The Eureka"
+     ],
+     "answer": 1,
+     "fact": "The Coleman brothers, Pascoe and others bought it from McLaughlin and renamed it the North Star."
+    },
+    {
+     "type": "tale",
+     "claim": "George Hearst located a ledge three miles above Nevada City.",
+     "truth": true,
+     "fact": "True. Hearst and partners located the Lecompton ledge in April 1857."
+    },
+    {
+     "type": "scramble",
+     "hint": "The hard rock gold was first found in, on Gold Hill in 1850",
+     "word": "QUARTZ",
+     "fact": "Quartz was found on Gold Hill at Grass Valley in June 1850, the first gold quartz discovery in California. It stirred little excitement."
+    }
+   ],
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "theme": "The New Year's Ball Of 1851",
+   "pans": [
+    {
+     "type": "pick",
+     "q": "At the New Year's ball at the Grass Valley House on January 1, 1851, how many ladies were present?",
+     "choices": [
+      "Two",
+      "Six",
+      "Sixty",
+      "None"
+     ],
+     "answer": 1,
+     "fact": "Guests came from all over the county, and six ladies were present."
+    },
+    {
+     "type": "tale",
+     "claim": "Grass Valley has always been called Grass Valley.",
+     "truth": false,
+     "fact": "Tall tale. At the time of that ball the town was called Centerville."
+    },
+    {
+     "type": "scramble",
+     "hint": "Grass Valley's old name",
+     "word": "CENTERVILLE",
+     "fact": "Mrs. Scott, who came with the first family in June 1850, was the first woman in Grass Valley."
+    }
+   ],
+   "source": {
+    "label": "Thompson & West, History of Nevada County (1880)",
+    "url": "https://archive.org/details/historyofnevadac00well"
+   }
   }
  ]
 }
