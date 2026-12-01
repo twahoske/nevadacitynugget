@@ -262,6 +262,16 @@
    "body": "Each day the Visitor Guide pays a call on one of the 17 wellness establishments in Tonics & Tinctures, from herb shops to yoga parlors. The paper stays trim, and visitors find the town's tonics where they plan their day.",
    "link": "visitor.html",
    "alt": "The Nugget's drawing of a Tonics and Tinctures bottle"
+  },
+  {
+   "id": "0.9.27-good-works-december",
+   "version": "0.9.27",
+   "art": "0.9.8-good-works",
+   "head": "A Good Cause Every Morning in December",
+   "deck": "Nonprofit of the Day runs through New Year's Eve.",
+   "body": "Each morning the Nugget profiles one local group from Good Works, from the animal shelter and the food pantries to the Nevada Theatre and the Masons on Pine Street, with how to give or lend a hand. And the Nugget Puzzler, with new puzzles daily through Dec. 31, now opens the Amusements section.",
+   "link": "nonprofits.html",
+   "alt": "The Nugget's Good Works drawing"
   }
  ]
 }
