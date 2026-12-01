@@ -29,7 +29,8 @@ the many hourly runs that have nothing to do):
 Three slots a day (Todd, Nov 14 2026), each with its own Pacific window and keys
 in the day's record: "front" (the front page, 5:45-10:00 AM), "merchant" (Merchant
 of the Day, 11:00 AM-2:30 PM), "restorative" (The Daily Restorative, Wednesdays and
-Saturdays only, 2:45-3:45 PM) and "spotlight" (the day's first Tonight / Grand
+Saturdays only, 2:45-3:45 PM; from Dec 2026 it runs on the Visitor Guide, visitor.html,
+not in the paper, so this slot reads that page) and "spotlight" (the day's first Tonight / Grand
 Opening / Now Open item, 4:00-7:30 PM; skipped on days without one). SLOT picks
 one; otherwise the clock does. A manual run skips the window check.
 Secrets: IG_ACCESS_TOKEN and IG_USER_ID. A token that starts with "IG" (Instagram
@@ -215,7 +216,15 @@ def pick(slot, page):
                 "foot": "Read the Full Profile",
                 "small": "nevadacitynugget.com · link in bio · chosen by the Nugget, no one pays to appear"}
     if slot == "restorative":
+        # The Daily Restorative moved off the paper onto the Visitor Guide (Todd,
+        # Nov 30 2026), so look there when today's paper has no such section.
         sec = next((x for x in sections(page) if x["label"].lower() == "the daily restorative"), None)
+        if not sec:
+            try:
+                sec = next((x for x in sections(fetch(SITE + "visitor.html"))
+                            if x["label"].lower() == "the daily restorative"), None)
+            except Exception:
+                sec = None
         if not sec or SKIP_META.search(sec["meta"]):
             return None
         bits = [b.strip() for b in sec["meta"].split("·") if b.strip()]
@@ -389,7 +398,7 @@ def caption(item):
                   "", "Chosen by the Nugget; no one pays to appear. The Nugget's publisher owns The Hat Store on Broad Street.",
                   "", SHOP_TAGS]
     elif slot == "restorative":
-        lines += ["", "Today's spotlight is in the Nugget, free at nevadacitynugget.com, and the whole cabinet is in Tonics & Tinctures, our Nevada City wellness guide: nevadacitynugget.com/wellness.html (link in bio).",
+        lines += ["", "Today's spotlight is in the Nevada City Visitor Guide, free at nevadacitynugget.com/visitor.html, and the whole cabinet is in Tonics & Tinctures, our Nevada City wellness guide: nevadacitynugget.com/wellness.html (link in bio).",
                   "", "Chosen by the Nugget; no one pays to appear. The Nugget cures nothing and offers no medical advice. The Nugget's publisher owns The Hat Store on Broad Street.",
                   "", WELL_TAGS]
     else:
