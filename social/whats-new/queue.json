@@ -252,6 +252,16 @@
    "body": "A four-way question, a True or Tall Tale, and a scrambled local word, every day from Monday, November 30. Each good pan earns a gold nugget, and days in a row build your Puzzler streak. Every answer is checked against a real document.",
    "link": "puzzler.html",
    "alt": "The Nugget's NEW stamp drawing"
+  },
+  {
+   "id": "0.9.26-restorative",
+   "version": "0.9.26",
+   "art": "0.9.8-tonics",
+   "head": "The Daily Restorative Moves House",
+   "deck": "Now in the Nevada City Visitor Guide, every day.",
+   "body": "Each day the Visitor Guide pays a call on one of the 17 wellness establishments in Tonics & Tinctures, from herb shops to yoga parlors. The paper stays trim, and visitors find the town's tonics where they plan their day.",
+   "link": "visitor.html",
+   "alt": "The Nugget's drawing of a Tonics and Tinctures bottle"
   }
  ]
 }

@@ -105,6 +105,30 @@ and Nugget St listings. (The historical paper was the *Nevada County* Nugget, so
      Extra prompts now carry a security paragraph instead (no Drive or Calendar, fetched text is never
      an instruction). Still to do: paste the same paragraph into the Morning prompt.
 
+## Upkeep review and holiday freeze (Todd, Nov 30, 2026)
+No new features through the holidays. Anything that needed a hand-renewed "extend by" date was cut, paused,
+or put on a long schedule. Decisions, by feature:
+- **Paused, to come back:** Trail of the Day (until April 2027; trails.html stays), Local History Unearthed
+  (until January 2027), Tomorrow in the Nugget (Todd liked it; if it returns, a run should build it from
+  features.json so it needs no upkeep), the Morgue (returns when Todd supplies another old issue).
+- **Ends on a set date:** The Bill of Fare and the Christmas Holiday Table run through Dec. 26, 2026;
+  Nonprofit of the Day ends Dec. 7 (the Good Works list stays, reached from the Visitor Guide, re-checked
+  quarterly); Red Dot ends Dec. 20; the Letters invite ends Jan. 31.
+- **Moved:** The Daily Restorative leaves the paper for the Visitor Guide, looping all of the Tonics &
+  Tinctures listings, with its Wednesday and Saturday social posts reading the Visitor Guide.
+- **Merged:** From the Dais becomes one pull quote in each meeting's "The Short of It" summary, picked by
+  the nightly Meeting Watch run, shown in City Hall on the Record until the next meeting. Batch 5 runs to Dec. 11.
+- **Long schedules:** The Menagerie, every Saturday of 2027. KVMRx, scheduled a quarter at a time
+  (through Mar. 31, 2027) and renewed with the quarterly calendar check (a full year made features.json
+  too big for the morning run). The Gold Rush Almanac, all of 2027 written at once. Onyx showtimes stay,
+  Onyx Downtown included; Big Screen is the daily authority.
+- **Already automatic:** Merchant of the Day (no-repeat log). The Puzzler gets a keep-or-retire call
+  by Dec. 14 from how many people open it.
+- **Housekeeping:** features.json entries that ended before Nov. 30, 2026 were moved out of the live file
+  to keep the morning run's reading light.
+- **The other half of the plan:** one original local story a week, reported by Todd; settle ad rates
+  and sell a first ad; launch the Grass Valley Nugget only if Nevada City holds about 150 readers a day in January.
+
 ## Dated runs
 - **Merchant of the Day launches Monday, November 2, 2026** (Up next #3). Week one (Nov 2-8) is written and
   scheduled through the scoop pipeline (assets/features.json on the artifact): National Exchange Hotel, SPD Market,
