@@ -272,6 +272,16 @@
    "body": "Each morning the Nugget profiles one local group from Good Works, from the animal shelter and the food pantries to the Nevada Theatre and the Masons on Pine Street, with how to give or lend a hand. And the Nugget Puzzler, with new puzzles daily through Dec. 31, now opens the Amusements section.",
    "link": "nonprofits.html",
    "alt": "The Nugget's Good Works drawing"
+  },
+  {
+   "id": "0.9.27-stage-pair",
+   "version": "0.9.27",
+   "art": "stamp",
+   "head": "Two Stages, One Box",
+   "deck": "Nevada Theatre and Off Broadstreet now share a box in Amusements.",
+   "body": "The paper's Amusements page now sets the Onyx's showtimes on one side and the town's two live stages, the Nevada Theatre on Broad Street and Off Broadstreet on Commercial, together on the other. Movies, plays and cabaret, side by side, every morning.",
+   "link": "#amusements",
+   "alt": "The Nugget's NEW stamp drawing"
   }
  ]
 }
