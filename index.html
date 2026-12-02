@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-qVgLWf8uvmPcx7xJnxp2fPGzJexcABJEJq7ql4Bty5A=' 'sha256-17fRgJqI75vixQqKdiL6OVQ1CL52PyiTA7Uj9qWC+NQ=' 'sha256-fWTEMhz3O9XSo12O5OaMXtRptvWbWFkG75Erw+VstTc=' 'sha256-MUuSVtPeo3UUvEiQ0fBWifR50O5sZmyXsQqrlaljO+I=' 'sha256-YstO3SPKuxkxhX0zp4BuAC6cj3s+g6xisSg+mIcXlV0=' 'sha256-EUK9JvSKzBZK4/NdKYrgajFKsVxEnuabdlQqOtcjsPg=' 'sha256-Z7wlwidakfEYcuyAEs+Zn6+bf1sc410SpknDetNMgSU=' 'sha256-/sw+jZCl8AAY/cawBuJd6wjDbkNjZVdxVPhctwuMWQE=' 'sha256-Lh/d2GPWVYYJhPEfFna4RUvbpPoK0mI+hlTSmKHOdKI=' 'sha256-GDQBQzzfxAOxJHw0eHXdl8aUdYjBTjQjZwxLk/8VduE=' 'sha256-V1jsTKC/45wShP9u/kchoDCkO/PT+Vs9rJQENToLhaI=' 'sha256-oOXuY2TEMhtC+KohRQSVfKchCPIUL2qlyu7ajH/7/Ss=' 'sha256-5ct7vBbFDdp/mNLKIGYziFjfc2OvIag+lt7biKAoni0=' 'sha256-y82WVeo76Ze464dCJdbIxW8Ve5iR6conkMbs+Rywb9s=' 'sha256-CwM3fB+PM9polhHRyAzs7Dkt3EmzBbbPsd9yaLgdpzs='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self' https://archive.kvmr.org; connect-src 'self' https://nugget-tally.todd-c0b.workers.dev; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action https://buttondown.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-qVgLWf8uvmPcx7xJnxp2fPGzJexcABJEJq7ql4Bty5A=' 'sha256-17fRgJqI75vixQqKdiL6OVQ1CL52PyiTA7Uj9qWC+NQ=' 'sha256-fWTEMhz3O9XSo12O5OaMXtRptvWbWFkG75Erw+VstTc=' 'sha256-MUuSVtPeo3UUvEiQ0fBWifR50O5sZmyXsQqrlaljO+I=' 'sha256-YstO3SPKuxkxhX0zp4BuAC6cj3s+g6xisSg+mIcXlV0=' 'sha256-EUK9JvSKzBZK4/NdKYrgajFKsVxEnuabdlQqOtcjsPg=' 'sha256-Z7wlwidakfEYcuyAEs+Zn6+bf1sc410SpknDetNMgSU=' 'sha256-/sw+jZCl8AAY/cawBuJd6wjDbkNjZVdxVPhctwuMWQE=' 'sha256-Lh/d2GPWVYYJhPEfFna4RUvbpPoK0mI+hlTSmKHOdKI=' 'sha256-GDQBQzzfxAOxJHw0eHXdl8aUdYjBTjQjZwxLk/8VduE=' 'sha256-V1jsTKC/45wShP9u/kchoDCkO/PT+Vs9rJQENToLhaI=' 'sha256-oOXuY2TEMhtC+KohRQSVfKchCPIUL2qlyu7ajH/7/Ss=' 'sha256-5ct7vBbFDdp/mNLKIGYziFjfc2OvIag+lt7biKAoni0=' 'sha256-y82WVeo76Ze464dCJdbIxW8Ve5iR6conkMbs+Rywb9s=' 'sha256-CwM3fB+PM9polhHRyAzs7Dkt3EmzBbbPsd9yaLgdpzs=' 'sha256-WeArafiIWH5dvQcvhMULQCSxA8COasGaodKqbo4rBmE=' 'sha256-gHkYRUPQ4RMCVlWkQwlhG/xl43YBjxkIUiKVAsFBxb8='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self' https://archive.kvmr.org; connect-src 'self' https://nugget-tally.todd-c0b.workers.dev; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action https://buttondown.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="A Modern-Vintage daily paper for Nevada City, California: City Hall and county coverage, fire and weather, public notices, the police blotter, amusements and showtimes, the KVMR radio log, and the stars over Deer Creek.">
 <link rel="icon" href="/favicon.ico?v=2" sizes="32x32">
@@ -1557,8 +1557,14 @@ details.uti-player audio{display:block;width:100%;margin:0 0 6px}
     }
   }
   if (today){ drawPlay(); hideNugget(); }
-  if (counted()) tally("today").then(function(d){ show(d); goal(d); celebrate(d, false); });
-  else tally("read").then(function(d){ if (d) markCounted(); show(d); goal(d); celebrate(d, !!d); });
+  /* Monthly readers: one more note, the month this browser was last counted, so each device counts once a month too. Never sent. */
+  var pacificMonth = pacificDay.slice(0, 7);
+  var newMonth = false;
+  try { newMonth = localStorage.getItem("nugget-month") !== pacificMonth; } catch(e){}
+  function markMonth(d){ if (d && newMonth){ try { localStorage.setItem("nugget-month", pacificMonth); } catch(e){} } return d; }
+  function orToday(d){ return d || (newMonth ? tally("today") : null); }
+  if (counted()) tally(newMonth ? "month" : "today").then(markMonth).then(orToday).then(function(d){ show(d); goal(d); celebrate(d, false); });
+  else tally(newMonth ? "read?month=1" : "read").then(markMonth).then(function(d){ if (d) markCounted(); show(d); goal(d); celebrate(d, !!d); });
 
   function copyText(t){
     try {
