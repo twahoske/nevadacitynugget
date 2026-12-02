@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A cartoon mailman staggering under a bulging U.S. Mail bag with letters flying out"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 176 H176" stroke-width="2.5"/>
+<path d="M72 146 L60 170 M88 146 L96 170" stroke-width="6"/><ellipse cx="50" cy="172" rx="13" ry="7" fill="#201c13"/><ellipse cx="47" cy="169" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/><ellipse cx="104" cy="172" rx="13" ry="7" fill="#201c13"/><ellipse cx="107" cy="169" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/>
+<path d="M62 104 Q78 98 94 104 L98 148 H58 Z" fill="#201c13"/>
+<path d="M66 108 L104 92" stroke="#b8862f" stroke-width="4"/>
+<path d="M100 70 Q140 52 164 84 Q178 120 150 140 Q118 152 100 128 Q88 100 100 70 Z" fill="#7e2a18"/>
+<path d="M104 76 Q120 70 128 78" stroke-width="3"/>
+<text x="134" y="118" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="13" fill="#f0ead9" stroke="none">U.S.</text><text x="134" y="132" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="11" fill="#f0ead9" stroke="none">MAIL</text>
+<g transform="rotate(-18 118 62)"><rect x="104" y="52" width="28" height="18" fill="#f0ead9" stroke-width="2.5"/><path d="M104 52 L118 62 L132 52" stroke-width="2"/></g>
+<g transform="rotate(14 150 56)"><rect x="136" y="46" width="28" height="18" fill="#f0ead9" stroke-width="2.5"/><path d="M136 46 L150 56 L164 46" stroke-width="2"/></g>
+<g transform="rotate(-6 128 40)"><rect x="116" y="30" width="24" height="16" fill="#b8862f" stroke-width="2.5"/><path d="M116 30 L128 39 L140 30" stroke-width="2"/></g>
+<g transform="rotate(30 172 100)"><rect x="162" y="92" width="22" height="14" fill="#f0ead9" stroke-width="2"/></g>
+<path d="M92 112 Q102 118 106 108" stroke-width="6"/><circle cx="106" cy="106" r="7" fill="#f0ead9" stroke-width="3"/><path d="M103.55 104.95 v3.5 M106.7 104.6 v3.8500000000000005" stroke-width="1.6"/>
+<path d="M64 112 Q50 122 50 134" stroke-width="6"/><circle cx="50" cy="136" r="7" fill="#f0ead9" stroke-width="3"/><path d="M47.55 134.95 v3.5 M50.7 134.6 v3.8500000000000005" stroke-width="1.6"/>
+<path d="M40 74 q-6 6 0 10 q6 -4 0 -10 Z" fill="#f0ead9" stroke-width="2"/>
+<circle cx="76" cy="80" r="19" fill="#f0ead9"/><ellipse cx="69" cy="79" rx="2.8" ry="5" fill="#201c13" stroke="none"/><ellipse cx="68" cy="76.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/><ellipse cx="80" cy="79" rx="2.8" ry="5" fill="#201c13" stroke="none"/><ellipse cx="79" cy="76.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/><ellipse cx="64" cy="88" rx="4.5" ry="3.3" fill="#201c13" stroke="none"/><ellipse cx="77" cy="94" rx="3.5" ry="4" fill="#201c13"/><path d="M58 75 Q59 55 76 55 Q93 55 94 75 Z" fill="#7e2a18"/><path d="M80 74 L109 74 Q109 80 84 79 Z" fill="#201c13"/>
+</g></svg>

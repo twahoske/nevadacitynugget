@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A cartoon schoolmaster in spectacles calling the roll from a long scroll of ticked names"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 176 H176" stroke-width="2.5"/>
+<path d="M68 148 L64 168 M84 148 L88 168" stroke-width="6"/><ellipse cx="54" cy="170" rx="13" ry="7" fill="#201c13"/><ellipse cx="51" cy="167" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/><ellipse cx="96" cy="170" rx="13" ry="7" fill="#201c13"/><ellipse cx="99" cy="167" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/>
+<path d="M56 100 Q76 94 96 100 L100 150 H52 Z" fill="#201c13"/>
+<path d="M72 102 L76 110 L80 102" stroke="#f0ead9" stroke-width="2.5"/>
+<path d="M104 64 H146 V150 Q146 164 132 162 Q124 156 132 150 H104 Z" fill="#f0ead9"/>
+<ellipse cx="104" cy="64" rx="6" ry="8" fill="#b8862f"/>
+<path d="M112 78 H138 M112 88 H134 M112 98 H138 M112 108 H130 M112 118 H138 M112 128 H132 M112 138 H136" stroke-width="2"/>
+<path d="M140 76 l3 4 l6 -8 M140 96 l3 4 l6 -8 M140 116 l3 4 l6 -8 M140 136 l3 4 l6 -8" stroke="#7e2a18" stroke-width="2.5"/>
+<path d="M94 108 Q104 108 106 98" stroke-width="6"/><circle cx="106" cy="96" r="7" fill="#f0ead9" stroke-width="3"/><path d="M103.55 94.95 v3.5 M106.7 94.6 v3.8500000000000005" stroke-width="1.6"/>
+<path d="M58 108 Q44 98 40 82" stroke-width="6"/>
+<path d="M38 80 L30 56" stroke="#b8862f" stroke-width="3"/><circle cx="40" cy="82" r="7" fill="#f0ead9" stroke-width="3"/><path d="M37.55 80.95 v3.5 M40.7 80.6 v3.8500000000000005" stroke-width="1.6"/>
+<circle cx="76" cy="78" r="18" fill="#f0ead9"/>
+<circle cx="71" cy="76" r="6" fill="none" stroke-width="2"/><circle cx="85" cy="76" r="6" fill="none" stroke-width="2"/>
+<path d="M77 76 H79" stroke-width="2"/>
+<ellipse cx="72" cy="76" rx="2" ry="3.6" fill="#201c13" stroke="none"/><ellipse cx="73" cy="73.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/><ellipse cx="86" cy="76" rx="2" ry="3.6" fill="#201c13" stroke="none"/><ellipse cx="87" cy="73.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/>
+<ellipse cx="89" cy="85" rx="4" ry="3" fill="#201c13" stroke="none"/>
+<ellipse cx="80" cy="92" rx="4" ry="4.5" fill="#201c13"/>
+<path d="M60 70 Q62 56 76 58 Q90 56 92 70 Q84 62 76 66 Q68 62 60 70 Z" fill="#cfc6ac"/>
+<text x="150" y="46" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="12" fill="#7e2a18" stroke="none" transform="rotate(8 150 46)">Present!</text>
+</g></svg>

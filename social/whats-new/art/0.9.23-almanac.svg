@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A grinning cartoon sun and a puffing rain cloud above an open 1850 almanac"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 140 L100 128 L170 140 L170 176 L100 164 L30 176 Z" fill="#f0ead9"/>
+<path d="M100 128 V164" stroke-width="2.5"/>
+<path d="M42 146 L88 138 M42 154 L88 146 M42 162 L80 156 M112 138 L158 146 M112 146 L158 154 M112 154 L150 160" stroke-width="2"/>
+<text x="64" y="124" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="13" fill="#7e2a18" stroke="none" transform="rotate(-8 64 124)">1850</text>
+<circle cx="70" cy="76" r="24" fill="#b8862f"/>
+<path d="M70 40 V30 M70 112 V122 M34 76 H24 M106 76 H116 M44 50 L37 43 M96 50 L103 43 M44 102 L37 109" stroke="#b8862f" stroke-width="5"/>
+<ellipse cx="63" cy="72" rx="2.8" ry="5" fill="#201c13" stroke="none"/><ellipse cx="64" cy="69.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/><ellipse cx="76" cy="72" rx="2.8" ry="5" fill="#201c13" stroke="none"/><ellipse cx="77" cy="69.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/>
+<path d="M60 86 Q70 96 80 86" stroke-width="3"/>
+<circle cx="56" cy="84" r="3.5" fill="#7e2a18" stroke="none"/><circle cx="84" cy="84" r="3.5" fill="#7e2a18" stroke="none"/>
+<path d="M112 80 Q108 62 124 60 Q128 44 146 48 Q162 42 168 58 Q182 62 176 78 Q172 90 156 88 H122 Q110 90 112 80 Z" fill="#f0ead9"/>
+<ellipse cx="136" cy="70" rx="2.6" ry="4.6" fill="#201c13" stroke="none"/><ellipse cx="135" cy="67.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/><ellipse cx="147" cy="70" rx="2.6" ry="4.6" fill="#201c13" stroke="none"/><ellipse cx="146" cy="67.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/>
+<ellipse cx="130" cy="80" rx="5" ry="3.5" fill="#201c13"/>
+<path d="M120 80 H104 M118 86 L102 92 M120 74 L104 68" stroke="#cfc6ac" stroke-width="3"/>
+<path d="M146 98 l-3 8 M158 98 l-3 8 M134 98 l-3 8" stroke="#201c13" stroke-width="2.5"/>
+</g></svg>

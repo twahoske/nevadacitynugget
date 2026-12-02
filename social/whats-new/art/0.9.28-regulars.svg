@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A cartoon doorman in a top hat clicking a tally counter at the Nugget's front door"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 176 H176" stroke-width="2.5"/>
+<path d="M120 176 V60 H170 V176" fill="#f0ead9"/>
+<path d="M120 60 Q145 40 170 60" fill="#7e2a18"/>
+<rect x="132" y="80" width="26" height="96" fill="#7e2a18"/>
+<circle cx="152" cy="130" r="3" fill="#b8862f" stroke="none"/>
+<path d="M70 148 L66 168 M86 148 L90 168" stroke-width="6"/><ellipse cx="56" cy="170" rx="13" ry="7" fill="#201c13"/><ellipse cx="53" cy="167" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/><ellipse cx="98" cy="170" rx="13" ry="7" fill="#201c13"/><ellipse cx="101" cy="167" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/>
+<path d="M58 100 Q78 94 98 100 L102 150 H54 Z" fill="#7e2a18"/>
+<path d="M78 100 V150" stroke="#b8862f" stroke-width="2.5"/>
+<circle cx="72" cy="114" r="2.5" fill="#b8862f" stroke="none"/><circle cx="72" cy="126" r="2.5" fill="#b8862f" stroke="none"/><circle cx="84" cy="114" r="2.5" fill="#b8862f" stroke="none"/><circle cx="84" cy="126" r="2.5" fill="#b8862f" stroke="none"/>
+<path d="M96 108 Q108 106 110 96" stroke-width="6"/>
+<rect x="100" y="78" width="22" height="18" rx="4" fill="#201c13"/>
+<rect x="104" y="82" width="14" height="8" fill="#f0ead9" stroke="none"/>
+<text x="111" y="89" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="7" fill="#201c13" stroke="none">365</text>
+<path d="M111 78 V70" stroke-width="3"/><circle cx="108" cy="98" r="7" fill="#f0ead9" stroke-width="3"/><path d="M105.55 96.95 v3.5 M108.7 96.6 v3.8500000000000005" stroke-width="1.6"/>
+<path d="M60 108 Q46 116 46 128" stroke-width="6"/><circle cx="46" cy="130" r="7" fill="#f0ead9" stroke-width="3"/><path d="M43.55 128.95 v3.5 M46.7 128.6 v3.8500000000000005" stroke-width="1.6"/>
+<rect x="62" y="44" width="32" height="18" fill="#201c13"/><ellipse cx="78" cy="62" rx="22" ry="4.5" fill="#201c13"/>
+<path d="M62 56 H94" stroke="#b8862f" stroke-width="3"/>
+<circle cx="78" cy="80" r="18" fill="#f0ead9"/>
+<ellipse cx="76" cy="78" rx="2.8" ry="5" fill="#201c13" stroke="none"/><ellipse cx="77.5" cy="75.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/><ellipse cx="87" cy="78" rx="2.8" ry="5" fill="#201c13" stroke="none"/><ellipse cx="88.5" cy="75.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/>
+<ellipse cx="91" cy="87" rx="4.5" ry="3.2" fill="#201c13" stroke="none"/>
+<path d="M68 92 Q76 98 86 92" stroke-width="2.5"/>
+<path d="M66 88 Q60 94 70 94 M86 94 Q96 94 90 88" stroke-width="3"/>
+<text x="32" y="96" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="14" fill="#7e2a18" stroke="none" transform="rotate(-10 32 96)">+1</text><text x="40" y="62" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="12" fill="#b8862f" stroke="none" transform="rotate(10 40 62)">+1</text>
+</g></svg>
