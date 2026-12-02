@@ -11,6 +11,11 @@ subscriber, once a day, only when all of these hold:
   3. a draft whose subject is exactly "Nevada City Nugget · <Weekday, Month D, YYYY>" exists,
   4. the folio on https://nevadacitynugget.com/ shows today's date.
 
+Before sending, it rewrites any https://www.google.com/url?q=... link in the
+draft back to the real address. The Gmail connector hands the task its links
+wrapped that way, and a newsletter whose every link points at a Google redirect
+looks like phishing to spam filters (and readers get a "Redirect notice" page).
+
 Otherwise it changes nothing. Needs the repository secret BUTTONDOWN_API_KEY.
 DRY_RUN=yes reports what it would do and sends nothing. WAIT=yes keeps checking
 every 2 minutes until it sends, finds it already sent, or the window closes
@@ -67,6 +72,20 @@ def describe(err):
     return text
 
 
+GOOGLE_WRAP = re.compile(r"https?://(?:www\.)?google\.com/url\?[^\"'\s<>()]+")
+
+
+def unwrap_links(body):
+    """Replace Google redirect links with the address they point to."""
+    def real(m):
+        query = m.group(0).split("?", 1)[1].replace("&amp;", "&")
+        target = (urllib.parse.parse_qs(query).get("q") or [""])[0]
+        if not re.match(r"https?://", target):
+            return m.group(0)
+        return target.replace("&", "&amp;") if "&amp;" in m.group(0) else target
+    return GOOGLE_WRAP.sub(real, body or "")
+
+
 def site_folio():
     url = SITE + "?send-check=" + str(int(time.time()))
     req = urllib.request.Request(url, headers={"Cache-Control": "no-cache", **UA})
@@ -94,10 +113,15 @@ def run(key, now=None, ignore_window=False, dry_run=False, api=bd, folio=site_fo
     shown = folio()
     if shown != date:
         return f'site folio shows "{shown}", not "{date}"; draft left alone, will look again'
+    body = api(key, f'/emails/{draft["id"]}').get("body") or ""
+    clean = unwrap_links(body)
+    fixed = len(GOOGLE_WRAP.findall(body))
     if dry_run:
-        return f'DRY RUN: would send draft {draft["id"]} "{subject}"'
+        return f'DRY RUN: would unwrap {fixed} Google links and send draft {draft["id"]} "{subject}"'
+    if clean != body:
+        api(key, f'/emails/{draft["id"]}', "PATCH", {"body": clean})
     api(key, f'/emails/{draft["id"]}', "PATCH", {"status": "about_to_send"})
-    return f'SENT: queued draft {draft["id"]} "{subject}" to subscribers'
+    return f'SENT: queued draft {draft["id"]} "{subject}" to subscribers ({fixed} Google links unwrapped)'
 
 
 def run_waiting(key, dry_run=False, pause=120, **kw):
