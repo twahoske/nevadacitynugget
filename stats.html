@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-MUuSVtPeo3UUvEiQ0fBWifR50O5sZmyXsQqrlaljO+I='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://nugget-tally.todd-c0b.workers.dev; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
-<meta name="description" content="The Nevada City Nugget's circulation figures: total copies read since counting began, today, the best day, month by month, and how often the paper was wired to a friend.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-gHkYRUPQ4RMCVlWkQwlhG/xl43YBjxkIUiKVAsFBxb8='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://nugget-tally.todd-c0b.workers.dev; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="description" content="The Nevada City Nugget's circulation figures: total copies read since counting began, today, the best day, month by month, and daily and monthly readers (DAU and MAU), and how often the paper was wired to a friend.">
 <link rel="canonical" href="https://nevadacitynugget.com/stats.html">
 <link rel="icon" href="/favicon.ico?v=2" sizes="32x32">
 <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
@@ -99,6 +99,7 @@ footer{border-top:3px double var(--ink);padding-top:14px;font-size:13px;color:va
 .tile{border:1px solid var(--rule);background:var(--panel);padding:10px 12px;text-align:center;display:flex;flex-direction:column;gap:2px}
 .tile b{font-family:var(--display);font-weight:900;font-size:26px;font-variant-numeric:oldstyle-nums}
 .tile span{font-family:var(--display);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-mid)}
+.tile small{font-style:italic;font-size:13px;color:var(--ink-mid)}
 table.ledger{width:100%;border-collapse:collapse;font-size:15px}
 table.ledger th{font-family:var(--display);font-weight:800;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-mid);text-align:left;border-bottom:2px solid var(--ink);padding:4px 6px}
 table.ledger td{border-bottom:1px solid var(--rule-soft);padding:5px 6px}
@@ -142,6 +143,15 @@ table.ledger tr.best td:first-child::after{content:" ★";color:var(--red)}
 
 <p class="stars">✱ ✱ ✱ ✱ ✱</p>
 
+<section id="st-active" hidden>
+  <h2 class="kicker"><span class="label">Active Readers</span></h2>
+  <div class="tiles">
+    <div class="tile"><b id="st-dau">0</b><span>Daily readers (DAU)</span><small>average of the last 7 full days</small></div>
+    <div class="tile"><b id="st-mau">0</b><span id="st-mau-k">Monthly readers (MAU)</span><small id="st-mau-s">different readers so far this month</small></div>
+  </div>
+  <p class="stars">✱ ✱ ✱ ✱ ✱</p>
+</section>
+
 <section>
   <h2 class="kicker"><span class="label">Day by Day</span></h2>
   <div class="ledgerwrap">
@@ -155,7 +165,7 @@ table.ledger tr.best td:first-child::after{content:" ★";color:var(--red)}
 <section>
   <h2 class="kicker"><span class="label">Month by Month</span></h2>
   <table class="ledger">
-    <thead><tr><th>Month</th><th class="num">Readers</th><th class="num">Wired</th></tr></thead>
+    <thead><tr><th>Month</th><th class="num">Copies read</th><th class="num">Monthly readers</th><th class="num">Wired</th></tr></thead>
     <tbody id="st-months"></tbody>
   </table>
 </section>
@@ -168,8 +178,9 @@ table.ledger tr.best td:first-child::after{content:" ★";color:var(--red)}
   <div class="notebox">
     <p><b>One copy per reader per day.</b> Each phone or computer that opens today's paper at nevadacitynugget.com counts once per day (Pacific time), however often it comes back. So the total is copies read, not separate people: a regular who reads every morning adds one a day, and someone reading on both phone and laptop counts twice.</p>
     <p><b>What counts.</b> Only today's front page counts. Archived editions and the other pages don't.</p>
+    <p><b>Daily and monthly readers.</b> DAU (daily active users, in the trade) is the number of copies read each day, the same count as above, averaged over the last seven full days to smooth out the weekends. MAU (monthly active users) counts each phone or computer once a month, on its first visit to today's paper that month, so a regular who reads every morning adds thirty copies a month but only one monthly reader. Monthly readers were first counted in December 2026, starting partway through the month, so earlier months show a dash.</p>
     <p><b>Wired</b> is how many times readers sent the whole paper to a friend with "☞ Wire The Nugget to a Friend."</p>
-    <p><b>What's kept.</b> Only the date and those two numbers. The counter never records who read, their address, or their device; see <a href="privacy.html">Privacy</a>.</p>
+    <p><b>What's kept.</b> Only the date and three numbers for it: copies read, first visits of the month, and papers wired. The counter never records who read, their address, or their device; see <a href="privacy.html">Privacy</a>.</p>
   </div>
 </section>
 
@@ -223,6 +234,13 @@ table.ledger tr.best td:first-child::after{content:" ★";color:var(--red)}
       set("st-best-k", d.record ? "Best day, " + longDay(d.record.day) : "Best day");
       set("st-wires", fmt(d.wires));
       set("st-wires-all", fmt(d.wiresTotal));
+      if (typeof d.mau === "number") document.getElementById("st-active").hidden = false;
+      set("st-dau", fmt(d.dau7));
+      var mp = parts(d.day);
+      if (typeof d.mau === "number") set("st-mau", fmt(d.mau));
+      if (mp) set("st-mau-k", "Monthly readers (MAU), " + FULL[mp[1] - 1]);
+      if (d.mauSince && d.mauSince.slice(0, 7) === d.day.slice(0, 7) && d.mauSince > d.day.slice(0, 7) + "-01")
+        set("st-mau-s", "different readers since " + longDay(d.mauSince) + ", when the count began");
 
       var days = document.getElementById("st-days");
       (d.days || []).forEach(function(r){
@@ -234,7 +252,7 @@ table.ledger tr.best td:first-child::after{content:" ★";color:var(--red)}
       var months = document.getElementById("st-months");
       (d.months || []).forEach(function(r){
         var tr = document.createElement("tr");
-        cell(tr, monthName(r.month)); cell(tr, fmt(r.readers), "num"); cell(tr, fmt(r.wires), "num");
+        cell(tr, monthName(r.month)); cell(tr, fmt(r.readers), "num"); cell(tr, r.mau ? fmt(r.mau) : "–", "num"); cell(tr, fmt(r.wires), "num");
         months.appendChild(tr);
       });
       status.hidden = true;
