@@ -234,54 +234,124 @@
    "alt": ""
   },
   {
+   "id": "0.9.22-find",
+   "version": "0.9.22",
+   "art": "0.9.22-find",
+   "head": "Hear Ye! A Picture With Every Link",
+   "deck": "Share a Nugget guide, meeting transcript or sign-up page and it now arrives as a proper card with a name, a summary and a picture, not a bare link. Search engines get a clearer map too.",
+   "body": "Text a Nugget guide to a friend, post a meeting transcript on Facebook, or drop the sign-up page in an email, and it now shows up as a proper card: the page's name, a short summary and a picture. Behind the scenes every guide also tells Google and Bing what it is and when it was last checked, so the right page turns up when folks go looking.",
+   "link": "visitor.html",
+   "alt": "A cartoon town crier ringing a hand bell with a picture card tucked under his arm"
+  },
+  {
+   "id": "0.9.22-wrong-turn",
+   "version": "0.9.22",
+   "art": "0.9.22-wrong-turn",
+   "head": "Lost, Stranger? This Way to Town!",
+   "deck": "Mistype an address or follow an old link and you no longer hit a blank wall. A Nugget page points you to today's paper, the Visitor Guide and the Victorian Christmas guide.",
+   "body": "Took a wrong turn? Mistype a Nugget address or follow a stale link and instead of a blank error page you'll land on a friendly Nugget page pointing the way to today's paper, the Nevada City Visitor Guide and the Victorian Christmas guide.",
+   "link": "",
+   "alt": "A puzzled cartoon traveler in a boater beside a smiling signpost pointing to Today and the Guide"
+  },
+  {
    "id": "0.9.23-letters",
    "version": "0.9.23",
-   "art": "stamp",
-   "head": "The Mail Bag Is Open",
-   "deck": "The Nugget now prints letters to the editor, signed, short, and about this town.",
+   "art": "0.9.23-letters",
+   "head": "The Mail Bag Is Open, and Bulging Already",
+   "deck": "The Nugget now prints letters to the editor: 200 words or fewer, signed, about this town.",
    "body": "Have something to say about Nevada City? Write 200 words or fewer, sign it with your name and town, and send it to tips@nevadacitynugget.com with \"Letter to the Editor\" in the subject. The publisher reads every one; letters run in the morning paper on days there are letters.",
    "link": "letters.html",
-   "alt": "The Nugget's NEW stamp drawing"
+   "alt": "A cartoon mailman staggering under a bulging U.S. Mail bag with letters flying out"
   },
   {
    "id": "0.9.23-puzzler",
    "version": "0.9.23",
-   "art": "stamp",
-   "head": "The Nugget Puzzler",
-   "deck": "Three quick pans of Nevada City history, fresh every day.",
+   "art": "0.9.23-puzzler",
+   "head": "Pan for Answers! There's Gold in Them Questions",
+   "deck": "Three quick pans of Nevada City history every day, and every good pan earns a gold nugget.",
    "body": "A four-way question, a True or Tall Tale, and a scrambled local word, every day from Monday, November 30. Each good pan earns a gold nugget, and days in a row build your Puzzler streak. Every answer is checked against a real document.",
    "link": "puzzler.html",
-   "alt": "The Nugget's NEW stamp drawing"
+   "alt": "A bearded cartoon prospector panning the creek and finding a gold question mark"
+  },
+  {
+   "id": "0.9.23-almanac",
+   "version": "0.9.23",
+   "art": "0.9.23-almanac",
+   "head": "Fair Skies, Says the Almanac. Bring a Coat Anyhow.",
+   "deck": "Every morning the Weather section opens with one line from Nevada County in the 1850s and an old weather saying to go with it.",
+   "body": "The Gold Rush Almanac: starting Tuesday, Dec. 1, the Weather section opens each morning with one line from Nevada County in the 1850s and an old weather saying to go with it. Every line comes from the county's own 1800s histories and says which one.",
+   "link": "",
+   "alt": "A grinning cartoon sun and a puffing rain cloud above an open 1850 almanac"
+  },
+  {
+   "id": "0.9.24-toys",
+   "version": "0.9.24",
+   "art": "0.9.24-toys",
+   "head": "Surprise! The Toy Shops Are Neighbors Now",
+   "deck": "Mountain Pastimes, the toy, game and puzzle shop at 320 Spring, now sits beside Natural Wonders under Gifts, Goods & Curiosities in the Visitor Guide.",
+   "body": "Shopping for the young'uns? Mountain Pastimes, the toy, game and puzzle shop at 320 Spring, now sits under Gifts, Goods & Curiosities in the Visitor Guide's downtown directory, right beside Natural Wonders, so both turn up in one place.",
+   "link": "visitor.html",
+   "alt": "A cartoon jack-in-the-box springing out of a starred toy box with his arms flung wide"
+  },
+  {
+   "id": "0.9.25-gv",
+   "version": "0.9.25",
+   "art": "0.9.25-gv",
+   "head": "Special Delivery! A Sister Paper for Grass Valley",
+   "deck": "The Grass Valley Nugget is coming in January. Grass Valley readers can sign up now and hear the day the first edition comes out.",
+   "body": "The Nugget is getting a sister. The Grass Valley Nugget arrives in January, and its launch page says what it will cover. Grass Valley readers can sign up now to hear the morning the first edition comes out. GrassValleyNugget.com points there until launch.",
+   "link": "grassvalley.html",
+   "alt": "A cartoon stork flying in with a bundled baby newspaper, captioned Coming in January"
   },
   {
    "id": "0.9.26-restorative",
    "version": "0.9.26",
-   "art": "0.9.8-tonics",
-   "head": "The Daily Restorative Moves House",
-   "deck": "Now in the Nevada City Visitor Guide, every day.",
+   "art": "0.9.26-restorative",
+   "head": "Pack Your Bags, Tonic! You're Moving to the Guide",
+   "deck": "The Daily Restorative now calls on one wellness shop a day in the Nevada City Visitor Guide.",
    "body": "Each day the Visitor Guide pays a call on one of the 17 wellness establishments in Tonics & Tinctures, from herb shops to yoga parlors. The paper stays trim, and visitors find the town's tonics where they plan their day.",
    "link": "visitor.html",
-   "alt": "The Nugget's drawing of a Tonics and Tinctures bottle"
+   "alt": "A cartoon tonic bottle carrying a carpetbag, strolling toward a little house marked Guide"
   },
   {
    "id": "0.9.27-good-works-december",
    "version": "0.9.27",
-   "art": "0.9.8-good-works",
-   "head": "A Good Cause Every Morning in December",
-   "deck": "Nonprofit of the Day runs through New Year's Eve.",
+   "art": "0.9.27-good-works-december",
+   "head": "Ring the Bell! A Good Cause Every Morning in December",
+   "deck": "Nonprofit of the Day runs through New Year's Eve, from the animal shelter to the Masons on Pine Street.",
    "body": "Each morning the Nugget profiles one local group from Good Works, from the animal shelter and the food pantries to the Nevada Theatre and the Masons on Pine Street, with how to give or lend a hand. And the Nugget Puzzler, with new puzzles daily through Dec. 31, now opens the Amusements section.",
    "link": "nonprofits.html",
-   "alt": "The Nugget's Good Works drawing"
+   "alt": "A cartoon heart in a stocking cap ringing a bell beside a charity kettle"
   },
   {
    "id": "0.9.27-stage-pair",
    "version": "0.9.27",
-   "art": "stamp",
-   "head": "Two Stages, One Box",
-   "deck": "Nevada Theatre and Off Broadstreet now share a box in Amusements.",
+   "art": "0.9.27-stage-pair",
+   "head": "Two Stages, One Box, and Nobody's Hogging the Armrest",
+   "deck": "The Nevada Theatre and Off Broadstreet now share one box in Amusements, beside the Onyx.",
    "body": "The paper's Amusements page now sets the Onyx's showtimes on one side and the town's two live stages, the Nevada Theatre on Broad Street and Off Broadstreet on Commercial, together on the other. Movies, plays and cabaret, side by side, every morning.",
    "link": "#amusements",
-   "alt": "The Nugget's NEW stamp drawing"
+   "alt": "Cartoon comedy and tragedy masks sitting arm in arm in one red-curtained theater box"
+  },
+  {
+   "id": "0.9.28-regulars",
+   "version": "0.9.28",
+   "art": "0.9.28-regulars",
+   "head": "Evening, Regular! Click. That's You, Counted.",
+   "deck": "The Circulation Figures page now shows daily and monthly readers, and soon how many of a month's readers come back on an average day. Still no names, addresses or cookies.",
+   "body": "The Circulation Figures page now counts the regulars: daily readers (a 7-day average) and monthly readers (each phone or computer once a month). From January it will also show stickiness, the share of a month's readers who turn up on an average day. The count still keeps no names, addresses or cookies.",
+   "link": "stats.html",
+   "alt": "A cartoon doorman in a top hat clicking a tally counter at the Nugget's front door"
+  },
+  {
+   "id": "0.9.28-rolls",
+   "version": "0.9.28",
+   "art": "0.9.28-rolls",
+   "head": "Present! Present! The Mail Subscribers Answer the Roll",
+   "deck": "The Circulation Figures page now counts the paper's email subscribers once a day: how many, who joined, who left. Only totals are shown, never an address.",
+   "body": "Roll call! The Circulation Figures page now counts the Nugget's email subscribers once a day: how many there are, how many joined and left each month, churn and growth. Only the totals are shown, never an address.",
+   "link": "stats.html",
+   "alt": "A cartoon schoolmaster in spectacles calling the roll from a long scroll of ticked names"
   }
  ]
 }

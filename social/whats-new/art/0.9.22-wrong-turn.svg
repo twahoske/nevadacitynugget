@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A puzzled cartoon traveler in a boater beside a smiling signpost pointing to Today and the Guide"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 176 H176" stroke-width="2.5"/>
+<path d="M130 176 V58" stroke-width="7"/>
+<path d="M130 70 H172 L180 80 L172 90 H130 Z" fill="#7e2a18"/><text x="154" y="84" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="11" fill="#f0ead9" stroke="none">TODAY</text>
+<path d="M130 100 H90 L82 110 L90 120 H130 Z" fill="#b8862f"/><text x="108" y="114" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="10" fill="#201c13" stroke="none">GUIDE</text>
+<circle cx="130" cy="44" r="16" fill="#f0ead9"/>
+<ellipse cx="124" cy="42" rx="2.6" ry="4.6" fill="#201c13" stroke="none"/><ellipse cx="123" cy="39.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/><ellipse cx="134" cy="42" rx="2.6" ry="4.6" fill="#201c13" stroke="none"/><ellipse cx="133" cy="39.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/>
+<path d="M122 52 Q129 58 137 52" stroke-width="2.5"/>
+<path d="M146 46 Q160 40 162 30" stroke-width="5"/><circle cx="162" cy="28" r="6.5" fill="#f0ead9" stroke-width="3"/><path d="M159.725 27.025 v3.25 M162.65 26.7 v3.575" stroke-width="1.6"/>
+<path d="M58 148 L52 170 M70 148 L76 170" stroke-width="6"/><ellipse cx="42" cy="172" rx="13" ry="7" fill="#201c13"/><ellipse cx="39" cy="169" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/><ellipse cx="84" cy="172" rx="13" ry="7" fill="#201c13"/><ellipse cx="87" cy="169" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/>
+<path d="M44 108 Q62 102 80 108 L82 150 H44 Z" fill="#201c13"/>
+<path d="M78 114 Q86 120 84 130" stroke-width="6"/><circle cx="84" cy="132" r="7" fill="#f0ead9" stroke-width="3"/><path d="M81.55 130.95 v3.5 M84.7 130.6 v3.8500000000000005" stroke-width="1.6"/>
+<path d="M46 114 Q34 104 36 90" stroke-width="6"/><circle cx="36" cy="88" r="7" fill="#f0ead9" stroke-width="3"/><path d="M33.55 86.95 v3.5 M36.7 86.6 v3.8500000000000005" stroke-width="1.6"/>
+<path d="M40 80 Q40 70 46 68" stroke-width="2.5"/>
+<text x="28" y="70" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="26" fill="#7e2a18" stroke="none" transform="rotate(-12 28 70)">?</text><text x="84" y="60" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="18" fill="#7e2a18" stroke="none" transform="rotate(14 84 60)">?</text>
+<circle cx="62" cy="84" r="18" fill="#f0ead9"/><ellipse cx="59" cy="83" rx="2.8" ry="5" fill="#201c13" stroke="none"/><ellipse cx="60" cy="80.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/><ellipse cx="70" cy="83" rx="2.8" ry="5" fill="#201c13" stroke="none"/><ellipse cx="71" cy="80.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/><ellipse cx="74" cy="92" rx="4.5" ry="3.3" fill="#201c13" stroke="none"/><ellipse cx="63" cy="98" rx="3.5" ry="4" fill="#201c13"/><rect x="47" y="56" width="30" height="13" fill="#b8862f"/><path d="M47 65 H77" stroke="#7e2a18" stroke-width="4"/><ellipse cx="62" cy="70" rx="27" ry="4" fill="#b8862f"/>
+</g></svg>
