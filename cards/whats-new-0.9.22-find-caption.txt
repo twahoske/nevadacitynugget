@@ -1,0 +1,12 @@
+WHAT'S NEW AT THE NUGGET ✱ v0.9.22
+
+HEAR YE! A PICTURE WITH EVERY LINK
+
+Text a Nugget guide to a friend, post a meeting transcript on Facebook, or drop the sign-up page in an email, and it now shows up as a proper card: the page's name, a short summary and a picture. Behind the scenes every guide also tells Google and Bing what it is and when it was last checked, so the right page turns up when folks go looking.
+
+See it: nevadacitynugget.com/visitor.html
+Every change, big and small: nevadacitynugget.com/release-notes.html
+
+The Nevada City Nugget is free, every morning by 6. Still in beta, still adding things.
+
+#NevadaCity #NevadaCityCA #NevadaCounty #GoldCountry #LocalNews
