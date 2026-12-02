@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-gHkYRUPQ4RMCVlWkQwlhG/xl43YBjxkIUiKVAsFBxb8='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://nugget-tally.todd-c0b.workers.dev; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-PJGKXj7w/StQJfc+tHwYWVPwifLTzUbgB/uDYbgDjaA='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://nugget-tally.todd-c0b.workers.dev; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="description" content="The Nevada City Nugget's circulation figures: total copies read since counting began, today, the best day, month by month, and daily and monthly readers (DAU and MAU), and how often the paper was wired to a friend.">
 <link rel="canonical" href="https://nevadacitynugget.com/stats.html">
 <link rel="icon" href="/favicon.ico?v=2" sizes="32x32">
@@ -148,6 +148,7 @@ table.ledger tr.best td:first-child::after{content:" ★";color:var(--red)}
   <div class="tiles">
     <div class="tile"><b id="st-dau">0</b><span>Daily readers (DAU)</span><small>average of the last 7 full days</small></div>
     <div class="tile"><b id="st-mau">0</b><span id="st-mau-k">Monthly readers (MAU)</span><small id="st-mau-s">different readers so far this month</small></div>
+    <div class="tile"><b id="st-stick">–</b><span>Stickiness (DAU ÷ MAU)</span><small id="st-stick-s">first full month: January 2027</small></div>
   </div>
   <p class="stars">✱ ✱ ✱ ✱ ✱</p>
 </section>
@@ -165,8 +166,25 @@ table.ledger tr.best td:first-child::after{content:" ★";color:var(--red)}
 <section>
   <h2 class="kicker"><span class="label">Month by Month</span></h2>
   <table class="ledger">
-    <thead><tr><th>Month</th><th class="num">Copies read</th><th class="num">Monthly readers</th><th class="num">Wired</th></tr></thead>
+    <thead><tr><th>Month</th><th class="num">Copies</th><th class="num">MAU</th><th class="num">Sticky</th><th class="num">Wired</th></tr></thead>
     <tbody id="st-months"></tbody>
+  </table>
+</section>
+</div>
+
+<div id="st-rolls" hidden>
+<p class="stars">✱ ✱ ✱ ✱ ✱</p>
+
+<section>
+  <h2 class="kicker"><span class="label">On the Rolls</span></h2>
+  <div class="tiles">
+    <div class="tile"><b id="sr-active">0</b><span>Email subscribers</span><small id="sr-updated"></small></div>
+    <div class="tile"><b id="sr-net">0</b><span id="sr-net-k">Net growth this month</span><small id="sr-net-s"></small></div>
+    <div class="tile"><b id="sr-churn">–</b><span>Churn this month</span><small id="sr-churn-s"></small></div>
+  </div>
+  <table class="ledger">
+    <thead><tr><th>Month</th><th class="num">Joined</th><th class="num">Left</th><th class="num">Churn</th><th class="num">Growth</th></tr></thead>
+    <tbody id="sr-months"></tbody>
   </table>
 </section>
 </div>
@@ -179,6 +197,8 @@ table.ledger tr.best td:first-child::after{content:" ★";color:var(--red)}
     <p><b>One copy per reader per day.</b> Each phone or computer that opens today's paper at nevadacitynugget.com counts once per day (Pacific time), however often it comes back. So the total is copies read, not separate people: a regular who reads every morning adds one a day, and someone reading on both phone and laptop counts twice.</p>
     <p><b>What counts.</b> Only today's front page counts. Archived editions and the other pages don't.</p>
     <p><b>Daily and monthly readers.</b> DAU (daily active users, in the trade) is the number of copies read each day, the same count as above, averaged over the last seven full days to smooth out the weekends. MAU (monthly active users) counts each phone or computer once a month, on its first visit to today's paper that month, so a regular who reads every morning adds thirty copies a month but only one monthly reader. Monthly readers were first counted in December 2026, starting partway through the month, so earlier months show a dash.</p>
+    <p><b>Stickiness</b> is daily readers divided by monthly readers: the share of the month's readers who show up on an average day. A paper read every morning by everyone who reads it at all would score 100 percent. It is figured for whole months only, starting January 2027.</p>
+    <p><b>On the Rolls</b> counts email subscribers to the morning paper, read once a day from the mailing list at Buttondown. Joined and left are by month; churn is the share of the month's starting subscribers who unsubscribed; growth is the net change as a share of the starting number. Only the totals are kept here, never an address.</p>
     <p><b>Wired</b> is how many times readers sent the whole paper to a friend with "☞ Wire The Nugget to a Friend."</p>
     <p><b>What's kept.</b> Only the date and three numbers for it: copies read, first visits of the month, and papers wired. The counter never records who read, their address, or their device; see <a href="privacy.html">Privacy</a>.</p>
   </div>
@@ -214,9 +234,50 @@ table.ledger tr.best td:first-child::after{content:" ★";color:var(--red)}
     var p = parts(day); if (!p) return day;
     return DOW[new Date(Date.UTC(p[0], p[1] - 1, p[2])).getUTCDay()] + " " + MON[p[1] - 1] + " " + p[2];
   }
-  function monthName(m){ var p = /^(\d{4})-(\d{2})$/.exec(m || ""); return p ? FULL[+p[2] - 1] + " " + p[1] : m; }
+  function monthName(m){ var p = /^(\d{4})-(\d{2})$/.exec(m || ""); return p ? MON[+p[2] - 1] + " " + p[1] : m; }
   function set(id, text){ var n = document.getElementById(id); if (n) n.textContent = text; }
   function cell(row, text, cls){ var td = document.createElement("td"); td.textContent = text; if (cls) td.className = cls; row.appendChild(td); }
+
+  function pct(x){ return Math.round(x * 100) + "%"; }
+  function daysIn(m){ var p = m.split("-"); return new Date(Date.UTC(+p[0], +p[1], 0)).getUTCDate(); }
+  /* DAU / MAU for one month: average daily copies over the month (or the days so far) divided by its monthly readers. Whole months from Jan. 2027 only. */
+  function stick(m, readers, mau, day){
+    if (!mau || m < "2027-01") return null;
+    var days = m === day.slice(0, 7) ? +day.slice(8, 10) : daysIn(m);
+    return readers / days / mau;
+  }
+
+  /* ON THE ROLLS: email subscriber totals, refreshed once a day from the mailing list (figures/subscribers.json). */
+  fetch("figures/subscribers.json", { cache: "no-cache" })
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(s){
+      if (!s || typeof s.active !== "number") return;
+      var u = /^(\d{4})-(\d{2})-(\d{2})/.exec(s.updated || "");
+      set("sr-active", fmt(s.active));
+      if (u) set("sr-updated", "as of " + longDay(u[0]));
+      var cur = (s.months || [])[0];
+      function sign(n){ return (n > 0 ? "+" : n < 0 ? "−" : "") + fmt(Math.abs(n)); }
+      function rate(n, base){ return base ? (n > 0 ? "+" : n < 0 ? "−" : "") + (Math.round(Math.abs(n) / base * 1000) / 10) + "%" : "–"; }
+      if (cur){
+        var left = cur.left === null || cur.left === undefined ? null : cur.left;
+        var net = cur.joined - (left || 0);
+        set("sr-net", sign(net));
+        set("sr-net-k", "Net growth, " + FULL[+cur.month.slice(5, 7) - 1]);
+        set("sr-net-s", fmt(cur.joined) + " joined" + (left === null ? "" : ", " + fmt(left) + " left"));
+        if (left !== null && cur.start){ set("sr-churn", (Math.round(left / cur.start * 1000) / 10) + "%"); set("sr-churn-s", fmt(left) + " of " + fmt(cur.start) + " at the start of the month"); }
+      }
+      var body = document.getElementById("sr-months");
+      (s.months || []).forEach(function(r){
+        var tr = document.createElement("tr");
+        var known = r.left !== null && r.left !== undefined;
+        cell(tr, monthName(r.month)); cell(tr, fmt(r.joined), "num"); cell(tr, known ? fmt(r.left) : "–", "num");
+        cell(tr, known && r.start ? (Math.round(r.left / r.start * 1000) / 10) + "%" : "–", "num");
+        cell(tr, known && r.start ? rate(r.joined - r.left, r.start) : "–", "num");
+        body.appendChild(tr);
+      });
+      document.getElementById("st-rolls").hidden = false;
+    })
+    .catch(function(){});
 
   var status = document.getElementById("st-status");
   if (!window.fetch){ return; }
@@ -235,6 +296,8 @@ table.ledger tr.best td:first-child::after{content:" ★";color:var(--red)}
       set("st-wires", fmt(d.wires));
       set("st-wires-all", fmt(d.wiresTotal));
       if (typeof d.mau === "number") document.getElementById("st-active").hidden = false;
+      var stNow = stick(d.day.slice(0, 7), d.month, d.mau, d.day);
+      if (stNow !== null){ set("st-stick", pct(stNow)); set("st-stick-s", "so far in " + FULL[+d.day.slice(5, 7) - 1]); }
       set("st-dau", fmt(d.dau7));
       var mp = parts(d.day);
       if (typeof d.mau === "number") set("st-mau", fmt(d.mau));
@@ -252,7 +315,8 @@ table.ledger tr.best td:first-child::after{content:" ★";color:var(--red)}
       var months = document.getElementById("st-months");
       (d.months || []).forEach(function(r){
         var tr = document.createElement("tr");
-        cell(tr, monthName(r.month)); cell(tr, fmt(r.readers), "num"); cell(tr, r.mau ? fmt(r.mau) : "–", "num"); cell(tr, fmt(r.wires), "num");
+        var st = stick(r.month, r.readers, r.mau, d.day);
+        cell(tr, monthName(r.month)); cell(tr, fmt(r.readers), "num"); cell(tr, r.mau ? fmt(r.mau) : "–", "num"); cell(tr, st === null ? "–" : pct(st), "num"); cell(tr, fmt(r.wires), "num");
         months.appendChild(tr);
       });
       status.hidden = true;
