@@ -15,6 +15,8 @@ Before sending, it rewrites any https://www.google.com/url?q=... link in the
 draft back to the real address. The Gmail connector hands the task its links
 wrapped that way, and a newsletter whose every link points at a Google redirect
 looks like phishing to spam filters (and readers get a "Redirect notice" page).
+It also adds one line just above the sign-off asking readers to add news@ to
+their contacts, which keeps later issues out of spam.
 
 Otherwise it changes nothing. Needs the repository secret BUTTONDOWN_API_KEY.
 DRY_RUN=yes reports what it would do and sends nothing. WAIT=yes keeps checking
@@ -86,6 +88,26 @@ def unwrap_links(body):
     return GOOGLE_WRAP.sub(real, body or "")
 
 
+CONTACTS_KEY = "to your contacts"
+CONTACTS_LINE = (
+    '<p style="font-size:14px;text-align:center;margin:0 0 8px">'
+    'Add <a href="mailto:news@nevadacitynugget.com">news@nevadacitynugget.com</a> '
+    'to your contacts so the Nugget never lands in spam.</p>\n')
+
+
+def add_contacts_line(body):
+    """Put the add-us-to-your-contacts line just above the sign-off, once."""
+    body = body or ""
+    if CONTACTS_KEY in body:
+        return body
+    at = body.find("Automagically compiled each morning.")
+    if at >= 0:
+        start = body.rfind("<p", 0, at)
+        if start >= 0:
+            return body[:start] + CONTACTS_LINE + body[start:]
+    return body + "\n" + CONTACTS_LINE
+
+
 def site_folio():
     url = SITE + "?send-check=" + str(int(time.time()))
     req = urllib.request.Request(url, headers={"Cache-Control": "no-cache", **UA})
@@ -114,7 +136,7 @@ def run(key, now=None, ignore_window=False, dry_run=False, api=bd, folio=site_fo
     if shown != date:
         return f'site folio shows "{shown}", not "{date}"; draft left alone, will look again'
     body = api(key, f'/emails/{draft["id"]}').get("body") or ""
-    clean = unwrap_links(body)
+    clean = add_contacts_line(unwrap_links(body))
     fixed = len(GOOGLE_WRAP.findall(body))
     if dry_run:
         return f'DRY RUN: would unwrap {fixed} Google links and send draft {draft["id"]} "{subject}"'
