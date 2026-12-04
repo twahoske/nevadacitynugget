@@ -1,0 +1,46 @@
+/* GUIDE PAGES, BOLD AND BIG (Dec 3, 2026): the paper's thick rules and heavy heads carried to the standing guides and info pages (Todd). One shared sheet, linked after each page's own styles. No ornament beyond rules, diamonds and the 30 end mark. */
+html body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='41'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .17 0 0 0 0 .1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(ellipse at 50% 0%, rgba(0,0,0,0.035), transparent 60%)}
+::selection{background:#e2b64a;color:#201c13}
+a{transition:color .15s,text-decoration-color .15s}
+a:hover{text-decoration-color:var(--red)}
+.wrap > .banner{border-top:4px solid var(--ink);border-bottom:4px solid var(--ink);box-shadow:0 -3px 0 var(--paper),0 -4px 0 var(--ink),0 3px 0 var(--paper),0 4px 0 var(--ink);padding:7px 0;margin-top:32px}
+.wrap > div > h1,.wrap > h1{font-size:clamp(32px,8.6vw,62px);line-height:.98;letter-spacing:-.015em}
+.wrap > div > .motto,.wrap > .motto{font-weight:900;color:var(--red);margin-top:12px}
+.wrap > div > .motto::before,.wrap > div > .motto::after{content:"\25C6";font-size:.6em;vertical-align:.2em;margin:0 .9em;color:var(--ink)}
+.kicker::before,.kicker::after{height:3px;border-block:0;border-top:4px solid var(--ink);border-bottom:1px solid var(--ink)}
+.kicker .label{font-weight:900;font-size:14px;display:inline-flex;align-items:center;gap:.55em}
+.kicker .label::before,.kicker .label::after{content:"\25C6";color:var(--red);font-size:.5em;letter-spacing:0;flex:none}
+a.back{background:var(--ink);color:var(--paper);border:0;font-weight:900;letter-spacing:.16em;padding:12px 14px 11px;box-shadow:inset 0 0 0 3px var(--ink),inset 0 0 0 4px #c99a34,4px 4px 0 var(--red);transition:background-color .15s,box-shadow .15s}
+a.back:hover,a.back:focus-visible{background:var(--red);color:#fff;box-shadow:inset 0 0 0 3px var(--red),inset 0 0 0 4px #c99a34,4px 4px 0 var(--ink)}
+.lede{font-size:18px}
+.grp-dek{font:italic 600 16px/1.35 var(--display);color:var(--ink)}
+.d-name{font-weight:900;font-size:19px;letter-spacing:-.005em}
+.d-hours{font-weight:800}
+ul.drinks li:first-child,ul.day li:first-child,ul.srclist li:first-child{border-top:2px solid var(--ink)}
+ul.srclist .s-name{font-weight:900}
+.when{font-weight:900}
+.story h3,.season h3,ul.day h3{font-weight:900}
+.notebox{border:2px solid var(--ink);box-shadow:4px 4px 0 var(--rule)}
+.notebox h3{font-weight:900}
+p.stars{font-size:0;letter-spacing:0;padding:0;height:13px;background:var(--ink-mid);-webkit-mask:var(--gswell) center/contain no-repeat;mask:var(--gswell) center/contain no-repeat}
+:root{--gswell:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 16'%3E%3Cpath d='M4 8 Q56 5 100 8 Q56 11 4 8z M256 8 Q204 5 160 8 Q204 11 256 8z M130 2.5 L135.5 8 L130 13.5 L124.5 8z M113 6 L115 8 L113 10 L111 8z M147 6 L149 8 L147 10 L145 8z'/%3E%3C/svg%3E")}
+footer{border-top:4px solid var(--ink);box-shadow:0 -3px 0 var(--paper),0 -4px 0 var(--ink)}
+footer::after{content:"\2013\00A0\00A030\00A0\00A0\2013";display:block;font:800 15px/1 var(--display);letter-spacing:.3em;color:var(--ink);padding:14px 0 0 .3em}
+@media (max-width:560px){
+.kicker .label::before,.kicker .label::after{content:none}
+.wrap > div > .motto::before,.wrap > div > .motto::after{content:none}
+a.back{box-shadow:inset 0 0 0 3px var(--ink),inset 0 0 0 4px #c99a34}
+}
+@media (min-width:760px){
+body{font-size:18px}
+.kicker .label{font-size:17px}
+.wrap > div > .motto,.wrap > .motto{font-size:13px}
+.lede{font-size:20px}
+.d-name{font-size:22px}
+.d-hours{font-size:15px}
+.d-note{font-size:17px}
+.d-addr{font-size:15px}
+a.back{font-size:15px;padding:15px 16px 14px}
+h3{font-size:19px}
+}
+@media print{html body{background-image:none}a.back{display:none}}

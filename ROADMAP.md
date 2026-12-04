@@ -27,6 +27,11 @@
   Windex), Mondays 2:00 to 4:00 PM, flagged ambiguous (page says 4th Mondays, description says 2nd & 4th).
 - **Task prompts.** Done Oct 26, 2026: the Evening Edition and Extra prompts now cite the 5:09 AM
   morning edition and the 5:55 AM to 8:55 PM site copy hours.
+- **Evening site copy (noted Dec 3, 2026; not changed).** The Site Publisher's last run is 8:55 PM, so a
+  change made on the artifact later in the evening does not reach the website until 5:55 AM unless it
+  is also sent as a pull request. Options if this keeps coming up: add 9:55 and 10:55 PM runs, or keep
+  sending late changes by pull request as now. Guide and info pages (not the paper or the Visitor
+  Guide) share one stylesheet, `guide-bold.css`, linked from each page; link it from any new page.
 
 ## Getting found on Google (added Oct 26, 2026)
 Googling "Nevada City Nugget" doesn't show the site yet. Main cause: the site launched Oct 22-23 and
@@ -181,7 +186,10 @@ How the publisher's own reporting gets into the paper on a schedule, and stays t
   (.github/workflows/whats-new-post.yml, scripts/whats_new_post.py). Add a matching entry (headline,
   deck, caption body, drawing) to social/whats-new/queue.json in the same PR as the release-notes bullet;
   a release with no entries is posted straight from its bullets with a generic NEW stamp drawing.
-  Mark minor tweaks "skip": true.
+  Mark minor tweaks "skip": true. **Every post gets its own cartoon (Todd, Dec 2):** a new 1941-style
+  rubber-hose drawing in social/whats-new/art/ID.svg (house palette, helpers in the project folder
+  release-cartoons/art.py) and a funny saying as the headline, never the plain stamp and never a bare
+  bullet title. The Release notes check warns when an upcoming post would use the stamp.
 - **The Grand Tour: Howdy, Stranger! (Nov 16):** a welcome series for new followers, one section of the paper
   or Visitor Guide per post (22 stops, social/grand-tour/tour.json + art/ID.svg), ink-dark card with a
   ticket stub. It shares the What's New slots and posts only when no What's New item is waiting, so the

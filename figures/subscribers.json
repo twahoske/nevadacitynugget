@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-01T19:01-08:00",
- "active": 153,
- "leftDates": "buttondown",
+ "updated": "2026-12-03T20:25-08:00",
+ "active": 170,
+ "leftDates": "snapshots since 2026-12-01",
  "months": [
   {
    "month": "2026-12",
-   "joined": 12,
-   "left": 0,
-   "start": 141
+   "joined": 33,
+   "left": null,
+   "start": null
   },
   {
    "month": "2026-11",
-   "joined": 141,
-   "left": 2,
-   "start": 2
+   "joined": 135,
+   "left": null,
+   "start": null
   },
   {
    "month": "2026-10",
    "joined": 2,
-   "left": 0,
-   "start": 0
+   "left": null,
+   "start": null
   }
  ],
  "days": [
@@ -27,6 +27,16 @@
    "day": "2026-12-01",
    "active": 153,
    "left": 2
+  },
+  {
+   "day": "2026-12-02",
+   "active": 157,
+   "left": 0
+  },
+  {
+   "day": "2026-12-03",
+   "active": 170,
+   "left": 0
   }
  ]
 }

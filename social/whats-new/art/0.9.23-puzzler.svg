@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A bearded cartoon prospector panning the creek and finding a gold question mark"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 156 Q48 148 72 156 T120 156 T168 156" stroke-width="3"/>
+<path d="M30 172 Q54 164 78 172 T126 172 T174 172" stroke-width="3"/>
+<path d="M60 112 Q78 106 96 112 L100 152 H56 Z" fill="#7e2a18"/>
+<path d="M70 114 V150 M86 114 V150" stroke="#201c13" stroke-width="2.5"/>
+<ellipse cx="128" cy="132" rx="38" ry="11" fill="#cfc6ac"/>
+<ellipse cx="128" cy="129" rx="30" ry="6" fill="#f0ead9" stroke-width="2"/>
+<path d="M118 112 q0 -10 9 -10 q9 0 9 8 q0 6 -9 9 v5" stroke="#b8862f" stroke-width="7"/>
+<circle cx="127" cy="128" r="4" fill="#b8862f" stroke="none"/>
+<path d="M94 120 Q100 126 92 132" stroke-width="6"/><circle cx="92" cy="132" r="7" fill="#f0ead9" stroke-width="3"/><path d="M89.55 130.95 v3.5 M92.7 130.6 v3.8500000000000005" stroke-width="1.6"/>
+<path d="M162 128 Q168 116 160 110" stroke-width="6"/><circle cx="160" cy="108" r="7" fill="#f0ead9" stroke-width="3"/><path d="M157.55 106.95 v3.5 M160.7 106.6 v3.8500000000000005" stroke-width="1.6"/>
+<path d="M98 118 Q140 108 156 112" stroke-width="6"/>
+<path d="M152 83 Q152 90 159 90 Q152 90 152 97 Q152 90 145 90 Q152 90 152 83 Z" fill="#b8862f" stroke="none"/><path d="M104 91 Q104 96 109 96 Q104 96 104 101 Q104 96 99 96 Q104 96 104 91 Z" fill="#b8862f" stroke="none"/><path d="M166 146 Q166 150 170 150 Q166 150 166 154 Q166 150 162 150 Q166 150 166 146 Z" fill="#7e2a18" stroke="none"/>
+<circle cx="78" cy="86" r="19" fill="#f0ead9"/>
+<path d="M60 94 Q54 114 66 120 Q78 132 90 120 Q102 114 96 94 Q88 104 78 100 Q68 104 60 94 Z" fill="#f0ead9"/>
+<path d="M68 110 Q72 114 74 110 M82 112 Q86 116 88 110" stroke-width="1.8"/>
+<ellipse cx="76" cy="84" rx="3" ry="5" fill="#201c13" stroke="none"/><ellipse cx="77.5" cy="84" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/><ellipse cx="88" cy="84" rx="3" ry="5" fill="#201c13" stroke="none"/><ellipse cx="89.5" cy="84" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/>
+<circle cx="90" cy="96" r="6" fill="#7e2a18"/>
+<path d="M58 74 Q60 50 78 50 Q96 50 98 74 Z" fill="#201c13"/>
+<ellipse cx="78" cy="74" rx="30" ry="6" fill="#201c13"/>
+</g></svg>

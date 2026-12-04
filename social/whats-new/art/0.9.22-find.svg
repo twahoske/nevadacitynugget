@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A cartoon town crier ringing a hand bell with a picture card tucked under his arm"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 176 H170" stroke-width="2.5"/>
+<path d="M88 140 L86 164 M104 140 L106 164" stroke-width="6"/><ellipse cx="76" cy="166" rx="13" ry="7" fill="#201c13"/><ellipse cx="73" cy="163" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/><ellipse cx="114" cy="166" rx="13" ry="7" fill="#201c13"/><ellipse cx="117" cy="163" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/>
+<path d="M78.0 96 Q96 90 114.0 96 L118.0 142 H74.0 Z" fill="#7e2a18"/>
+<path d="M80 100 L112 140 M112 100 L80 140" stroke="#b8862f" stroke-width="3"/>
+<g transform="rotate(-10 52 118)"><rect x="30" y="98" width="44" height="38" fill="#f0ead9" stroke-width="3"/>
+<rect x="35" y="103" width="34" height="16" fill="#b8862f" stroke-width="2"/>
+<path d="M40 117 L48 109 L54 114 L60 106 L66 117" stroke-width="2"/>
+<path d="M36 124 H66 M36 130 H58" stroke-width="2"/></g>
+<path d="M80 104 Q64 112 66 124" stroke-width="6"/><circle cx="68" cy="124" r="7" fill="#f0ead9" stroke-width="3"/><path d="M65.55 122.95 v3.5 M68.7 122.6 v3.8500000000000005" stroke-width="1.6"/>
+<path d="M112 104 Q128 92 132 74" stroke-width="6"/>
+<path d="M134 36 Q122 36 120 58 H152 Q150 36 138 36 Z" fill="#b8862f"/><circle cx="136" cy="62" r="4" fill="#201c13"/>
+<path d="M136 36 V26" stroke-width="5"/><circle cx="134" cy="72" r="8" fill="#f0ead9" stroke-width="3"/><path d="M131.2 70.8 v4.0 M134.8 70.4 v4.4" stroke-width="1.6"/>
+<path d="M158 34 l10 -6 M160 46 h12 M158 58 l10 6 M114 32 l-8 -6" stroke="#7e2a18" stroke-width="3.5"/>
+<circle cx="96" cy="72" r="19" fill="#f0ead9"/><ellipse cx="93" cy="71" rx="2.8" ry="5" fill="#201c13" stroke="none"/><ellipse cx="94" cy="68.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/><ellipse cx="104" cy="71" rx="2.8" ry="5" fill="#201c13" stroke="none"/><ellipse cx="105" cy="68.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/><ellipse cx="108" cy="80" rx="4.5" ry="3.3" fill="#201c13" stroke="none"/><ellipse cx="97" cy="86" rx="3.5" ry="4" fill="#201c13"/><path d="M79 64 Q81 39 96 39 Q111 39 113 64 Z" fill="#201c13"/><path d="M71 64 Q96 56 121 64 Q96 70 71 64 Z" fill="#201c13"/>
+</g></svg>

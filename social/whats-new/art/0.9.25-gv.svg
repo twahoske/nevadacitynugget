@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A cartoon stork flying in with a bundled baby newspaper, captioned Coming in January"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M38 124 Q70 96 100 112 Q130 96 166 118 Q132 112 112 128 Q100 140 84 128 Q66 116 38 124 Z" fill="#f0ead9"/>
+<path d="M58 118 Q70 112 80 120 M124 116 Q136 110 148 116" stroke-width="2"/>
+<path d="M100 112 Q104 84 118 68" stroke-width="5"/>
+<circle cx="124" cy="60" r="13" fill="#f0ead9"/>
+<ellipse cx="126" cy="58" rx="2.4" ry="4.2" fill="#201c13" stroke="none"/><ellipse cx="127" cy="55.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/>
+<path d="M135 58 L176 66 L135 66 Z" fill="#b8862f"/>
+<path d="M110 46 Q124 42 136 48 L130 52 Q120 48 112 52 Z" fill="#201c13"/>
+<path d="M88 128 L80 150 M96 130 L94 152" stroke="#b8862f" stroke-width="3"/>
+<path d="M84 124 L52 136 M90 126 L60 142" stroke-width="2.5"/>
+<path d="M156 66 L146 128 M156 66 L166 128" stroke-width="2.5"/>
+<path d="M134 136 Q156 120 178 136 L180 168 Q156 182 132 168 Z" fill="#f0ead9"/>
+<path d="M140 150 H172 M138 158 H174 M142 166 H168" stroke-width="2"/>
+<circle cx="156" cy="138" r="9" fill="#f0ead9"/>
+<ellipse cx="153" cy="137" rx="1.8" ry="3.2" fill="#201c13" stroke="none"/><ellipse cx="153.6" cy="136" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/><ellipse cx="159" cy="137" rx="1.8" ry="3.2" fill="#201c13" stroke="none"/><ellipse cx="159.6" cy="136" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/>
+<path d="M153 143 Q156 146 159 143" stroke-width="1.8"/>
+<path d="M146 128 Q156 120 166 128" stroke="#7e2a18" stroke-width="3"/>
+<text x="60" y="64" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="13" fill="#7e2a18" stroke="none" transform="rotate(-8 60 64)">Coming</text><text x="66" y="80" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="13" fill="#7e2a18" stroke="none" transform="rotate(-8 66 80)">in January!</text>
+<path d="M36 90 Q36 96 42 96 Q36 96 36 102 Q36 96 30 96 Q36 96 36 90 Z" fill="#b8862f" stroke="none"/><path d="M110 145 Q110 150 115 150 Q110 150 110 155 Q110 150 105 150 Q110 150 110 145 Z" fill="#b8862f" stroke="none"/>
+</g></svg>

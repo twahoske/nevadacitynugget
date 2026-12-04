@@ -39,3 +39,20 @@ jobs:
           msg="This PR changes reader-facing pages but not release-notes.html. Add a bullet (and bump the point release and the artifact's Beta stamp), or write 'no release note' in the PR description."
           echo "::warning title=Release notes::$msg"
           { echo "### Release notes reminder"; echo; echo "$msg"; echo; echo "Reader-facing files changed:"; echo "$facing" | sed 's/^/- /'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Look for What's New cartoons
+        # Todd, Dec 2 2026: every What's New post gets its own 1941-style cartoon and a
+        # funny saying, never the plain NEW stamp. Warn (never block) when a release from
+        # 0.9.22 on would post with the stamp: add a queue.json entry with its own art.
+        run: |
+          python3 - <<'PY'
+          import sys
+          sys.path.insert(0, "scripts")
+          import whats_new_post as w
+          bare = [i["id"] for i in w.queue() if i.get("art") == "stamp" and w.vkey(i["version"]) >= w.vkey("0.9.22")]
+          if bare:
+              msg = ("These What's New posts would go out with the plain NEW stamp: " + ", ".join(bare)
+                     + ". Add a social/whats-new/queue.json entry for each with a cartoon in social/whats-new/art/ID.svg (see /mnt/project-files/release-cartoons/) and a funny headline.")
+              print(f"::warning title=What's New cartoons::{msg}")
+          else:
+              print("Every upcoming What's New post has its own cartoon.")
+          PY

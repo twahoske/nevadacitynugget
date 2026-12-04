@@ -11,6 +11,13 @@ subscriber, once a day, only when all of these hold:
   3. a draft whose subject is exactly "Nevada City Nugget · <Weekday, Month D, YYYY>" exists,
   4. the folio on https://nevadacitynugget.com/ shows today's date.
 
+Before sending, it rewrites any https://www.google.com/url?q=... link in the
+draft back to the real address. The Gmail connector hands the task its links
+wrapped that way, and a newsletter whose every link points at a Google redirect
+looks like phishing to spam filters (and readers get a "Redirect notice" page).
+It also adds one line just above the sign-off asking readers to add news@ to
+their contacts, which keeps later issues out of spam.
+
 Otherwise it changes nothing. Needs the repository secret BUTTONDOWN_API_KEY.
 DRY_RUN=yes reports what it would do and sends nothing. WAIT=yes keeps checking
 every 2 minutes until it sends, finds it already sent, or the window closes
@@ -67,6 +74,89 @@ def describe(err):
     return text
 
 
+GOOGLE_WRAP = re.compile(r"https?://(?:www\.)?google\.com/url\?[^\"'\s<>()]+")
+
+
+def unwrap_links(body):
+    """Replace Google redirect links with the address they point to."""
+    def real(m):
+        query = m.group(0).split("?", 1)[1].replace("&amp;", "&")
+        target = (urllib.parse.parse_qs(query).get("q") or [""])[0]
+        if not re.match(r"https?://", target):
+            return m.group(0)
+        return target.replace("&", "&amp;") if "&amp;" in m.group(0) else target
+    return GOOGLE_WRAP.sub(real, body or "")
+
+
+CONTACTS_KEY = "to your contacts"
+CONTACTS_LINE = (
+    '<p style="font-size:14px;text-align:center;margin:0 0 8px">'
+    'Add <a href="mailto:news@nevadacitynugget.com">news@nevadacitynugget.com</a> '
+    'to your contacts so the Nugget never lands in spam.</p>\n')
+
+
+def add_contacts_line(body):
+    """Put the add-us-to-your-contacts line just above the sign-off, once."""
+    body = body or ""
+    if CONTACTS_KEY in body:
+        return body
+    at = body.find("Automagically compiled each morning.")
+    if at >= 0:
+        start = body.rfind("<p", 0, at)
+        if start >= 0:
+            return body[:start] + CONTACTS_LINE + body[start:]
+    return body + "\n" + CONTACTS_LINE
+
+
+INK, GOLD = "#201c13", "#c99a34"
+DRESSED_KEY = "border-top:5px solid " + INK
+
+
+def dress(body):
+    """Give the subscriber email the paper's bold look: thick rules, a bigger
+    nameplate, a black plate button and stacked headlines. Works on the inline
+    styles the morning email is written with; anything it does not recognise
+    is left exactly as it was."""
+    body = body or ""
+    if DRESSED_KEY in body:
+        return body
+    thick = f"border-top:5px solid {INK};border-bottom:5px solid {INK}"
+    body = body.replace(
+        f"border-top:3px double {INK};border-bottom:3px double {INK};text-align:center;padding:10px 0",
+        thick + ";text-align:center;padding:12px 0 11px", 1)
+    body = body.replace(
+        "font-size:34px;font-weight:bold;margin:4px 0",
+        "font-size:44px;font-weight:900;line-height:1;letter-spacing:-0.5px;margin:6px 0", 1)
+    body = re.sub(
+        r'(<a\b[^>]*?)style="color:#7e2a18;font-weight:bold"(>Read today)',
+        r'\1style="display:inline-block;background:' + INK + ';color:#f0ead9;font-weight:bold;'
+        'font-size:14px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;'
+        'padding:13px 22px;border:1px solid ' + GOLD + r'"\2', body, count=1)
+    body = body.replace(
+        "border-bottom:1px solid #9c927a;padding-bottom:4px",
+        f"border-top:4px solid {INK};border-bottom:1px solid {INK};padding:7px 0 5px;text-align:center")
+    start = body.find("</h2>")
+    end = body.find("Also in today", start)
+    if 0 <= start < end:
+        first = [True]
+
+        def head(m):
+            size = "26px" if first[0] else "20px"
+            first[0] = False
+            title = m.group(1).rstrip()
+            if title.endswith(".") and not title.endswith(".."):
+                title = title[:-1]
+            return (f'<p><b style="display:block;font-size:{size};line-height:1.12;'
+                    f'margin:0 0 5px">{title}</b>')
+
+        stories = re.sub(r"<p><b>([^<]{8,160})</b>\s*", head, body[start:end])
+        body = body[:start] + stories + body[end:]
+    body = body.replace(
+        f"border:1px solid {INK};padding:10px 12px;margin:18px 0",
+        f"border:3px double {INK};padding:12px 12px;margin:22px 0", 1)
+    return body
+
+
 def site_folio():
     url = SITE + "?send-check=" + str(int(time.time()))
     req = urllib.request.Request(url, headers={"Cache-Control": "no-cache", **UA})
@@ -94,10 +184,15 @@ def run(key, now=None, ignore_window=False, dry_run=False, api=bd, folio=site_fo
     shown = folio()
     if shown != date:
         return f'site folio shows "{shown}", not "{date}"; draft left alone, will look again'
+    body = api(key, f'/emails/{draft["id"]}').get("body") or ""
+    clean = dress(add_contacts_line(unwrap_links(body)))
+    fixed = len(GOOGLE_WRAP.findall(body))
     if dry_run:
-        return f'DRY RUN: would send draft {draft["id"]} "{subject}"'
+        return f'DRY RUN: would unwrap {fixed} Google links and send draft {draft["id"]} "{subject}"'
+    if clean != body:
+        api(key, f'/emails/{draft["id"]}', "PATCH", {"body": clean})
     api(key, f'/emails/{draft["id"]}', "PATCH", {"status": "about_to_send"})
-    return f'SENT: queued draft {draft["id"]} "{subject}" to subscribers'
+    return f'SENT: queued draft {draft["id"]} "{subject}" to subscribers ({fixed} Google links unwrapped)'
 
 
 def run_waiting(key, dry_run=False, pause=120, **kw):

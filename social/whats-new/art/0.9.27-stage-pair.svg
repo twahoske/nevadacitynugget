@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Cartoon comedy and tragedy masks sitting arm in arm in one red-curtained theater box"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M28 60 Q100 40 172 60 L166 74 Q100 58 34 74 Z" fill="#7e2a18"/>
+<path d="M28 60 Q22 120 34 176 H52 Q44 120 46 70 Z M172 60 Q178 120 166 176 H148 Q156 120 154 70 Z" fill="#7e2a18"/>
+<path d="M36 64 Q100 50 164 64" stroke="#b8862f" stroke-width="3"/>
+<path d="M56 150 H144 V176 H56 Z" fill="#b8862f"/>
+<path d="M62 158 H138" stroke-width="2"/>
+<path d="M60 92 Q78 84 96 92 Q100 120 78 132 Q56 120 60 92 Z" fill="#f0ead9"/>
+<path d="M68 102 q5 -5 10 0 M82 102 q5 -5 10 0" stroke-width="3"/>
+<path d="M68 114 Q78 126 90 114 Z" fill="#201c13"/>
+<path d="M104 92 Q122 84 140 92 Q144 120 122 132 Q100 120 104 92 Z" fill="#f0ead9"/>
+<path d="M112 104 q5 5 10 0 M126 104 q5 5 10 0" stroke-width="3"/>
+<path d="M114 124 Q122 114 132 124" stroke-width="3"/>
+<path d="M118 110 q-2 6 1 7" stroke="#b8862f" stroke-width="2.5"/>
+<path d="M78 132 Q74 142 72 150 M122 132 Q126 142 128 150" stroke-width="5"/>
+<path d="M92 128 Q100 120 110 128" stroke-width="5"/><circle cx="112" cy="126" r="6" fill="#f0ead9" stroke-width="3"/><path d="M109.9 125.1 v3.0 M112.6 124.8 v3.3000000000000003" stroke-width="1.6"/>
+<path d="M66 128 Q58 140 64 150" stroke-width="5"/><circle cx="64" cy="148" r="6" fill="#f0ead9" stroke-width="3"/><path d="M61.9 147.1 v3.0 M64.6 146.8 v3.3000000000000003" stroke-width="1.6"/>
+<polygon points="100.0,18.0 102.1,23.1 107.6,23.5 103.4,27.1 104.7,32.5 100.0,29.6 95.3,32.5 96.6,27.1 92.4,23.5 97.9,23.1" fill="#b8862f" stroke="none"/><path d="M70 25 Q70 30 75 30 Q70 30 70 35 Q70 30 65 30 Q70 30 70 25 Z" fill="#b8862f" stroke="none"/><path d="M130 25 Q130 30 135 30 Q130 30 130 35 Q130 30 125 30 Q130 30 130 25 Z" fill="#b8862f" stroke="none"/>
+</g></svg>
