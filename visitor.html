@@ -135,6 +135,64 @@ section[id^="bill-of-fare"] ul.cal li .d{flex-basis:auto!important}}
 </style>
 
 <style>
+/* VISITOR GUIDE, BOLD AND BIG (Dec 3, 2026): the paper's new look carried to the guide, with the ornament kept plain (Todd). Newsprint grain, thick rules, a bigger title, a bold headline line under each section head, heavier boxes, and the 30 end mark with no eye. CSS only. Selectors start with :root so they win over the paper's base styles that follow. */
+:root body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='41'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .17 0 0 0 0 .1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(ellipse at 50% 0%, rgba(0,0,0,0.035), transparent 60%)}
+:root ::selection{background:#e2b64a;color:#201c13}
+:root a{transition:color .15s,text-decoration-color .15s}
+:root a:hover{text-decoration-color:var(--red)}
+:root .banner{border-top-width:3px;border-bottom-width:3px}
+:root .folio{border-top-width:3px}
+:root .secb h1.np{font-size:clamp(36px,11vw,72px) !important;line-height:.94;letter-spacing:.005em;margin:6px 0 4px}
+:root .secb .tag{font-weight:900;letter-spacing:.34em}
+:root .kicker::before,:root .kicker::after{height:3px;border-block:0;border-top:4px solid var(--ink);border-bottom:1px solid var(--ink)}
+:root .kicker .label{font-weight:900;display:inline-flex;align-items:center;gap:.55em}
+:root .kicker .label::before,:root .kicker .label::after{content:"\25C6";color:var(--red);font-size:.5em;letter-spacing:0;flex:none}
+@media (min-width:561px){:root .kicker .label{font-size:15.5px}}
+@media (max-width:560px){:root .kicker .label::before,:root .kicker .label::after{content:none}}
+:root section > .kicker + p.meta,:root section > .kicker + .wire-menu + p.meta{font:900 clamp(22px,5.6vw,32px)/1.06 var(--display);letter-spacing:-.012em;text-transform:none;color:var(--ink);margin:2px 0 4px;padding-bottom:10px;text-wrap:balance;border-bottom:4px solid var(--ink);box-shadow:0 3px 0 var(--paper),0 4px 0 var(--ink)}
+:root article h3{font-weight:900}
+:root article.lede > h3{font-size:clamp(26px,7vw,38px);line-height:1.03;letter-spacing:-.012em;margin-bottom:9px}
+:root article.lede > .subdeck{border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);font-weight:800}
+:root .lede .subdeck + p::first-line{text-transform:uppercase;font-size:.84em;letter-spacing:.07em;font-weight:600}
+:root .lede .subdeck + p::first-letter{color:var(--red)}
+:root article + article{border-top:1px solid;border-image:linear-gradient(90deg,transparent calc(50% - 44px),var(--rule) calc(50% - 44px),var(--rule) calc(50% + 44px),transparent calc(50% + 44px)) 1}
+:root .notebox,:root .smallads{border-width:2px}
+:root .alm{box-shadow:4px 4px 0 var(--rule)}
+:root .alm .k{color:var(--red);font-weight:900}
+:root .notebox p.cutline,:root .smallads p.cutline{font:italic 12.5px/1.45 var(--body);letter-spacing:0;text-transform:none}
+:root .bm-f button,:root .wire-btn,:root .listenlive{transition:background-color .15s,color .15s,border-color .15s,transform .08s}
+:root .bm-f button:hover,:root .bm-f button:focus-visible{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+:root .bm-f button:active,:root .wire-btn:active{transform:translateY(1px)}
+:root .photoset figure{transition:transform .2s}
+:root .photoset figure:nth-child(odd){transform:rotate(-.6deg)}
+:root .photoset figure:nth-child(even){transform:rotate(.5deg)}
+:root .photoset figure:hover{transform:none}
+:root footer::after{content:"–  30  –";font:800 15px/1 var(--display);letter-spacing:.3em;color:var(--ink);padding:6px 0 0 .3em;white-space:pre;background:none}
+/* Pointers to the full guides are black plates, like the Parking and Restrooms buttons */
+:root section > p.meta:not(.kicker + p):not(.wire-menu + p) > a:only-child{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;font:900 13px/1.2 var(--display);letter-spacing:.14em;text-transform:uppercase;padding:11px 20px 10px;box-shadow:inset 0 0 0 3px var(--ink),inset 0 0 0 4px #c99a34;transition:background-color .15s}
+:root section > p.meta:not(.kicker + p):not(.wire-menu + p) > a:only-child:hover{background:var(--red);box-shadow:inset 0 0 0 3px var(--red),inset 0 0 0 4px #c99a34}
+:root section[id^="bill-of-fare"] ul.cal li .d{font-size:12px;font-weight:900;letter-spacing:.16em}
+:root section[id^="bill-of-fare"] ul.cal .what b{font:900 18px/1.15 var(--display);display:block;margin:1px 0 3px}
+:root section[id^="bill-of-fare"] ul.cal .what .sub{color:var(--ink);font-size:14px;line-height:1.45}
+/* Laptops and up: the guide speaks up */
+@media (min-width:760px){
+:root section > p:not([class]){font-size:18px;line-height:1.55}
+:root .kicker .label{font-size:18px;letter-spacing:.32em}
+:root section > .kicker + p.meta,:root section > .kicker + .wire-menu + p.meta{font-size:clamp(32px,4.2vw,44px);padding-bottom:13px;border-bottom-width:5px}
+:root section[id^="bill-of-fare"] ul.cal{border:3px solid var(--ink);box-shadow:5px 5px 0 var(--rule)}
+:root section[id^="bill-of-fare"] ul.cal li{border-bottom:1px solid var(--ink);border-right:1px solid var(--ink);padding:14px 16px 16px}
+:root section[id^="bill-of-fare"] ul.cal .what b{font-size:21px}
+:root section[id^="bill-of-fare"] ul.cal .what .sub{font-size:15px}
+:root .alm .row{font-size:16px}
+:root .alm .k{font-size:11.5px}
+:root .secb h1.np{font-size:76px !important}
+:root .vhero{margin-top:4px}
+}
+:root .beta-bar .beta-stamp{font-size:0;letter-spacing:0}
+:root .beta-bar .beta-stamp::before{content:"Beta";font-size:9.5px;letter-spacing:.18em;margin:0;vertical-align:0}
+</style>
+
+<style>
 /* FOLD-OUTS AND TRIM (Nov 18, 2026): tap-to-unfold lists that keep the paper short (Todd). Carry unchanged. */
 details.fold{margin:8px 0;border-top:1px dotted var(--rule);border-bottom:1px dotted var(--rule)}
 details.fold>summary{cursor:pointer;list-style:none;padding:9px 0;font-size:14px;font-style:italic;text-align:center;color:var(--ink-mid)}
