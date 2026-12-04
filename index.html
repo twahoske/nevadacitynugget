@@ -436,6 +436,9 @@ article.lede > h3{font-size:clamp(25px,6.6vw,30px)}
 .kicker .label::before,.kicker .label::after{content:none}
 #section-a > .kicker .label::before,#weather > .kicker .label::before,#police-blotter > .kicker .label::before,#amusements > .kicker .label::before,#civic-calendar > .kicker .label::before,#letters > .kicker .label::before{content:""}
 }
+/* The stamp reads Beta, not Beta Mode, to save room (Todd, Dec 3, 2026). */
+.beta-bar .beta-stamp{font-size:0;letter-spacing:0}
+.beta-bar .beta-stamp::before{content:"Beta";font-size:9.5px;letter-spacing:.18em;margin:0;vertical-align:0}
 </style></head><body>
 
 
