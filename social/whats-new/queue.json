@@ -362,6 +362,16 @@
    "body": "The Nugget has been to the alchemist. The headlines are bigger and bolder, the rules thicker, and the horoscope now wears its signs. Look for the eye at the very bottom of the paper.",
    "link": "release-notes.html",
    "alt": "A cartoon printer in a star-spangled wizard's hat stirring a bubbling pot of ink under a sun and a crescent moon"
+  },
+  {
+   "id": "0.9.31-five-seats",
+   "version": "0.9.31",
+   "art": "0.9.31-five-seats",
+   "head": "Five Seats, Five Voices, No Retakes",
+   "deck": "From the Dais now carries one quote from each council member every day, word for word from the city's meeting video, flattering or not.",
+   "body": "The whole dais gets the microphone. From the Dais in City Hall on the Record now carries one quote from each of the five council members every day, played in turn like slides. Word for word from the city's video, with a link to the moment, flattering or not.",
+   "link": "index.html",
+   "alt": "A cartoon ribbon microphone with pie eyes and white gloves standing on a council dais, five little nameplates below and five speech balloons above"
   }
  ]
 }
