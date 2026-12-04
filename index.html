@@ -428,6 +428,17 @@ section:has(> .daisq) > ul.dais .said b{background:var(--ink);color:var(--paper)
 section:has(> .daisq) > ul.dais + p.ptr{margin:0;border:1.5px dashed var(--ink);padding:10px 14px 11px;font-size:15.5px;font-weight:600;background:var(--paper)}
 section:has(> .daisq) > ul.dais + p.ptr::before{content:"\270E\2002 Mark Your Datebook";display:block;font:900 11px/1.2 var(--display);letter-spacing:.24em;text-transform:uppercase;color:var(--red);margin-bottom:4px}
 section:has(> .daisq) > p.src{margin:0;border-top:3px double var(--ink);padding-top:10px}
+/* PHONE TRIM (Dec 3, 2026): on phones the lead headline steps back to its earlier size and the section-head diamonds drop out, so the first screen stays on the news (Todd). Carry unchanged. */
+@media (max-width:560px){
+#section-a > article:first-of-type > h3{font-size:clamp(30px,8.4vw,44px);line-height:1;letter-spacing:-.015em}
+#section-a > article:first-of-type > .subdeck{border-top-width:3px}
+article.lede > h3{font-size:clamp(25px,6.6vw,30px)}
+.kicker .label::before,.kicker .label::after{content:none}
+#section-a > .kicker .label::before,#weather > .kicker .label::before,#police-blotter > .kicker .label::before,#amusements > .kicker .label::before,#civic-calendar > .kicker .label::before,#letters > .kicker .label::before{content:""}
+}
+/* The stamp reads Beta, not Beta Mode, to save room (Todd, Dec 3, 2026). */
+.beta-bar .beta-stamp{font-size:0;letter-spacing:0}
+.beta-bar .beta-stamp::before{content:"Beta";font-size:9.5px;letter-spacing:.18em;margin:0;vertical-align:0}
 </style></head><body>
 
 
