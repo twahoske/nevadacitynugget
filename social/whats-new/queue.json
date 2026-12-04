@@ -352,6 +352,16 @@
    "body": "Roll call! The Circulation Figures page now counts the Nugget's email subscribers once a day: how many there are, how many joined and left each month, churn and growth. Only the totals are shown, never an address.",
    "link": "stats.html",
    "alt": "A cartoon schoolmaster in spectacles calling the roll from a long scroll of ticked names"
+  },
+  {
+   "id": "0.9.30-flourishes",
+   "version": "0.9.30",
+   "art": "0.9.30-flourishes",
+   "head": "Eye of Newt, Pint of Ink: The Nugget Gets Its Flourishes",
+   "deck": "Bigger, bolder headlines, printer's ornaments, and a few quiet alchemical marks: sun, moon and the four elements between the sections.",
+   "body": "The Nugget has been to the alchemist. The headlines are bigger and bolder, the rules thicker, and between the sections you will find the sun, the moon and the four elements. Look for the eye at the very bottom of the paper.",
+   "link": "release-notes.html",
+   "alt": "A cartoon printer in a star-spangled wizard's hat stirring a bubbling pot of ink under a sun and a crescent moon"
   }
  ]
 }
