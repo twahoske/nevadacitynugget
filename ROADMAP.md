@@ -27,6 +27,11 @@
   Windex), Mondays 2:00 to 4:00 PM, flagged ambiguous (page says 4th Mondays, description says 2nd & 4th).
 - **Task prompts.** Done Oct 26, 2026: the Evening Edition and Extra prompts now cite the 5:09 AM
   morning edition and the 5:55 AM to 8:55 PM site copy hours.
+- **Evening site copy (noted Dec 3, 2026; not changed).** The Site Publisher's last run is 8:55 PM, so a
+  change made on the artifact later in the evening does not reach the website until 5:55 AM unless it
+  is also sent as a pull request. Options if this keeps coming up: add 9:55 and 10:55 PM runs, or keep
+  sending late changes by pull request as now. Guide and info pages (not the paper or the Visitor
+  Guide) share one stylesheet, `guide-bold.css`, linked from each page; link it from any new page.
 
 ## Getting found on Google (added Oct 26, 2026)
 Googling "Nevada City Nugget" doesn't show the site yet. Main cause: the site launched Oct 22-23 and
