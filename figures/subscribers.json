@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-05T04:04-08:00",
- "active": 205,
- "leftDates": "snapshots since 2026-12-01",
+ "updated": "2026-12-05T14:22-08:00",
+ "active": 210,
+ "leftDates": "buttondown",
  "months": [
   {
    "month": "2026-12",
-   "joined": 68,
-   "left": null,
-   "start": null
+   "joined": 75,
+   "left": 2,
+   "start": 137
   },
   {
    "month": "2026-11",
    "joined": 135,
-   "left": null,
-   "start": null
+   "left": 0,
+   "start": 2
   },
   {
    "month": "2026-10",
    "joined": 2,
-   "left": null,
-   "start": null
+   "left": 0,
+   "start": 0
   }
  ],
  "days": [
@@ -45,8 +45,8 @@
   },
   {
    "day": "2026-12-05",
-   "active": 205,
-   "left": 0
+   "active": 210,
+   "left": 2
   }
  ]
 }
