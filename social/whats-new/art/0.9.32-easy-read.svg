@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A cartoon pair of round reading spectacles with pie eyes and white gloves holding up an opened envelope whose letter reads Aa in big bold type"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 190 H182" stroke-width="4"/>
+<path d="M42 122 L100 92 L158 122 Z" fill="#cfc6ac"/>
+<path d="M58 70 H142 V150 H58 Z" fill="#ffffff"/>
+<text x="100" y="116" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="46" fill="#201c13" stroke="none">Aa</text>
+<path d="M70 126 H130 M70 136 H118" stroke="#7e2a18" stroke-width="3"/>
+<path d="M42 122 H158 V182 H42 Z" fill="#f0ead9"/>
+<path d="M42 122 L100 158 L158 122" stroke-width="3"/>
+<path d="M30 30 Q14 70 34 128" stroke-width="5"/><circle cx="38" cy="134" r="10" fill="#ffffff" stroke-width="3"/><path d="M35 131 v6 M40 130 v7" stroke-width="1.6"/>
+<path d="M170 30 Q186 70 166 128" stroke-width="5"/><circle cx="162" cy="134" r="10" fill="#ffffff" stroke-width="3"/><path d="M160 130 v7 M165 131 v6" stroke-width="1.6"/>
+<path d="M50 36 L30 30 M150 36 L170 30" stroke-width="4"/>
+<circle cx="72" cy="40" r="22" fill="#ffffff" stroke-width="5"/>
+<circle cx="128" cy="40" r="22" fill="#ffffff" stroke-width="5"/>
+<path d="M94 38 Q100 30 106 38" stroke-width="5"/>
+<ellipse cx="75" cy="44" rx="6" ry="10" fill="#201c13" stroke="none"/><path d="M78 38 l-4 3 l4 3 z" fill="#ffffff" stroke="none"/>
+<ellipse cx="125" cy="44" rx="6" ry="10" fill="#201c13" stroke="none"/><path d="M128 38 l-4 3 l4 3 z" fill="#ffffff" stroke="none"/>
+<path d="M58 28 Q64 23 71 25 M129 25 Q136 23 142 28" stroke="#cfc6ac" stroke-width="2.5"/>
+<path d="M8 60 l9 2 M6 78 l10 -1 M192 60 l-9 2 M194 78 l-10 -1" stroke="#b8862f" stroke-width="3"/>
+<path d="M100 14 v-7 M88 16 l-3 -5 M112 16 l3 -5" stroke="#7e2a18" stroke-width="3"/>
+</g></svg>

@@ -16,7 +16,8 @@ draft back to the real address. The Gmail connector hands the task its links
 wrapped that way, and a newsletter whose every link points at a Google redirect
 looks like phishing to spam filters (and readers get a "Redirect notice" page).
 It also adds one line just above the sign-off asking readers to add news@ to
-their contacts, which keeps later issues out of spam.
+their contacts, which keeps later issues out of spam, and restyles the email
+for easy reading (large dark type on white, a light button, underlined links).
 
 Otherwise it changes nothing. Needs the repository secret BUTTONDOWN_API_KEY.
 DRY_RUN=yes reports what it would do and sends nothing. WAIT=yes keeps checking
@@ -108,13 +109,13 @@ def add_contacts_line(body):
     return body + "\n" + CONTACTS_LINE
 
 
-INK, GOLD = "#201c13", "#c99a34"
+INK = "#201c13"
 DRESSED_KEY = "border-top:5px solid " + INK
 
 
 def dress(body):
     """Give the subscriber email the paper's bold look: thick rules, a bigger
-    nameplate, a black plate button and stacked headlines. Works on the inline
+    nameplate and stacked headlines (the button is drawn by legible()). Works on the inline
     styles the morning email is written with; anything it does not recognise
     is left exactly as it was."""
     body = body or ""
@@ -127,11 +128,6 @@ def dress(body):
     body = body.replace(
         "font-size:34px;font-weight:bold;margin:4px 0",
         "font-size:44px;font-weight:900;line-height:1;letter-spacing:-0.5px;margin:6px 0", 1)
-    body = re.sub(
-        r'(<a\b[^>]*?)style="color:#7e2a18;font-weight:bold"(>Read today)',
-        r'\1style="display:inline-block;background:' + INK + ';color:#f0ead9;font-weight:bold;'
-        'font-size:14px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;'
-        'padding:13px 22px;border:1px solid ' + GOLD + r'"\2', body, count=1)
     body = body.replace(
         "border-bottom:1px solid #9c927a;padding-bottom:4px",
         f"border-top:4px solid {INK};border-bottom:1px solid {INK};padding:7px 0 5px;text-align:center")
@@ -141,13 +137,13 @@ def dress(body):
         first = [True]
 
         def head(m):
-            size = "26px" if first[0] else "20px"
+            size = "28px" if first[0] else "24px"
             first[0] = False
             title = m.group(1).rstrip()
             if title.endswith(".") and not title.endswith(".."):
                 title = title[:-1]
-            return (f'<p><b style="display:block;font-size:{size};line-height:1.12;'
-                    f'margin:0 0 5px">{title}</b>')
+            return (f'<p><b style="display:block;font-size:{size};line-height:1.25;'
+                    f'margin:26px 0 6px">{title}</b>')
 
         stories = re.sub(r"<p><b>([^<]{8,160})</b>\s*", head, body[start:end])
         body = body[:start] + stories + body[end:]
@@ -155,6 +151,92 @@ def dress(body):
         f"border:1px solid {INK};padding:10px 12px;margin:18px 0",
         f"border:3px double {INK};padding:12px 12px;margin:22px 0", 1)
     return body
+
+
+# --- Legibility (Todd, Dec 5 2026: "easily legible by anyone and especially
+# older people"). Buttondown paints every link in the newsletter's tint
+# (#7e2a18) over our inline colors, which turned the old black button's
+# lettering into dark red on black (contrast 1.8:1). So: no dark panels behind
+# links, link text wrapped in a span that carries its own color, big body
+# type, generous leading, a light cream button with ink lettering (14:1), and
+# everything underlined that is a link. All colors pass WCAG AAA (7:1+) on the
+# white page; a light page with explicit colors is left alone by Apple Mail's
+# dark mode, and survives Gmail's color inversion.
+LEGIBLE_KEY = "<!-- nugget-legible -->"
+TEXT, LINK, PAGE, PLATE = "#1a1712", "#7e2a18", "#ffffff", "#f6e9c3"
+BODY_STYLE = (f"background:{PAGE};color:{TEXT};font-family:Georgia,'Times New Roman',serif;"
+              "font-size:19px;line-height:1.65;-webkit-text-size-adjust:100%;text-align:left")
+
+
+def _button(href):
+    return (f'<a href="{href}" style="display:block;background:{PLATE};border:3px solid {INK};'
+            f'border-radius:6px;padding:16px 14px;text-align:center;text-decoration:none;'
+            f'color:{INK};font-size:22px;line-height:1.3;font-weight:bold">'
+            f'<span style="color:{INK}">Read Today&#39;s Full Edition</span><br>'
+            f'<span style="color:{INK};font-size:18px;font-weight:normal;text-decoration:underline">'
+            f'nevadacitynugget.com</span></a>')
+
+
+def _style_tag(tag, fix):
+    m = re.search(r'style="([^"]*)"', tag)
+    if not m:
+        return tag
+    return tag[:m.start(1)] + fix(m.group(1)) + tag[m.end(1):]
+
+
+def _set(style, prop, value):
+    """Set one CSS property in an inline style, replacing it if present."""
+    if re.search(rf"(^|;)\s*{prop}\s*:", style):
+        return re.sub(rf"((?:^|;)\s*{prop}\s*:)[^;]*", rf"\g<1>{value}", style, count=1)
+    return (style.rstrip(";") + ";" if style.strip() else "") + f"{prop}:{value}"
+
+
+def legible(body):
+    """Make the subscriber email easy to read: large dark type on white,
+    roomy lines, no tiny labels, underlined links and a light button."""
+    body = body or ""
+    if LEGIBLE_KEY in body:
+        return body
+
+    # The big button: whatever the morning email wrote, one light plate.
+    body = re.sub(r'<a\b[^>]*?href="([^"]+)"[^>]*>\s*Read today[^<]*</a>',
+                  lambda m: _button(m.group(1)), body, count=1, flags=re.I)
+
+    # Paragraph and div styles: no tiny type, calmer letter-spacing, roomy
+    # lines, bigger story headlines with space above them.
+    def fix_block(style):
+        style = re.sub(r"line-height:1\.(?:4|45|5)(?![0-9])", "line-height:1.65", style)
+        style = style.replace("font-size:34px;font-weight:bold", "font-size:40px;font-weight:bold;line-height:1.1")
+        if re.search(r"font-size:18px", style) and "font-weight:bold" in style \
+                and "text-align:center" not in style:
+            style = _set(style, "font-size", "24px")
+            style = _set(style, "line-height", "1.25")
+            style = _set(style, "margin", "28px 0 8px")
+        style = re.sub(r"font-size:(?:[0-9]|1[0-5])px", "font-size:16px", style)
+        style = re.sub(r"letter-spacing:[2-9]px", "letter-spacing:1px", style)
+        style = style.replace("color:#9c927a", "color:" + TEXT)
+        return style
+    body = re.sub(r"<(?:p|div|b)\b[^>]*>", lambda m: _style_tag(m.group(0), fix_block), body)
+    body = re.sub(r"border-bottom:1px solid #9c927a", "border-bottom:2px solid " + INK, body)
+
+    # Links: keep their color by wrapping the words in a span that says it
+    # (Buttondown's tint wins over the <a> itself), and underline them.
+    def fix_link(m):
+        tag, inner = m.group(1), m.group(2)
+        if "display:block" in tag:  # the button, already done
+            return m.group(0)
+        cm = re.search(r"color:\s*(#[0-9a-fA-F]{3,6})", tag)
+        color = cm.group(1) if cm else LINK
+        if color.lower() in ("#9c927a", "#564e3b"):
+            color = "#4a4232"  # 10:1 on white
+        decor = "none" if "text-decoration:none" in tag else "underline"
+        if 'style="' not in tag:
+            tag = tag[:-1] + ' style="">'
+        tag = _style_tag(tag, lambda s: _set(_set(s, "color", color), "text-decoration", decor))
+        return f'{tag}<span style="color:{color};text-decoration:{decor}">{inner}</span></a>'
+    body = re.sub(r"(<a\b[^>]*>)(.*?)</a>", fix_link, body, flags=re.S)
+
+    return f'{LEGIBLE_KEY}\n<div style="{BODY_STYLE}">\n{body}\n</div>'
 
 
 def site_folio():
@@ -185,7 +267,7 @@ def run(key, now=None, ignore_window=False, dry_run=False, api=bd, folio=site_fo
     if shown != date:
         return f'site folio shows "{shown}", not "{date}"; draft left alone, will look again'
     body = api(key, f'/emails/{draft["id"]}').get("body") or ""
-    clean = dress(add_contacts_line(unwrap_links(body)))
+    clean = legible(dress(add_contacts_line(unwrap_links(body))))
     fixed = len(GOOGLE_WRAP.findall(body))
     if dry_run:
         return f'DRY RUN: would unwrap {fixed} Google links and send draft {draft["id"]} "{subject}"'

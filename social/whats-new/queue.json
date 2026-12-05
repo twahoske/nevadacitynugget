@@ -372,6 +372,16 @@
    "body": "The whole dais gets the microphone. From the Dais in City Hall on the Record now carries one quote from each of the five council members every day, played in turn like slides. Word for word from the city's video, with a link to the moment, flattering or not.",
    "link": "index.html",
    "alt": "A cartoon ribbon microphone with pie eyes and white gloves standing on a council dais, five little nameplates below and five speech balloons above"
+  },
+  {
+   "id": "0.9.32-easy-read",
+   "version": "0.9.32",
+   "art": "0.9.32-easy-read",
+   "head": "Large Print, No Squinting",
+   "deck": "The Nugget by email now arrives in big, dark type on a white page, with a button you can actually read.",
+   "body": "Hand back the magnifying glass. The morning email now comes in big, dark type on white, roomy lines, bold headlines and a light, clearly lettered button to the full paper. Every link is underlined and every color passes the strictest contrast standard. Sign up free at nevadacitynugget.com/subscribe.html.",
+   "link": "subscribe.html",
+   "alt": "A cartoon pair of round reading spectacles with pie eyes and white gloves holding up an opened envelope whose letter reads Aa in big bold type"
   }
  ]
 }
