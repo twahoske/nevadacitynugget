@@ -114,6 +114,34 @@ and Nugget St listings. (The historical paper was the *Nevada County* Nugget, so
 
 Original reporting has its own list: [STORIES.md](STORIES.md) (started Dec 1, 2026). One original local story a week, each stamped "Only in the Nugget".
 
+## Rewarding the careful reader (Todd, Dec 6, 2026)
+Todd: "I'd like to think of ways to reward intelligent readers and inspire awe." He picked two to build now (an
+exception to the December freeze) and the rest for January.
+
+**Shipped Dec 6, 2026 (v0.9.36):**
+- **Night Sky over Broad Street.** A daily fragment in the Weather section, right after the Gold Rush Almanac: one
+  computed sentence about tonight's real sky over Nevada City (39.2616 N, 121.0161 W) and an original all-sky star map
+  for 8 PM (9 PM after daylight saving starts). Positions from NASA JPL's DE421 ephemeris (skyfield), stars and
+  distances from the HYG database (Hipparcos); meteor dates from the American Meteor Society and IMO. Scheduled
+  through **Mar. 31, 2027**; renew with the quarterly job (KVMRx, Restorative loop, Almanac) by **Mar. 24, 2027**.
+  Builder and data: project files `night-sky/` (astro.py, extras.py, words.py, chart.py, build.py).
+- **The Cipher.** A coded line in every Sunday paper's Amusements section, Dec. 13, 2026 to Mar. 28, 2027 (16 weeks,
+  easy to hard: Morse, Caesar, Atbash, pigpen, rail fence, keyword, Polybius, Vigenere, a Gold-Bug cryptogram). Each line
+  comes from Bean 1867, Thompson & West 1880 or Inwards 1869. [cipher.html](cipher.html) checks answers in the reader's
+  browser against salted SHA-256 fingerprints in `cipher/ciphers.json` (answers are never in this repo). Solvers email
+  tips@ with subject "Code Breaker No. N"; the following Sunday's box prints the decoded line, its source and the
+  **Code Breakers** roll (initials and town only). Next batch due by **Mar. 21, 2027**.
+
+**January 2027 (not built):**
+- **Deep Time.** A one-line box setting today against geologic time ("The rock under Pioneer Park is 160 million years
+  old"), each fact linked to its source (USGS, California Geological Survey).
+- **The Assayer's Question.** One hard local question a week with no multiple choice. Readers send answers to tips@;
+  the best answers are printed the next week (with permission, initials or name and town).
+- **Margins.** Rare marginal notes in the paper that only a careful reader would catch: a small printed aside, never a
+  game prompt, a few times a month.
+- **Wonder Sundays.** Once a week, a short, beautifully drawn explainer on something astonishing and local: how the
+  Yuba carved its canyon, how hydraulic mining moved mountains, why the Sierra rises.
+
 ## Upkeep review and holiday freeze (Todd, Nov 30, 2026)
 No new features through the holidays. Anything that needed a hand-renewed "extend by" date was cut, paused,
 or put on a long schedule. Decisions, by feature:

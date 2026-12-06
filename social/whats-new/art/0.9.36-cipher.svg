@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A cartoon telegraph key with pie eyes, a grin and white gloves tapping out a message, a paper tape of dots and dashes curling out beside it as sparks fly"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 190 H182" stroke-width="4"/>
+<path d="M30 160 H170 V182 H30 Z" fill="#a8662f"/>
+<path d="M40 166 l8 12 M58 166 l8 12 M76 166 l8 12 M94 166 l8 12 M112 166 l8 12 M130 166 l8 12 M148 166 l8 12" stroke-width="2"/>
+<path d="M30 182 H170" stroke-width="5"/>
+<path d="M70 160 L78 136 H92 L100 160 Z" fill="#201c13"/>
+<circle cx="85" cy="134" r="7" fill="#e8c25a"/>
+<path d="M40 120 L162 104 L164 114 L42 130 Z" fill="#201c13"/>
+<rect x="46" y="118" width="10" height="24" rx="2" fill="#e8c25a"/>
+<path d="M140 160 V146 H166 V160" fill="#201c13"/>
+<ellipse cx="160" cy="98" rx="26" ry="9" fill="#201c13"/><path d="M148 96 Q160 104 172 96" stroke="#ffffff" stroke-width="3"/>
+<circle cx="146" cy="70" r="12" fill="#ffffff" stroke-width="3"/><circle cx="172" cy="70" r="12" fill="#ffffff" stroke-width="3"/>
+<ellipse cx="148" cy="72" rx="5" ry="8" fill="#201c13" stroke="none"/><path d="M150 66 l-3 3 l3 3 z" fill="#ffffff" stroke="none"/>
+<ellipse cx="174" cy="72" rx="5" ry="8" fill="#201c13" stroke="none"/><path d="M176 66 l-3 3 l3 3 z" fill="#ffffff" stroke="none"/>
+<path d="M134 50 Q144 44 154 50 M164 50 Q174 44 184 50" stroke-width="3"/>
+
+<path d="M150 96 Q130 92 118 76" stroke-width="5"/><circle cx="114" cy="72" r="9" fill="#ffffff" stroke-width="3"/><path d="M111 68 v6 M116 67 v7" stroke-width="1.5"/>
+<path d="M176 102 Q188 112 184 128" stroke-width="5"/><circle cx="184" cy="132" r="8" fill="#ffffff" stroke-width="3"/>
+<path d="M134 124 l6 -10 l2 8 l9 -5 l-5 10 l8 2 l-9 4 l4 8 l-9 -5 l-4 8 l-2 -9 l-8 2 z" fill="#e8c25a" stroke-width="2"/>
+<path d="M14 150 C12 120 30 108 26 84 C22 60 44 50 40 26 L56 24 C60 48 38 58 42 82 C46 106 28 118 30 150 Z" fill="#f0ead9"/>
+<path d="M28 120 h6 M30 108 h2 M33 96 h6 M32 84 h2 M33 72 h6 M40 60 h2 M45 46 h6 M46 34 h2" stroke="#7e2a18" stroke-width="3"/>
+<path d="M88 26 v8 M84 30 h8 M110 40 v6 M107 43 h6 M184 22 v8 M180 26 h8" stroke="#b8862f" stroke-width="3"/>
+</g></svg>

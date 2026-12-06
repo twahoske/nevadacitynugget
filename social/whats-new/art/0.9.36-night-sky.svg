@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A cartoon crescent Moon in a striped nightcap, with pie eyes and white gloves, leaning over a row of Broad Street rooftops and peering through a brass spyglass at twinkling stars"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 190 H182" stroke-width="4"/>
+<path d="M20 190 V150 L34 140 L48 150 V190 M48 190 V138 H70 V190 M70 190 V156 L86 144 L102 156 V190 M102 190 V146 H124 L130 134 L136 146 V190 M136 190 V152 L152 140 L168 152 V190 H182" fill="#f0ead9"/>
+<path d="M30 162 h8 v10 h-8 z M54 150 h10 v10 h-10 z M54 168 h10 v10 h-10 z M80 164 h10 v10 h-10 z M110 160 h10 v12 h-10 z M146 164 h10 v10 h-10 z" fill="#e8c25a" stroke-width="2.5"/>
+<path d="M130 120 V134" stroke-width="2.5"/><path d="M130 112 L126 120 H134 Z" fill="#7e2a18" stroke-width="2"/>
+<path d="M92 26 C58 30 40 62 48 94 C56 124 92 138 120 126 C96 124 76 104 74 78 C72 54 84 36 92 26 Z" fill="#e8c25a"/>
+<path d="M92 26 C104 14 124 12 136 22 C142 28 140 36 134 38 C124 30 108 28 92 26 Z" fill="#7e2a18"/>
+<path d="M104 22 l6 9 M116 18 l5 11 M127 20 l3 10" stroke="#f0ead9" stroke-width="3"/>
+<circle cx="140" cy="40" r="7" fill="#ffffff"/>
+<circle cx="66" cy="62" r="11" fill="#ffffff" stroke-width="3"/>
+<ellipse cx="68" cy="64" rx="4.5" ry="7" fill="#201c13" stroke="none"/><path d="M70 59 l-3 3 l3 3 z" fill="#ffffff" stroke="none"/>
+<path d="M56 46 Q64 42 72 46" stroke-width="3"/>
+<path d="M56 82 Q62 90 72 86" stroke-width="3"/>
+<path d="M80 72 L142 62 L146 76 L84 86 Z" fill="#b8862f"/>
+<path d="M98 69 L100 82 M118 66 L120 79" stroke-width="2.5"/>
+<ellipse cx="146" cy="69" rx="4" ry="8" fill="#ffffff" stroke-width="3"/>
+<path d="M60 108 Q74 112 86 90" stroke-width="5"/><circle cx="88" cy="86" r="9" fill="#ffffff" stroke-width="3"/><path d="M85 82 v6 M90 81 v7" stroke-width="1.5"/>
+<path d="M104 112 Q116 96 116 82" stroke-width="5"/><circle cx="116" cy="80" r="9" fill="#ffffff" stroke-width="3"/>
+<path d="M168 30 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3 z" fill="#e8c25a" stroke-width="2"/>
+<path d="M176 92 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2 z" fill="#e8c25a" stroke-width="1.6"/>
+<path d="M156 58 v6 M153 61 h6 M24 28 v8 M20 32 h8 M30 112 v6 M27 115 h6 M182 128 v6 M179 131 h6" stroke="#b8862f" stroke-width="3"/>
+</g></svg>
