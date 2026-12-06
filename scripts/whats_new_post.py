@@ -228,8 +228,8 @@ body{background:#0d1218;color:#fbf4e2;font-family:"Besley",Georgia,serif;padding
 .name{font-family:"Grenze Gotisch",serif;font-size:58px;line-height:1;color:#f0ead9}
 .k{margin-top:12px;border-top:3px double #b8862f;border-bottom:1px solid #b8862f;padding:8px 0 7px;font-weight:800;font-size:21px;letter-spacing:.3em;text-transform:uppercase;color:#f4c46a}
 .art{position:relative;width:100%;flex:none}
-.art img{display:block;width:100%;height:__SCENE__px;object-fit:cover;object-position:50% 100%;margin-top:14px}
-.tk{position:absolute;right:58px;top:36px;transform:rotate(6deg);background:#7e2a18;color:#fbf1dc;font-weight:900;font-size:34px;letter-spacing:.12em;text-transform:uppercase;padding:12px 30px 10px;line-height:1.05;box-shadow:0 6px 18px rgba(0,0,0,.5);
+.art img{display:block;width:100%;height:__SCENE__px;object-fit:cover;object-position:50% 100%;margin-top:14px;border-top:2px solid #b8862f;border-bottom:2px solid #b8862f}
+.tk{position:absolute;left:58px;top:40px;transform:rotate(-5deg);background:#7e2a18;color:#fbf1dc;font-weight:900;font-size:34px;letter-spacing:.12em;text-transform:uppercase;padding:12px 30px 10px;line-height:1.05;box-shadow:0 6px 18px rgba(0,0,0,.5);
 -webkit-mask:radial-gradient(circle 10px at 0 50%,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 10px at 100% 50%,transparent 98%,#000) right/51% 100% no-repeat}
 .tk small{display:block;font-size:20px;letter-spacing:.2em;border-top:2px dashed #fbf1dc;margin-top:6px;padding-top:5px}
 .eyebrow{margin-top:22px;font-weight:800;font-size:22px;letter-spacing:.34em;text-transform:uppercase;color:#f4c46a}
@@ -255,15 +255,15 @@ def promo_html(kind, item):
     """Call-to-action card for boosted Victorian Christmas posts (Todd, Dec 6 2026)."""
     esc = htmlmod.escape
     story = kind == "story"
-    svg = (HOLIDAY / "art" / "scene.svg").read_bytes()
+    svg = (HOLIDAY / "art" / ("scene-night.svg" if item.get("night") else "scene-day.svg")).read_bytes()
     top, bottom = (item.get("stamp") or ["", ""])[:2]
     return (PROMO.replace("__H__", "1920" if story else "1350")
             .replace("__PAD__", "150px 40px 170px" if story else "34px 40px")
-            .replace("__SCENE__", "560" if story else "400")
+            .replace("__SCENE__", "560" if story else "440")
             .replace("__HEAD__", "96" if story else "82")
-            .replace("__UL__", "34" if story else "22")
+            .replace("__UL__", "34" if story else "16")
             .replace("__LI__", "34" if story else "29")
-            .replace("__CTAB__", "60" if story else "40")
+            .replace("__CTAB__", "60" if story else "30")
             .replace("__BTN__", "46" if story else "40")
             .replace("__ART__", "data:image/svg+xml;base64," + base64.b64encode(svg).decode())
             .replace("__KICK__", esc(item["kicker"]))
