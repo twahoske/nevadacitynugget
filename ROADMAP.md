@@ -348,6 +348,11 @@ script gets its CSP hash first, and games stay off archives except the puzzle an
    the Badge Case (item 6). Later, only if Todd wants karma that follows readers between devices or shows
    publicly: a no-account "assay receipt" code readers copy to carry their count to another device, or real
    accounts; either needs a privacy page rewrite first (it now promises no accounts and no leaderboards).
+4c. **The Nugget Doodle.** BUILT Dec 6, 2026 (Todd: "our version of the Google Doodle"). Tap the eye-in-triangle end
+   mark in the footer for the day's original SVG drawing + caption + source, with Yesterday/Next browsing. Files:
+   doodles/YYYY-MM-DD.svg + doodles/doodles.json (repo only; the Wire script fetches it). Missing date = most recent
+   doodle "from the sketchbook". First batch Dec 6, 2026 to Jan 31, 2027; REFILL by Jan 25, 2027 (builder in the
+   project files, nugget-doodle/build.py). About one doodle a week may be a labeled "Nugget fancy" (whimsy).
 5. **Paperboy badge.** Ribbons for wiring the paper to 3, 10 and 25 friends (counted on the device only).
 6. **The Badge Case.** One small page (badges.html) showing a reader's own ribbons, drawn as 1941-style merit
    badges: streaks, nuggets found, puzzles solved, Paperboy, milestone witness ("was here for 1,000").

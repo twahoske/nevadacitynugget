@@ -1,0 +1,832 @@
+{
+ "about": "Nugget Doodles: one original drawing a day behind the Eye at the foot of the paper. Every caption cites a source read for it. Refill before the last date.",
+ "through": "2027-01-31",
+ "doodles": [
+  {
+   "date": "2026-12-06",
+   "kicker": "Today, 1:30 to 6 PM",
+   "title": "Victorian Christmas Opens",
+   "text": "The first of five Victorian Christmas days fills downtown Nevada City this afternoon, with Father Christmas, the Walking Christmas Tree and brass bands on Broad Street. The rest: Dec. 9, 13, 16 and 20.",
+   "alt": "Broad Street in holiday garland on a golden afternoon, Father Christmas in a top hat waving beside a lady in a bonnet, under a Victorian Christmas banner",
+   "art": "/doodles/2026-12-06.svg",
+   "sources": [
+    {
+     "name": "Nevada City Chamber of Commerce, Victorian Christmas",
+     "url": "https://www.nevadacitychamber.com/nevada-city-events/victorian-christmas/"
+    }
+   ],
+   "more": {
+    "label": "Victorian Christmas Guide",
+    "url": "/victorian-christmas.html"
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "kicker": "On This Day, 1941",
+   "title": "Remembering Pearl Harbor",
+   "text": "Eighty-five years ago this morning, at 7:48 Hawaii time, Japanese planes attacked the U.S. fleet at Pearl Harbor. The United States declared war on Japan the next day.",
+   "alt": "A memorial wreath with a red ribbon floating on calm water as the sun rises, under the words December 7, 1941, We Remember",
+   "art": "/doodles/2026-12-07.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Attack on Pearl Harbor",
+     "url": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "kicker": "Tonight",
+   "title": "Hanukkah, the Fifth Night",
+   "text": "Hanukkah began at sunset on Dec. 4 and ends at nightfall on Dec. 12. Tonight five candles burn in the window, lit by the shamash. Chag sameach.",
+   "alt": "A hanukkiah on a windowsill with five candles and the shamash lit, snow falling over dark hills outside",
+   "art": "/doodles/2026-12-08.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Hanukkah",
+     "url": "https://en.wikipedia.org/wiki/Hanukkah"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "kicker": "Tonight, 5 to 9 PM",
+   "title": "First Night by Gaslight",
+   "text": "Victorian Christmas moves to the evening. Free county buses run every 20 minutes from Grass Valley's Tinloy Street stop to the Broad Street overcrossing, 5 to 9 PM.",
+   "alt": "Broad Street at night under glowing gas lamps, three carolers with songbooks singing under a crescent moon",
+   "art": "/doodles/2026-12-09.svg",
+   "sources": [
+    {
+     "name": "Nevada City Chamber of Commerce, Victorian Christmas",
+     "url": "https://www.nevadacitychamber.com/nevada-city-events/victorian-christmas/"
+    }
+   ],
+   "more": {
+    "label": "Victorian Christmas Guide",
+    "url": "/victorian-christmas.html"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "kicker": "On This Day, 1853",
+   "title": "Water for the Diggings",
+   "text": "Work began on the Middle Yuba Canal, located that July by Moses F. Hoit. It reached Grizzly Canyon in 1854.",
+   "alt": "A wooden flume on tall trestles carrying water across a pine canyon, a bearded miner on top cheering with a pick",
+   "art": "/doodles/2026-12-10.svg",
+   "sources": [
+    {
+     "name": "Bean's History and Directory of Nevada County, 1867",
+     "url": "https://archive.org/details/beanshistorydire00bean"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "kicker": "This Winter, 1856",
+   "title": "Snowshoe Thompson's Mail",
+   "text": "Starting in 1856, John \"Snowshoe\" Thompson carried the mail over the Sierra on long wooden skis between Placerville and Genoa, Nevada. It usually took three days going east and two coming back.",
+   "alt": "A bearded skier on long wooden skis gliding down a snowy Sierra slope with a U.S. mail sack and a single long pole",
+   "art": "/doodles/2026-12-11.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Snowshoe Thompson",
+     "url": "https://en.wikipedia.org/wiki/Snowshoe_Thompson"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "kicker": "This Month, 1853",
+   "title": "A New Name in the Masthead",
+   "text": "New owners bought the Young America printing office in Nevada City and renamed the paper the Nevada Democrat.",
+   "alt": "An old hand press with a grinning printer, beside a fresh page where Young America is struck through and Nevada Democrat set in its place",
+   "art": "/doodles/2026-12-12.svg",
+   "sources": [
+    {
+     "name": "Thompson & West, History of Nevada County, 1880",
+     "url": "https://archive.org/details/historyofnevadac00well"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "kicker": "Today and Tonight",
+   "title": "Father Christmas and the Falling Stars",
+   "text": "Victorian Christmas, day three, runs 1:30 to 6 PM. After dark, look up: the Geminid meteor shower peaks tonight into tomorrow morning, up to 150 an hour under dark skies, with only a thin crescent moon.",
+   "alt": "Father Christmas on Broad Street at dusk, arms raised in surprise as shooting stars streak across the sky",
+   "art": "/doodles/2026-12-13.svg",
+   "sources": [
+    {
+     "name": "Nevada City Chamber of Commerce, Victorian Christmas",
+     "url": "https://www.nevadacitychamber.com/nevada-city-events/victorian-christmas/"
+    },
+    {
+     "name": "FOX 5 NY, December 2026 meteor shower guide",
+     "url": "https://www.fox5ny.com/news/december-2026-meteor-showers-when-watch-geminids-ursids-more"
+    }
+   ],
+   "more": {
+    "label": "Victorian Christmas Guide",
+    "url": "/victorian-christmas.html"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "kicker": "On This Day, 1853",
+   "title": "Staking Hueston Hill",
+   "text": "Miners located Hueston Hill in Grass Valley, between Ophir and Osborn hills. It paid well until 1855.",
+   "alt": "Two miners on a golden hillside driving a claim stake under a sign reading Hueston Hill",
+   "art": "/doodles/2026-12-14.svg",
+   "sources": [
+    {
+     "name": "Bean's History and Directory of Nevada County, 1867",
+     "url": "https://archive.org/details/beanshistorydire00bean"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "kicker": "On This Day, 1849",
+   "title": "A Painter Finds Two Houses",
+   "text": "Painter G. K. Withington reached what is now Nevada City. He found two houses, and the place went by the name Caldwell's Upper Store.",
+   "alt": "A painter in a derby at his easel sketching two log cabins in a pine valley, the cabins standing before him",
+   "art": "/doodles/2026-12-15.svg",
+   "sources": [
+    {
+     "name": "Thompson & West, History of Nevada County, 1880",
+     "url": "https://archive.org/details/historyofnevadac00well"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "kicker": "Tonight, 5 to 9 PM",
+   "title": "Second Night by Gaslight",
+   "text": "The last Wednesday of Victorian Christmas, 5 to 9 PM downtown. Bundle up. The fifth and final day is this Sunday.",
+   "alt": "A hot chestnut cart steaming under gas lamps on a snowy Broad Street night, a man in a derby waiting his turn",
+   "art": "/doodles/2026-12-16.svg",
+   "sources": [
+    {
+     "name": "Nevada City Chamber of Commerce, Victorian Christmas",
+     "url": "https://www.nevadacitychamber.com/nevada-city-events/victorian-christmas/"
+    }
+   ],
+   "more": {
+    "label": "Victorian Christmas Guide",
+    "url": "/victorian-christmas.html"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "kicker": "On This Day, 1903",
+   "title": "Twelve Seconds Aloft",
+   "text": "At Kill Devil Hills, N.C., Orville Wright flew the Wright Flyer 120 feet in 12 seconds: the first sustained, powered, controlled flight.",
+   "alt": "The Wright Flyer, a fabric biplane with its pilot lying on the lower wing, lifting off over sand dunes past a marker reading 120 feet",
+   "art": "/doodles/2026-12-17.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Wright Flyer",
+     "url": "https://en.wikipedia.org/wiki/Wright_Flyer"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "kicker": "On This Day, 1865",
+   "title": "Freedom Written Into Law",
+   "text": "Secretary of State William Seward certified the Thirteenth Amendment, abolishing slavery in the United States. Enough states had ratified it on Dec. 6.",
+   "alt": "A parchment headed Amendment XIII with a red wax seal and a quill, beside a broken chain",
+   "art": "/doodles/2026-12-18.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Thirteenth Amendment",
+     "url": "https://en.wikipedia.org/wiki/Thirteenth_Amendment_to_the_United_States_Constitution"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "kicker": "This Winter, 1858",
+   "title": "The Snow Permit",
+   "text": "Measured snowfall at Bear Valley in the winter of 1858 and 1859 reached twenty-four feet. The permit is our invention; the twenty-four feet is not.",
+   "alt": "A posted notice in deep snow reading Permit No. 1858, snow is hereby permitted to fall on Bear Valley, not to exceed 24 feet, land gently on the hats, with a miner on a tall ladder",
+   "art": "/doodles/2026-12-19.svg",
+   "sources": [
+    {
+     "name": "Bean's History and Directory of Nevada County, 1867",
+     "url": "https://archive.org/details/beanshistorydire00bean"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "kicker": "Today, 1:30 to 6 PM",
+   "title": "Last Call for Victorian Christmas",
+   "text": "The fifth and final Victorian Christmas day of 2026. Thank you to everyone in a bustle, a top hat or a borrowed shawl.",
+   "alt": "A cheerful walking Christmas tree with legs, gloves and an eye-in-triangle star on top, waving goodbye on Broad Street",
+   "art": "/doodles/2026-12-20.svg",
+   "sources": [
+    {
+     "name": "Nevada City Chamber of Commerce, Victorian Christmas",
+     "url": "https://www.nevadacitychamber.com/nevada-city-events/victorian-christmas/"
+    }
+   ],
+   "more": {
+    "label": "Victorian Christmas Guide",
+    "url": "/victorian-christmas.html"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "kicker": "Today, 12:50 PM",
+   "title": "The Sun Turns Around",
+   "text": "Winter begins at 12:50 PM Pacific with the solstice, the shortest day of the year. From here on the days grow longer.",
+   "alt": "A sleepy sun in a nightcap yawning low over the snowy Sierra ridge, beside a sundial, under the words The Shortest Day",
+   "art": "/doodles/2026-12-21.svg",
+   "sources": [
+    {
+     "name": "FOX 5 DC, Winter solstice 2026",
+     "url": "https://www.fox5dc.com/news/winter-solstice-2026-exact-date-time-shortest-day-year-arrives"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "kicker": "This Month, 1882",
+   "title": "The First Electric Christmas Tree",
+   "text": "In December 1882, Edward H. Johnson, a vice president of Edison's electric light company, lit the first known electric Christmas tree in New York: 80 hand-wired bulbs in red, white and blue, each about the size of a walnut.",
+   "alt": "A parlor Christmas tree glowing with red, white and blue electric bulbs wired to a small dynamo, under the words 80 bulbs",
+   "art": "/doodles/2026-12-22.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Christmas lights",
+     "url": "https://en.wikipedia.org/wiki/Christmas_lights"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kicker": "Tonight, 5:28 PM",
+   "title": "The Lamps Lodge a Complaint",
+   "text": "Tonight's full Cold Moon, peaking at 5:28 PM Pacific, is a supermoon and the closest of 2026. Broad Street's gas lamps have filed a grievance. (The grievance is a Nugget fancy; the supermoon is real.)",
+   "alt": "Three gas lamps with little faces holding up a grievance reading Unfair competition at an enormous smiling full moon",
+   "art": "/doodles/2026-12-23.svg",
+   "sources": [
+    {
+     "name": "Space.com, December full moon 2026",
+     "url": "https://space.com/stargazing/december-full-moon-2026-when-where-and-how-to-see-the-cold-moon"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kicker": "Christmas Eve",
+   "title": "Sold Out by Christmas Eve",
+   "text": "Charles Dickens's A Christmas Carol came out on Dec. 19, 1843. Its first 6,000 copies had sold out by Christmas Eve.",
+   "alt": "A snowy bookseller's window at night with a red copy of A Christmas Carol and a Sold Out sign, a gentleman in a top hat peering in",
+   "art": "/doodles/2026-12-24.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, A Christmas Carol",
+     "url": "https://en.wikipedia.org/wiki/A_Christmas_Carol"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "kicker": "Christmas Day",
+   "title": "Merry Christmas, Nevada City",
+   "text": "Christmas has been a national holiday since 1870, when Congress made it one of the first four, with New Year's Day, the Fourth of July and Thanksgiving.",
+   "alt": "A red cabin with a wreath and garland in the snow on Christmas morning, smoke curling from the chimney, a tiny sleigh and reindeer flying off",
+   "art": "/doodles/2026-12-25.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Federal holidays in the United States",
+     "url": "https://en.wikipedia.org/wiki/Federal_holidays_in_the_United_States"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kicker": "On This Day, 1859",
+   "title": "Dancing Up a Firehouse",
+   "text": "The women of Nevada City held a ball that raised $923.50 toward a firehouse. A week later a theatrical show added $149.",
+   "alt": "Two couples dancing a lively reel in a lamplit hall beneath a little firehouse bell tower, with $923.50 lettered in gold",
+   "art": "/doodles/2026-12-26.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Nevada City Firehouse No. 1",
+     "url": "https://en.wikipedia.org/wiki/Nevada_City_Firehouse_No._1"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kicker": "Kwanzaa Week",
+   "title": "Seven Candles in the Kinara",
+   "text": "Kwanzaa runs Dec. 26 to Jan. 1. Founded by Maulana Karenga and first celebrated in 1966, it honors seven principles, with seven candles in the kinara.",
+   "alt": "A kinara holding three red candles, a black candle and three green candles, all aglow, beside a unity cup and a bowl of fruit",
+   "art": "/doodles/2026-12-27.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Kwanzaa",
+     "url": "https://en.wikipedia.org/wiki/Kwanzaa"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kicker": "On This Day, 1895",
+   "title": "The Movies Open in Paris",
+   "text": "The Lumière brothers gave their first paid public film screening, ten short films at the Salon Indien of the Grand Café in Paris.",
+   "alt": "A hand-cranked projector throwing a cone of light onto a screen showing a steam train, with rows of heads in the dark",
+   "art": "/doodles/2026-12-28.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Auguste and Louis Lumière",
+     "url": "https://en.wikipedia.org/wiki/Auguste_and_Louis_Lumi%C3%A8re"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kicker": "This Winter, 1849",
+   "title": "Wintering at Rough and Ready",
+   "text": "A Captain Townsend and party built a cabin at Rough and Ready in September 1849, and quite a number of miners passed that winter there.",
+   "alt": "A snug log cabin in deep snow at night, firelit windows showing miners inside, smoke curling up under a crescent moon",
+   "art": "/doodles/2026-12-29.svg",
+   "sources": [
+    {
+     "name": "Bean's History and Directory of Nevada County, 1867",
+     "url": "https://archive.org/details/beanshistorydire00bean"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kicker": "Year in Review",
+   "title": "A Better Year, Said the Journal",
+   "text": "Looking back on 1851, the Nevada Journal of Jan. 3, 1852 found less gambling, less drunkenness, less fighting and more families settling in town.",
+   "alt": "A grinning newsboy on Broad Street holding up the Nevada Journal with the headline 1851: Less Fighting!",
+   "art": "/doodles/2026-12-30.svg",
+   "sources": [
+    {
+     "name": "Thompson & West, History of Nevada County, 1880",
+     "url": "https://archive.org/details/historyofnevadac00well"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kicker": "New Year's Eve",
+   "title": "The Nugget Drop",
+   "text": "The first New Year's Eve ball dropped in Times Square on Dec. 31, 1907, to welcome 1908. It was made of iron and wood. Ours, for tonight's doodle, is gold.",
+   "alt": "A glowing gold nugget lowering down a flagpole over Broad Street at midnight, fireworks bursting and 2027 lettered below",
+   "art": "/doodles/2026-12-31.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Times Square Ball",
+     "url": "https://en.wikipedia.org/wiki/Times_Square_Ball"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "kicker": "On This Day, 1851",
+   "title": "Six Ladies at the Ball",
+   "text": "A New Year's ball was held at the Grass Valley House, in the town then called Centerville. Guests came from all over the county, and six ladies were present. Happy New Year.",
+   "alt": "A crowded New Year's dance hall full of bearded miners in hats kicking up their heels with exactly six ladies in bonnets, under a Happy New Year 1851 banner",
+   "art": "/doodles/2027-01-01.svg",
+   "sources": [
+    {
+     "name": "Thompson & West, History of Nevada County, 1880",
+     "url": "https://archive.org/details/historyofnevadac00well"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kicker": "Tonight, 6:33 PM",
+   "title": "Closest to the Sun, Wearing a Scarf",
+   "text": "At 6:33 PM Pacific, Earth makes its closest pass to the sun all year, about 91.4 million miles. Winter comes from Earth's tilt, not its distance.",
+   "alt": "A bundled-up Earth in a red stocking cap and gold scarf waving at a huge grinning sun, 91.4 million miles apart",
+   "art": "/doodles/2027-01-02.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Apsis",
+     "url": "https://en.wikipedia.org/wiki/Apsis"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "kicker": "Tonight",
+   "title": "The Quadrantids Fly",
+   "text": "The Quadrantid meteor shower peaks tonight into tomorrow morning, a short burst of about six hours. The best window is before dawn on Jan. 4, with only a thin crescent moon.",
+   "alt": "A bearded miner in a nightcap lying in a red bedroll on a hillside, mouth open at a sky full of streaking meteors, a brass telescope beside him",
+   "art": "/doodles/2027-01-03.svg",
+   "sources": [
+    {
+     "name": "FOX 5 NY, December 2026 meteor shower guide",
+     "url": "https://www.fox5ny.com/news/december-2026-meteor-showers-when-watch-geminids-ursids-more"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "kicker": "This Winter, 1850",
+   "title": "The Hills Get Washed",
+   "text": "Miners were busy in the gravel hills around Nevada, running water from the Musketo, Rock Creek and Deer Creek ditches through long toms and sluices.",
+   "alt": "A long wooden sluice running down a gravel hill with water rushing through it, one miner swinging a pick and another watching gold glint at the end",
+   "art": "/doodles/2027-01-04.svg",
+   "sources": [
+    {
+     "name": "Bean's History and Directory of Nevada County, 1867",
+     "url": "https://archive.org/details/beanshistorydire00bean"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "kicker": "On This Day, 1933",
+   "title": "The Golden Gate Gets Started",
+   "text": "Construction began on the Golden Gate Bridge. It opened to the public on May 27, 1937.",
+   "alt": "Two red bridge towers rising out of the bay, one half built with a crane on top, a worker in a cap waving from the tall tower",
+   "art": "/doodles/2027-01-05.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Golden Gate Bridge",
+     "url": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "kicker": "Twelfth Night",
+   "title": "Whoever Finds the Bean",
+   "text": "Twelfth Night (Jan. 5 or 6, depending on the count) ends the Twelve Days of Christmas. The old Twelfth cake hid a bean and a pea: find the bean and you were king for the night.",
+   "alt": "A tall gold Twelfth cake wearing a crown, one slice cut out to show a bean inside, beside a mug of wassail",
+   "art": "/doodles/2027-01-06.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Twelfth Night (holiday)",
+     "url": "https://en.wikipedia.org/wiki/Twelfth_Night_(holiday)"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "kicker": "Rain Gauge, 1862",
+   "title": "The Heron Takes Lost Property",
+   "text": "The rainy season of 1861 and 1862 dropped 109 inches of rain on Nevada City. Our heron clerk at the Deer Creek Lost and Found is a Nugget fancy; the 109 inches are not.",
+   "alt": "A heron in spectacles behind the counter of the Deer Creek Lost and Found in the pouring rain, with a red umbrella, a derby and a boot, beside a rain gauge full to 109 inches",
+   "art": "/doodles/2027-01-07.svg",
+   "sources": [
+    {
+     "name": "Bean's History and Directory of Nevada County, 1867",
+     "url": "https://archive.org/details/beanshistorydire00bean"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "kicker": "On This Day, 1863",
+   "title": "The First Shovel for the Railroad",
+   "text": "The Central Pacific Railroad broke ground at the foot of K Street on the Sacramento River waterfront, the western start of the line that crossed the Sierra.",
+   "alt": "A gentleman in a top hat turning the first shovel of dirt on the Sacramento waterfront beside a red locomotive puffing smoke",
+   "art": "/doodles/2027-01-08.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Central Pacific Railroad",
+     "url": "https://en.wikipedia.org/wiki/Central_Pacific_Railroad"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "kicker": "Mountain Climate, 1867",
+   "title": "A Warm Breath from the South Seas",
+   "text": "Winter here is not so cold as in the same latitude back East, the 1867 county history said. It credited warm vapors from the South Pacific.",
+   "alt": "A smiling cloud wearing a flower lei blowing warm golden breezes across the snowy Sierra",
+   "art": "/doodles/2027-01-09.svg",
+   "sources": [
+    {
+     "name": "Bean's History and Directory of Nevada County, 1867",
+     "url": "https://archive.org/details/beanshistorydire00bean"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "kicker": "On This Day, 1862",
+   "title": "The Governor Rows to Work",
+   "text": "In the Great Flood of 1862, Gov. Leland Stanford traveled by rowboat to his own inauguration in Sacramento.",
+   "alt": "A bearded governor in a top hat rowing a red boat across a flooded Sacramento toward the capitol, past a K Street sign marked underwater",
+   "art": "/doodles/2027-01-10.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Great Flood of 1862",
+     "url": "https://en.wikipedia.org/wiki/Great_Flood_of_1862"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-11",
+   "kicker": "On This Day, 1935",
+   "title": "Solo from Hawaii",
+   "text": "Amelia Earhart became the first aviator to fly solo from Honolulu to Oakland, in a Lockheed Vega.",
+   "alt": "A red Lockheed Vega monoplane flying over the Pacific toward the Oakland shore, a dotted line trailing back toward Hawaii",
+   "art": "/doodles/2027-01-11.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Amelia Earhart",
+     "url": "https://en.wikipedia.org/wiki/Amelia_Earhart"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-12",
+   "kicker": "On This Day, 1876",
+   "title": "A Writer Is Born in San Francisco",
+   "text": "Jack London was born in San Francisco. In 1897 he left for the Klondike Gold Rush, and the frozen North filled his stories.",
+   "alt": "A dog sled loaded with a Klondike crate crossing the snow behind two huskies, a young man in a cap waving",
+   "art": "/doodles/2027-01-12.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Jack London",
+     "url": "https://en.wikipedia.org/wiki/Jack_London"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-13",
+   "kicker": "On This Day, 1952",
+   "title": "The Train That Stopped in the Snow",
+   "text": "The streamliner City of San Francisco was stranded by a blizzard at Yuba Pass, about 17 miles west of Donner Pass. It stayed stuck for six days; 196 passengers and 30 crew were evacuated.",
+   "alt": "A long yellow streamliner train buried to its windows in deep Sierra snow during a blizzard, lit windows glowing",
+   "art": "/doodles/2027-01-13.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, City of San Francisco (train)",
+     "url": "https://en.wikipedia.org/wiki/City_of_San_Francisco_(train)"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "kicker": "This Month, 1851",
+   "title": "Five Stakes on Massachusetts Hill",
+   "text": "The first records of Massachusetts Hill at Grass Valley were dated January 13. A claim was staked at each corner, with a fifth stake near the center.",
+   "alt": "A golden hillside staked out with four red-flagged corner stakes and a fifth in the middle, a bearded miner waving from inside the claim",
+   "art": "/doodles/2027-01-14.svg",
+   "sources": [
+    {
+     "name": "Bean's History and Directory of Nevada County, 1867",
+     "url": "https://archive.org/details/beanshistorydire00bean"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "kicker": "This Month, 1850",
+   "title": "The First Family at Rough and Ready",
+   "text": "James S. Dunleavy and his wife came from Oregon, the first family at the Rough and Ready diggings.",
+   "alt": "A covered wagon marked Oregon arriving at a Rough and Ready signpost, a couple in a derby and bonnet waving hello",
+   "art": "/doodles/2027-01-15.svg",
+   "sources": [
+    {
+     "name": "Bean's History and Directory of Nevada County, 1867",
+     "url": "https://archive.org/details/beanshistorydire00bean"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-16",
+   "kicker": "On This Day, 1866",
+   "title": "A Lodge That Grew Fast",
+   "text": "Nevada Lodge No. 201 of the Good Templars was organized with 33 members. By March 1867 it had about 120.",
+   "alt": "A red gabled lodge hall beside a growing crowd of hats, with the numbers 33 and 120 lettered large",
+   "art": "/doodles/2027-01-16.svg",
+   "sources": [
+    {
+     "name": "Bean's History and Directory of Nevada County, 1867",
+     "url": "https://archive.org/details/beanshistorydire00bean"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-17",
+   "kicker": "On This Day, 1706",
+   "title": "Happy Birthday, Mr. Printer",
+   "text": "Benjamin Franklin was born in Boston. He learned the printer's trade as a boy, took over the Pennsylvania Gazette at 23 and published Poor Richard's Almanack from 1733. A paper like this one tips its hat.",
+   "alt": "A printer in spectacles holding a kite string, a red kite and key overhead, beside a copy of Poor Richard, an Almanack, 1733",
+   "art": "/doodles/2027-01-17.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Benjamin Franklin",
+     "url": "https://en.wikipedia.org/wiki/Benjamin_Franklin"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-18",
+   "kicker": "Today",
+   "title": "Martin Luther King Jr. Day",
+   "text": "Today the nation honors Dr. Martin Luther King Jr., born Jan. 15, 1929. The holiday falls on the third Monday of January and was first observed federally in 1986.",
+   "alt": "A white dove carrying an olive sprig flying over green hills as a golden sun rises",
+   "art": "/doodles/2027-01-18.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Martin Luther King Jr. Day",
+     "url": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr._Day"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-19",
+   "kicker": "On This Day, 1952",
+   "title": "Dug Out at Last",
+   "text": "After six days stuck at Yuba Pass, the streamliner City of San Francisco was dug out of the snow.",
+   "alt": "A red rotary snowplow throwing a great arc of snow as it clears the track toward the stranded yellow train, with the words Dug Out!",
+   "art": "/doodles/2027-01-19.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, City of San Francisco (train)",
+     "url": "https://en.wikipedia.org/wiki/City_of_San_Francisco_(train)"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-20",
+   "kicker": "On This Day, 1854",
+   "title": "The Coldest Morning on Record",
+   "text": "The coldest day on record at Nevada City, the 1867 county history said. At seven in the morning the mercury stood one degree above zero.",
+   "alt": "A shivering thermometer in a gold scarf hugging itself under a row of icicles, its red bulb reading one degree",
+   "art": "/doodles/2027-01-20.svg",
+   "sources": [
+    {
+     "name": "Bean's History and Directory of Nevada County, 1867",
+     "url": "https://archive.org/details/beanshistorydire00bean"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-21",
+   "kicker": "Tonight into Dawn",
+   "title": "The Wolf Moon Rises",
+   "text": "January's full Wolf Moon is a supermoon, the first of two in 2027. It peaks at 4:17 AM Pacific on Friday, so tonight it rises fat and bright.",
+   "alt": "A wolf howling on a dark ridge under an enormous full moon",
+   "art": "/doodles/2027-01-21.svg",
+   "sources": [
+    {
+     "name": "Star Walk, Full Moon Calendar 2027",
+     "url": "https://starwalk.space/en/news/full-moon-calendar-2027"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-22",
+   "kicker": "On This Day, 1856",
+   "title": "Richard III, Packed to the Rafters",
+   "text": "Hugh F. McDermott played Richard III in Nevada City. The theater was packed from gallery to pit.",
+   "alt": "An actor in a gold crown and royal purple crying out on a footlit stage between red curtains, a packed house of heads below",
+   "art": "/doodles/2027-01-22.svg",
+   "sources": [
+    {
+     "name": "Thompson & West, History of Nevada County, 1880",
+     "url": "https://archive.org/details/historyofnevadac00well"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "kicker": "This Winter, 1866",
+   "title": "Twenty-Five Feet and Still Open",
+   "text": "Snow lay about twenty-five feet deep on the level at Meadow Lake, yet the camp kept its road open to the railroad at Cisco.",
+   "alt": "A red sleigh pulled by a horse along a road cut deep through twenty-five feet of snow, a sign pointing to Cisco",
+   "art": "/doodles/2027-01-23.svg",
+   "sources": [
+    {
+     "name": "Thompson & West, History of Nevada County, 1880",
+     "url": "https://archive.org/details/historyofnevadac00well"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-24",
+   "kicker": "On This Day, 1848",
+   "title": "Eureka! Gold at Sutter's Mill",
+   "text": "While building Sutter's Mill, James Marshall found flakes of gold in the South Fork of the American River. The rush that followed brought the miners who built Nevada City.",
+   "alt": "A bearded mill builder holding up a glittering gold flake beside a sawmill on the South Fork of the American River, flecks of gold shining in the water, under a Eureka banner",
+   "art": "/doodles/2027-01-24.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Sutter's Mill",
+     "url": "https://en.wikipedia.org/wiki/Sutter%27s_Mill"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-25",
+   "kicker": "Burns Night",
+   "title": "Addressing the Haggis",
+   "text": "Burns Night marks the birthday of the Scottish poet Robert Burns, born in 1759. The supper centers on haggis, with neeps and tatties.",
+   "alt": "A haggis on a platter at a long supper table in a tartan-hung hall, a piper in a cap playing red bagpipes",
+   "art": "/doodles/2027-01-25.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Burns supper",
+     "url": "https://en.wikipedia.org/wiki/Burns_supper"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-26",
+   "kicker": "This Winter, 1853",
+   "title": "Up Goes the First Frame House",
+   "text": "John Hill built the first frame house at the camp that became North San Juan.",
+   "alt": "A bearded carpenter atop a new timber house frame, hammer raised, beside an older log cabin",
+   "art": "/doodles/2027-01-26.svg",
+   "sources": [
+    {
+     "name": "Thompson & West, History of Nevada County, 1880",
+     "url": "https://archive.org/details/historyofnevadac00well"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "kicker": "Weather Lore, 1869",
+   "title": "Fog Checks In on Broad Street",
+   "text": "Winter fog has a way of settling into the low places for a stay. An 1869 book of weather lore warned: \"He that would have a bad day maun gang out in a fog after a frost.\"",
+   "alt": "A fluffy fog in a little top hat checking in at a hotel desk on Broad Street with two steamer trunks, a startled bellhop ringing the bell",
+   "art": "/doodles/2027-01-27.svg",
+   "sources": [
+    {
+     "name": "Richard Inwards, Weather Lore, 1869",
+     "url": "https://archive.org/details/weatherlorecolle00inwauoft"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-28",
+   "kicker": "This Winter, 1851",
+   "title": "Fabulous on Paper",
+   "text": "Work began on a mill at the Ural ledge below Nevada. Choice rock assayed at fabulous rates, but the ore failed to pay in the mill.",
+   "alt": "A tipped assay scale with a glum little rock on one side, between the words Assayed: Fabulous! and Milled: nope.",
+   "art": "/doodles/2027-01-28.svg",
+   "sources": [
+    {
+     "name": "Bean's History and Directory of Nevada County, 1867",
+     "url": "https://archive.org/details/beanshistorydire00bean"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-29",
+   "kicker": "On This Day, 1855",
+   "title": "A Lodge Named for the Arctic",
+   "text": "A dispensation was granted for a new Masonic lodge at Nevada City, named for the Arctic explorer Kane.",
+   "alt": "A bearded Arctic explorer in a fur-trimmed hood waving outside a snowy lodge hall marked Kane Lodge, his ship among icebergs behind",
+   "art": "/doodles/2027-01-29.svg",
+   "sources": [
+    {
+     "name": "Bean's History and Directory of Nevada County, 1867",
+     "url": "https://archive.org/details/beanshistorydire00bean"
+    },
+    {
+     "name": "Thompson & West, History of Nevada County, 1880",
+     "url": "https://archive.org/details/historyofnevadac00well"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "kicker": "On This Day, 1847",
+   "title": "Yerba Buena Gets a New Name",
+   "text": "The little bay town of Yerba Buena officially became San Francisco, under a proclamation by its alcalde, Lt. Washington Allon Bartlett.",
+   "alt": "A painted town sign with Yerba Buena struck through in red and San Francisco lettered beneath, a gentleman in a top hat with a paintbrush admiring his work",
+   "art": "/doodles/2027-01-30.svg",
+   "sources": [
+    {
+     "name": "Wikipedia, Yerba Buena, California",
+     "url": "https://en.wikipedia.org/wiki/Yerba_Buena,_California"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "kicker": "A Nugget Fancy",
+   "title": "The Eye Takes Sunday Off",
+   "text": "Even a watchful eye needs a day of rest. Not to worry: tomorrow's paper is compiled around 6:30 AM, same as every morning.",
+   "alt": "The Nugget's eye-in-triangle napping in a red hammock in a nightcap, snoring Zs, beside a sign reading Back Monday, 6:30 A.M.",
+   "art": "/doodles/2027-01-31.svg",
+   "sources": [
+    {
+     "name": "Nevada City Nugget, Sources & Methods",
+     "url": "https://nevadacitynugget.com/sources.html"
+    }
+   ]
+  }
+ ]
+}
