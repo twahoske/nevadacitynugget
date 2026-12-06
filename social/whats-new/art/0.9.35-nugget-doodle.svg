@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A cartoon eye-in-a-triangle with white gloves and big shoes, holding a red pencil in one hand and proudly showing off a little framed landscape doodle in the other"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 186 H176" stroke-width="2.5"/>
+<path d="M84 150 L80 172 M116 150 L120 172" stroke-width="6"/><ellipse cx="72" cy="174" rx="13" ry="7" fill="#201c13"/><ellipse cx="69" cy="171" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/><ellipse cx="128" cy="174" rx="13" ry="7" fill="#201c13"/><ellipse cx="131" cy="171" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/>
+<path d="M100 34 L150 150 H50 Z" fill="#b8862f"/>
+<path d="M100 14 V24 M76 22 L82 31 M124 22 L118 31 M60 38 L68 44 M140 38 L132 44" stroke="#7e2a18" stroke-width="3.5"/>
+<path d="M72 106 Q100 82 128 106 Q100 130 72 106 Z" fill="#f0ead9"/>
+<ellipse cx="102" cy="108" rx="9" ry="12" fill="#201c13" stroke="none"/><ellipse cx="105" cy="103" rx="3" ry="4" fill="#f0ead9" stroke="none"/>
+<path d="M86 134 Q100 142 114 134" stroke-width="3"/>
+<path d="M64 128 Q44 120 38 96" stroke-width="6"/><circle cx="38" cy="94" r="8" fill="#f0ead9" stroke-width="3"/><path d="M35.2 92.8 v4.0 M38.8 92.4 v4.4" stroke-width="1.6"/>
+<path d="M38 86 L34 52" stroke="#7e2a18" stroke-width="5"/><path d="M30 50 L34 40 L38 50 Z" fill="#201c13" stroke-width="2"/>
+<path d="M136 128 Q156 118 156 96" stroke-width="6"/>
+<g transform="rotate(8 160 70)"><rect x="132" y="44" width="56" height="44" fill="#f0ead9" stroke-width="3"/>
+<path d="M138 80 Q152 64 166 74 Q176 62 184 80 Z" fill="#2f4a32" stroke-width="2"/><circle cx="174" cy="56" r="6" fill="#b8862f" stroke-width="2"/></g>
+<circle cx="156" cy="94" r="8" fill="#f0ead9" stroke-width="3"/><path d="M153.2 92.8 v4.0 M156.8 92.4 v4.4" stroke-width="1.6"/>
+<path d="M40 144 Q40 150 46 150 Q40 150 40 156 Q40 150 34 150 Q40 150 40 144 Z" fill="#b8862f" stroke="none"/><path d="M172 145 Q172 150 177 150 Q172 150 172 155 Q172 150 167 150 Q172 150 172 145 Z" fill="#7e2a18" stroke="none"/><path d="M60 21 Q60 26 65 26 Q60 26 60 31 Q60 26 55 26 Q60 26 60 21 Z" fill="#b8862f" stroke="none"/></g></svg>
