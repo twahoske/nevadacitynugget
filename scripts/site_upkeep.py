@@ -11,6 +11,7 @@ It never touches index.html, which the Site Publisher owns. It:
   - copies the homepage's Content-Security-Policy and referrer tags into each archived edition,
   - points a stray duplicate (editions/YYYY-MM-DD-N.html) at the edition it duplicates,
   - writes editions/index.html, a list of every edition,
+  - links each archived edition forward to the next one (and to the archive), so crawlers reach old days,
   - gives the bar guide (drinks.html) structured data for each bar it lists,
   - gives every other page share-card tags (Open Graph + Twitter), a font preconnect hint,
     and WebPage + BreadcrumbList structured data (Search Console "page" upkeep),
@@ -178,6 +179,49 @@ def fix_edition(path, editions, tags=()):
         path.write_text(new, encoding="utf-8")
         print(f"updated {path.relative_to(ROOT)}")
     return None if dup else (date, day, lead)
+
+
+NAV_RE = re.compile(r"\n?<!-- ed-nav -->.*?<!-- /ed-nav -->", re.S)
+NAV_ROW = ('    <li><span class="d">{d}</span><span class="what"><b>'
+           '<a href="{href}">{what}</a></b></span></li>')
+ALL_EDITIONS = NAV_ROW.format(d="Archive", href=f"{SITE}editions/", what="All editions ▸")
+
+
+def link_neighbors(entries):
+    """Give each archived edition a link to the day after it (or today's paper) and to the archive.
+
+    The Previously list only points back in time, so Google found the oldest editions late
+    and seldom crawled them (Search Console "Discovered, currently not indexed"). A forward
+    link chains every edition to the next one. Rewritten on each run, so it follows new archives.
+    """
+    ordered = sorted(entries)
+    for i, (date, day, lead) in enumerate(ordered):
+        path = ROOT / "editions" / f"{date}.html"
+        html = path.read_text(encoding="utf-8")
+        new = NAV_RE.sub("", html)
+        if i + 1 < len(ordered):
+            nxt_date, nxt_day, nxt_lead = ordered[i + 1]
+            nxt_html = (ROOT / "editions" / f"{nxt_date}.html").read_text(encoding="utf-8")
+            no = re.search(r"Vol\. 1, No\. (\d+)", nxt_html)
+            what = " · ".join(x for x in ((f"No. {no.group(1)}" if no else None), nxt_lead) if x)
+            label = datetime.datetime.strptime(nxt_day, "%A, %B %d, %Y").strftime("%a, %b %-d") if nxt_day else "Next day"
+            row = NAV_ROW.format(d=htmllib.escape(f"Next · {label}"), href=f"/editions/{nxt_date}.html",
+                                 what=htmllib.escape(what or "The next edition") + " ▸")
+        else:
+            row = NAV_ROW.format(d="Next", href="/", what="Today's paper ▸")
+        rows = [row] + ([] if "All editions ▸" in new else [ALL_EDITIONS])
+        block = "<!-- ed-nav -->\n" + "\n".join(rows) + "\n<!-- /ed-nav -->"
+        prev = re.search(r'<span class="label">Previously</span></h2>\s*<ul class="cal">', new)
+        if prev:
+            new = new[:prev.end()] + "\n" + block + new[prev.end():]
+        elif "<footer" in new:
+            at = new.find("<footer")
+            section = ('<!-- ed-nav -->\n<section>\n  <h2 class="kicker"><span class="label">More Editions</span></h2>\n'
+                       '  <ul class="cal">\n' + "\n".join(rows) + "\n  </ul>\n</section>\n<!-- /ed-nav -->\n")
+            new = new[:at] + section + new[at:]
+        if new != html:
+            path.write_text(new, encoding="utf-8")
+            print(f"updated {path.relative_to(ROOT)}")
 
 
 def write_if_changed(path, body):
@@ -392,6 +436,7 @@ def main():
     entries = sorted((e for e in (fix_edition(p, editions, tags) for p in editions) if e), reverse=True)
     dated = [date for date, _, _ in entries]
     archive_page(entries)
+    link_neighbors(entries)
     bar_guide()
 
     today = folio_date((ROOT / "index.html").read_text(encoding="utf-8"))
