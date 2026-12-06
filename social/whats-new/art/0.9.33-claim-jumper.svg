@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A cartoon gold nugget with pie eyes and white gloves, wearing a sheriff's star, wagging one finger and holding a torn slip that reads 1,000 crossed out"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 190 H182" stroke-width="4"/>
+<path d="M78 160 Q74 176 62 186 H82 M122 160 Q126 176 138 186 H118" stroke-width="5"/>
+<path d="M52 120 L62 74 L98 52 L140 66 L156 114 L132 160 L72 162 Z" fill="#c9952f"/>
+<path d="M62 74 L98 52 L104 92 L74 104 Z" fill="#e8c25a" stroke-width="3"/>
+<path d="M104 92 L140 66 L156 114 L124 118 Z" fill="#a87a24" stroke-width="3"/>
+<circle cx="86" cy="84" r="13" fill="#ffffff" stroke-width="3.5"/>
+<circle cx="114" cy="80" r="13" fill="#ffffff" stroke-width="3.5"/>
+<ellipse cx="88" cy="87" rx="5" ry="8" fill="#201c13" stroke="none"/><path d="M90 82 l-3 3 l3 3 z" fill="#ffffff" stroke="none"/>
+<ellipse cx="112" cy="83" rx="5" ry="8" fill="#201c13" stroke="none"/><path d="M114 78 l-3 3 l3 3 z" fill="#ffffff" stroke="none"/>
+<path d="M74 66 L94 72 M106 68 L126 62" stroke-width="4"/>
+<path d="M88 112 Q100 104 114 110" stroke-width="4"/>
+<path d="M88 138 l3.5 7 l7.8 1.1 l-5.6 5.5 l1.3 7.8 l-7 -3.7 l-7 3.7 l1.3 -7.8 l-5.6 -5.5 l7.8 -1.1 z" fill="#e8c25a" stroke-width="2.5"/>
+<path d="M150 104 Q170 84 166 56" stroke-width="5"/>
+<path d="M156 52 Q158 40 164 44 Q168 34 172 42 L176 52 Q178 62 166 64 Q156 62 156 52 Z" fill="#ffffff" stroke-width="3"/>
+<path d="M168 44 L170 22" stroke-width="6"/><path d="M168 44 L170 22" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M162 14 Q170 8 178 14 M158 22 l-6 -2 M184 22 l6 -2" stroke="#b8862f" stroke-width="3"/>
+<path d="M56 128 Q40 138 32 126" stroke-width="5"/>
+<path d="M8 86 L50 80 L54 112 L44 108 L36 116 L28 108 L14 116 Z" fill="#f0ead9" stroke-width="3"/>
+<text x="31" y="103" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="14" fill="#201c13" stroke="none">1,000</text>
+<path d="M12 104 L50 90" stroke="#b0281a" stroke-width="4"/>
+<circle cx="30" cy="121" r="10" fill="#ffffff" stroke-width="3"/><path d="M27 118 v6 M32 117 v7" stroke-width="1.6"/>
+</g></svg>

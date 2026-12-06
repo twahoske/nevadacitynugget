@@ -402,6 +402,16 @@
    "body": "Feed reader folks, this one is for you. The Nugget now has an RSS feed at nevadacitynugget.com/feed.xml. Every story arrives with its headline, its opening lines and a link straight to it in the paper, fresh each morning and evening.",
    "link": "feed.html",
    "alt": "A cartoon stock-ticker machine under a glass bell with pie eyes and white gloves, feeding out a long ribbon of ticker tape while gold signal arcs rise from its top"
+  },
+  {
+   "id": "0.9.33-claim-jumper",
+   "version": "0.9.33",
+   "art": "0.9.33-claim-jumper",
+   "head": "No Cheatin', Pardner",
+   "deck": "The Assay Office now weighs every poke on the Hidden Nugget hunt, and claim jumpers get a public notice.",
+   "body": "Two gold nuggets hide in the Nugget every day, and your count lives in your own browser. Edit it to claim more gold than the paper ever hid and the Assay Office posts a \"Claim Jumper!\" notice, sets your poke back to its honest weight, and pins \"Reformed Claim Jumper\" on you for a week. Honest prospectors never see it. Go find today's two at nevadacitynugget.com.",
+   "link": "",
+   "alt": "A cartoon gold nugget with pie eyes and white gloves, wearing a sheriff's star, wagging one finger and holding a torn slip that reads 1,000 crossed out"
   }
  ]
 }
