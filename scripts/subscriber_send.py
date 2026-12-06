@@ -239,6 +239,70 @@ def legible(body):
     return f'{LEGIBLE_KEY}\n<div style="{BODY_STYLE}">\n{body}\n</div>'
 
 
+# --- Victorian Christmas (Todd, Dec 5 2026: "Let's make sure everyone sees
+# it"). On each of the five Victorian Christmas days the subscriber email
+# opens, right under the nameplate, with a framed banner: the guide's own
+# share picture, today's hours and a big light button to the guide. Light
+# panel, ink type, AAA colors, per the legibility rule above. Dates and hours
+# are the Chamber's (nevadacitychamber.com, Victorian Christmas page, read
+# Dec 1 and 4, 2026).
+VC_KEY = "<!-- nugget-vc-day -->"
+VC_GUIDE = "https://nevadacitynugget.com/victorian-christmas.html"
+VC_DAYS = {  # date: (day number, weekday, hours, "Today"/"Tonight")
+    "2026-12-06": (1, "Sunday, Dec. 6", "1:30 to 6 PM", "Today"),
+    "2026-12-09": (2, "Wednesday, Dec. 9", "5 to 9 PM", "Tonight"),
+    "2026-12-13": (3, "Sunday, Dec. 13", "1:30 to 6 PM", "Today"),
+    "2026-12-16": (4, "Wednesday, Dec. 16", "5 to 9 PM", "Tonight"),
+    "2026-12-20": (5, "Sunday, Dec. 20", "1:30 to 6 PM", "Today"),
+}
+
+
+def vc_banner(iso):
+    n, day, hours, when = VC_DAYS[iso]
+    last = " The last day this year." if n == 5 else ""
+    stage = f"{VC_GUIDE}#stage-{iso[5:]}"
+    return (
+        f'{VC_KEY}\n<div style="border:3px double {INK};margin:22px 0 26px;padding:0 0 18px;'
+        f'text-align:center;background:{PAGE}">'
+        f'<a href="{VC_GUIDE}" style="display:block;text-decoration:none">'
+        f'<img src="https://nevadacitynugget.com/victorian-christmas-og.png" width="600" '
+        f'alt="Victorian Christmas 2026: the Nevada City Nugget&#39;s guide" '
+        f'style="display:block;width:100%;max-width:600px;height:auto;border:0"></a>'
+        f'<p style="margin:16px 12px 0;font-size:16px;letter-spacing:1px;text-transform:uppercase;'
+        f'font-weight:bold;color:{LINK}">Victorian Christmas · Day {n} of 5</p>'
+        f'<p style="margin:6px 12px 0;font-size:34px;line-height:1.1;font-weight:bold;color:{TEXT}">'
+        f'{when} on Broad Street</p>'
+        f'<p style="margin:8px 12px 0;font-size:21px;font-weight:bold;color:{TEXT}">{day} · {hours}</p>'
+        f'<p style="margin:12px 16px 16px;font-size:19px;line-height:1.55;color:{TEXT};text-align:left">'
+        f'Shuttles and fares, the $12 parking lots, restrooms, the map, and who is on '
+        f'stage where, all in one place.{last} '
+        f'<a href="{stage}" style="color:{LINK};text-decoration:underline">'
+        f'<span style="color:{LINK};text-decoration:underline">Today&#39;s stage schedule</span></a></p>'
+        f'<div style="margin:0 16px">'
+        f'<a href="{VC_GUIDE}" style="display:block;background:{PLATE};border:3px solid {INK};'
+        f'border-radius:6px;padding:16px 14px;text-align:center;text-decoration:none;'
+        f'color:{INK};font-size:22px;line-height:1.3;font-weight:bold">'
+        f'<span style="color:{INK}">Open the Victorian Christmas Guide</span><br>'
+        f'<span style="color:{INK};font-size:17px;font-weight:normal;text-decoration:underline">'
+        f'nevadacitynugget.com/victorian-christmas</span></a></div></div>\n')
+
+
+def add_vc_banner(body, iso):
+    """On a Victorian Christmas day, put the guide banner just under the
+    nameplate (before the full-edition button). Other days: unchanged."""
+    body = body or ""
+    if iso not in VC_DAYS or VC_KEY in body:
+        return body
+    banner = vc_banner(iso)
+    for mark in ("Read Today&#39;s Full Edition", "Read today", "Top Stories"):
+        at = body.find(mark)
+        if at >= 0:
+            start = body.rfind("<p", 0, at)
+            if start >= 0:
+                return body[:start] + banner + body[start:]
+    return banner + body
+
+
 def site_folio():
     url = SITE + "?send-check=" + str(int(time.time()))
     req = urllib.request.Request(url, headers={"Cache-Control": "no-cache", **UA})
@@ -267,7 +331,7 @@ def run(key, now=None, ignore_window=False, dry_run=False, api=bd, folio=site_fo
     if shown != date:
         return f'site folio shows "{shown}", not "{date}"; draft left alone, will look again'
     body = api(key, f'/emails/{draft["id"]}').get("body") or ""
-    clean = legible(dress(add_contacts_line(unwrap_links(body))))
+    clean = add_vc_banner(legible(dress(add_contacts_line(unwrap_links(body)))), now.strftime("%Y-%m-%d"))
     fixed = len(GOOGLE_WRAP.findall(body))
     if dry_run:
         return f'DRY RUN: would unwrap {fixed} Google links and send draft {draft["id"]} "{subject}"'
