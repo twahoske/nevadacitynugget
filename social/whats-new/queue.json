@@ -462,6 +462,16 @@
    "body": "The Cipher starts Sunday, December 13: one coded line from Nevada County's Gold Rush past in every Sunday Nugget. Telegraph Morse, Caesar's shift, the pigpen and more, easy at first and harder each week. Check your answer on the Cipher page, wire the Nugget by Saturday, and see your initials on the Code Breakers roll. nevadacitynugget.com/cipher.html",
    "link": "https://nevadacitynugget.com/cipher.html",
    "alt": "A cartoon telegraph key with pie eyes, a grin and white gloves tapping out a message, a paper tape of dots and dashes curling out beside it as sparks fly"
+  },
+  {
+   "id": "0.9.37-more-alchemy",
+   "version": "0.9.37",
+   "art": "0.9.37-more-alchemy",
+   "head": "Sol and Luna Report Back for Duty",
+   "deck": "A little of the old alchemy returns: a sun or a moon on every other divider, and a moon and a sun beside the town's name under the date.",
+   "body": "The Sun and the Moon have come back to work. Every other divider between stories in the Nugget now carries a small sun or a crescent moon, taking turns, and Nevada City's name under the date sits between the two. A quarter more alchemy, no more than that. nevadacitynugget.com",
+   "link": "release-notes.html",
+   "alt": "A cartoon Sun and a cartoon crescent Moon, both with pie eyes, grins and white gloves, marching side by side and carrying a long printer's rule back onto the page"
   }
  ]
 }
