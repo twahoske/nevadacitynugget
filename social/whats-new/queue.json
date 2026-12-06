@@ -442,6 +442,26 @@
    "body": "Scroll to the very bottom of today's Nugget and tap the little eye in the triangle. Out comes the Nugget Doodle, a new original drawing every day for something worth remembering: Gold Rush days, Victorian Christmas, the solstice, a supermoon, a birthday or two. Each one comes with the story and its source. And the Eye hides in every doodle. nevadacitynugget.com",
    "link": "",
    "alt": "A cartoon eye-in-a-triangle with white gloves and big shoes, holding a red pencil and proudly showing off a little framed landscape doodle"
+  },
+  {
+   "id": "0.9.36-night-sky",
+   "version": "0.9.36",
+   "art": "0.9.36-night-sky",
+   "head": "Free Show Nightly, Bring Your Own Neck",
+   "deck": "Every day the Nugget now tells you what is really overhead tonight, with a star map drawn for Nevada City.",
+   "body": "New in the Weather section: Night Sky over Broad Street. One line a day on the real sky over town, the planets, the Moon, meteor showers, plus one star and the year its light set out toward us (a few left before the Gold Rush). Every position is calculated for Nevada City's own latitude from NASA's planetary tables. Step outside at 8 and look up. nevadacitynugget.com",
+   "link": "",
+   "alt": "A cartoon crescent Moon in a striped nightcap, with pie eyes and white gloves, leaning over a row of Broad Street rooftops and peering through a brass spyglass at twinkling stars"
+  },
+  {
+   "id": "0.9.36-cipher",
+   "version": "0.9.36",
+   "art": "0.9.36-cipher",
+   "head": "Dot Dot Dash, We've Got a Secret",
+   "deck": "Every Sunday paper now hides a coded line. Crack it and your initials go in print.",
+   "body": "The Cipher starts Sunday, December 13: one coded line from Nevada County's Gold Rush past in every Sunday Nugget. Telegraph Morse, Caesar's shift, the pigpen and more, easy at first and harder each week. Check your answer on the Cipher page, wire the Nugget by Saturday, and see your initials on the Code Breakers roll. nevadacitynugget.com/cipher.html",
+   "link": "https://nevadacitynugget.com/cipher.html",
+   "alt": "A cartoon telegraph key with pie eyes, a grin and white gloves tapping out a message, a paper tape of dots and dashes curling out beside it as sparks fly"
   }
  ]
 }
