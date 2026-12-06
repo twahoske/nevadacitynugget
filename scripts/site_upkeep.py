@@ -471,6 +471,8 @@ def main():
         urls.append((f"{SITE}daily.html", None, "monthly", "0.6"))
     if (ROOT / "puzzler.html").exists():
         urls.append((f"{SITE}puzzler.html", None, "daily", "0.6"))
+    if (ROOT / "advent.html").exists():
+        urls.append((f"{SITE}advent.html", None, "daily", "0.6"))
     if (ROOT / "grassvalley.html").exists():
         urls.append((f"{SITE}grassvalley.html", None, "weekly", "0.6"))
     if (ROOT / "drawing" / "index.html").exists():
