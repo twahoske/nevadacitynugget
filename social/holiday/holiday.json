@@ -1,5 +1,5 @@
 {
- "_note": "Holiday push posts (Todd, Nov 21 2026): Black Friday, Small Business Saturday and the five Victorian Christmas days, the day before, the day of and the day after. Each posts once, on its date, in the What's New morning slot (~10 AM Pacific; all am so a boost has the whole day to run), ahead of the regular What's New queue. boost = Todd's own pick list (he boosts by hand in Meta); never printed. hat = add the Hat Store line with the publisher disclosure. No em-dashes. art = social/holiday/art/NAME.svg. link = page on nevadacitynugget.com.",
+ "_note": "Holiday push posts (Todd, Nov 21 2026): Black Friday, Small Business Saturday and the five Victorian Christmas days, the day before, the day of and the day after. Each posts once, on its date, in the What's New morning slot (~10 AM Pacific; all am so a boost has the whole day to run), ahead of the regular What's New queue. boost = Todd's own pick list (he boosts by hand in Meta); never printed. hat = add the Hat Store line with the publisher disclosure. No em-dashes. art = social/holiday/art/NAME.svg. link = page on nevadacitynugget.com. PROMO (Todd, Dec 6 2026): posts with \"promo\": true use the call-to-action card (gaslit scene, ticket, \"The Ultimate Guide to Victorian Christmas\", three reasons, GET THE FREE GUIDE button) in place of the medallion card.",
  "posts": [
   {
    "id": "hol-2026-11-26-bf-eve",
@@ -140,7 +140,8 @@
    "deck": "Victorian Christmas by gaslight: Wednesday, Dec. 9, 5 to 9 PM, downtown Nevada City.",
    "body": "The first of two Wednesday nights is tomorrow, Dec. 9, from 5 to 9 PM: carolers, vendors, shops open late, and every gas lamp on Broad Street wrapped in cedar. Downtown parking is scarce. The Chamber's shuttles run from the Rood Center, 950 Maidu Ave., and Bodhi Hive, 420 Providence Mine Rd.: $10 for adults, free under 15, free in Victorian costume, rides back free. Dress for a mountain December.",
    "link": "victorian-christmas.html",
-   "tags": "#VictorianChristmas #NevadaCityVictorianChristmas #GoldCountryChristmas"
+   "tags": "#VictorianChristmas #NevadaCityVictorianChristmas #GoldCountryChristmas",
+   "promo": true
   },
   {
    "id": "hol-2026-12-09-day",
@@ -160,7 +161,8 @@
    "hat": true,
    "link": "victorian-christmas.html",
    "tags": "#VictorianChristmas #NevadaCityVictorianChristmas",
-   "hat_line": "While you're on Broad Street: The Hat Store, 314 Broad, is open 11 AM to 9 PM on Victorian Christmas Wednesdays, with a hat for every head and every kind of weather. (Full disclosure: it's the Nugget publisher's own shop.)"
+   "hat_line": "While you're on Broad Street: The Hat Store, 314 Broad, is open 11 AM to 9 PM on Victorian Christmas Wednesdays, with a hat for every head and every kind of weather. (Full disclosure: it's the Nugget publisher's own shop.)",
+   "promo": true
   },
   {
    "id": "hol-2026-12-10-after",
@@ -194,7 +196,8 @@
    "deck": "Victorian Christmas, Sunday, Dec. 13, 1:30 to 6 PM. Bring the kids, a scarf and an appetite.",
    "body": "Tomorrow, Sunday, Dec. 13, Victorian Christmas returns from 1:30 to 6 PM. Kids can visit Santa for a picture, Father Christmas makes his Sunday rounds, and the Walking Christmas Tree wanders the streets on clear days, per the Chamber. Downtown parking is scarce. The Chamber's shuttles run from the Rood Center, 950 Maidu Ave., and Bodhi Hive, 420 Providence Mine Rd.: $10 for adults, free under 15, free in Victorian costume, rides back free.",
    "link": "victorian-christmas.html",
-   "tags": "#VictorianChristmas #NevadaCityVictorianChristmas #GoldCountryChristmas"
+   "tags": "#VictorianChristmas #NevadaCityVictorianChristmas #GoldCountryChristmas",
+   "promo": true
   },
   {
    "id": "hol-2026-12-13-day",
@@ -213,7 +216,8 @@
    "hat": true,
    "link": "victorian-christmas.html",
    "tags": "#VictorianChristmas #NevadaCityVictorianChristmas",
-   "hat_line": "While you're on Broad Street: The Hat Store, 314 Broad, is open 11 AM to 6 PM on Victorian Christmas Sundays, with a hat for every head and every kind of weather. (Full disclosure: it's the Nugget publisher's own shop.)"
+   "hat_line": "While you're on Broad Street: The Hat Store, 314 Broad, is open 11 AM to 6 PM on Victorian Christmas Sundays, with a hat for every head and every kind of weather. (Full disclosure: it's the Nugget publisher's own shop.)",
+   "promo": true
   },
   {
    "id": "hol-2026-12-14-after",
@@ -248,7 +252,8 @@
    "deck": "Victorian Christmas, Wednesday, Dec. 16, 5 to 9 PM. The final evening of 2026.",
    "body": "Tomorrow, Wednesday, Dec. 16, is the last Victorian Christmas evening this year, 5 to 9 PM. Carolers, chestnuts, shops open late, and Nevada City's gas lamps doing what they do best. Downtown parking is scarce. The Chamber's shuttles run from the Rood Center, 950 Maidu Ave., and Bodhi Hive, 420 Providence Mine Rd.: $10 for adults, free under 15, free in Victorian costume, rides back free.",
    "link": "victorian-christmas.html",
-   "tags": "#VictorianChristmas #NevadaCityVictorianChristmas #GoldCountryChristmas"
+   "tags": "#VictorianChristmas #NevadaCityVictorianChristmas #GoldCountryChristmas",
+   "promo": true
   },
   {
    "id": "hol-2026-12-16-day",
@@ -268,7 +273,8 @@
    "hat": true,
    "link": "victorian-christmas.html",
    "tags": "#VictorianChristmas #NevadaCityVictorianChristmas",
-   "hat_line": "While you're on Broad Street: The Hat Store, 314 Broad, is open 11 AM to 9 PM on Victorian Christmas Wednesdays, with a hat for every head and every kind of weather. (Full disclosure: it's the Nugget publisher's own shop.)"
+   "hat_line": "While you're on Broad Street: The Hat Store, 314 Broad, is open 11 AM to 9 PM on Victorian Christmas Wednesdays, with a hat for every head and every kind of weather. (Full disclosure: it's the Nugget publisher's own shop.)",
+   "promo": true
   },
   {
    "id": "hol-2026-12-17-after",
@@ -302,7 +308,8 @@
    "deck": "Sunday, Dec. 20, 1:30 to 6 PM. Five days, one left.",
    "body": "Last call: Victorian Christmas wraps up tomorrow, Sunday, Dec. 20, from 1:30 to 6 PM, five days before Christmas. Father Christmas, carolers, chestnuts, and downtown shops for the last gifts on your list. Downtown parking is scarce. The Chamber's shuttles run from the Rood Center, 950 Maidu Ave., and Bodhi Hive, 420 Providence Mine Rd.: $10 for adults, free under 15, free in Victorian costume, rides back free.",
    "link": "victorian-christmas.html",
-   "tags": "#VictorianChristmas #NevadaCityVictorianChristmas #GoldCountryChristmas"
+   "tags": "#VictorianChristmas #NevadaCityVictorianChristmas #GoldCountryChristmas",
+   "promo": true
   },
   {
    "id": "hol-2026-12-20-day",
@@ -321,7 +328,8 @@
    "hat": true,
    "link": "victorian-christmas.html",
    "tags": "#VictorianChristmas #NevadaCityVictorianChristmas",
-   "hat_line": "While you're on Broad Street: The Hat Store, 314 Broad, is open 11 AM to 6 PM on Victorian Christmas Sundays, with a hat for every head and every kind of weather. (Full disclosure: it's the Nugget publisher's own shop.)"
+   "hat_line": "While you're on Broad Street: The Hat Store, 314 Broad, is open 11 AM to 6 PM on Victorian Christmas Sundays, with a hat for every head and every kind of weather. (Full disclosure: it's the Nugget publisher's own shop.)",
+   "promo": true
   },
   {
    "id": "hol-2026-12-21-after",

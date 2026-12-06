@@ -217,8 +217,63 @@ HOLIDAY_CSS = """<style>
 </style></head>"""
 
 
+PROMO = """<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,400;0,700;0,800;0,900;1,400;1,600&family=Grenze+Gotisch:wght@900&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:__H__px;overflow:hidden}
+body{background:#0d1218;color:#fbf4e2;font-family:"Besley",Georgia,serif;padding:__PAD__;display:flex}
+.frame{flex:1;border:3px solid #b8862f;outline:1px solid #b8862f;outline-offset:-12px;display:flex;flex-direction:column;align-items:center;text-align:center;overflow:hidden;position:relative}
+.top{padding:26px 40px 0;width:100%}
+.name{font-family:"Grenze Gotisch",serif;font-size:58px;line-height:1;color:#f0ead9}
+.k{margin-top:12px;border-top:3px double #b8862f;border-bottom:1px solid #b8862f;padding:8px 0 7px;font-weight:800;font-size:21px;letter-spacing:.3em;text-transform:uppercase;color:#f4c46a}
+.art{position:relative;width:100%;flex:none}
+.art img{display:block;width:100%;height:__SCENE__px;object-fit:cover;object-position:50% 100%;margin-top:14px;border-top:2px solid #b8862f;border-bottom:2px solid #b8862f}
+.tk{position:absolute;left:58px;top:40px;transform:rotate(-5deg);background:#7e2a18;color:#fbf1dc;font-weight:900;font-size:34px;letter-spacing:.12em;text-transform:uppercase;padding:12px 30px 10px;line-height:1.05;box-shadow:0 6px 18px rgba(0,0,0,.5);
+-webkit-mask:radial-gradient(circle 10px at 0 50%,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 10px at 100% 50%,transparent 98%,#000) right/51% 100% no-repeat}
+.tk small{display:block;font-size:20px;letter-spacing:.2em;border-top:2px dashed #fbf1dc;margin-top:6px;padding-top:5px}
+.eyebrow{margin-top:22px;font-weight:800;font-size:22px;letter-spacing:.34em;text-transform:uppercase;color:#f4c46a}
+h1{font-weight:900;font-size:__HEAD__px;line-height:.95;letter-spacing:-.015em;margin:6px 40px 0;text-shadow:0 3px 0 #000;text-wrap:balance}
+h1 em{font-style:normal;color:#ffd27a}
+ul{list-style:none;padding:0;margin:__UL__px 0 0;display:flex;flex-direction:column;gap:8px;font-size:__LI__px;font-style:italic;font-weight:600;color:#e7d7b2}
+ul li::before{content:"\\25C6";color:#e2b64a;font-style:normal;font-size:.6em;vertical-align:.2em;margin-right:.6em}
+.cta{margin-top:auto;margin-bottom:__CTAB__px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.btn{background:#f4c46a;color:#1d1a12;font-weight:900;font-size:__BTN__px;letter-spacing:.08em;text-transform:uppercase;padding:20px 46px 18px;border:4px solid #fbf4e2;outline:3px solid #f4c46a;box-shadow:0 0 40px rgba(255,200,100,.45),8px 8px 0 #7e2a18}
+.sub{font-weight:800;font-size:21px;letter-spacing:.2em;text-transform:uppercase;color:#d8ccad}
+.sub b{color:#f4c46a}
+</style></head><body><div class="frame">
+<div class="top"><div class="name">The Nevada City Nugget</div><div class="k">__KICK__</div></div>
+<div class="art"><img src="__ART__" alt=""><div class="tk">__TOP__<small>__BOT__</small></div></div>
+<p class="eyebrow">Nevada City, California</p>
+<h1>The Ultimate Guide to <em>Victorian Christmas</em></h1>
+<ul><li>27 local shops on a hand-drawn map</li><li>Every stage, every hour</li><li>Shuttles, parking &amp; restrooms</li></ul>
+<div class="cta"><div class="btn">Get the Free Guide &#9656;</div><p class="sub">Link in bio &#183; <b>nevadacitynugget.com</b></p></div>
+</div></body></html>"""
+
+
+def promo_html(kind, item):
+    """Call-to-action card for boosted Victorian Christmas posts (Todd, Dec 6 2026)."""
+    esc = htmlmod.escape
+    story = kind == "story"
+    svg = (HOLIDAY / "art" / ("scene-night.svg" if item.get("night") else "scene-day.svg")).read_bytes()
+    top, bottom = (item.get("stamp") or ["", ""])[:2]
+    return (PROMO.replace("__H__", "1920" if story else "1350")
+            .replace("__PAD__", "150px 40px 170px" if story else "34px 40px")
+            .replace("__SCENE__", "560" if story else "440")
+            .replace("__HEAD__", "96" if story else "82")
+            .replace("__UL__", "34" if story else "16")
+            .replace("__LI__", "34" if story else "29")
+            .replace("__CTAB__", "60" if story else "30")
+            .replace("__BTN__", "46" if story else "40")
+            .replace("__ART__", "data:image/svg+xml;base64," + base64.b64encode(svg).decode())
+            .replace("__KICK__", esc(item["kicker"]))
+            .replace("__TOP__", esc(top)).replace("__BOT__", esc(bottom)))
+
+
 def card_html(kind, item):
     if item.get("series") == "holiday":
+        if item.get("promo"):
+            return promo_html(kind, item)
         esc = htmlmod.escape
         h = _card_html(kind, item, HOLIDAY / "art" / f"{item.get('art')}.svg")
         h = h.replace("</head>", TOUR_CSS if item.get("night") else HOLIDAY_CSS, 1)
