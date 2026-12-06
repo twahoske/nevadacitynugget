@@ -382,6 +382,16 @@
    "body": "Hand back the magnifying glass. The morning email now comes in big, dark type on white, roomy lines, bold headlines and a light, clearly lettered button to the full paper. Every link is underlined and every color passes the strictest contrast standard. Sign up free at nevadacitynugget.com/subscribe.html.",
    "link": "subscribe.html",
    "alt": "A cartoon pair of round reading spectacles with pie eyes and white gloves holding up an opened envelope whose letter reads Aa in big bold type"
+  },
+  {
+   "id": "0.9.33-claim-jumper",
+   "version": "0.9.33",
+   "art": "0.9.33-claim-jumper",
+   "head": "No Cheatin', Pardner",
+   "deck": "The Assay Office now weighs every poke on the Hidden Nugget hunt, and claim jumpers get a public notice.",
+   "body": "Two gold nuggets hide in the Nugget every day, and your count lives in your own browser. Edit it to claim more gold than the paper ever hid and the Assay Office posts a \"Claim Jumper!\" notice, sets your poke back to its honest weight, and pins \"Reformed Claim Jumper\" on you for a week. Honest prospectors never see it. Go find today's two at nevadacitynugget.com.",
+   "link": "",
+   "alt": "A cartoon gold nugget with pie eyes and white gloves, wearing a sheriff's star, wagging one finger and holding a torn slip that reads 1,000 crossed out"
   }
  ]
 }
