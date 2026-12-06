@@ -567,6 +567,67 @@ a.sponsor img{width:100%;height:auto;display:block}
 .stage dd{margin:0;line-height:1.4}
 .stage .full{margin:0 0 12px;font-size:14px}
 @media (max-width:480px){.stage dl{grid-template-columns:1fr;gap:0}.stage dt{padding-top:8px}}
+/* SHOP SMALL (Dec 6, 2026): twenty downtown merchants and the Nugget's own drawn map. */
+.ss-head{background:#1d2229;color:#f1e8d2;border:3px double #d9cfb4;outline:1px solid var(--ink);outline-offset:3px;display:grid;grid-template-columns:150px 1fr;gap:6px 18px;align-items:center;padding:16px 18px 16px 10px;position:relative;overflow:hidden}
+.ss-head svg{width:150px;height:auto;display:block}
+.ss-head .ss-k{margin:0;font:800 11px var(--display);letter-spacing:.3em;text-transform:uppercase;color:#f4c46a}
+.ss-head h2{margin:2px 0 0;font:900 clamp(40px,10vw,68px)/.9 var(--display);letter-spacing:-.01em;color:#fbf4e2;text-shadow:0 2px 0 #000}
+.ss-head h2 em{font-style:normal;color:#ffd27a}
+.ss-head .ss-dek{margin:8px 0 0;font:italic 600 clamp(15px,3.6vw,18px)/1.3 var(--display);color:#e7d7b2}
+@media (max-width:520px){.ss-head{grid-template-columns:1fr;text-align:center;padding:14px 12px}.ss-head svg{width:120px;margin:0 auto}}
+.ss-intro{font-size:15.5px;line-height:1.58}
+.ss-card{border:2px solid var(--ink);background:var(--panel);padding:10px 14px;display:flex;gap:12px;align-items:center;font-size:14.5px;line-height:1.45}
+.ss-card b.cc{flex:none;font:900 28px/1 var(--display);color:var(--red)}
+.ssmap-wrap{margin:0 auto;max-width:600px;width:100%;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--rule);line-height:0}
+.ssmap{display:block;width:100%;height:auto}
+.ssmap .m-bg{fill:var(--paper)}
+.ssmap .m-hwy{fill:var(--rule-soft)}
+.ssmap .m-hwyt{font:800 22px var(--display);letter-spacing:.24em;fill:var(--ink-mid)}
+.ssmap polyline{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ssmap .m-edge{stroke:var(--ink);stroke-width:44}
+.ssmap .m-st{stroke:var(--paper);stroke-width:38}
+.ssmap .m-st.closed{stroke:#f3dc9f}
+.ssmap .m-stt{font:800 23px var(--display);letter-spacing:.16em;fill:var(--ink)}
+.ssmap .m-note text{font:italic 600 25px var(--body);fill:var(--ink-mid);paint-order:stroke;stroke:var(--paper);stroke-width:5px;stroke-linejoin:round}
+.ssmap .m-note .m-up{font:800 23px var(--display);font-style:normal;letter-spacing:.18em;text-transform:uppercase;fill:var(--red)}
+.ssmap .m-arrow{fill:none;stroke:var(--red);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.ssmap .m-star{fill:#e2b64a;stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
+.ssmap .m-stage text{font:italic 700 26px var(--body);fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:5px;stroke-linejoin:round}
+.ssmap .m-stage .m-star{animation:twinkle 3s ease-in-out infinite}
+.ssmap .m-stage:nth-child(odd) .m-star{animation-delay:-1.5s}
+.ssmap .m-lead{stroke:var(--red);stroke-width:3}
+.ssmap .m-dot{fill:var(--red)}
+.ssmap .m-pin circle{fill:var(--red);stroke:var(--paper);stroke-width:3}
+.ssmap .m-pin text{font:900 29px var(--display);fill:#fbf1dc}
+.ssmap .m-tophat rect,.ssmap .m-tophat ellipse{fill:var(--ink)}
+.ssmap .m-tophat .band{fill:#e2b64a}
+.ssmap .m-cart rect{fill:var(--ink)}
+.ssmap .m-cart rect.in{fill:var(--paper);stroke:var(--ink);stroke-width:1.5}
+.ssmap .m-cart .h{font:900 22px var(--display);letter-spacing:.04em;fill:var(--ink)}
+.ssmap .m-cart .h2{font:900 21px var(--display);letter-spacing:.5em;fill:var(--red)}
+.ssmap .m-cart circle{fill:var(--red)}
+.ssmap .m-cart .k{font:italic 600 24px var(--body);fill:var(--ink)}
+.ssmap .m-cart .cl{stroke:#f3dc9f;stroke-width:14}
+.ssmap .m-tree path{fill:#2c5a34;stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round}
+.ssmap .m-tree rect{fill:var(--ink)}
+.ssmap .m-fine{font:italic 20px var(--body);fill:var(--ink-mid);paint-order:stroke;stroke:var(--paper);stroke-width:6px;stroke-linejoin:round}
+h3.ss-g{font:900 clamp(19px,4.4vw,23px)/1.15 var(--display);margin:10px 0 0;border-top:3px double var(--ink);padding-top:10px}
+.ss-near{margin:0;font-size:13.5px;font-style:italic;color:var(--ink-mid)}
+ol.ss-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 22px}
+ol.ss-list li{padding:10px 0 10px 48px;border-bottom:1px solid var(--rule-soft);position:relative;display:flex;flex-direction:column}
+ol.ss-list li::before{content:attr(value);position:absolute;left:0;top:9px;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fbf1dc;font:900 17px var(--display);display:flex;align-items:center;justify-content:center}
+ol.ss-list b{font:800 17px/1.2 var(--display)}
+ol.ss-list i{font-size:13.5px;color:var(--ink-mid)}
+ol.ss-list span{font-size:14.5px;line-height:1.45;margin-top:3px}
+ol.ss-list li.hat{background:var(--panel);padding-right:8px}
+ol.ss-list li.hat::after{content:"";position:absolute;left:7px;top:-3px;width:20px;height:13px;background:var(--ink);-webkit-mask:var(--ss-hat) center/contain no-repeat;mask:var(--ss-hat) center/contain no-repeat}
+:root{--ss-hat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 26'%3E%3Cpath d='M10 0 h20 v18 h-20z M0 19 q20 -6 40 0 q-20 8 -40 0z'/%3E%3C/svg%3E")}
+ol.ss-list span.ss-tag{display:inline-block;margin-top:0;font:800 10.5px/1.5 var(--display);letter-spacing:.12em;text-transform:uppercase;border:1px solid currentColor;color:var(--red);padding:1px 6px;margin-left:2px;white-space:nowrap;vertical-align:1px}
+ol.ss-list span.ss-tag.own{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+@media (max-width:560px){ol.ss-list{grid-template-columns:1fr}}
+@media (prefers-reduced-motion: reduce){.ssmap .m-stage .m-star{animation:none}}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .ssmap .m-st.closed,:root:not([data-theme="light"]) .ssmap .m-cart .cl{stroke:#6a5522}}
+:root[data-theme="dark"] .ssmap .m-st.closed,:root[data-theme="dark"] .ssmap .m-cart .cl{stroke:#6a5522}
 </style>
 <link rel="stylesheet" href="guide-bold.css">
 <!-- OUTSIDE LINKS (Dec 3, 2026): links to other sites open in a new tab. Carry unchanged. -->
@@ -688,6 +749,7 @@ a.sponsor img{width:100%;height:auto;display:block}
   <li><a href="#parking">Parking &amp; Shuttles</a></li>
   <li><a href="#see">What to See</a></li>
   <li><a href="#eat-drink">Eat &amp; Drink</a></li>
+  <li><a href="#shop-small">Shop Small</a></li>
   <li><a href="#kids">Kids</a></li>
   <li><a href="#restrooms">Restrooms</a></li>
   <li><a href="#stay">Stay</a></li>
@@ -968,6 +1030,148 @@ a.sponsor img{width:100%;height:auto;display:block}
   <p class="src">Source: <a href="https://www.nevadacitychamber.com/nevada-city-events/victorian-christmas/">Nevada City Chamber of Commerce, Victorian Christmas page</a>.</p>
 </section>
 
+<!-- SHOP SMALL (Dec 6, 2026): start -->
+<section id="shop-small">
+  <h2 class="kicker"><span class="label">Shop Small</span></h2>
+  <div class="ss-head">
+  <svg viewBox="0 0 160 150" aria-hidden="true">
+    <g class="lights"><path d="M4 14 Q80 44 156 14" fill="none" stroke="#2c5a34" stroke-width="4"/>
+      <circle class="l a" cx="28" cy="23" r="3.2" fill="#ffcf6b"/><circle class="l b" cx="54" cy="30" r="3.2" fill="#e8584a"/><circle class="l c" cx="80" cy="32" r="3.2" fill="#ffcf6b"/><circle class="l a" cx="106" cy="30" r="3.2" fill="#8fd18a"/><circle class="l b" cx="132" cy="23" r="3.2" fill="#ffcf6b"/></g>
+    <rect x="36" y="58" width="92" height="72" fill="#b98a55" stroke="#120f0a" stroke-width="3"/>
+    <path d="M36 72 h92 M36 86 h92" stroke="#9c7040" stroke-width="1.2" opacity=".6"/>
+    <rect x="76" y="58" width="12" height="72" fill="#b8262a"/><rect x="36" y="88" width="92" height="12" fill="#b8262a"/>
+    <path d="M82 58 c-18 -18 -34 -6 -22 2 c6 4 16 2 22 -2z M82 58 c18 -18 34 -6 22 2 c-6 4 -16 2 -22 -2z" fill="#b8262a" stroke="#120f0a" stroke-width="2"/>
+    <circle cx="82" cy="58" r="5" fill="#8e1b1e" stroke="#120f0a" stroke-width="2"/>
+    <path d="M96 64 l26 30" stroke="#f0ead9" stroke-width="1.5"/>
+    <g transform="rotate(14 128 106)"><path d="M112 94 h30 l8 12 l-8 12 h-30z" fill="#f0ead9" stroke="#120f0a" stroke-width="2"/><circle cx="141" cy="106" r="2.6" fill="#1d2229"/>
+      <text x="125" y="110" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="9" fill="#7e2a18">LOCAL</text></g>
+    <path d="M30 134 c10 -14 26 -10 36 -2 M38 128 l-6 -8 M48 126 l-2 -10 M58 128 l4 -9" stroke="#2c5a34" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <circle cx="50" cy="132" r="3" fill="#b8262a"/><circle cx="57" cy="134" r="3" fill="#b8262a"/>
+  </svg>
+  <div><p class="ss-k">Local merchants worth visiting</p><h2>Shop <em>Small</em></h2><p class="ss-dek">Twenty downtown shops, numbered on our own map, from the top of Broad to the Food Court.</p></div>
+  </div>
+  <p class="ss-intro">The boutiques stay open late for Victorian Christmas, and nearly every one of them is a family or a handful of neighbors behind a counter. Here are twenty worth the walk on Broad, Pine, Commercial and Spring streets, numbered from the top of the hill down, each one keyed to the nearest stage on the Chamber&#8217;s event map. Hours vary and many shops post closing times earlier than the festival&#8217;s, so call ahead if your heart is set on one.</p>
+  <div class="ssmap-wrap">
+<svg class="ssmap" viewBox="0 110 910 1240" role="img" aria-labelledby="ssmap-t ssmap-d">
+<title id="ssmap-t">The Shop Small Map: downtown Nevada City with the twenty shops numbered</title>
+<desc id="ssmap-d">A hand-drawn street map, not to scale. Broad Street climbs diagonally from Highway 49 at the bottom left to the top of the hill at the top right. Commercial Street runs beside it to the right, Spring Street to the left, with Pine, York, Union and Main crossing. Red numbered pins mark the shops in this list; gold stars mark the Victorian Christmas stages.</desc>
+<rect class="m-bg" x="0" y="110" width="910" height="1240"/>
+<path class="m-hwy" d="M-10 1268 L700 1400 L700 1460 L-10 1330Z"/>
+<text class="m-hwyt" transform="translate(262 1334) rotate(10.5)">HIGHWAY 49 / 20</text>
+<polyline class="m-edge" points="226,1350 233,1266 295,1196 446,738 536,513 635,158 650,110"/>
+<polyline class="m-edge" points="612,1150 621,1118 630,960 650,775 700,525 752,300 772,110"/>
+<polyline class="m-edge" points="60,684 150,697 446,738 650,775 910,805"/>
+<polyline class="m-edge" points="536,513 700,528 910,548"/>
+<polyline class="m-edge" points="150,697 162,560 198,380 220,240 250,110"/>
+<polyline class="m-edge" points="295,1196 450,1218 585,1262"/>
+<polyline class="m-edge" points="560,1340 600,1262 660,1130 910,1018"/>
+<polyline class="m-st closed" points="226,1350 233,1266 295,1196 446,738 536,513 635,158 650,110"/>
+<polyline class="m-st closed" points="612,1150 621,1118 630,960 650,775 700,525 752,300 772,110"/>
+<polyline class="m-st" points="60,684 150,697 446,738 650,775 910,805"/>
+<polyline class="m-st" points="536,513 700,528 910,548"/>
+<polyline class="m-st" points="150,697 162,560 198,380 220,240 250,110"/>
+<polyline class="m-st" points="295,1196 450,1218 585,1262"/>
+<polyline class="m-st" points="560,1340 600,1262 660,1130 910,1018"/>
+<text class="m-stt" transform="translate(590 330) rotate(-74.4)" text-anchor="middle" dy="8">BROAD STREET</text>
+<text class="m-stt" transform="translate(352 1020) rotate(-71.7)" text-anchor="middle" dy="8">BROAD ST.</text>
+<text class="m-stt" transform="translate(752 382) rotate(-77)" text-anchor="middle" dy="8">COMMERCIAL ST.</text>
+<text class="m-stt" transform="translate(654 1030) rotate(-86)" text-anchor="middle" dy="8">COMMERCIAL</text>
+<text class="m-stt" transform="translate(168 530) rotate(-79)" text-anchor="middle" dy="8">SPRING ST.</text>
+<text class="m-stt" transform="translate(150 686) rotate(8)" text-anchor="middle" dy="8">PINE ST.</text>
+<text class="m-stt" transform="translate(768 778) rotate(6.5)" text-anchor="middle" dy="8">N. PINE</text>
+<text class="m-stt" transform="translate(800 524) rotate(6.5)" text-anchor="middle" dy="8">YORK ST.</text>
+<text class="m-stt" transform="translate(420 1206) rotate(8)" text-anchor="middle" dy="8">UNION ST.</text>
+<text class="m-stt" transform="translate(770 1064) rotate(-24)" text-anchor="middle" dy="8">MAIN ST.</text>
+<g class="m-note"><text x="400" y="300" text-anchor="middle" class="m-up">&#9650; Up the hill</text><text x="400" y="332" text-anchor="middle">to the Rood Center</text><text x="400" y="362" text-anchor="middle">shuttle stop</text></g>
+<g class="m-note"><text x="24" y="1160">Bodhi Hive</text><text x="24" y="1190">shuttle stop,</text><text x="24" y="1220">down past the</text><text x="24" y="1250">overcrossing &#9662;</text></g>
+<g class="m-tree"><path d="M566 1196 l-20 34 h11 l-15 26 h48 l-15 -26 h11z"/><rect x="562" y="1282" width="8" height="10"/></g>
+<g class="m-note"><text x="500" y="1130" text-anchor="middle">Food Court</text><text x="500" y="1160" text-anchor="middle">&amp; chestnuts</text></g>
+<g class="m-stage"><path class="m-star" d="M628.0 177.0 L631.4 185.3 L640.4 186.0 L633.6 191.8 L635.6 200.5 L628.0 195.8 L620.4 200.5 L622.4 191.8 L615.6 186.0 L624.6 185.3Z"/><text x="608" y="200" text-anchor="end">Top of Broad</text></g>
+<g class="m-stage"><path class="m-star" d="M545.0 415.0 L548.4 423.3 L557.4 424.0 L550.6 429.8 L552.6 438.5 L545.0 433.9 L537.4 438.5 L539.4 429.8 L532.6 424.0 L541.6 423.3Z"/><text x="525" y="430" text-anchor="end">NY Hotel</text></g>
+<g class="m-stage"><path class="m-star" d="M440.0 509.0 L443.4 517.3 L452.4 518.0 L445.6 523.8 L447.6 532.5 L440.0 527.9 L432.4 532.5 L434.4 523.8 L427.6 518.0 L436.6 517.3Z"/><text x="420" y="531" text-anchor="end">City Hall</text></g>
+<g class="m-stage"><path class="m-star" d="M440.0 729.0 L443.4 737.3 L452.4 738.0 L445.6 743.8 L447.6 752.5 L440.0 747.9 L432.4 752.5 L434.4 743.8 L427.6 738.0 L436.6 737.3Z"/><text x="462" y="776" text-anchor="start">Broad &amp; Pine</text></g>
+<g class="m-stage"><path class="m-star" d="M338.0 1033.0 L341.4 1041.3 L350.4 1042.0 L343.6 1047.8 L345.6 1056.5 L338.0 1051.8 L330.4 1056.5 L332.4 1047.8 L325.6 1042.0 L334.6 1041.3Z"/><text x="318" y="1056" text-anchor="end">Alpha Portico</text></g>
+<g class="m-stage"><path class="m-star" d="M500.0 1017.0 L503.4 1025.3 L512.4 1026.0 L505.6 1031.8 L507.6 1040.5 L500.0 1035.8 L492.4 1040.5 L494.4 1031.8 L487.6 1026.0 L496.6 1025.3Z"/><text x="500" y="1070" text-anchor="middle">Three Forks Lot</text></g>
+<g class="m-stage"><path class="m-star" d="M614.0 1249.0 L617.4 1257.3 L626.4 1258.0 L619.6 1263.8 L621.6 1272.5 L614.0 1267.8 L606.4 1272.5 L608.4 1263.8 L601.6 1258.0 L610.6 1257.3Z"/><text x="606" y="1310" text-anchor="end">Robinson Plaza</text></g>
+<g class="m-stage"><path class="m-star" d="M60.0 237.0 L63.4 245.3 L72.4 246.0 L65.6 251.8 L67.6 260.5 L60.0 255.8 L52.4 260.5 L54.4 251.8 L47.6 246.0 L56.6 245.3Z"/><text x="30" y="220" text-anchor="start">Miners Foundry</text></g>
+<g class="m-pin"><circle cx="250" cy="452" r="25"/><text x="250" y="462" text-anchor="middle">1</text></g>
+<g class="m-pin"><circle cx="570" cy="462" r="25"/><text x="570" y="472" text-anchor="middle">2</text></g>
+<g class="m-pin"><circle cx="622" cy="462" r="25"/><text x="622" y="472" text-anchor="middle">3</text></g>
+<g class="m-pin"><circle cx="410" cy="474" r="25"/><text x="410" y="484" text-anchor="middle">4</text></g>
+<path class="m-lead" d="M533 541 L598 538"/><circle class="m-dot" cx="533" cy="541" r="5"/>
+<g class="m-pin"><circle cx="598" cy="538" r="25"/><text x="598" y="548" text-anchor="middle">5</text></g>
+<g class="m-pin hat"><circle cx="525" cy="593" r="25"/><text x="525" y="603" text-anchor="middle">6</text></g>
+<g class="m-tophat"><rect x="513" y="543" width="24" height="22" rx="2"/><rect class="band" x="513" y="558" width="24" height="6"/><ellipse cx="525" cy="566" rx="21" ry="5"/></g>
+<path class="m-lead" d="M352 628 L360 606"/><circle class="m-dot" cx="352" cy="628" r="5"/>
+<g class="m-pin"><circle cx="360" cy="606" r="25"/><text x="360" y="616" text-anchor="middle">7</text></g>
+<g class="m-pin"><circle cx="505" cy="675" r="25"/><text x="505" y="685" text-anchor="middle">8</text></g>
+<path class="m-lead" d="M330 662 L290 658"/><circle class="m-dot" cx="330" cy="662" r="5"/>
+<g class="m-pin"><circle cx="290" cy="658" r="25"/><text x="290" y="668" text-anchor="middle">9</text></g>
+<path class="m-lead" d="M338 697 L360 708"/><circle class="m-dot" cx="338" cy="697" r="5"/>
+<g class="m-pin"><circle cx="360" cy="708" r="25"/><text x="360" y="718" text-anchor="middle">10</text></g>
+<g class="m-pin"><circle cx="555" cy="703" r="25"/><text x="555" y="713" text-anchor="middle">11</text></g>
+<g class="m-pin"><circle cx="590" cy="814" r="25"/><text x="590" y="824" text-anchor="middle">12</text></g>
+<path class="m-lead" d="M452 800 L482 838"/><circle class="m-dot" cx="452" cy="800" r="5"/>
+<g class="m-pin"><circle cx="482" cy="838" r="25"/><text x="482" y="848" text-anchor="middle">13</text></g>
+<g class="m-pin"><circle cx="305" cy="812" r="25"/><text x="305" y="822" text-anchor="middle">14</text></g>
+<path class="m-lead" d="M285 845 L240 872"/><circle class="m-dot" cx="285" cy="845" r="5"/>
+<g class="m-pin"><circle cx="240" cy="872" r="25"/><text x="240" y="882" text-anchor="middle">15</text></g>
+<g class="m-pin"><circle cx="420" cy="900" r="25"/><text x="420" y="910" text-anchor="middle">16</text></g>
+<path class="m-lead" d="M262 935 L262 940"/><circle class="m-dot" cx="262" cy="935" r="5"/>
+<g class="m-pin"><circle cx="262" cy="940" r="25"/><text x="262" y="950" text-anchor="middle">17</text></g>
+<g class="m-pin"><circle cx="580" cy="861" r="25"/><text x="580" y="871" text-anchor="middle">18</text></g>
+<g class="m-pin"><circle cx="700" cy="916" r="25"/><text x="700" y="926" text-anchor="middle">19</text></g>
+<g class="m-pin"><circle cx="452" cy="978" r="25"/><text x="452" y="988" text-anchor="middle">20</text></g>
+<g class="m-cart"><rect x="690" y="1132" width="212" height="206"/><rect class="in" x="697" y="1139" width="198" height="192"/><text class="h" x="796" y="1172" text-anchor="middle">SHOP SMALL</text><text class="h2" x="796" y="1198" text-anchor="middle">MAP</text><circle cx="720" cy="1228" r="12"/><text class="k" x="742" y="1236">A shop</text><path class="m-star" d="M720.0 1251.0 L723.4 1259.3 L732.4 1260.0 L725.6 1265.8 L727.6 1274.5 L720.0 1269.8 L712.4 1274.5 L714.4 1265.8 L707.6 1260.0 L716.6 1259.3Z"/><text class="k" x="742" y="1272">A stage</text><line class="cl" x1="708" y1="1302" x2="732" y2="1302"/><text class="k" x="742" y="1310">No cars</text></g>
+<text class="m-fine" x="455" y="140" text-anchor="middle">Drawn by the Nugget from the Chamber&#8217;s event map &#183; not to scale</text>
+</svg>
+  </div>
+  <h3 class="ss-g">Up Top: the New York Hotel &amp; Spring Street</h3>
+  <p class="ss-near">Near the Top of Broad, NY Hotel and Miners Foundry stages (Santa is at the Foundry).</p>
+  <ol class="ss-list">
+    <li value="1"><b><a href="https://mountainpastimes.com/">Mountain Pastimes</a></b><i>320 Spring St.</i><span>Toys, board games, puzzles and kites since 1989, and a 30-instrument music machine you can ask to hear. Posts Tuesday to Sunday, 11 to 5.</span></li>
+    <li value="2"><b><a href="http://www.fielddayapparel.com/">Field Day</a></b><i>408 Broad St., New York Hotel</i><span>Women's clothes sewn in Oakland, XS to 5X, plus jewelry, tea, bath goods and stationery. Posts Thursday to Monday hours, so make it a Sunday.</span></li>
+    <li value="3"><b>The Truffle Shop</b><i>408 Broad St., New York Hotel</i><span>Chocolate truffles and desserts, more than 30 years in the hotel. <span class="ss-tag">&#10022; Community Card</span></span></li>
+  </ol>
+  <h3 class="ss-g">Middle Broad: City Hall Down to Pine</h3>
+  <p class="ss-near">Near the City Hall Alcove and Broad &amp; Pine stages, and the Hot Drinks booths.</p>
+  <ol class="ss-list">
+    <li value="4"><b>Brothers Art &amp; Antiques</b><i>319 Broad St.</i><span>Art and antiques, next door to City Hall.</span></li>
+    <li value="5"><b>Spirithouse Import Gallery</b><i>320 Broad St.</i><span>Twenty-eight years on Broad, with pieces from Southeast Asia and Europe. <span class="ss-tag">&#10022; Community Card</span></span></li>
+    <li value="6" class="hat"><b><a href="https://the-hat-store.com">The Hat Store</a></b><i>314 Broad St.</i><span>Fedoras, westerns, Panamas, caps and sun hats from Stetson, Borsalino, Bailey and Kangol. Victorian Christmas hours: Sundays 11 to 6, Wednesdays 11 to 9. <span class="ss-tag own">The publisher&#8217;s own shop</span></span></li>
+    <li value="7"><b>Mama Madrone's Eco-Emporium</b><i>307 Broad St.</i><span>Gifts, goods and curiosities. <span class="ss-tag">&#10022; Community Card</span></span></li>
+    <li value="8"><b>An Inner Sanctum</b><i>308 Broad St.</i><span>Antiques and books.</span></li>
+    <li value="9"><b>Novak's Menswear</b><i>305 Broad St.</i><span>Dressing Nevada City's men since 1956: Pendleton, Kuhl and Hawaiian shirts. <span class="ss-tag">&#10022; Community Card</span></span></li>
+    <li value="10"><b><a href="https://utopianstone.com/">Utopian Stone</a></b><i>301 Broad St., at Pine</i><span>Jewelry made by hand in the shop since 1974, some of it set with gold quartz from the Sixteen to One Mine.</span></li>
+  </ol>
+  <h3 class="ss-g">North Pine</h3>
+  <p class="ss-near">The short block between Broad and Commercial.</p>
+  <ol class="ss-list">
+    <li value="11"><b>Yabobo</b><i>107 N. Pine St.</i><span>World instruments and imports. <span class="ss-tag">&#10022; Community Card</span></span></li>
+    <li value="12"><b>Nevada City Crystal &amp; Glass</b><i>110 N. Pine St.</i><span>Crystal and glass, a few steps off Broad. <span class="ss-tag">&#10022; Community Card</span></span></li>
+  </ol>
+  <h3 class="ss-g">Lower Broad</h3>
+  <p class="ss-near">Near the Alpha Portico stage and the Dickens Village windows.</p>
+  <ol class="ss-list">
+    <li value="13"><b>Nevada City Chocolate Shoppe</b><i>236 Broad St.</i><span>Chocolates on lower Broad. <span class="ss-tag">&#10022; Community Card</span></span></li>
+    <li value="14"><b><a href="https://kitkitdizzi.com/">Kitkitdizzi</a></b><i>231 Broad St.</i><span>Handmade and vintage: jewelry, pottery, clothing, candles and housewares. <span class="ss-tag">&#10022; Community Card</span></span></li>
+    <li value="15"><b><a href="https://www.ubaseo.org/">&#699;Uba Seo: Nisenan Arts &amp; Culture</a></b><i>225 Broad St.</i><span>The gallery of the Nevada City Rancheria Nisenan Tribe; its exhibits are free. Hours can change with Tribal needs; call (530) 955-5134.</span></li>
+    <li value="16"><b>Garnish</b><i>220 Broad St.</i><span>A kitchen store, for whoever is cooking Christmas dinner.</span></li>
+    <li value="17"><b>The Fates Fine Jewelry</b><i>211 Broad St.</i><span>Fine jewelry in the National Exchange block.</span></li>
+  </ol>
+  <h3 class="ss-g">Commercial Street</h3>
+  <p class="ss-near">Near the Three Forks Lot stage, the Food Court and the chestnuts.</p>
+  <ol class="ss-list">
+    <li value="18"><b>Natural Wonders</b><i>241 Commercial St.</i><span>Wooden toys, kids' clothes and gifts. <span class="ss-tag">&#10022; Community Card</span></span></li>
+    <li value="19"><b><a href="https://soulcraftsshop.com">SoulCrafts</a></b><i>236 Commercial St.</i><span>Festival-born clothing, handmade necklaces and alpaca-blend blankets from Ecuador. <span class="ss-tag">&#10022; Community Card</span></span></li>
+    <li value="20"><b>Cheese &amp; Spice</b><i>209 Commercial St.</i><span>Cheese, chocolates and charcuterie fixings, under a new owner since October.</span></li>
+  </ol>
+  <div class="ss-card"><b class="cc">&#10022;</b><p><b>A gift card that stays in town.</b> Shops marked Community Card take the Nevada City Community Card, the downtown gift card, and so do other downtown businesses. <a href="https://nevada-city-ca.yiftee.com/explore-businesses">See where it works</a>.</p></div>
+  <p class="src">Chosen by the Nugget; no one paid to appear. The Nugget&#8217;s publisher owns The Hat Store. Missing a favorite, or did one close? news@nevadacitynugget.com.</p>
+  <p class="src">Sources: Nevada City Chamber of Commerce, <a href="https://www.nevadacitychamber.com/wp-content/uploads/2026/12/Victorian-Christmas-Map-2026-543x1024.jpg">2026 Victorian Christmas event map</a>; Nevada City Community Card, <a href="https://nevada-city-ca.yiftee.com/explore-businesses">participating businesses</a> (read Dec. 6, 2026); the Nugget&#8217;s <a href="visitor.html">Spotlight on Downtown</a> (each shop checked by the publisher, Nov. 2026) and Merchant of the Day profiles; The Union (Cheese &amp; Spice, Nov. 19, 2026); each shop&#8217;s own site where linked. Hat Store holiday hours from the shop.</p>
+</section>
+<!-- SHOP SMALL: end -->
+
 <section id="kids">
   <h2 class="kicker"><span class="label">Bringing the Kids</span></h2>
   <ul class="plain">
@@ -975,7 +1179,7 @@ a.sponsor img{width:100%;height:auto;display:block}
     <li>Balloon animals, next to the bounce house. The Chamber's schedules put the bounce house at the Miners Foundry on Sundays, December 13 and 20.</li>
     <li>Juggler Izzi Tooinsky at the Miners Foundry, about 1:30 to 3 PM on Sundays, December 6 and 13.</li>
     <li>The Walking Christmas Tree, the Toy Soldier, and the Dickens Village in the Alpha Building windows.</li>
-    <li>The children's boutiques and toy stores downtown stay open late.</li>
+    <li>The children's boutiques and toy stores downtown stay open late; two toy shops are on our <a href="#shop-small">Shop Small</a> map, Mountain Pastimes and Natural Wonders.</li>
     <li>A baby changing and feeding station is at City Hall, 317 Broad St.</li>
   </ul>
   <p class="src">Source: <a href="https://www.nevadacitychamber.com/nevada-city-events/victorian-christmas/">Nevada City Chamber of Commerce, Victorian Christmas page</a>.</p>

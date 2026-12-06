@@ -472,6 +472,16 @@
    "body": "The Sun and the Moon have come back to work. Every other divider between stories in the Nugget now carries a small sun or a crescent moon, taking turns, and Nevada City's name under the date sits between the two. A quarter more alchemy, no more than that. nevadacitynugget.com",
    "link": "release-notes.html",
    "alt": "A cartoon Sun and a cartoon crescent Moon, both with pie eyes, grins and white gloves, marching side by side and carrying a long printer's rule back onto the page"
+  },
+  {
+   "id": "0.9.38-shop-small",
+   "version": "0.9.38",
+   "art": "0.9.38-shop-small",
+   "head": "Shop Small, Walk Tall!",
+   "deck": "The Victorian Christmas guide now has a Shop Small map: twenty downtown merchants, numbered from the top of Broad to the Food Court, with the stages starred.",
+   "body": "Coming down for Victorian Christmas? The Nugget's guide now has a Shop Small spread: twenty downtown shops on Broad, Pine, Commercial and Spring, from Mountain Pastimes' toys to Novak's Menswear, each with a line on what is inside, all numbered on a street map we drew ourselves, with the festival stages starred so you can shop between sets. nevadacitynugget.com/victorian-christmas.html",
+   "link": "victorian-christmas.html",
+   "alt": "A cartoon brown-paper parcel tied with a red bow, with pie eyes, a grin, white gloves and big shoes, strolling along with a town map in one hand and a little top hat on its head"
   }
  ]
 }
