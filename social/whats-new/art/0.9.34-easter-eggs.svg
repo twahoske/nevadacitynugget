@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A cartoon magnifying glass with pie eyes and white gloves peering at a speckled golden egg half hidden behind a folded newspaper"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 190 H182" stroke-width="4"/>
+<path d="M96 186 L120 120 L182 128 L168 186 Z" fill="#f0ead9"/>
+<path d="M106 150 L170 156 M104 162 L166 168 M102 174 L150 178" stroke-width="2.5"/>
+<path d="M126 132 L172 137" stroke="#7e2a18" stroke-width="4"/>
+<path d="M124 118 C124 92 140 74 152 74 C164 74 178 92 176 118 C174 132 164 140 150 140 C136 140 124 132 124 118 Z" fill="#e8c25a"/>
+<circle cx="140" cy="100" r="3.5" fill="#b0281a" stroke="none"/><circle cx="158" cy="92" r="3" fill="#b0281a" stroke="none"/><circle cx="160" cy="116" r="3.5" fill="#3e6b3a" stroke="none"/><circle cx="144" cy="122" r="2.5" fill="#3e6b3a" stroke="none"/>
+<path d="M136 86 C138 82 142 80 146 80" stroke="#ffffff" stroke-width="3"/>
+<path d="M58 104 L28 170" stroke="#a8662f" stroke-width="12"/><path d="M58 104 L28 170" stroke-width="1.5"/>
+<circle cx="74" cy="66" r="40" fill="#ffffff"/><circle cx="74" cy="66" r="40" stroke-width="8"/>
+<circle cx="62" cy="64" r="12" fill="#ffffff" stroke-width="3"/><circle cx="88" cy="64" r="12" fill="#ffffff" stroke-width="3"/>
+<ellipse cx="66" cy="66" rx="5" ry="8" fill="#201c13" stroke="none"/><path d="M68 60 l-3 3 l3 3 z" fill="#ffffff" stroke="none"/>
+<ellipse cx="92" cy="66" rx="5" ry="8" fill="#201c13" stroke="none"/><path d="M94 60 l-3 3 l3 3 z" fill="#ffffff" stroke="none"/>
+<path d="M54 48 Q62 42 70 46 M80 46 Q88 42 96 48" stroke-width="3"/>
+<path d="M64 88 Q74 94 86 86" stroke-width="3"/>
+<path d="M112 84 Q120 96 124 104" stroke-width="5"/><circle cx="124" cy="106" r="9" fill="#ffffff" stroke-width="3"/><path d="M121 102 v6 M126 101 v7" stroke-width="1.5"/>
+<path d="M34 120 Q30 132 36 140" stroke-width="5"/><circle cx="38" cy="142" r="9" fill="#ffffff" stroke-width="3"/>
+<path d="M114 20 v8 M110 24 h8 M180 60 v8 M176 64 h8 M16 40 v6 M13 43 h6" stroke="#b8862f" stroke-width="3"/>
+</g></svg>

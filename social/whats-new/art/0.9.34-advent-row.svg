@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A cartoon brick storefront with a snowy false front and green shutters, one window swung open to show a gold star, the building grinning with pie eyes in two upper windows"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 190 H182" stroke-width="4"/>
+<path d="M34 186 V58 H60 V44 H86 L100 30 L114 44 H140 V58 H166 V186 Z" fill="#7a3322"/>
+<path d="M34 58 H60 V44 H86 L100 30 L114 44 H140 V58 H166" stroke="#ffffff" stroke-width="7"/>
+<path d="M34 58 H60 V44 H86 L100 30 L114 44 H140 V58 H166"/>
+<rect x="74" y="48" width="52" height="14" fill="#201c13"/>
+<path d="M80 55 H120" stroke="#e8c25a" stroke-width="3"/>
+<path d="M50 74 h26 v26 h-26 z" fill="#f6dc8e"/><path d="M124 74 h26 v26 h-26 z" fill="#f6dc8e"/>
+<ellipse cx="64" cy="88" rx="5" ry="8" fill="#201c13" stroke="none"/><path d="M66 82 l-3 3 l3 3 z" fill="#ffffff" stroke="none"/>
+<ellipse cx="136" cy="88" rx="5" ry="8" fill="#201c13" stroke="none"/><path d="M138 82 l-3 3 l3 3 z" fill="#ffffff" stroke="none"/>
+<path d="M78 112 Q100 128 122 112" stroke-width="4"/>
+<path d="M48 136 h24 v36 h-24 z" fill="#2f4a32"/><path d="M60 136 v36"/>
+<path d="M128 136 h24 v36 h-24 z" fill="#2f4a32"/><path d="M140 136 v36"/>
+<path d="M88 136 h24 v36 h-24 z" fill="#f6dc8e"/>
+<path d="M88 136 l-14 -4 v44 l14 -4 z" fill="#2f4a32"/><path d="M112 136 l14 -4 v44 l-14 -4 z" fill="#2f4a32"/>
+<path d="M100 142 l3.5 7.5 l8 .9 l-6 5.5 l1.7 8 l-7.2 -4 l-7.2 4 l1.7 -8 l-6 -5.5 l8 -.9 z" fill="#e8c25a" stroke-width="2.5"/>
+<path d="M44 174 h32 M124 174 h32 M84 174 h32" stroke-width="3"/>
+<path d="M28 20 v8 M24 24 h8 M172 18 v8 M168 22 h8 M150 34 v6 M147 37 h6" stroke="#b8862f" stroke-width="3"/>
+</g></svg>
