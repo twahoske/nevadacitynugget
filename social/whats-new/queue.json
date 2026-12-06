@@ -382,6 +382,26 @@
    "body": "Hand back the magnifying glass. The morning email now comes in big, dark type on white, roomy lines, bold headlines and a light, clearly lettered button to the full paper. Every link is underlined and every color passes the strictest contrast standard. Sign up free at nevadacitynugget.com/subscribe.html.",
    "link": "subscribe.html",
    "alt": "A cartoon pair of round reading spectacles with pie eyes and white gloves holding up an opened envelope whose letter reads Aa in big bold type"
+  },
+  {
+   "id": "0.9.32-breathing-room",
+   "version": "0.9.32",
+   "art": "0.9.32-breathing-room",
+   "head": "Elbow Room, at Last",
+   "deck": "The paper has more space between its sections, stories and paragraphs, on phones and desktops alike.",
+   "body": "Even a newspaper needs a good stretch. At a reader's suggestion, the Nugget now has more air between its sections, its stories and its paragraphs, on your phone and on your desktop. Same type, same rules, same paper, just less of a crowd.",
+   "link": "index.html",
+   "alt": "A cartoon folded newspaper with pie eyes and white gloves taking a great big stretch, arms flung wide, puffing out a contented little cloud"
+  },
+  {
+   "id": "0.9.32-feed",
+   "version": "0.9.32",
+   "art": "0.9.32-feed",
+   "head": "Hot Off the Ticker, Into Your Reader",
+   "deck": "The Nugget now has an RSS feed: every story's headline, opening lines and a link, in any feed reader.",
+   "body": "Feed reader folks, this one is for you. The Nugget now has an RSS feed at nevadacitynugget.com/feed.xml. Every story arrives with its headline, its opening lines and a link straight to it in the paper, fresh each morning and evening.",
+   "link": "feed.html",
+   "alt": "A cartoon stock-ticker machine under a glass bell with pie eyes and white gloves, feeding out a long ribbon of ticker tape while gold signal arcs rise from its top"
   }
  ]
 }

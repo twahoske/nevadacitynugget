@@ -15,7 +15,8 @@ It never touches index.html, which the Site Publisher owns. It:
   - gives the bar guide (drinks.html) structured data for each bar it lists,
   - gives every other page share-card tags (Open Graph + Twitter), a font preconnect hint,
     and WebPage + BreadcrumbList structured data (Search Console "page" upkeep),
-  - rewrites sitemap.xml, with a real lastmod for each page.
+  - rewrites sitemap.xml, with a real lastmod for each page,
+  - rebuilds feed.xml, the RSS feed of recent stories (scripts/news_feed.py).
 Safe to run repeatedly; it only writes files whose content changes.
 """
 import datetime
@@ -24,6 +25,8 @@ import json
 import pathlib
 import re
 import subprocess
+
+import news_feed
 
 SITE = "https://nevadacitynugget.com/"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -460,6 +463,8 @@ def main():
         urls.append((f"{SITE}victorian-christmas.html", None, "weekly", "0.8"))
     if (ROOT / "officials.html").exists():
         urls.append((f"{SITE}officials.html", None, "weekly", "0.6"))
+    if (ROOT / "feed.html").exists():
+        urls.append((f"{SITE}feed.html", None, "monthly", "0.4"))
     if (ROOT / "subscribe.html").exists():
         urls.append((f"{SITE}subscribe.html", None, "monthly", "0.5"))
     if (ROOT / "daily.html").exists():
@@ -517,6 +522,7 @@ def main():
         lines.append("  </url>")
     lines.append("</urlset>")
     write_if_changed(ROOT / "sitemap.xml", "\n".join(lines) + "\n")
+    news_feed.build(ROOT)
 
 
 if __name__ == "__main__":
