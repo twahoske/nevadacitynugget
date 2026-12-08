@@ -899,9 +899,14 @@ Todd's new batch, grouped. Each item waits on his answers to the open questions 
     spoken version, styled like a 1941 radio-dial control, not a modern media player.
     **Start small:** the lead story and the top story of each section in the morning edition (about 4 a day), then
     widen to every story once the voice, the cost and the reader response are known. Evening and Extra editions later.
-    **The voice of the Nugget:** a synthetic house voice, picked by the publisher from an audition (Dec 8, 2026:
-    three Kokoro voices plus a "wireless" old-radio treatment, read from the Dec 8 lead story; samples in the project
-    files under `audio-stories/`). Every clip opens with "The Nevada City Nugget" and the date and ends pointing to the
+    **The voices of the Nugget: Clara and Walt** (publisher's pick, Dec 8, 2026, from an audition of three Kokoro
+    voices plus a "wireless" old-radio treatment reading the Dec 8 lead story; samples in the project files under
+    `audio-stories/`). Clara (Kokoro `af_heart`) and Walt (Kokoro `am_michael`) are house nicknames, not real people.
+    Free and open source, so no account or monthly bill to start.
+    **Down the road, a real local voice:** Jerianne is willing to be the voice of the Nugget. That means a paid voice
+    copy (ElevenLabs instant clone from about a minute of clean solo speech, roughly $6 to $22 a month), her written OK,
+    and a line on the Standards page. John's voice from the publisher's recordings would need his family's or estate's
+    written OK first, and clean solo stretches of tape; if any recordings are KVMR's, KVMR's OK too. Every clip opens with "The Nevada City Nugget" and the date and ends pointing to the
     written story and its sources. The Standards page says the readings are machine-voiced and checked by hand.
     **How it would run:** the morning task writes a read-aloud script for each chosen story (numbers, addresses and
     abbreviations spelled for the ear), a voice engine turns it into a small MP3 (mono, about 0.5 MB a minute),
