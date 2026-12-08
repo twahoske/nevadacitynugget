@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A cartoon cathedral radio with pie eyes, white gloves and big shoes, reading a newspaper aloud with sound waves coming out"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M28 178 H172" stroke-width="2.5"/>
+<path d="M92 146 L90 166 M108 146 L110 166" stroke-width="6"/><ellipse cx="80" cy="168" rx="13" ry="7" fill="#201c13"/><ellipse cx="77" cy="165" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/><ellipse cx="118" cy="168" rx="13" ry="7" fill="#201c13"/><ellipse cx="121" cy="165" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/>
+<path d="M62 150 V92 Q62 46 100 44 Q138 46 138 92 V150 Z" fill="#b8862f"/>
+<path d="M70 146 V94 Q70 54 100 52 Q130 54 130 94 V146 Z" fill="#f0ead9" stroke-width="2.5"/>
+<ellipse cx="91" cy="78" rx="4" ry="7.5" fill="#201c13" stroke="none"/><ellipse cx="92" cy="75.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/><ellipse cx="110" cy="78" rx="4" ry="7.5" fill="#201c13" stroke="none"/><ellipse cx="111" cy="75.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/>
+<path d="M84 64 Q91 58 97 63 M104 63 Q110 58 117 64" stroke-width="2.5"/>
+<ellipse cx="101" cy="104" rx="15" ry="13" fill="#201c13"/>
+<path d="M92 110 Q101 116 110 110" stroke="#7e2a18" stroke-width="4"/>
+<path d="M76 124 H126" stroke-width="2"/>
+<rect x="80" y="128" width="40" height="10" rx="5" fill="#f0ead9" stroke-width="2"/>
+<path d="M100 129 V137" stroke="#7e2a18" stroke-width="2.5"/>
+<circle cx="80" cy="142" r="4.5" fill="#201c13"/><circle cx="120" cy="142" r="4.5" fill="#201c13"/>
+<path d="M62 110 Q44 106 40 86" stroke-width="6"/>
+<g transform="rotate(-14 36 72)"><rect x="18" y="52" width="40" height="34" fill="#f0ead9" stroke-width="3"/>
+<path d="M22 60 H54" stroke="#201c13" stroke-width="4"/>
+<path d="M23 68 H53 M23 74 H45 M23 80 H50" stroke-width="1.8"/></g>
+<circle cx="42" cy="86" r="8" fill="#f0ead9" stroke-width="3"/><path d="M39.2 84.8 v4.0 M42.8 84.4 v4.4" stroke-width="1.6"/>
+<path d="M138 110 Q156 112 160 96" stroke-width="6"/><circle cx="160" cy="92" r="8" fill="#f0ead9" stroke-width="3"/><path d="M157.2 90.8 v4.0 M160.8 90.4 v4.4" stroke-width="1.6"/>
+<path d="M146 54 q8 8 0 16 M154 46 q14 16 0 32 M162 40 q20 22 0 44" stroke="#7e2a18" stroke-width="3"/>
+<path d="M52 24 Q52 30 58 30 Q52 30 52 36 Q52 30 46 30 Q52 30 52 24 Z" fill="#b8862f" stroke="none"/><path d="M150 19 Q150 24 155 24 Q150 24 150 29 Q150 24 145 24 Q150 24 150 19 Z" fill="#b8862f" stroke="none"/>
+</g></svg>

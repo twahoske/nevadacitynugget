@@ -894,6 +894,42 @@ Todd's new batch, grouped. Each item waits on his answers to the open questions 
     Terms and the footer line the same day, settling how money is taken (kept apart from The Hat Store), and the
     LLC and insurance question.
 
+39. **Read Aloud: audio versions of the stories.** (Todd, Dec 8, 2026: "Audio versions of each story, maybe start
+    with the major stories of the website and go from there.") A small "Hear it read" button on a story that plays a
+    spoken version, styled like a 1941 radio-dial control, not a modern media player.
+    **Start small:** the lead story and the top story of each section in the morning edition (about 4 a day), then
+    widen to every story once the voice, the cost and the reader response are known. Evening and Extra editions later.
+    **The voices of the Nugget: Clara and Walt** (publisher's pick, Dec 8, 2026, from an audition of three Kokoro
+    voices plus a "wireless" old-radio treatment reading the Dec 8 lead story; samples in the project files under
+    `audio-stories/`). Clara (Kokoro `af_heart`) and Walt (Kokoro `am_michael`) are house nicknames, not real people.
+    Free and open source, so no account or monthly bill to start.
+    **Down the road, a real local voice:** Jerianne is willing to be the voice of the Nugget. That means a paid voice
+    copy (ElevenLabs instant clone from about a minute of clean solo speech, roughly $6 to $22 a month), her written OK,
+    and a line on the Standards page. John's voice from the publisher's recordings would need his family's or estate's
+    written OK first, and clean solo stretches of tape; if any recordings are KVMR's, KVMR's OK too. Every clip opens with "The Nevada City Nugget" and the date and ends pointing to the
+    written story and its sources. The Standards page says the readings are machine-voiced and checked by hand.
+    **How it would run:** the morning task writes a read-aloud script for each chosen story (numbers, addresses and
+    abbreviations spelled for the ear), a voice engine turns it into a small MP3 (mono, about 0.5 MB a minute),
+    and the files live in this repo under `audio/YYYY-MM-DD/`, not on the artifact (512-file limit). The CSP already
+    allows same-site audio (`media-src 'self'`), so no new host is needed for repo-hosted files.
+    **Voice engine options (Dec 2026 prices):** Kokoro-82M, open source (Apache 2.0), runs inside the task at no cost,
+    no account; Google Cloud Chirp 3 HD, 1M characters a month free then $30 per 1M (four stories a day is about
+    250K characters a month); ElevenLabs, most natural, $22 a month (Creator, 121K credits, commercial use) to
+    $99 a month (Pro, 600K). Paid engines need an API key stored as a secret, never in a page.
+    **Later:** a daily "Nugget on the Air" podcast feed that strings the day's clips together (an RSS enclosure on
+    `feed.xml` or its own feed), and the morning email linking to it.
+    **BUILT Dec 8, 2026 (v0.9.39; the publisher lifted the December freeze for it: "I would love to have this"):**
+    the lead story only, Clara or Walt. `.github/workflows/read-aloud.yml` runs `scripts/read_aloud.py` after each
+    push of `index.html` (plus a 6:41 AM PST backstop timer): it reads the first story of `#section-a`, spells it
+    for the ear, makes `audio/YYYY-MM-DD/lead-<key>-clara.mp3` and `-walt.mp3` (40 kbps mono, about 1 MB for
+    3 minutes) and `lead.json`, and prunes clips older than 30 days. The key is a hash of the story's words, so a
+    rewritten lead gets new clips. The player is a READ ALOUD block at the end of the Wire script: it shows under
+    the lead headline only when `lead.json` for the folio date lists that exact headline; the reader's voice pick
+    is kept in localStorage (`nugget-voice`). Standards and Privacy pages say so. No task-prompt change.
+    **Watch:** the repo's history grows about 2 MB a day; move the clips to outside storage (for example the
+    Cloudflare account that runs the tally) if the repo gets heavy. **Next:** the top story of each section,
+    then every story, then the podcast feed.
+
 ## Standing rules that don't change
 Accuracy over speed. Real sources, linked. Corrections printed, never silently rewritten.
 The horoscope is the only invented content in the paper. No relation to the historical

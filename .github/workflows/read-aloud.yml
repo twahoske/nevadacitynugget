@@ -1,0 +1,75 @@
+name: Read Aloud
+
+# The lead story, read aloud by the house voices Clara and Walt (Todd, Dec 8 2026).
+# Each time the publisher pushes a new index.html, scripts/read_aloud.py checks the lead
+# story; if its words are new it makes two MP3s under audio/YYYY-MM-DD/ with the open-source
+# Kokoro voice engine (Apache 2.0, runs here, no account or key) and commits them.
+# The page's Wire script shows the "Hear it read" player once lead.json lists the headline.
+# A 6:40 AM Pacific timer is a backstop in case a publish push was missed.
+on:
+  push:
+    branches: [main]
+    paths: ["index.html", "scripts/read_aloud.py", ".github/workflows/read-aloud.yml"]
+  schedule:
+    - cron: "41 14 * * *"  # 6:41 AM PST / 7:41 AM PDT
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: read-aloud
+  cancel-in-progress: false
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+      - name: Is the lead story new?
+        id: check
+        run: echo "todo=$(python3 scripts/read_aloud.py --check | tail -1)" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v6
+        if: steps.check.outputs.todo == 'build'
+        with:
+          python-version: "3.13"
+      - name: Voice model (cached)
+        if: steps.check.outputs.todo == 'build'
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/kokoro
+          key: kokoro-v1.0
+      - name: Fetch voice model
+        if: steps.check.outputs.todo == 'build' && steps.cache.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p ~/.cache/kokoro && cd ~/.cache/kokoro
+          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          curl -fsSL -o kokoro-v1.0.onnx "$base/kokoro-v1.0.onnx"
+          curl -fsSL -o voices-v1.0.bin "$base/voices-v1.0.bin"
+          echo "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5  kokoro-v1.0.onnx" | sha256sum -c
+          echo "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d  voices-v1.0.bin" | sha256sum -c
+      - name: Read the lead story aloud
+        if: steps.check.outputs.todo == 'build'
+        run: |
+          pip install --quiet "kokoro-onnx==0.6.1" "lameenc==1.9.0" numpy
+          python3 scripts/read_aloud.py
+      - name: Commit the clips
+        if: steps.check.outputs.todo == 'build'
+        run: |
+          if [ -n "$(git status --porcelain audio)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A audio
+            git commit -m "Read Aloud: lead story clips"
+            # The publisher and the upkeep job push too; retry instead of failing.
+            for attempt in 1 2 3 4 5; do
+              git pull --rebase origin main
+              if git push origin HEAD:main; then exit 0; fi
+              sleep $((attempt * 3))
+            done
+            exit 1
+          fi

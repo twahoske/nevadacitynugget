@@ -484,6 +484,16 @@
    "alt": "A cartoon brown-paper parcel tied with a red bow, with pie eyes, a grin, white gloves and big shoes, strolling along with a town map in one hand and a little top hat on its head"
   },
   {
+   "id": "0.9.39-read-aloud",
+   "version": "0.9.39",
+   "art": "0.9.39-read-aloud",
+   "head": "Pull Up a Chair, the Paper Talks Now!",
+   "deck": "The front page's lead story can now be read to you, start to finish, by one of two house voices, Clara or Walt.",
+   "body": "Hands full? Eyes tired? The Nugget will read you the news. Under the lead story's headline there's now a little radio dial: press it and the whole story is read aloud, word for word. Pick your reader, Clara or Walt, and the paper remembers. A fresh reading every morning. nevadacitynugget.com",
+   "link": "./#section-a",
+   "alt": "A cartoon cathedral radio with pie eyes, white gloves and big shoes, holding up a newspaper and reading it aloud with sound waves coming out"
+  },
+  {
    "id": "0.9.40-forecast-first",
    "version": "0.9.40",
    "art": "0.9.40-forecast-first",
