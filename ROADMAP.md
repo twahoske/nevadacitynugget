@@ -918,7 +918,17 @@ Todd's new batch, grouped. Each item waits on his answers to the open questions 
     $99 a month (Pro, 600K). Paid engines need an API key stored as a secret, never in a page.
     **Later:** a daily "Nugget on the Air" podcast feed that strings the day's clips together (an RSS enclosure on
     `feed.xml` or its own feed), and the morning email linking to it.
-    **Not built (December freeze);** audition only until the publisher picks a voice and says go.
+    **BUILT Dec 8, 2026 (v0.9.39; the publisher lifted the December freeze for it: "I would love to have this"):**
+    the lead story only, Clara or Walt. `.github/workflows/read-aloud.yml` runs `scripts/read_aloud.py` after each
+    push of `index.html` (plus a 6:41 AM PST backstop timer): it reads the first story of `#section-a`, spells it
+    for the ear, makes `audio/YYYY-MM-DD/lead-<key>-clara.mp3` and `-walt.mp3` (40 kbps mono, about 1 MB for
+    3 minutes) and `lead.json`, and prunes clips older than 30 days. The key is a hash of the story's words, so a
+    rewritten lead gets new clips. The player is a READ ALOUD block at the end of the Wire script: it shows under
+    the lead headline only when `lead.json` for the folio date lists that exact headline; the reader's voice pick
+    is kept in localStorage (`nugget-voice`). Standards and Privacy pages say so. No task-prompt change.
+    **Watch:** the repo's history grows about 2 MB a day; move the clips to outside storage (for example the
+    Cloudflare account that runs the tally) if the repo gets heavy. **Next:** the top story of each section,
+    then every story, then the podcast feed.
 
 ## Standing rules that don't change
 Accuracy over speed. Real sources, linked. Corrections printed, never silently rewritten.
