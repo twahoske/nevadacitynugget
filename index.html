@@ -510,26 +510,13 @@ article .src,article p.src{margin-top:16px}
 .wrap > p.stars:nth-of-type(4n+2){height:16px;-webkit-mask-image:var(--swell-luna);mask-image:var(--swell-luna)}
 .folio .f-c i::before{content:"\263D\FE0E\2002";color:var(--gold);font-style:normal}
 .folio .f-c i::after{content:"\2002\2609\FE0E";color:var(--gold);font-style:normal}
-
-/* ACCESSIBILITY (Dec 8, 2026, Todd: "all the trappings for people with disabilities"): skip link, strong focus rings, contrast touch-ups, and every animation stilled for readers who ask their device for less motion. Carry unchanged. */
-.skip{position:fixed;left:10px;top:-90px;z-index:9999;background:var(--ink);color:var(--paper);font:800 13px/1.2 var(--display,Georgia,serif);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;padding:12px 16px;border:3px double var(--paper);box-shadow:4px 4px 0 var(--red)}
-.skip:focus{top:10px;outline:2px solid var(--red);outline-offset:3px}
-.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-html :focus-visible{outline:3px solid var(--red);outline-offset:3px}
-html .bm-f button:focus-visible,html .ms .ms-next button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-html .nug:focus-visible{outline:2px solid var(--red);outline-offset:4px;border-radius:50%}
-html .wrap .plink{opacity:.85}
-html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
-@media (prefers-reduced-motion:reduce){html *,html *::before,html *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0s!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}}
-</style></head>
-<body>
+</style></head><body>
 
 
 
-<main class="wrap">
-<a class="skip" href="#section-a">Skip to today's news</a>
+<div class="wrap">
 
-<p class="beta-bar"><a href="https://nevadacitynugget.com/release-notes.html" title="What is new at the Nugget"><span class="beta-stamp">Beta Mode</span><span class="beta-v">v0.9.39</span><span class="beta-note">Fresh ink, still drying. <u>Read the release notes</u> ▸</span></a></p>
+<p class="beta-bar"><a href="https://nevadacitynugget.com/release-notes.html" title="What is new at the Nugget"><span class="beta-stamp">Beta Mode</span><span class="beta-v">v0.9.40</span><span class="beta-note">Fresh ink, still drying. <u>Read the release notes</u> ▸</span></a></p>
 
 <p class="banner">Council Agenda Issue</p>
 <header class="masthead">
@@ -578,7 +565,7 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
   <span><span class="wl-k">Alerts</span>None in effect</span>
 </div>
 
-<nav class="inside2" aria-label="Inside today"><div><a href="#section-a"><b>The Paper</b></a><span class="l"><br>City Hall · Weather · Here &amp; There · Blotter · Merchant of the Day · Nonprofit of the Day · This Saturday · Amusements · Back Page · On the Record · Docket · Civic Calendar · Legal Notices</span></div><div><a href="visitor.html"><b>Visitor Guide ▸</b></a><span class="l"><br>Bill of Fare · Trail of the Day · Bar Guide · Where to Stay · Day Trips</span></div></nav>
+<nav class="inside2" aria-label="Inside today"><div><a href="#section-a"><b>The Paper</b></a><span class="l"><br>City Hall · Here &amp; There · Weather · Blotter · Merchant of the Day · Nonprofit of the Day · This Saturday · Amusements · Back Page · On the Record · Docket · Civic Calendar · Legal Notices</span></div><div><a href="visitor.html"><b>Visitor Guide ▸</b></a><span class="l"><br>Bill of Fare · Trail of the Day · Bar Guide · Where to Stay · Day Trips</span></div></nav>
 
 <section id="section-a">
   <h2 class="kicker"><span class="label">City Hall &amp; Politics</span></h2>
@@ -626,10 +613,74 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
     <p class="src">Sources: <a href="https://yubanet.com/featured/now/">YubaNet Happening Now</a>; <a href="https://yubanet.com/fires/">YubaNet Fire News</a>; <a href="https://www.sierrasun.com/">Sierra Sun</a>; <a href="https://www.nevadacountyca.gov/AgendaCenter">Nevada County Agenda Center</a>; <a href="https://kvmrnews.transistor.fm/episodes">KVMR News</a>; web searches, Dec. 8.</p>
   </article>
 </section>
-<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars">✱ ✱ ✱ ✱ ✱</p>
+
+<section>
+  <h2 class="kicker"><span class="label">Here &amp; There</span></h2>
+  <div class="factrow">
+    <article>
+      <p class="meta">Today · Free · Miners Foundry</p>
+      <h3 style="font-size:19px">The 12-Foot Menorah Is Lit This Afternoon</h3>
+      <p>Chabad of Grass Valley's 11th annual public menorah lighting is today in Stone Hall at the Miners Foundry, 325 Spring St., with Rabbi Nochum Yusewitz lighting a 12-foot menorah, greetings from local officials, the Maccabee Award, music, crafts, latkes and sufganiyot. It is free, no RSVP. The Foundry's calendar still says 3 PM and The Union 4 PM, so arrive by 3.</p>
+      <p class="src">Sources: <a href="https://minersfoundry.org/event/public-menorah-lighting-2/">Miners Foundry</a>, read Dec. 8; <a href="https://www.theunion.com/news/light-it-up-nevada-city-chabad-hosts-11th-annual-public-menorah-lighting/article_0772a74a-8233-4c31-87c8-f95d7ff0d526.html">The Union, Dec. 5</a></p>
+    </article>
+    <article>
+      <p class="meta">City Hall · Through Mid-January</p>
+      <h3 style="font-size:19px">The Night Sky Hangs At City Hall</h3>
+      <p>"Keep It Dark," 14 award-winning photographs of Nevada County's night skies, is on display in the C.H.A.M.P. Gallery at City Hall, 317 Broad St., through mid-January, during business hours, now Monday through Thursday, with special viewings on Victorian Christmas days. First shown at the Truckee Tahoe Airport, the show comes from a regional dark-sky effort with Nevada County Arts &amp; Culture, approved here by the Nevada City Arts Commission.</p>
+      <p class="src">Sources: <a href="https://knco.com/article/6b1757d31c6977fa437cf57e">KNCO, Dec. 8</a>; <a href="https://yubanet.com/regional/nevada-city-welcomes-keep-it-dark-photography-exhibit-to-c-h-a-m-p-gallery/">City of Nevada City via YubaNet, Dec. 3</a></p>
+    </article>
+    <article>
+      <p class="meta">Victorian Christmas · Looking Back</p>
+      <h3 style="font-size:19px">Hundreds Came For The Locals' Night</h3>
+      <p>The Chamber's first "locals only" Hometown Victorian Christmas, held last Wednesday with the first official tree lighting in Robinson Plaza and swags made by Boy Scout Troop 24, drew hundreds, The Union reports. "We love to see our locals coming out," said executive director Lynn Skrukrud. The full Victorian Christmas returns tomorrow, 5 to 9 PM.</p>
+      <p class="src">Source: <a href="https://www.theunion.com/news/vocal-locals-lead-to-first-ever-hometown-victorian-christmas-hundreds-turn-out-for-more-intimate/article_b097c05d-ef18-415d-90d5-76317a617fa7.html">The Union, Dec. 4</a></p>
+    </article>
+    <article>
+      <p class="meta">Today · Free · Rood Center</p>
+      <h3 style="font-size:19px">Farmers And Ranchers Workshop This Morning</h3>
+      <p>Nevada County's free "Growing in the Foothills" workshop for farmers and ranchers runs today, 8 AM to 1 PM, at the Rood Government Center, covering business growth, succession planning and local resources, with a question-and-answer period. RSVPs were due Monday, to Kimberly Parker, 470-2795.</p>
+      <p class="src">Source: <a href="https://knco.com/article/6b1345fad5d1f5a2030ac7b3">KNCO, Dec. 7</a></p>
+    </article>
+    <article>
+      <p class="meta">Taxes · Thursday</p>
+      <h3 style="font-size:19px">Property Tax Installment Due Thursday</h3>
+      <p>The first installment of 2026-27 secured property taxes is due Thursday, Dec. 10, at 5 PM, with a 10 percent penalty after; online and phone payments are taken until 11:59 PM, the county says. Taxes go to the county, not City Hall.</p>
+      <p class="src">Source: <a href="https://www.nevadacountyca.gov/m/newsflash/Home/Detail/9035">Nevada County, Dec. 3</a></p>
+    </article>
+    <article>
+      <p class="meta">Dec. 12 · Rain Or Shine</p>
+      <h3 style="font-size:19px">The Toy Run Rides Saturday</h3>
+      <p>The 35th Nevada County Toy Run rides Saturday: riders gather at 8 AM, kickstands go up at noon, and the run crosses Nevada City and Grass Valley to the Fairgrounds, The Union reports. New, unwrapped toys, gift cards and nonperishable food are taken Friday, 9 AM to 5 PM, at Gate 1, Building 1, of the Fairgrounds. The council recognizes Toy Run Day at Thursday's meeting.</p>
+      <p class="src">Sources: <a href="https://www.theunion.com/news/nevada-county-toy-run-turns-35-toys-clothing-and-food-items-being-accepted-for-december/article_6467343d-a3bf-412a-80e8-63336787dadc.html">The Union, Dec. 2</a>; <a href="https://www.nevadacityca.gov/DocumentCenter/View/3030">Dec. 10 council agenda</a></p>
+    </article>
+    <article>
+      <p class="meta">Wild &amp; Scenic · Through Saturday</p>
+      <h3 style="font-size:19px">Early-Bird Passes, Final Days</h3>
+      <p>SYRCL's limited early-bird passes for the 25th Wild &amp; Scenic Film Festival are on sale through Saturday, Dec. 12, or until they run out, The Union reports, with the lineup due in mid-December. The festival runs Feb. 18 to 22 in Nevada City and Grass Valley.</p>
+      <p class="src">Sources: <a href="https://www.theunion.com/news/syrcls-25th-annual-wild-scenic-film-festival-releases-limited-number-of-early-bird-passes-and/article_63b6da7e-b4f7-40a1-8695-8167e3be638f.html">The Union, Dec. 1</a>; <a href="https://wildandscenicfilmfestival.org">Wild &amp; Scenic Film Festival</a></p>
+    </article>
+    <article>
+      <p class="meta">Dec. 15 · Free · Register Ahead</p>
+      <h3 style="font-size:19px">A Free Parents' Night Out, A Week Away</h3>
+      <p>The city's pilot Parents' Night Out is Tuesday, Dec. 15, 5:30 to 8:30 PM, at the Sierra Academy of Expeditionary Learning, 505 Main St., for children 6 to 12, with games, crafts, pizza and a movie while parents shop and dine downtown. Space is limited: <a href="https://secure.rec1.com/CA/nevada-city-ca/catalog">register online</a>, or call Parks &amp; Recreation, (530) 265-2496 ext. 129.</p>
+      <p class="src">Source: <a href="https://yubanet.com/regional/nevada-city-launches-free-parents-night-out-to-support-families-and-downtown-businesses/">City of Nevada City via YubaNet, Dec. 4</a></p>
+    </article>
+  </div>
+</section>
+<p class="stars">✱ ✱ ✱ ✱ ✱</p>
 
 <section id="weather">
   <h2 class="kicker"><span class="label">Weather</span></h2>
+  <article class="lede">
+    <p class="meta">Forecast · This Week</p>
+    <h3>Two Warm Days, Then Friday Turns Cool</h3>
+    <p class="subdeck">Near 63 today and Wednesday · A chance of light rain late Thursday into Friday · Burn smoke in the canyons mornings and evenings</p>
+    <p>Nevada City gets two more mild days. OpenSnow's forecast, updated at 5:10 this morning with the town at 45 degrees under mostly clear skies, calls for a high near 63 today and a low near 44, and about 62 Wednesday, which puts Victorian Christmas evening, 5 to 9 PM, on a dry night in the upper 40s to 50s.</p>
+    <p><b>The turn.</b> Thursday holds near 59 before Friday drops to about 48, with lows in the upper 30s into the weekend. The National Weather Service in Sacramento, in its Monday morning discussion, gave the northern Sierra a 50 to 75 percent chance of at least a tenth of an inch late Thursday into Friday, light rain below about 5,000 feet and less than an inch of snow above it, with dry weather returning for the weekend. It also expected gusty north and east winds over the mountains overnight into this morning and frost in parts of the foothills.</p>
+    <p><b>Smoke, by plan.</b> Terra Fuego Resource Foundation's pile burning on about 70 acres off Augustine, New Rome and Purdon roads, three miles from town, began Monday and is expected to run 7 to 10 days, with smoke heaviest in the evenings, overnight and mornings. Pile burning in the Round Mountain area off Merrimas Way is to continue about two weeks. YubaNet's fire page lists no wildfire in the county, and PG&amp;E reports no power shutoff since Oct. 17.</p>
+    <p class="src">Sources: <a href="https://opensnow.com/location/nevada-city-ca-us/weather">OpenSnow, Nevada City</a>, read Dec. 8; NWS Sacramento <a href="https://tgftp.ncep.noaa.gov/data/forecasts/discussion/sacramento.txt">forecast discussion</a>, issued 2:35 AM Dec. 7; <a href="https://yubanet.com/regional/terra-fuego-resource-foundation-planning-to-pile-and-broadcast-burn-across-70-acres-near-nevada-city/">American Rivers via YubaNet</a>; <a href="https://yubanet.com/featured/now/">YubaNet Happening Now</a>, Dec. 7; <a href="https://yubanet.com/fires/">YubaNet Fire News</a>; <a href="https://www.pge.com/en/newsroom/currents/safety/pge-may-need-to-turn-off-power-for-safety.html">PG&amp;E newsroom</a>.</p>
+  </article>
 <div class="gra" id="almanac">
 <style>
 .gra{--gold:#b8862b;--gra-dot:rgba(32,28,19,.16);--slab:var(--ink);--slabt:var(--paper);position:relative;border:3px double var(--ink);background:var(--panel);margin:6px 0 22px;padding:0;color:var(--ink)}
@@ -773,73 +824,8 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
 </div></div>
 <p class="ns-src">Positions calculated by the Nugget for Nevada City from NASA JPL&#8217;s DE421 planetary ephemeris; star places and distances from the HYG Database (Hipparcos catalog, CC BY-SA 4.0). Meteor shower dates: <a href="https://www.amsmeteors.org/calendar/">American Meteor Society</a>.</p>
 </div>
-
-  <article class="lede">
-    <p class="meta">Forecast · This Week</p>
-    <h3>Two Warm Days, Then Friday Turns Cool</h3>
-    <p class="subdeck">Near 63 today and Wednesday · A chance of light rain late Thursday into Friday · Burn smoke in the canyons mornings and evenings</p>
-    <p>Nevada City gets two more mild days. OpenSnow's forecast, updated at 5:10 this morning with the town at 45 degrees under mostly clear skies, calls for a high near 63 today and a low near 44, and about 62 Wednesday, which puts Victorian Christmas evening, 5 to 9 PM, on a dry night in the upper 40s to 50s.</p>
-    <p><b>The turn.</b> Thursday holds near 59 before Friday drops to about 48, with lows in the upper 30s into the weekend. The National Weather Service in Sacramento, in its Monday morning discussion, gave the northern Sierra a 50 to 75 percent chance of at least a tenth of an inch late Thursday into Friday, light rain below about 5,000 feet and less than an inch of snow above it, with dry weather returning for the weekend. It also expected gusty north and east winds over the mountains overnight into this morning and frost in parts of the foothills.</p>
-    <p><b>Smoke, by plan.</b> Terra Fuego Resource Foundation's pile burning on about 70 acres off Augustine, New Rome and Purdon roads, three miles from town, began Monday and is expected to run 7 to 10 days, with smoke heaviest in the evenings, overnight and mornings. Pile burning in the Round Mountain area off Merrimas Way is to continue about two weeks. YubaNet's fire page lists no wildfire in the county, and PG&amp;E reports no power shutoff since Oct. 17.</p>
-    <p class="src">Sources: <a href="https://opensnow.com/location/nevada-city-ca-us/weather">OpenSnow, Nevada City</a>, read Dec. 8; NWS Sacramento <a href="https://tgftp.ncep.noaa.gov/data/forecasts/discussion/sacramento.txt">forecast discussion</a>, issued 2:35 AM Dec. 7; <a href="https://yubanet.com/regional/terra-fuego-resource-foundation-planning-to-pile-and-broadcast-burn-across-70-acres-near-nevada-city/">American Rivers via YubaNet</a>; <a href="https://yubanet.com/featured/now/">YubaNet Happening Now</a>, Dec. 7; <a href="https://yubanet.com/fires/">YubaNet Fire News</a>; <a href="https://www.pge.com/en/newsroom/currents/safety/pge-may-need-to-turn-off-power-for-safety.html">PG&amp;E newsroom</a>.</p>
-  </article>
 </section>
-<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
-
-<section>
-  <h2 class="kicker"><span class="label">Here &amp; There</span></h2>
-  <div class="factrow">
-    <article>
-      <p class="meta">Today · Free · Miners Foundry</p>
-      <h3 style="font-size:19px">The 12-Foot Menorah Is Lit This Afternoon</h3>
-      <p>Chabad of Grass Valley's 11th annual public menorah lighting is today in Stone Hall at the Miners Foundry, 325 Spring St., with Rabbi Nochum Yusewitz lighting a 12-foot menorah, greetings from local officials, the Maccabee Award, music, crafts, latkes and sufganiyot. It is free, no RSVP. The Foundry's calendar still says 3 PM and The Union 4 PM, so arrive by 3.</p>
-      <p class="src">Sources: <a href="https://minersfoundry.org/event/public-menorah-lighting-2/">Miners Foundry</a>, read Dec. 8; <a href="https://www.theunion.com/news/light-it-up-nevada-city-chabad-hosts-11th-annual-public-menorah-lighting/article_0772a74a-8233-4c31-87c8-f95d7ff0d526.html">The Union, Dec. 5</a></p>
-    </article>
-    <article>
-      <p class="meta">City Hall · Through Mid-January</p>
-      <h3 style="font-size:19px">The Night Sky Hangs At City Hall</h3>
-      <p>"Keep It Dark," 14 award-winning photographs of Nevada County's night skies, is on display in the C.H.A.M.P. Gallery at City Hall, 317 Broad St., through mid-January, during business hours, now Monday through Thursday, with special viewings on Victorian Christmas days. First shown at the Truckee Tahoe Airport, the show comes from a regional dark-sky effort with Nevada County Arts &amp; Culture, approved here by the Nevada City Arts Commission.</p>
-      <p class="src">Sources: <a href="https://knco.com/article/6b1757d31c6977fa437cf57e">KNCO, Dec. 8</a>; <a href="https://yubanet.com/regional/nevada-city-welcomes-keep-it-dark-photography-exhibit-to-c-h-a-m-p-gallery/">City of Nevada City via YubaNet, Dec. 3</a></p>
-    </article>
-    <article>
-      <p class="meta">Victorian Christmas · Looking Back</p>
-      <h3 style="font-size:19px">Hundreds Came For The Locals' Night</h3>
-      <p>The Chamber's first "locals only" Hometown Victorian Christmas, held last Wednesday with the first official tree lighting in Robinson Plaza and swags made by Boy Scout Troop 24, drew hundreds, The Union reports. "We love to see our locals coming out," said executive director Lynn Skrukrud. The full Victorian Christmas returns tomorrow, 5 to 9 PM.</p>
-      <p class="src">Source: <a href="https://www.theunion.com/news/vocal-locals-lead-to-first-ever-hometown-victorian-christmas-hundreds-turn-out-for-more-intimate/article_b097c05d-ef18-415d-90d5-76317a617fa7.html">The Union, Dec. 4</a></p>
-    </article>
-    <article>
-      <p class="meta">Today · Free · Rood Center</p>
-      <h3 style="font-size:19px">Farmers And Ranchers Workshop This Morning</h3>
-      <p>Nevada County's free "Growing in the Foothills" workshop for farmers and ranchers runs today, 8 AM to 1 PM, at the Rood Government Center, covering business growth, succession planning and local resources, with a question-and-answer period. RSVPs were due Monday, to Kimberly Parker, 470-2795.</p>
-      <p class="src">Source: <a href="https://knco.com/article/6b1345fad5d1f5a2030ac7b3">KNCO, Dec. 7</a></p>
-    </article>
-    <article>
-      <p class="meta">Taxes · Thursday</p>
-      <h3 style="font-size:19px">Property Tax Installment Due Thursday</h3>
-      <p>The first installment of 2026-27 secured property taxes is due Thursday, Dec. 10, at 5 PM, with a 10 percent penalty after; online and phone payments are taken until 11:59 PM, the county says. Taxes go to the county, not City Hall.</p>
-      <p class="src">Source: <a href="https://www.nevadacountyca.gov/m/newsflash/Home/Detail/9035">Nevada County, Dec. 3</a></p>
-    </article>
-    <article>
-      <p class="meta">Dec. 12 · Rain Or Shine</p>
-      <h3 style="font-size:19px">The Toy Run Rides Saturday</h3>
-      <p>The 35th Nevada County Toy Run rides Saturday: riders gather at 8 AM, kickstands go up at noon, and the run crosses Nevada City and Grass Valley to the Fairgrounds, The Union reports. New, unwrapped toys, gift cards and nonperishable food are taken Friday, 9 AM to 5 PM, at Gate 1, Building 1, of the Fairgrounds. The council recognizes Toy Run Day at Thursday's meeting.</p>
-      <p class="src">Sources: <a href="https://www.theunion.com/news/nevada-county-toy-run-turns-35-toys-clothing-and-food-items-being-accepted-for-december/article_6467343d-a3bf-412a-80e8-63336787dadc.html">The Union, Dec. 2</a>; <a href="https://www.nevadacityca.gov/DocumentCenter/View/3030">Dec. 10 council agenda</a></p>
-    </article>
-    <article>
-      <p class="meta">Wild &amp; Scenic · Through Saturday</p>
-      <h3 style="font-size:19px">Early-Bird Passes, Final Days</h3>
-      <p>SYRCL's limited early-bird passes for the 25th Wild &amp; Scenic Film Festival are on sale through Saturday, Dec. 12, or until they run out, The Union reports, with the lineup due in mid-December. The festival runs Feb. 18 to 22 in Nevada City and Grass Valley.</p>
-      <p class="src">Sources: <a href="https://www.theunion.com/news/syrcls-25th-annual-wild-scenic-film-festival-releases-limited-number-of-early-bird-passes-and/article_63b6da7e-b4f7-40a1-8695-8167e3be638f.html">The Union, Dec. 1</a>; <a href="https://wildandscenicfilmfestival.org">Wild &amp; Scenic Film Festival</a></p>
-    </article>
-    <article>
-      <p class="meta">Dec. 15 · Free · Register Ahead</p>
-      <h3 style="font-size:19px">A Free Parents' Night Out, A Week Away</h3>
-      <p>The city's pilot Parents' Night Out is Tuesday, Dec. 15, 5:30 to 8:30 PM, at the Sierra Academy of Expeditionary Learning, 505 Main St., for children 6 to 12, with games, crafts, pizza and a movie while parents shop and dine downtown. Space is limited: <a href="https://secure.rec1.com/CA/nevada-city-ca/catalog">register online</a>, or call Parks &amp; Recreation, (530) 265-2496 ext. 129.</p>
-      <p class="src">Source: <a href="https://yubanet.com/regional/nevada-city-launches-free-parents-night-out-to-support-families-and-downtown-businesses/">City of Nevada City via YubaNet, Dec. 4</a></p>
-    </article>
-  </div>
-</section>
-<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars">✱ ✱ ✱ ✱ ✱</p>
 
 <section id="police-blotter">
   <h2 class="kicker"><span class="label">Police Blotter</span></h2>
@@ -853,7 +839,7 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
     <p class="cutline" style="text-align:left;margin-top:8px">Drawn from police logs via <a href="https://www.theunion.com/news/nevada-county-police-blotter-pantsless-older-male-reported-walking-down-street/article_dd08fbee-f0ef-4688-842c-cb9b4b815ea5.html">The Union (Dec. 8)</a> and <a href="https://yubanet.com/featured/now/">YubaNet's Happening Now log</a>, read Dec. 8 (newest entry 4:14 PM Monday).</p>
   </div>
 </section>
-<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars">✱ ✱ ✱ ✱ ✱</p>
 
 <div class="bmline">
   <p>✉ <b>Get the Nugget by email,</b> free each morning. No trackers, one click to leave.</p>
@@ -880,7 +866,7 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
   <p class="src">Sources: Wolf Craft, <a href="https://wolfcraftcollective.com/pages/about">About</a> and <a href="https://wolfcraftcollective.com/collections/pottery-classes">pottery classes</a> pages, read Dec. 8, 2026; the Nugget's <a href="visitor.html">Spotlight on Downtown Nevada City</a> directory.</p>
 </section>
 
-<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars">✱ ✱ ✱ ✱ ✱</p>
 
 <section id="nonprofit-of-the-day">
   <h2 class="kicker"><span class="label">Nonprofit of the Day</span></h2>
@@ -902,7 +888,7 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
   <p class="src">Sources: Sammie's Friends, <a href="https://www.sammiesfriends.org">sammiesfriends.org</a>.</p>
 </section>
 
-<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars">✱ ✱ ✱ ✱ ✱</p>
 
 <section id="laughter-shock" class="lsx-spot">
 <style>
@@ -985,7 +971,7 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
   </article>
   <p class="src">A courtesy notice from Laughter Shock: the details are the troupe's own, passed along to the Nugget. The drawing is the Nugget's own; the poster is the troupe's. Sources: Laughter Shock's show announcement; <a href="https://www.minersharmonymusic.com/event/laughter-shock-improv-performance-2/">Miners Harmony Music event page</a>.</p>
 </section>
-<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars">✱ ✱ ✱ ✱ ✱</p>
 
 <section id="amusements">
   <h2 class="kicker"><span class="label">Amusements</span></h2>
@@ -1092,10 +1078,10 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
 
   </div>
 </section>
-<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars">✱ ✱ ✱ ✱ ✱</p>
 
 <section><h2 class="kicker"><span class="label">Visiting?</span></h2><p class="ptr" style="font-size:16px">In today's Visitor Guide: Victorian Christmas, back tomorrow night, The Bill of Fare, The Holiday Table, the bars, After Dark for the nightlife, The Daily Restorative at Seen Skincare, Galleries &amp; Stages, Downtown and Seven Hills, where to park, the public restrooms, the beds, and day trips from Sacramento and Truckee: <a href="visitor.html"><b>The Nevada City Visitor Guide ▸</b></a></p></section>
-<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars">✱ ✱ ✱ ✱ ✱</p>
 
 <section id="back-page">
   <h2 class="kicker"><span class="label">The Back Page</span></h2>
@@ -1149,7 +1135,7 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
     <p class="fine">For entertainment purposes. The stars are not registered lobbyists.</p>
   </div>
 </section>
-<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars">✱ ✱ ✱ ✱ ✱</p>
 
 <section>
   <h2 class="kicker"><span class="label">City Hall on the Record</span></h2>
@@ -1247,7 +1233,7 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
   <p class="ptr">The City Council next meets Thursday, Dec. 10, at 6 PM, a special meeting with its agenda now posted; the Planning Commission meets Thursday, Dec. 17, at 1:30 PM.</p>
   <p class="src" style="text-align:center"><a href="https://nevadacitynugget.com/officials.html"><b>The Officials' Page ▸</b></a> · <a href="https://nevadacitynugget.com/meetings/"><b>Every meeting, transcribed ▸</b></a><br>Transcripts are unofficial, made by machine from the city's video; the city's minutes are the official record.</p>
 </section>
-<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars">✱ ✱ ✱ ✱ ✱</p>
 
 <section>
   <h2 class="kicker"><span class="label">The Docket</span></h2>
@@ -1268,7 +1254,7 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
   <p style="margin:0;text-align:center">The city Planning Commission's next regular meeting is Thursday, Dec. 17, at 1:30 PM; its agenda has not posted. No county Board of Supervisors or county Planning Commission agenda now posted carries a Nevada City item.</p>
   <p class="src" style="text-align:center">Sources: <a href="https://www.nevadacityca.gov/AgendaCenter">City of Nevada City Agenda Center</a>; <a href="https://www.nevadacountyca.gov/AgendaCenter">Nevada County Agenda Center</a>, checked Dec. 8.</p>
 </section>
-<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars">✱ ✱ ✱ ✱ ✱</p>
 
 <section id="civic-calendar">
   <h2 class="kicker"><span class="label">Civic Calendar</span></h2>
@@ -1302,7 +1288,7 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
   </ul></details>
   <p class="src" style="text-align:center">Council dates per the <a href="https://www.nevadacityca.gov/DocumentCenter/View/3030">Dec. 10 agenda</a>; Victorian Christmas and its parking per the <a href="https://www.nevadacitychamber.com/nevada-city-events/victorian-christmas/">Chamber</a>; bus service per <a href="https://yubanet.com/regional/12-days-of-cheer-returns-free-holiday-rides-for-the-community/">Nevada County Connects</a>; Nevada Theatre per <a href="https://nevadatheatre.com/events/">nevadatheatre.com</a>; Miners Foundry per <a href="https://minersfoundry.org/all-events/">minersfoundry.org</a>; Onyx per the <a href="https://www.bigscreen.com/Marquee.php?theater=7989">Big Screen listing</a>; nuisance ordinance per <a href="https://www.theunion.com/news/share-your-feedback-on-nevada-county-s-proposed-public-nuisance-abatement-ordinance-public-comment-period/article_0772107e-9576-42b7-b1d7-1ea4ef136034.html">Nevada County via The Union</a>, read Dec 8. <a href="https://repaircafenevadacounty.org/events">Repair Café Nevada County</a> lists no upcoming events after its Dec. 5 holiday café.</p>
 </section>
-<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars">✱ ✱ ✱ ✱ ✱</p>
 
 <section>
   <h2 class="kicker"><span class="label">Legal Notices &amp; Permits</span></h2>
@@ -1324,7 +1310,7 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
     <p><b>Roadside signs.</b> Nevada County Public Works is removing private signs, political ones included, from county road rights-of-way; held 60 days for pickup at (530) 265-1411. <a href="https://www.nevadacountyca.gov/m/newsflash/Home/Detail/8986">Nevada County, Oct 27</a>.</p></details>
   </div>
 </section>
-<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars">✱ ✱ ✱ ✱ ✱</p>
 
 <section>
   <h2 class="kicker"><span class="label">The Subscriber Rolls</span></h2>
@@ -1336,13 +1322,13 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
   </div>
 </section>
 
-<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars">✱ ✱ ✱ ✱ ✱</p>
 
 <section id="more-guides">
   <h2 class="kicker"><span class="label">The Nugget's Guides</span></h2>
   <p class="gline"><a href="https://nevadacitynugget.com/visitor.html">Nevada City Visitor Guide</a> · <a href="https://nevadacitynugget.com/victorian-christmas.html">Victorian Christmas</a> · <a href="https://nevadacitynugget.com/drinks.html">The Bar Guide</a> · <a href="https://nevadacitynugget.com/trails.html">Trails &amp; Vistas</a> · <a href="https://nevadacitynugget.com/stay.html">Where to Stay</a> · <a href="https://nevadacitynugget.com/wellness.html">Tonics &amp; Tinctures</a> · <a href="https://nevadacitynugget.com/nonprofits.html">Good Works</a> · <a href="https://nevadacitynugget.com/daytrip/sacramento.html">Day Trip From Sacramento</a> · <a href="https://nevadacitynugget.com/daytrip/truckee.html">Day Trip From Truckee</a> · <a href="https://nevadacitynugget.com/officials.html">Your Elected Officials</a> · <a href="https://nevadacitynugget.com/meetings/">Meetings on the Record</a> · <a href="https://nevadacitynugget.com/editions/">The Archive</a></p>
 </section>
-<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars">✱ ✱ ✱ ✱ ✱</p>
 
 <section>
   <h2 class="kicker"><span class="label">Previously</span></h2>
@@ -1378,7 +1364,7 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
 
 
 
-</main>
+</div>
 
 
 
@@ -1404,7 +1390,7 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
     btn.type = "button";
     btn.className = "wire-btn";
     btn.textContent = "☞ Wire";
-    btn.setAttribute("aria-label", "Wire the " + name.replace(/^the\s+/i, "") + " section to someone");
+    btn.setAttribute("aria-label", "Send the " + name + " section to someone");
     kicker.appendChild(btn);
 
     var menu = document.createElement("div");
@@ -1542,7 +1528,7 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
   function paperButton(){
     var b = el("button", "wire-btn", "☞ Wire The Nugget to a Friend");
     b.type = "button";
-    b.setAttribute("aria-label", "Wire The Nugget to a friend");
+    b.setAttribute("aria-label", "Send today's Nugget to a friend");
     return b;
   }
 
@@ -2419,7 +2405,7 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
       var b = document.createElement("button");
       b.type = "button";
       b.textContent = "Link";
-      b.setAttribute("aria-label", "Link: copy a link that opens the paper at this spot");
+      b.setAttribute("aria-label", "Copy a link that opens the paper at this spot");
       b.addEventListener("click", function(){
         copy(window.NuggetLink(sec), function(ok){
           b.textContent = ok ? "Link copied ✓" : "Copy failed";
