@@ -502,6 +502,16 @@
    "body": "The thermometer goes first now. In the Nugget's Weather section, today's forecast leads, so you know about the coat before anything else, and the Gold Rush Almanac and Night Sky over Broad Street follow right below it. The section itself now runs after Here & There, so the town's news reads first. nevadacitynugget.com",
    "link": "#weather",
    "alt": "A cartoon thermometer with pie eyes, white gloves and big shoes marching out in front under a gold umbrella, with a little red almanac book tipping its hat and a sleepy crescent moon following politely behind"
+  },
+  {
+   "id": "0.9.41-every-reader",
+   "version": "0.9.41",
+   "art": "0.9.41-every-reader",
+   "head": "Step Right In, Every Reader!",
+   "deck": "The Nugget now works by ear and by keyboard as well as by eye, with a skip link, clear focus rings, and stillness for anyone who asks for less motion.",
+   "body": "A paper is only as good as the folks who can read it. This week the Nugget held the door: screen readers get a main region, a skip-to-the-news link and buttons that say what they do; keyboard readers get a bold red ring that shows where they are; and if your device asks for less motion, every flourish holds still. Something still in your way? Write news@nevadacitynugget.com and it gets fixed. nevadacitynugget.com/standards.html#accessibility",
+   "link": "standards.html#accessibility",
+   "alt": "A cartoon newspaper with pie eyes, white gloves and big shoes holding a red door wide open with one hand and tipping its hat with the other, under a WELCOME sign, standing on a gold doormat"
   }
  ]
 }
