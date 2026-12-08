@@ -252,7 +252,7 @@ def archive_page(entries):
     footer = root_links(footer)
     body = f"""</head>
 <body>
-<div class="wrap">
+<main class="wrap">
 
 <div class="banner">The Archive</div>
 <div>

@@ -696,13 +696,24 @@ article .src,article p.src{margin-top:16px}
 .wrap > p.stars:nth-of-type(4n+2){height:16px;-webkit-mask-image:var(--swell-luna);mask-image:var(--swell-luna)}
 .folio .f-c i::before{content:"\263D\FE0E\2002";color:var(--gold);font-style:normal}
 .folio .f-c i::after{content:"\2002\2609\FE0E";color:var(--gold);font-style:normal}
+
+/* ACCESSIBILITY (Dec 8, 2026, Todd: "all the trappings for people with disabilities"): skip link, strong focus rings, contrast touch-ups, and every animation stilled for readers who ask their device for less motion. Carry unchanged. */
+.skip{position:fixed;left:10px;top:-90px;z-index:9999;background:var(--ink);color:var(--paper);font:800 13px/1.2 var(--display,Georgia,serif);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;padding:12px 16px;border:3px double var(--paper);box-shadow:4px 4px 0 var(--red)}
+.skip:focus{top:10px;outline:2px solid var(--red);outline-offset:3px}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+html :focus-visible{outline:3px solid var(--red);outline-offset:3px}
+html .bm-f button:focus-visible,html .ms .ms-next button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+html .nug:focus-visible{outline:2px solid var(--red);outline-offset:4px;border-radius:50%}
+html .wrap .plink{opacity:.85}
+html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
+@media (prefers-reduced-motion:reduce){html *,html *::before,html *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0s!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}}
 </style>
 
 
 
 </head>
 <body>
-<div class="wrap">
+<main class="wrap">
 
 <p class="beta-bar"><a href="https://nevadacitynugget.com/release-notes.html" title="What is new at the Nugget"><span class="beta-stamp">Beta Mode</span><span class="beta-v">v0.9.39</span><span class="beta-note">Fresh ink, still drying. <u>Read the release notes</u> ▸</span></a></p>
 
@@ -732,7 +743,7 @@ article .src,article p.src{margin-top:16px}
   <p class="src" style="text-align:center">Source: the Nevada City Chamber of Commerce's Victorian Christmas page and the November 12 City Council meeting.</p>
 </section>
 
-<p class="stars">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
 
 <section>
   <h2 class="kicker"><span class="label">The Bill of Fare</span></h2>
@@ -755,7 +766,7 @@ article .src,article p.src{margin-top:16px}
   <p class="src">Sources (hours re-checked Nov. 13, 2026 on each restaurant's own site; Google-listing hours as of late October): Outer Heaven Espresso (its Google listing); <a href="https://www.communalcafenc.com/">Communal Cafe</a>; Crazy Horse Saloon &amp; Grill (its Google listing); <a href="https://jernigansgrill.com">Jernigan's Tap House &amp; Grill</a>; Miner Moe's Pizza (its Google listing); <a href="https://www.dcbargrill.com/">Deer Creek Bar &amp; Grill</a>; <a href="https://sushiintheraw.net">Sushi in the Raw</a>.</p>
 </section>
 
-<p class="stars">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
 
 <section>
   <h2 class="kicker"><span class="label">The Holiday Table</span></h2>
@@ -786,7 +797,7 @@ article .src,article p.src{margin-top:16px}
   <p class="src">Sources (checked Nov. 30, 2026): <a href="https://briarpatch.coop/holidays/">BriarPatch holidays page</a>; <a href="https://interfaithfoodministry.org/">Interfaith Food Ministry</a> and its <a href="https://www.interfaithfoodministry.org/2026-calendar.html">2026 calendar page</a>; <a href="https://holbrooke.com/tinsel-tavern/">Holbrooke Tinsel Tavern</a>; <a href="https://foodbankofnc.org/free-community-food%2Fmeals">Food Bank of Nevada County meal list</a>; last year's Christmas Day listings from <a href="https://gonevadacounty.com/christmas-day-dining">Go Nevada County (2025)</a>.</p>
 </section>
 
-<p class="stars">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
 
 <section>
   <h2 class="kicker"><span class="label">The Bar Guide</span></h2>
@@ -797,7 +808,7 @@ article .src,article p.src{margin-top:16px}
   <p class="src" style="text-align:center">Chosen by the Nugget; no one pays to appear. Closed, moved, or new in town? news@nevadacitynugget.com.</p>
 </section>
 
-<p class="stars">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
 
 <section>
   <h2 class="kicker"><span class="label">After Dark</span></h2>
@@ -815,7 +826,7 @@ article .src,article p.src{margin-top:16px}
   <p class="src">Chosen by the Nugget; no one pays to appear. The publisher owns The Hat Store, 314 Broad St., across the street from Golden Era and the Trailhead Tavern; there is no business tie. Sources: the Nugget's Bar Guide and its sources; offbroadstreet.com, Nov. 22, 2026; Elixart's Google listing, Nov. 21, 2026; the publisher.</p>
 </section>
 
-<p class="stars">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
 
 <section id="daily-restorative">
   <h2 class="kicker"><span class="label">The Daily Restorative</span></h2>
@@ -860,7 +871,7 @@ article .src,article p.src{margin-top:16px}
   <p class="src">Sources: Seen Skincare, <a href="https://www.seenskincare.com/">seenskincare.com</a>; Holbrooke Hotel, <a href="https://holbrooke.com/?p=24192">wellness list</a>.</p>
 </section>
 
-<p class="stars">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
 
 <section>
   <h2 class="kicker"><span class="label">Galleries &amp; Stages</span></h2>
@@ -879,7 +890,7 @@ article .src,article p.src{margin-top:16px}
   <p class="src">Chosen by the Nugget from public sources; no one pays to appear. A Red Dot Gallery artist is a friend of the publisher and works part-time at The Hat Store, which the publisher owns. Sources: offbroadstreet.com and its ThunderTix box office, read Nov. 22, 2026; the Nugget's Spotlight directories and Merchant of the Day profiles and their sources; each place's own site where linked.</p>
 </section>
 
-<p class="stars">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
 
 <section>
   <h2 class="kicker"><span class="label">Spotlight on Downtown Nevada City</span></h2>
@@ -907,7 +918,7 @@ article .src,article p.src{margin-top:16px}
   <p class="src">Sources: Nevada City Chamber of Commerce member directory, <a href="https://business.nevadacitychamber.com/member-directory/Search/shopping-retail-696073">Shopping</a>, <a href="https://business.nevadacitychamber.com/member-directory/Search/restaurants-food-beverages-696071">Food &amp; Drink</a> and <a href="https://business.nevadacitychamber.com/member-directory/Search/health-wellness-beauty-696061">Health &amp; Wellness</a>; the Nugget's own checked guides and Merchant of the Day profiles; <a href="https://npgallery.nps.gov/GetAsset/8c2543a3-7c56-413e-b750-bc573422f498">National Register nomination</a>, Nevada City Downtown Historic District (1985); each place's own site where linked; current status checked by the publisher, Nov. 2026.</p>
 </section>
 
-<p class="stars">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
 
 <section>
   <h2 class="kicker"><span class="label">Spotlight on Seven Hills</span></h2>
@@ -934,7 +945,7 @@ article .src,article p.src{margin-top:16px}
   <p class="src">Sources: Nevada City Chamber of Commerce, <a href="https://www.nevadacitychamber.com/sevenhills/">Seven Hills District</a>, its <a href="https://www.nevadacitychamber.com/wp-content/uploads/2024/04/Seven-HIlls-Map.pdf">district map</a> and its <a href="https://www.nevadacitychamber.com/m/seven-hills-businesses/">Seven Hills business listings</a>; each business's own site where linked; current status checked by the publisher, Nov. 2026.</p>
 </section>
 
-<p class="stars">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
 
 <section>
   <h2 class="kicker"><span class="label">Where to Park</span></h2>
@@ -951,7 +962,7 @@ article .src,article p.src{margin-top:16px}
   <p class="src">Sources: City of Nevada City, <a href="https://www.nevadacityca.gov/333/Parking">Parking</a>; Nevada City Chamber, <a href="https://www.nevadacitychamber.com/nevada-city-map/public-bathrooms/">public parking and restrooms</a>.</p>
 </section>
 
-<p class="stars">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
 
 <section>
   <h2 class="kicker"><span class="label">The Necessary</span></h2>
@@ -966,10 +977,10 @@ article .src,article p.src{margin-top:16px}
   <p class="src">Locked, moved, or one we missed? news@nevadacitynugget.com. Sources: the publisher, Nov. 21, 2026; Nevada City Chamber, <a href="https://www.nevadacitychamber.com/nevada-city-map/public-bathrooms/">public parking and restrooms</a>.</p>
 </section>
 
-<p class="stars">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
 
 <section><h2 class="kicker"><span class="label">Getting Here &amp; Staying Over</span></h2><div class="alm"><div class="row"><span class="k">Where to Stay</span><span><a href="https://nevadacitynugget.com/stay.html"><b>Historic hotels, inns, cottages and campgrounds</b></a>, plus how vacation rentals and Measure Q work</span></div><div class="row"><span class="k">Day Trips</span><span>From <a href="https://nevadacitynugget.com/daytrip/sacramento.html"><b>Sacramento</b></a> (about 1.5 hours) and <a href="https://nevadacitynugget.com/daytrip/truckee.html"><b>Truckee</b></a> (about 45 minutes): the drive, the parking, a day's plan</span></div><div class="row"><span class="k">Tonight in Town</span><span>Films, stage shows, live music and the radio log are in today's paper: <a href="./#amusements"><b>Amusements</b></a></span></div></div></section>
-<p class="stars">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
 <section id="more-guides">
 <style>
 .gshelf{list-style:none;margin:8px 0 6px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));border-top:1px solid var(--rule)}
@@ -1017,7 +1028,7 @@ article .src,article p.src{margin-top:16px}
   </p>
 </footer>
 
-</div>
+</main>
 
 <script>
 /* WIRE SERVICE: injects a share control into every section. Carry this block into each edition unchanged. */
@@ -1041,7 +1052,7 @@ article .src,article p.src{margin-top:16px}
     btn.type = "button";
     btn.className = "wire-btn";
     btn.textContent = "☞ Wire";
-    btn.setAttribute("aria-label", "Send the " + name + " section to someone");
+    btn.setAttribute("aria-label", "Wire the " + name.replace(/^the\s+/i, "") + " section to someone");
     kicker.appendChild(btn);
 
     var menu = document.createElement("div");
@@ -1179,7 +1190,7 @@ article .src,article p.src{margin-top:16px}
   function paperButton(){
     var b = el("button", "wire-btn", "☞ Wire The Nugget to a Friend");
     b.type = "button";
-    b.setAttribute("aria-label", "Send today's Nugget to a friend");
+    b.setAttribute("aria-label", "Wire The Nugget to a friend");
     return b;
   }
 
@@ -2056,7 +2067,7 @@ article .src,article p.src{margin-top:16px}
       var b = document.createElement("button");
       b.type = "button";
       b.textContent = "Link";
-      b.setAttribute("aria-label", "Copy a link that opens the paper at this spot");
+      b.setAttribute("aria-label", "Link: copy a link that opens the paper at this spot");
       b.addEventListener("click", function(){
         copy(window.NuggetLink(sec), function(ok){
           b.textContent = ok ? "Link copied ✓" : "Copy failed";

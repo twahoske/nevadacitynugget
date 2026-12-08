@@ -116,7 +116,7 @@ table.ledger tr.best td:first-child::after{content:" ★";color:var(--red)}
 <script>(function(){var H=/(^|\.)nevadacitynugget\.com$/i;function f(a){if(!a||!a.href)return;var p=a.protocol;if((p==="http:"||p==="https:")&&!H.test(a.hostname)&&a.hostname!==location.hostname){a.target="_blank";if(!/noopener/.test(a.rel))a.rel=(a.rel?a.rel+" ":"")+"noopener"}}document.addEventListener("click",function(e){var t=e.target;f(t&&t.closest&&t.closest("a[href]"))},true);document.addEventListener("DOMContentLoaded",function(){var l=document.querySelectorAll("a[href]"),i;for(i=0;i<l.length;i++)f(l[i])})})();</script>
 </head>
 <body>
-<div class="wrap">
+<main class="wrap">
 
 <div class="banner">Circulation Figures</div>
 <div>
@@ -145,7 +145,7 @@ table.ledger tr.best td:first-child::after{content:" ★";color:var(--red)}
   </div>
 </section>
 
-<p class="stars">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
 
 <section id="st-active" hidden>
   <h2 class="kicker"><span class="label">Active Readers</span></h2>
@@ -154,7 +154,7 @@ table.ledger tr.best td:first-child::after{content:" ★";color:var(--red)}
     <div class="tile"><b id="st-mau">0</b><span id="st-mau-k">Monthly readers (MAU)</span><small id="st-mau-s">different readers so far this month</small></div>
     <div class="tile"><b id="st-stick">–</b><span>Stickiness (DAU ÷ MAU)</span><small id="st-stick-s">first full month: January 2027</small></div>
   </div>
-  <p class="stars">✱ ✱ ✱ ✱ ✱</p>
+  <p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
 </section>
 
 <section>
@@ -177,7 +177,7 @@ table.ledger tr.best td:first-child::after{content:" ★";color:var(--red)}
 </div>
 
 <div id="st-rolls" hidden>
-<p class="stars">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
 
 <section>
   <h2 class="kicker"><span class="label">On the Rolls</span></h2>
@@ -193,7 +193,7 @@ table.ledger tr.best td:first-child::after{content:" ★";color:var(--red)}
 </section>
 </div>
 
-<p class="stars">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
 
 <section>
   <h2 class="kicker"><span class="label">How the Count Works</span></h2>
@@ -223,7 +223,7 @@ table.ledger tr.best td:first-child::after{content:" ★";color:var(--red)}
   </p>
 </footer>
 
-</div>
+</main>
 <script>
 /* CIRCULATION FIGURES: reads the Nugget's tally (dates and counts only) and fills in this page. */
 (function(){
