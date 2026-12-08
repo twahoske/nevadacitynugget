@@ -488,8 +488,8 @@
    "version": "0.9.40",
    "art": "0.9.40-forecast-first",
    "head": "After You, Mister Thermometer!",
-   "deck": "The forecast now leads the Nugget's Weather section, with the Gold Rush Almanac and Night Sky right behind it.",
-   "body": "The thermometer goes first now. In the Nugget's Weather section, today's forecast leads, so you know about the coat before anything else, and the Gold Rush Almanac and Night Sky over Broad Street follow right below it. nevadacitynugget.com",
+   "deck": "The forecast now leads the Nugget's Weather section, with the Gold Rush Almanac and Night Sky right behind, and the whole section steps back so Here & There comes first.",
+   "body": "The thermometer goes first now. In the Nugget's Weather section, today's forecast leads, so you know about the coat before anything else, and the Gold Rush Almanac and Night Sky over Broad Street follow right below it. The section itself now runs after Here & There, so the town's news reads first. nevadacitynugget.com",
    "link": "#weather",
    "alt": "A cartoon thermometer with pie eyes, white gloves and big shoes marching out in front under a gold umbrella, with a little red almanac book tipping its hat and a sleepy crescent moon following politely behind"
   }
