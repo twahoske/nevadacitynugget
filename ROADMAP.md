@@ -894,6 +894,27 @@ Todd's new batch, grouped. Each item waits on his answers to the open questions 
     Terms and the footer line the same day, settling how money is taken (kept apart from The Hat Store), and the
     LLC and insurance question.
 
+39. **Read Aloud: audio versions of the stories.** (Todd, Dec 8, 2026: "Audio versions of each story, maybe start
+    with the major stories of the website and go from there.") A small "Hear it read" button on a story that plays a
+    spoken version, styled like a 1941 radio-dial control, not a modern media player.
+    **Start small:** the lead story and the top story of each section in the morning edition (about 4 a day), then
+    widen to every story once the voice, the cost and the reader response are known. Evening and Extra editions later.
+    **The voice of the Nugget:** a synthetic house voice, picked by the publisher from an audition (Dec 8, 2026:
+    three Kokoro voices plus a "wireless" old-radio treatment, read from the Dec 8 lead story; samples in the project
+    files under `audio-stories/`). Every clip opens with "The Nevada City Nugget" and the date and ends pointing to the
+    written story and its sources. The Standards page says the readings are machine-voiced and checked by hand.
+    **How it would run:** the morning task writes a read-aloud script for each chosen story (numbers, addresses and
+    abbreviations spelled for the ear), a voice engine turns it into a small MP3 (mono, about 0.5 MB a minute),
+    and the files live in this repo under `audio/YYYY-MM-DD/`, not on the artifact (512-file limit). The CSP already
+    allows same-site audio (`media-src 'self'`), so no new host is needed for repo-hosted files.
+    **Voice engine options (Dec 2026 prices):** Kokoro-82M, open source (Apache 2.0), runs inside the task at no cost,
+    no account; Google Cloud Chirp 3 HD, 1M characters a month free then $30 per 1M (four stories a day is about
+    250K characters a month); ElevenLabs, most natural, $22 a month (Creator, 121K credits, commercial use) to
+    $99 a month (Pro, 600K). Paid engines need an API key stored as a secret, never in a page.
+    **Later:** a daily "Nugget on the Air" podcast feed that strings the day's clips together (an RSS enclosure on
+    `feed.xml` or its own feed), and the morning email linking to it.
+    **Not built (December freeze);** audition only until the publisher picks a voice and says go.
+
 ## Standing rules that don't change
 Accuracy over speed. Real sources, linked. Corrections printed, never silently rewritten.
 The horoscope is the only invented content in the paper. No relation to the historical
