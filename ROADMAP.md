@@ -934,6 +934,12 @@ Todd's new batch, grouped. Each item waits on his answers to the open questions 
 Accuracy over speed. Real sources, linked. Corrections printed, never silently rewritten.
 The horoscope is the only invented content in the paper. No relation to the historical
 Nevada City Nugget beyond admiration.
+Accessibility (Todd, Dec 8, 2026: "all the trappings for people with disabilities"): every page is
+`<main class="wrap">`, decorative `p.stars` carry `aria-hidden="true"`, images and drawings get real
+alt text or are hidden as ornament, text meets WCAG AA contrast in light and dark, and new animations
+stop under prefers-reduced-motion. The paper carries the ACCESSIBILITY CSS block and the skip link
+(Morning prompt rule). Re-run an axe check on every page after any big design pass. Statement:
+standards.html#accessibility.
 
 ## Top of the page (Nov 16, 2026)
 - **Makeover done as CSS plus one script block, no task-prompt change.** The markup the morning task writes is

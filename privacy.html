@@ -113,7 +113,7 @@ footer{border-top:3px double var(--ink);padding-top:14px;font-size:13px;color:va
 <script>(function(){var H=/(^|\.)nevadacitynugget\.com$/i;function f(a){if(!a||!a.href)return;var p=a.protocol;if((p==="http:"||p==="https:")&&!H.test(a.hostname)&&a.hostname!==location.hostname){a.target="_blank";if(!/noopener/.test(a.rel))a.rel=(a.rel?a.rel+" ":"")+"noopener"}}document.addEventListener("click",function(e){var t=e.target;f(t&&t.closest&&t.closest("a[href]"))},true);document.addEventListener("DOMContentLoaded",function(){var l=document.querySelectorAll("a[href]"),i;for(i=0;i<l.length;i++)f(l[i])})})();</script>
 </head>
 <body>
-<div class="wrap">
+<main class="wrap">
 
 <div class="banner">Privacy</div>
 <div>
@@ -132,7 +132,7 @@ footer{border-top:3px double var(--ink);padding-top:14px;font-size:13px;color:va
   </div>
 </section>
 
-<p class="stars">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
 
 <section>
   <h2 class="kicker"><span class="label">When You Visit</span></h2>
@@ -213,6 +213,6 @@ footer{border-top:3px double var(--ink);padding-top:14px;font-size:13px;color:va
   </p>
 </footer>
 
-</div>
+</main>
 </body>
 </html>

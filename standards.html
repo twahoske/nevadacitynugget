@@ -113,7 +113,7 @@ footer{border-top:3px double var(--ink);padding-top:14px;font-size:13px;color:va
 <script>(function(){var H=/(^|\.)nevadacitynugget\.com$/i;function f(a){if(!a||!a.href)return;var p=a.protocol;if((p==="http:"||p==="https:")&&!H.test(a.hostname)&&a.hostname!==location.hostname){a.target="_blank";if(!/noopener/.test(a.rel))a.rel=(a.rel?a.rel+" ":"")+"noopener"}}document.addEventListener("click",function(e){var t=e.target;f(t&&t.closest&&t.closest("a[href]"))},true);document.addEventListener("DOMContentLoaded",function(){var l=document.querySelectorAll("a[href]"),i;for(i=0;i<l.length;i++)f(l[i])})})();</script>
 </head>
 <body>
-<div class="wrap">
+<main class="wrap">
 
 <div class="banner">Standards &amp; Disclosures</div>
 <div>
@@ -163,7 +163,7 @@ footer{border-top:3px double var(--ink);padding-top:14px;font-size:13px;color:va
   </div>
 </section>
 
-<p class="stars">✱ ✱ ✱ ✱ ✱</p>
+<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
 
 
 <section>
@@ -195,7 +195,16 @@ footer{border-top:3px double var(--ink);padding-top:14px;font-size:13px;color:va
 <section>
   <h2 class="kicker" id="accessibility"><span class="label">Accessibility</span></h2>
   <div class="notebox">
-    <p>The paper should be readable by everyone. It is plain web pages with real headings and text, alternative text on images, a layout that fits phones, and colors for both light and dark settings. If something gets in your way, from a screen reader stumble to type too small to read, write news@nevadacitynugget.com and it will be fixed.</p>
+    <p>The paper should be readable by everyone, however you read it: by eye, by ear, by keyboard, or by screen reader. The Nugget aims to meet the Web Content Accessibility Guidelines (WCAG 2.1, Level AA), the common yardstick for websites. Here is what is built in.</p>
+    <p><b>Screen readers.</b> Every page has a main region and real headings in order: the nameplate, then each section, then each story. On the paper, the first thing a keyboard or screen reader meets is a "Skip to today's news" link. Buttons say aloud what they do, and the decorative rows of stars and ornaments between sections are hidden so they are not read out.</p>
+    <p><b>Pictures.</b> Photographs, posters, maps and the paper's drawings carry a written description. Drawings that are only ornament are skipped by screen readers.</p>
+    <p><b>Keyboard.</b> Everything you can click can be reached with Tab and used with Enter or the space bar, and a bold red ring shows where you are. Pop-up cards (the Doodle, the Assay Office, the Morgue drawer) close with Escape and put you back where you were.</p>
+    <p><b>Listening.</b> The lead story can be heard read aloud. The player has play and pause, a position bar the arrow keys can move, and a choice of voice.</p>
+    <p><b>Color and type.</b> Text is set to meet the AA contrast standard in both the light and dark settings, and nothing is said by color alone. Type grows with your browser's zoom, and on phones you can pinch to zoom.</p>
+    <p><b>Motion.</b> If your phone or computer is set to reduce motion, every moving flourish (the turning sun, the blinking eye, the On the Air lamp, the twinkling stars) holds still.</p>
+    <p><b>Links.</b> Links to other websites open in a new tab, so the paper stays where you left it.</p>
+    <p><b>How it is checked.</b> Every page was last tested on December 8, 2026 with automated accessibility checks (axe) in light and dark settings and with keyboard walk-throughs. The paper has not yet been tested by a reader who uses a screen reader every day; if that is you and you would lend an ear, the publisher would be grateful. Meeting transcripts come from automatic captions and can misspell names, and archived editions from before December 8 lack some of these fixes.</p>
+    <p>If something gets in your way, from a screen reader stumble to type too small to read, write <a href="mailto:news@nevadacitynugget.com">news@nevadacitynugget.com</a> and it will be fixed.</p>
   </div>
 </section>
 
@@ -215,6 +224,6 @@ footer{border-top:3px double var(--ink);padding-top:14px;font-size:13px;color:va
   </p>
 </footer>
 
-</div>
+</main>
 </body>
 </html>
