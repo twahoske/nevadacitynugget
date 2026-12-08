@@ -147,7 +147,7 @@ No new features through the holidays. Anything that needed a hand-renewed "exten
 or put on a long schedule. Decisions, by feature:
 - **Paused, to come back:** Trail of the Day (until April 2027; trails.html stays), Local History Unearthed
   (until January 2027), Tomorrow in the Nugget (Todd liked it; if it returns, a run should build it from
-  features.json so it needs no upkeep), the Morgue (returns when Todd supplies another old issue).
+  features.json so it needs no upkeep). The Morgue came back Dec. 6, 2026 from online archives (see Dated runs).
 - **Ends on a set date:** The Bill of Fare and the Christmas Holiday Table run through Dec. 26, 2026;
   Nonprofit of the Day ends Dec. 7 (the Good Works list stays, reached from the Visitor Guide, re-checked
   quarterly); Red Dot ends Dec. 20; the Letters invite ends Jan. 31.
@@ -174,6 +174,17 @@ or put on a long schedule. Decisions, by feature:
   Wonder Docent, Quench Fine Food & Provisions. Week three is due by Nov 16.
 - **The Bill of Fare, October 29 to November 11, 2026** (Up next #2): first two weeks scheduled; extend by Nov 11.
 - **The Morgue, November 16-26, 2026:** items from the November 19, 1945 Nugget.
+- **The Morgue, December 6, 2026 to January 31, 2027:** one item a day from an old Nugget printed on the
+  same calendar date (1928 to 1950, years varied), read from the Nevada City Nugget series on California
+  Revealed (Nevada County Library). Each entry in assets/morgue.json carries its own link and credit line.
+  Rules: paraphrase, at most one short quote, link the issue, no scan images (the issues are under copyright
+  to the Ruth and Alfred Heller Foundation). Still open:
+  - **Refill by Jan. 25, 2027** for Feb. 1 onward, same method (builders in the project files, morgue-archives).
+  - **1959-76 Nevada County Nugget** (and the 1948-49 Nevada City Grass Valley Nugget) at the Nevada County
+    Historical Archive: waiting on Todd to send the permission note to archive@nevadacountyhistory.org. Their
+    site bans automated reading, so Claude reads none of it until they say yes in writing. Credit
+    "Nevada County Historical Archive" if used.
+  - **Optional:** ask the Heller Foundation's OK if we ever want to show a clipping or scan image.
 - **Arts & Culture, October 27 to November 9, 2026:** "Sparky Parker Goes Big On Broad Street,"
   Todd's interview with David "Sparky" Parker on his Big Works show at Szabo Vineyards Tasting Room,
   316 Broad St., with six photos used with the artist's permission. First scoop through the pipeline below.
