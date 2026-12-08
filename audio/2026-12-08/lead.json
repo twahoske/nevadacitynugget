@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-08",
+ "leads": [
+  {
+   "headline": "Waffles For 424 Broad, Cocktails For The Foundry Annex",
+   "key": "11ca271b80",
+   "made": "2026-12-08T16:09:48+00:00",
+   "clara": {
+    "file": "lead-11ca271b80-clara.mp3",
+    "seconds": 177
+   },
+   "walt": {
+    "file": "lead-11ca271b80-walt.mp3",
+    "seconds": 193
+   }
+  }
+ ]
+}
