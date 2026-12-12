@@ -512,6 +512,16 @@
    "body": "A paper is only as good as the folks who can read it. This week the Nugget held the door: screen readers get a main region, a skip-to-the-news link and buttons that say what they do; keyboard readers get a bold red ring that shows where they are; and if your device asks for less motion, every flourish holds still. Something still in your way? Write news@nevadacitynugget.com and it gets fixed. nevadacitynugget.com/standards.html#accessibility",
    "link": "standards.html#accessibility",
    "alt": "A cartoon newspaper with pie eyes, white gloves and big shoes holding a red door wide open with one hand and tipping its hat with the other, under a WELCOME sign, standing on a gold doormat"
+  },
+  {
+   "id": "0.9.42-lite",
+   "version": "0.9.42",
+   "art": "0.9.42-lite",
+   "head": "Lights Out? The Nugget Still Gets Through!",
+   "deck": "The new Lite Edition is a tiny text-only paper for snowstorms, outages and one bar of signal, and your phone keeps the last copy.",
+   "body": "When the snow brings the lines down and your phone shows one bar, the full paper can be too much to load. So the Nugget printed a pocket edition: the Lite Edition, text only, about one-fiftieth the size, with alerts, the weather, today's headlines and tap-to-call emergency numbers. Open it once while you have signal and your phone keeps a copy for when it drops. It refreshes itself every time the paper does, Nugget Extras included. Bookmark it now, before the storm: nevadacitynugget.com/lite/",
+   "link": "lite/",
+   "alt": "A skinny cartoon newspaper with pie eyes, white gloves, big shoes and a red knit cap trudging through a snowstorm, holding up a glowing gold lantern, past a dark power pole with its light out"
   }
  ]
 }

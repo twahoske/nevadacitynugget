@@ -16,7 +16,8 @@ It never touches index.html, which the Site Publisher owns. It:
   - gives every other page share-card tags (Open Graph + Twitter), a font preconnect hint,
     and WebPage + BreadcrumbList structured data (Search Console "page" upkeep),
   - rewrites sitemap.xml, with a real lastmod for each page,
-  - rebuilds feed.xml, the RSS feed of recent stories (scripts/news_feed.py).
+  - rebuilds feed.xml, the RSS feed of recent stories (scripts/news_feed.py),
+  - rebuilds lite/index.html, the text-only Lite Edition for storms and outages (scripts/lite_edition.py).
 Safe to run repeatedly; it only writes files whose content changes.
 """
 import datetime
@@ -26,6 +27,7 @@ import pathlib
 import re
 import subprocess
 
+import lite_edition
 import news_feed
 
 SITE = "https://nevadacitynugget.com/"
@@ -513,6 +515,11 @@ def main():
         path = ROOT / landing / "index.html"
         if path.exists():
             fix_page(path, f"{SITE}{landing}/", indexable=False, card=holiday if landing == "xmas" else None)
+
+    # The Lite Edition: rebuilt from today's paper on every publish. It skips fix_page on purpose
+    # (no font hints or extra tags on a page meant for one bar of signal).
+    lite_edition.build(ROOT)
+    urls.insert(1, (f"{SITE}lite/", iso(today) if today else None, "hourly", "0.7"))
 
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
