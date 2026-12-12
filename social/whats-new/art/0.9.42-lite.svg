@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A skinny cartoon newspaper with pie eyes, white gloves, big shoes and a red knit cap trudging through a snowstorm, holding up a glowing gold lantern, past a dark power pole with a sagging line"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<!-- snow drifts -->
+<path d="M14 172 Q48 158 86 168 Q124 178 160 164 Q176 160 188 166 L188 186 H14 Z" fill="#f0ead9" stroke-width="2.5"/>
+<!-- the dark power pole, line sagging, bulb out -->
+<path d="M40 166 V40 M24 52 H58" stroke-width="5"/>
+<path d="M28 52 V46 M54 52 V46" stroke-width="3"/>
+<path d="M24 50 Q14 62 2 60 M56 50 Q72 62 92 52" stroke-width="2"/>
+<path d="M70 58 V66" stroke-width="2"/><circle cx="70" cy="72" r="6" fill="#cfc6ac" stroke-width="2.5"/>
+<path d="M66 66 l8 12 M74 66 l-8 12" stroke-width="1.6"/>
+<text x="40" y="36" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="9" fill="#7e2a18" stroke="none" transform="rotate(-8 40 36)">OUT</text>
+<!-- the Lite Nugget: one thin folded sheet -->
+<path d="M114 146 L104 166 M126 146 L132 166" stroke-width="5.5"/><ellipse cx="96" cy="168" rx="13" ry="7" fill="#201c13"/><ellipse cx="93" cy="165" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/><ellipse cx="140" cy="168" rx="13" ry="7" fill="#201c13"/><ellipse cx="143" cy="165" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/>
+<path d="M104 78 L138 74 L142 150 L106 152 Z" fill="#f0ead9"/>
+<path d="M110 120 H122 M110 128 H134 M110 136 H136 M110 144 H130" stroke-width="1.6"/>
+<path d="M110 90 H136" stroke-width="2.5"/>
+<ellipse cx="116" cy="102" rx="2.8" ry="5" fill="#201c13" stroke="none"/><ellipse cx="117" cy="99.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/><ellipse cx="131" cy="101" rx="2.8" ry="5" fill="#201c13" stroke="none"/><ellipse cx="132" cy="98.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/>
+<path d="M115 112 Q123 118 133 111" stroke-width="2.5"/>
+<!-- red knit cap with a pompom -->
+<path d="M102 80 Q120 52 142 76 Z" fill="#7e2a18"/><path d="M101 80 H143" stroke-width="5"/>
+<circle cx="122" cy="58" r="6" fill="#f0ead9" stroke-width="2.5"/>
+<!-- left arm swings, right arm holds the lantern high -->
+<path d="M106 112 Q94 122 92 134" stroke-width="5"/><circle cx="92" cy="136" r="6.5" fill="#f0ead9" stroke-width="3"/><path d="M89.725 135.025 v3.25 M92.65 134.7 v3.575" stroke-width="1.6"/>
+<path d="M140 104 Q156 96 160 82" stroke-width="5"/><circle cx="160" cy="80" r="6.5" fill="#f0ead9" stroke-width="3"/><path d="M157.725 79.025 v3.25 M160.65 78.7 v3.575" stroke-width="1.6"/>
+<!-- lantern with gold glow -->
+<circle cx="160" cy="100" r="22" fill="#b8862f" stroke="none" opacity=".28"/>
+<path d="M160 86 V90" stroke-width="2.5"/>
+<path d="M152 92 H168 L166 112 H154 Z" fill="#b8862f" stroke-width="2.5"/>
+<path d="M150 92 H170 M152 114 H168" stroke-width="3"/>
+<path d="M160 97 q4 5 0 10 q-4 -5 0 -10 Z" fill="#7e2a18" stroke="none"/>
+<!-- snow -->
+<path d="M76 40 H84 M80 36 V44 M77.2 37.2 L82.8 42.8 M82.8 37.2 L77.2 42.8" stroke-width="1.6"/><path d="M99 30 H105 M102 27 V33 M99.9 27.9 L104.1 32.1 M104.1 27.9 L99.9 32.1" stroke-width="1.6"/><path d="M166 46 H174 M170 42 V50 M167.2 43.2 L172.8 48.8 M172.8 43.2 L167.2 48.8" stroke-width="1.6"/><path d="M183 74 H189 M186 71 V77 M183.9 71.9 L188.1 76.1 M188.1 71.9 L183.9 76.1" stroke-width="1.6"/><path d="M18.5 96 H25.5 M22 92.5 V99.5 M19.55 93.55 L24.45 98.45 M24.45 93.55 L19.55 98.45" stroke-width="1.6"/><path d="M75 118 H81 M78 115 V121 M75.9 115.9 L80.1 120.1 M80.1 115.9 L75.9 120.1" stroke-width="1.6"/><path d="M174.5 136 H181.5 M178 132.5 V139.5 M175.55 133.55 L180.45 138.45 M180.45 133.55 L175.55 138.45" stroke-width="1.6"/><path d="M57 140 H63 M60 137 V143 M57.9 137.9 L62.1 142.1 M62.1 137.9 L57.9 142.1" stroke-width="1.6"/><path d="M147 30 H153 M150 27 V33 M147.9 27.9 L152.1 32.1 M152.1 27.9 L147.9 32.1" stroke-width="1.6"/>
+<path d="M182 104 Q182 108 186 108 Q182 108 182 112 Q182 108 178 108 Q182 108 182 104 Z" fill="#b8862f" stroke="none"/><polygon points="136.0,35.0 137.3,38.2 140.8,38.5 138.1,40.7 138.9,44.0 136.0,42.2 133.1,44.0 133.9,40.7 131.2,38.5 134.7,38.2" fill="#b8862f" stroke="none"/>
+</g></svg>

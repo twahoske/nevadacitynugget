@@ -114,6 +114,20 @@ and Nugget St listings. (The historical paper was the *Nevada County* Nugget, so
 
 Original reporting has its own list: [STORIES.md](STORIES.md) (started Dec 1, 2026). One original local story a week, each stamped "Only in the Nugget".
 
+## The Lite Edition (Todd, Dec 12, 2026)
+Todd: an "ultra low latency version of The Nugget in case there are emergencies and data/wifi is low or non-existent"
+(a December-freeze exception, for snowstorms and power outages).
+
+**Shipped Dec 12, 2026 (v0.9.42):** `lite/index.html` at nevadacitynugget.com/lite/, about 12 KB (5 KB gzipped), text
+only, no fonts, images or outside requests. `scripts/lite_edition.py` rebuilds it from index.html on every push
+(called from `site_upkeep.py`), so the morning edition, evening update and any Nugget EXTRA box reach it with no upkeep.
+It carries the EXTRA box (any element under the banner whose text starts "EXTRA"), the weather strip, the evening update
+line, the Weather story, today's headlines and a standing list of verified emergency numbers and links (edit `HELP` in
+the script; link only pages that were read). `lite/sw.js` is a network-first service worker (4-second fallback) that
+keeps the last copy for offline reading. Its one-line register script's hash is in the page's own CSP and in
+index.html's CSP; change one byte of it and update both. Footer link "Lite Edition" on the paper and Visitor Guide.
+**Later (not built):** an SMS alert list for when the web won't load at all (costs per message).
+
 ## Rewarding the careful reader (Todd, Dec 6, 2026)
 Todd: "I'd like to think of ways to reward intelligent readers and inspire awe." He picked two to build now (an
 exception to the December freeze) and the rest for January.
