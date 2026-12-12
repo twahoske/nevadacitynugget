@@ -122,7 +122,8 @@ Todd: an "ultra low latency version of The Nugget in case there are emergencies 
 only, no fonts, images or outside requests. `scripts/lite_edition.py` rebuilds it from index.html on every push
 (called from `site_upkeep.py`), so the morning edition, evening update and any Nugget EXTRA box reach it with no upkeep.
 It carries the EXTRA box (any element under the banner whose text starts "EXTRA"), the weather strip, the evening update
-line, the Weather story, today's headlines and a standing list of verified emergency numbers and links (edit `HELP` in
+line, a "Turn On Your Radio" box (KVMR 89.5 FM plus KVMR's live player link, the same one the Radio Log uses), the
+Weather story, today's headlines and a standing list of verified emergency numbers and links (edit `HELP` in
 the script; link only pages that were read). `lite/sw.js` is a network-first service worker (4-second fallback) that
 keeps the last copy for offline reading. Its one-line register script's hash is in the page's own CSP and in
 index.html's CSP; change one byte of it and update both. Footer link "Lite Edition" on the paper and Visitor Guide.

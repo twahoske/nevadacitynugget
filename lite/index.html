@@ -29,6 +29,10 @@ a[href^="tel:"]{white-space:nowrap}
 .extra h2{color:var(--red);border:0;margin:8px 0 4px;font-size:1em}
 ul,ol{padding-left:1.2em}li{margin:0 0 7px}
 .help{list-style:none;padding:0}
+.radio{border:3px double var(--rule);padding:0 14px 6px;margin:20px 0;text-align:center}
+.radio h2{border:0;margin:10px 0 0;padding:0}
+.radio .dial{font-size:1.9em;line-height:1.1;margin:4px 0 6px;letter-spacing:.02em}
+.radio .dial b{color:var(--red)}
 .sec{font-size:.75em;letter-spacing:.1em;text-transform:uppercase;color:var(--mid)}
 .sum{display:block}
 .foot{border-top:3px double var(--rule);margin-top:26px;padding-top:8px}
@@ -43,13 +47,19 @@ ul,ol{padding-left:1.2em}li{margin:0 0 7px}
 <p class="fo">Vol. 1, No. 52 · Saturday, December 12, 2026</p>
 </header>
 <p class="why">Small enough for one bar of signal: no pictures, no fonts, no trackers. Open it once while you have signal and your phone keeps the last copy for when the signal drops.</p>
-<p class="fresh"><span class="stamp">This copy was refreshed 9:17 AM Pacific, Saturday, December 12.</span></p>
+<p class="fresh"><span class="stamp">This copy was refreshed 9:54 AM Pacific, Saturday, December 12.</span></p>
 <h2 id="now">Conditions</h2>
 <ul>
 <li><b>The Weather:</b> Sunny and breezy, near 50, low 34. Frosty Sunday morning; low 60s Monday</li>
 <li><b>Almanac:</b> Sunrise 7:14 AM · Sunset 4:40 PM · Waxing crescent moon</li>
 <li><b>Alerts:</b> None in effect</li>
 </ul>
+<section class="radio" aria-labelledby="radio">
+<h2 id="radio">Turn On Your Radio</h2>
+<p class="dial">KVMR <b>89.5 FM</b></p>
+<p>When the power or the phone signal is out, a battery or car radio still works. Tune to KVMR 89.5 FM for local news and updates.</p>
+<p>Still have some signal? <a href="https://www.radiorethink.com/tuner/index.cfm?stationCode=KVMR&amp;stream=hi&amp;launchedFrom=secureStreamRedirect">Listen to KVMR live online</a> (streaming uses far more data than this page).</p>
+</section>
 <h2 id="help">Emergency Numbers &amp; Links</h2>
 <ul class="help">
 <li><b>Emergency:</b> call <a href="tel:911">911</a></li>
@@ -59,7 +69,6 @@ ul,ol{padding-left:1.2em}li{margin:0 0 7px}
 <li><b>PG&amp;E outages:</b> <a href="tel:+18007435002">1-800-743-5002</a> · <a href="https://www.pge.com/outages">Outage map</a> · Downed line: call 911, then PG&amp;E at <a href="tel:+18007435000">1-800-743-5000</a></li>
 <li><b>Highways 20, 49 and 80:</b> <a href="tel:+18004277623">1-800-427-7623</a> · <a href="https://roads.dot.ca.gov/roadscell.php?roadnumber=20+49+80">Caltrans road report</a> (text only)</li>
 <li><b>Weather:</b> <a href="https://forecast.weather.gov/MapClick.php?lat=39.25&amp;lon=-121">National Weather Service forecast</a></li>
-<li><b>Radio:</b> KVMR 89.5 FM works with no signal at all on a battery or car radio · <a href="https://www.kvmr.org/show/kvmr-news/">KVMR News</a></li>
 <li><b>Local updates:</b> <a href="https://yubanet.com/featured/now/">YubaNet Happening Now</a></li>
 </ul>
 <h2 id="weather">Weather</h2>
