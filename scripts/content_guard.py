@@ -45,6 +45,13 @@ def main():
     allowed = set(re.findall(r"'(sha256-[A-Za-z0-9+/=]+)'", m.group(1)))
 
     problems = []
+    # Buttondown answers a signup by sending the reader back to subscribe-check.html on this
+    # site. Browsers hold that hop to form-action too, so without 'self' the signup boxes on the
+    # front page and every edition seem to do nothing when pressed.
+    fa = re.search(r"form-action ([^;]*)", m.group(1))
+    if fa and "https://buttondown.com" in fa.group(1) and "'self'" not in fa.group(1).split():
+        problems.append("index.html: CSP form-action must include 'self' as well as https://buttondown.com "
+                        "(Buttondown redirects signups back to subscribe-check.html)")
     pages = sorted(ROOT.glob("*.html")) + sorted((ROOT / "editions").glob("*.html")) + sorted((ROOT / "meetings").glob("*.html")) + sorted((ROOT / "daytrip").glob("*.html")) + sorted((ROOT / "lite").glob("*.html"))
     for page in pages:
         html = page.read_text(encoding="utf-8")
