@@ -522,6 +522,16 @@
    "body": "When the snow brings the lines down and your phone shows one bar, the full paper can be too much to load. So the Nugget printed a pocket edition: the Lite Edition, text only, about one-fiftieth the size, with alerts, the weather, today's headlines and tap-to-call emergency numbers. Open it once while you have signal and your phone keeps a copy for when it drops. It refreshes itself every time the paper does, Nugget Extras included. Bookmark it now, before the storm: nevadacitynugget.com/lite/",
    "link": "lite/",
    "alt": "A skinny cartoon newspaper with pie eyes, white gloves, big shoes and a red knit cap trudging through a snowstorm, holding up a glowing gold lantern, past a dark power pole with its light out"
+  },
+  {
+   "id": "0.9.43-mail-slot",
+   "version": "0.9.43",
+   "art": "0.9.43-mail-slot",
+   "head": "Special Delivery: One Tap and You're On the Rolls!",
+   "deck": "The Sign Me Up box on the front page now takes you straight to the confirmation step, every time, in every browser.",
+   "body": "The Nugget comes to your inbox at half past six every morning, free. Now signing up takes one tap right from the paper: put your email in the Sign Me Up box on the front page or in any past edition, and you land on a page that says to check your inbox. Buttondown sends one note to confirm, and every issue has a one-click way out. Pressed the button before and never heard back? Try once more; it can't sign you up twice. nevadacitynugget.com/subscribe.html",
+   "link": "subscribe.html",
+   "alt": "A grinning cartoon envelope with pie eyes, white gloves and big shoes springing out of a brass mail slot in a paneled front door, waving, with a folded newspaper tucked under one arm"
   }
  ]
 }
