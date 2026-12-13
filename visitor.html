@@ -2830,6 +2830,139 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
       paint();
     }
   })();
+
+/* KEEP YOUR PLACE (Dec 13, 2026, Todd): step off to another Nugget page, come back, and the paper opens where you left it, fold-outs still unfolded. The spot is remembered by the nearest section or story anchor, so it holds even when boxes load in late. Kept in this browser tab only; nothing is sent anywhere. Part of the wire service block; carry unchanged. */
+(function(){
+  var wrap = document.querySelector(".wrap");
+  if (!wrap || !window.sessionStorage || !window.JSON) return;
+  function here(p){ return p.replace(/\/index\.html$/, "/"); }
+  var fb = document.querySelectorAll(".folio b");
+  var KEY = "nugget-place:" + here(location.pathname) + ":" + (fb.length ? fb[fb.length - 1].textContent.trim() : "");
+  var DAY = 6 * 3600e3, HOUR = 3600e3;
+  try { if ("scrollRestoration" in history) history.scrollRestoration = "manual"; } catch(e){}
+
+  function marks(){ return wrap.querySelectorAll("section[id], article[id]"); }
+  function folds(){ return document.querySelectorAll("details"); }
+
+  function save(){
+    try {
+      var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+      var s = { t: Date.now(), y: y, a: "", o: 0, f: [], n: 0 };
+      if (y > 80){
+        var m = marks(), i, r;
+        for (i = 0; i < m.length; i++){
+          r = m[i].getBoundingClientRect();
+          if (r.top > 1) break;
+          s.a = m[i].id; s.o = Math.round(r.top);
+        }
+        var d = folds();
+        s.n = d.length;
+        for (i = 0; i < d.length && s.f.length < 40; i++) if (d[i].open) s.f.push(i);
+      }
+      sessionStorage.setItem(KEY, JSON.stringify(s));
+    } catch(e){}
+  }
+  var pend = 0;
+  window.addEventListener("scroll", function(){ if (!pend) pend = setTimeout(function(){ pend = 0; save(); }, 250); }, { passive: true });
+  window.addEventListener("pagehide", save);
+  document.addEventListener("visibilitychange", function(){ if (document.visibilityState === "hidden") save(); });
+  document.addEventListener("toggle", function(){ setTimeout(save, 0); }, true);
+
+  /* Jumps inside the page (the Inside strip, a ¶ link) still come back with the Back button. */
+  document.addEventListener("click", function(e){
+    var a = e.target && e.target.closest && e.target.closest("a[href*='#']");
+    if (!a || a.host !== location.host || a.pathname !== location.pathname) return;
+    try {
+      var st = {}, k, h = history.state;
+      if (h && typeof h === "object") for (k in h) st[k] = h[k];
+      st.nuggetY = window.pageYOffset || 0;
+      history.replaceState(st, "");
+    } catch(x){}
+  }, true);
+  window.addEventListener("popstate", function(e){
+    var y = e.state && e.state.nuggetY;
+    if (typeof y === "number") setTimeout(function(){ window.scrollTo(0, y); }, 0);
+  });
+
+  var nav = "navigate";
+  try {
+    var pe = performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
+    if (pe && pe.type) nav = pe.type;
+    else if (performance.navigation) nav = ["navigate", "reload", "back_forward"][performance.navigation.type] || "navigate";
+  } catch(e){}
+
+  var s = null;
+  try { s = JSON.parse(sessionStorage.getItem(KEY) || "null"); } catch(e){}
+  if (!s || !s.t || s.y <= 80) return;
+  var age = Date.now() - s.t, fresh = false;
+  if (nav === "back_forward" || nav === "reload"){
+    if (age > DAY) return;
+  } else {
+    var ref = "";
+    try { ref = document.referrer ? new URL(document.referrer) : ""; } catch(e){}
+    if (location.hash || !ref || ref.host !== location.host || here(ref.pathname) === here(location.pathname) || age > HOUR) return;
+    fresh = true;
+  }
+
+  var d = folds(), i;
+  if (s.n === d.length) for (i = 0; i < s.f.length; i++) if (d[s.f[i]]) d[s.f[i]].open = true;
+
+  function put(){
+    var a = s.a && document.getElementById(s.a);
+    var y = a ? a.getBoundingClientRect().top + (window.pageYOffset || 0) - s.o : s.y;
+    window.scrollTo(0, Math.max(0, Math.round(y)));
+  }
+  var held = true;
+  function let_go(){ held = false; }
+  ["wheel", "touchstart", "keydown", "pointerdown"].forEach(function(t){ window.addEventListener(t, let_go, { passive: true, once: true }); });
+  function again(){ if (held) put(); }
+  put();
+  window.addEventListener("load", function(){ again(); setTimeout(again, 120); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(again);
+  if (window.ResizeObserver){
+    var ro = new ResizeObserver(again);
+    ro.observe(wrap);
+    setTimeout(function(){ ro.disconnect(); held = false; }, 4000);
+  } else setTimeout(function(){ held = false; }, 4000);
+
+  if (!fresh) return;
+  var css = document.createElement("style");
+  css.textContent =
+    ".placeslip{position:fixed;left:0;right:0;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:31;margin:0 auto;width:max-content;max-width:calc(100% - 32px);box-sizing:border-box;transform:rotate(-1deg);display:flex;align-items:center;gap:12px;padding:8px 10px 8px 14px;background:var(--paper);color:var(--ink);border:1px solid var(--ink);box-shadow:inset 0 0 0 3px var(--paper),inset 0 0 0 4px var(--ink),0 8px 18px -10px rgba(0,0,0,.6);font-family:var(--display);font-size:13px;line-height:1.3;transition:opacity .4s ease,transform .4s ease}" +
+    ".placeslip span{white-space:nowrap}.placeslip i{font-style:italic}" +
+    ".placeslip b{color:var(--red);font-size:15px}" +
+    ".placeslip button{font:inherit;font-weight:800;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--red);background:none;border:1px solid var(--red);padding:5px 8px 4px;cursor:pointer;white-space:nowrap}" +
+    ".placeslip.gone{opacity:0;transform:translateY(12px) rotate(-1deg);pointer-events:none}" +
+    "@media (prefers-reduced-motion:reduce){.placeslip,.placeslip.gone{transition:none;transform:none}}" +
+    "@media print{.placeslip{display:none}}";
+  document.head.appendChild(css);
+  var slip = document.createElement("div");
+  slip.className = "placeslip";
+  slip.setAttribute("role", "status");
+  var msg = document.createElement("span");
+  var mk = document.createElement("b");
+  mk.textContent = "☞ ";
+  mk.setAttribute("aria-hidden", "true");
+  var words = document.createElement("i");
+  words.textContent = "Right where you left off.";
+  msg.appendChild(mk); msg.appendChild(words);
+  var top = document.createElement("button");
+  top.type = "button";
+  top.textContent = "Back to the top";
+  slip.appendChild(msg); slip.appendChild(top);
+  document.body.appendChild(slip);
+  function hide(){ slip.classList.add("gone"); setTimeout(function(){ if (slip.parentNode) slip.parentNode.removeChild(slip); }, 600); }
+  top.addEventListener("click", function(){
+    held = false;
+    window.scrollTo(0, 0);
+    var h = document.querySelector(".wrap h1") || document.querySelector("#main") || wrap;
+    if (!h.hasAttribute("tabindex")) h.setAttribute("tabindex", "-1");
+    try { h.focus({ preventScroll: true }); } catch(e){ h.focus(); }
+    hide();
+  });
+  function later(){ if (slip.contains(document.activeElement)) setTimeout(later, 2000); else hide(); }
+  setTimeout(later, 7000);
+})();
 </script>
 
 </body>
