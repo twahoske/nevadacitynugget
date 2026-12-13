@@ -532,6 +532,16 @@
    "body": "The Nugget comes to your inbox at half past six every morning, free. Now signing up takes one tap right from the paper: put your email in the Sign Me Up box on the front page or in any past edition, and you land on a page that says to check your inbox. Buttondown sends one note to confirm, and every issue has a one-click way out. Pressed the button before and never heard back? Try once more; it can't sign you up twice. nevadacitynugget.com/subscribe.html",
    "link": "subscribe.html",
    "alt": "A grinning cartoon envelope with pie eyes, white gloves and big shoes springing out of a brass mail slot in a paneled front door, waving, with a folded newspaper tucked under one arm"
+  },
+  {
+   "id": "0.9.43-keep-your-place",
+   "version": "0.9.43",
+   "art": "0.9.43-keep-your-place",
+   "head": "Hold Your Horses! The Nugget Saved Your Spot!",
+   "deck": "Hop to another Nugget page and back, and the paper opens right where you were reading, fold-outs and all.",
+   "body": "Say you're reading the Blotter, hop over to the Visitor Guide to look something up, and come back: you used to land at the top of the paper and had to scroll to find your place. Not anymore. The Nugget now keeps your spot: come back from any other Nugget page and the paper opens right where you left off, with the stories you unfolded still unfolded. Want the top instead? The little slip at the foot of the screen has a Back to the Top button. It all stays in your own browser. nevadacitynugget.com",
+   "link": "",
+   "alt": "A cartoon newspaper in a black derby, with pie eyes, white gloves and big shoes, pressing one gloved finger on a gold-marked line of its own front page, a red silk bookmark ribbon hanging from its top fold, holding up a little signboard that reads Saved Your Spot"
   }
  ]
 }
