@@ -605,7 +605,7 @@ def graph(token, path, params=None, method="GET"):
                       f"trace {e.get('fbtrace_id')})")
         except Exception:
             pass
-        raise RuntimeError(f"Instagram said {err.code}: {detail}") from None
+        raise RuntimeError(f"Meta said {err.code}: {detail}") from None
 
 
 def post(token, uid, image_url, caption_text=None, story=False):
