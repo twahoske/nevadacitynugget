@@ -625,43 +625,6 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
 
 <nav class="inside2" aria-label="Inside today"><div><a href="#section-a"><b>The Paper</b></a><span class="l"><br>City Hall · Here &amp; There · Weather · Blotter · Merchant of the Day · Nonprofit of the Day · Arts · Amusements · Back Page · On the Record · Docket · Civic Calendar · Legal Notices</span></div><div><a href="visitor.html"><b>Visitor Guide ▸</b></a><span class="l"><br>Bill of Fare · Trail of the Day · Bar Guide · Where to Stay · Day Trips</span></div></nav>
 
-<section id="on-the-air" style="border:3px double var(--ink);padding:14px 18px 12px;margin:0 0 18px">
-  <h2 class="kicker"><span class="label">Tonight</span></h2>
-  <div class="ota" style="display:grid;grid-template-columns:clamp(52px,14vw,88px) 1fr;gap:14px;align-items:start">
-    <svg viewBox="0 0 88 112" style="width:100%;height:auto;color:var(--ink)" role="img" aria-label="A drawing of an old radio microphone sending out waves">
-      <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-        <path d="M14 22a34 34 0 0 1 0 40M8 14a46 46 0 0 1 0 56"/>
-        <path d="M74 22a34 34 0 0 0 0 40M80 14a46 46 0 0 0 0 56"/>
-        <rect x="28" y="12" width="32" height="56" rx="16"/>
-        <path d="M30 26h28M29 36h30M29 46h30M30 56h28"/>
-        <path d="M44 68v16M30 84h28M26 102h36M44 84v18"/>
-      </g>
-      <circle cx="44" cy="40" r="3" fill="currentColor"/>
-    </svg>
-    <div>
-      <p class="meta">On the Air · 8 to 10 PM · 89.5 KVMR FM</p>
-      <h3 style="font-size:clamp(26px,5vw,36px);line-height:1.1;margin:4px 0 10px">Under The Influence, Live On KVMR</h3>
-      <p class="subdeck">Jerianne Van Dijk and Todd Wahoske, the Nugget's publisher, take you on a musical journey through time, space and cultures, every third Wednesday of the month</p>
-      <p>From traditional folk songs to old-school hip-hop, the show digs into the influences that shaped the music: some nights a theme, some nights a carefully curated playlist with commentary, always with room for newer artists pushing their genres somewhere new.</p>
-      <p><b>Tune in:</b> 89.5 FM in Nevada City, or <a href="https://www.radiorethink.com/listen/kvmr/">Listen Live online</a> · Playlists on <a href="https://spinitron.com/KVMR/">Spinitron</a> · Missed it? <a href="https://www.kvmr.org/archives/">KVMR Archives</a> · <a href="https://www.kvmr.org">kvmr.org</a></p>
-    </div>
-  </div>
-  <p class="src">Disclosure: the Nugget's publisher, Todd Wahoske, co-hosts Under the Influence with Jerianne Van Dijk. No one paid to appear. Source: the show's KVMR listing on <a href="https://spinitron.com/KVMR/">Spinitron</a>.</p>
-</section>
-<p class="stars">✱ ✱ ✱ ✱ ✱</p>
-<script>
-/* UNDER THE INFLUENCE (Todd, Nov 18 2026): the third-Wednesday radio box shows 7 to 11 PM Pacific only. */
-(function(){
-  var box = document.getElementById("on-the-air");
-  if (!box) return;
-  var h = +new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", hour: "numeric", hourCycle: "h23" }).format(new Date());
-  if (h >= 19 && h < 23) return;
-  box.hidden = true;
-  var star = box.nextElementSibling;
-  if (star && star.className === "stars") star.hidden = true;
-})();
-</script>
-
 <section id="section-a">
   <h2 class="kicker"><span class="label">City Hall &amp; Politics</span></h2>
 
@@ -928,12 +891,13 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
   <article class="lede">
     <p class="meta">No. 42 · Café · 216 Broad Street</p>
     <h3>Nevada City Classic Cafe: Old Nevada City Meals With A French Accent</h3>
-    <p class="subdeck">Breakfast and lunch on lower Broad Street · Old Nevada City meals and French country cooking · Thursday through Monday</p>
+    <p class="subdeck">Breakfast and lunch on lower Broad Street · Old Nevada City meals and French country cooking · Listed hours Thursday through Monday</p>
     <p>The Nevada City Classic Cafe serves breakfast and lunch at 216 Broad Street. As the cafe describes itself, it mixes the owners' American and French family heritage with years of travel and dining work into a menu of old-style Nevada City meals and French country family cooking.</p>
-    <p><b>On the plate.</b> The cafe says it cooks with organic and natural foods when it can. On a Victorian Christmas Wednesday it is closed, so plan on a weekend breakfast before Sunday's last afternoon of the festival.</p>
+    <p><b>On the plate.</b> The cafe says it cooks with organic and natural foods when it can.</p>
+    <p><i>Corrected Wednesday morning: an earlier version of this profile said the cafe is closed tonight for Victorian Christmas. The Nugget had not confirmed that. Call ahead for holiday hours.</i></p>
   </article>
   <div class="notebox">
-    <p style="margin:0"><b>Pay a visit:</b> 216 Broad Street, Nevada City. Thursday through Monday, 9 AM to 2:30 PM, per its Chamber listing. (530) 265-9440.</p>
+    <p style="margin:0"><b>Pay a visit:</b> 216 Broad Street, Nevada City. Thursday through Monday, 9 AM to 2:30 PM, per its Chamber listing; holiday hours may differ. (530) 265-9440.</p>
   </div>
   <p class="src">Merchant of the Day profiles one Nevada City business each morning, chosen by the Nugget from the public record and the merchant's own published words. Corrections and suggestions: news@nevadacitynugget.com.</p>
   <p class="src">Source: Nevada City Chamber of Commerce, <a href="https://business.nevadacitychamber.com/member-directory/Details/nevada-city-classic-cafe-4505269">member listing for Nevada City Classic Cafe</a>, read Dec. 16, 2026. The cafe's own website could not be read this morning.</p>
@@ -1048,6 +1012,41 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
     <p><b>Wild &amp; Scenic.</b> The 25th annual festival runs Feb. 18 to 22, 2027, in Nevada City and Grass Valley; its 120 official selections are posted. <a href="https://wildandscenicfilmfestival.org">wildandscenicfilmfestival.org</a>.</p>
     <p><b>More listings.</b> KVMR keeps a community <a href="https://www.kvmr.org/arts-calendar/">arts calendar</a> of area events.</p>
   </div>
+<div id="on-the-air" role="region" aria-label="Tonight: Under The Influence, live on KVMR" style="border:3px double var(--ink);padding:14px 18px 12px;margin:0 0 18px">
+  <h2 class="kicker"><span class="label">Tonight</span></h2>
+  <div class="ota" style="display:grid;grid-template-columns:clamp(52px,14vw,88px) 1fr;gap:14px;align-items:start">
+    <svg viewBox="0 0 88 112" style="width:100%;height:auto;color:var(--ink)" role="img" aria-label="A drawing of an old radio microphone sending out waves">
+      <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+        <path d="M14 22a34 34 0 0 1 0 40M8 14a46 46 0 0 1 0 56"/>
+        <path d="M74 22a34 34 0 0 0 0 40M80 14a46 46 0 0 0 0 56"/>
+        <rect x="28" y="12" width="32" height="56" rx="16"/>
+        <path d="M30 26h28M29 36h30M29 46h30M30 56h28"/>
+        <path d="M44 68v16M30 84h28M26 102h36M44 84v18"/>
+      </g>
+      <circle cx="44" cy="40" r="3" fill="currentColor"/>
+    </svg>
+    <div>
+      <p class="meta">On the Air · 8 to 10 PM · 89.5 KVMR FM</p>
+      <h3 style="font-size:clamp(26px,5vw,36px);line-height:1.1;margin:4px 0 10px">Under The Influence, Live On KVMR</h3>
+      <p class="subdeck">Jerianne Van Dijk and Todd Wahoske, the Nugget's publisher, take you on a musical journey through time, space and cultures, every third Wednesday of the month</p>
+      <p>From traditional folk songs to old-school hip-hop, the show digs into the influences that shaped the music: some nights a theme, some nights a carefully curated playlist with commentary, always with room for newer artists pushing their genres somewhere new.</p>
+      <p><b>Tune in:</b> 89.5 FM in Nevada City, or <a href="https://www.radiorethink.com/listen/kvmr/">Listen Live online</a> · Playlists on <a href="https://spinitron.com/KVMR/">Spinitron</a> · Missed it? <a href="https://www.kvmr.org/archives/">KVMR Archives</a> · <a href="https://www.kvmr.org">kvmr.org</a></p>
+    </div>
+  </div>
+  <p class="src">Disclosure: the Nugget's publisher, Todd Wahoske, co-hosts Under the Influence with Jerianne Van Dijk. No one paid to appear. Source: the show's KVMR listing on <a href="https://spinitron.com/KVMR/">Spinitron</a>.</p>
+</div>
+<script>
+/* UNDER THE INFLUENCE (Todd, Nov 18 2026): the third-Wednesday radio box shows 7 to 11 PM Pacific only. */
+(function(){
+  var box = document.getElementById("on-the-air");
+  if (!box) return;
+  var h = +new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", hour: "numeric", hourCycle: "h23" }).format(new Date());
+  if (h >= 19 && h < 23) return;
+  box.hidden = true;
+  var star = box.nextElementSibling;
+  if (star && star.className === "stars") star.hidden = true;
+})();
+</script>
   <div class="adbox" style="margin-top:0">
     <p class="venue">Radio Log</p>
     <p class="addr">KVMR 89.5 FM · Nevada City · Wednesday's Programs</p>
@@ -1140,11 +1139,90 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
 <p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
 <section>
   <h2 class="kicker"><span class="label">City Hall on the Record</span></h2>
-<div class="daisq">
-  <p style="text-align:center;margin:0;font:800 11px var(--display);letter-spacing:.2em;text-transform:uppercase;color:var(--ink-mid)">From the Dais</p>
-  <p style="text-align:center;font-family:var(--display,Georgia,serif);font-size:20px;font-weight:600;font-style:italic;line-height:1.35;margin:4px 6% 0">&ldquo;It&#x27;s so easy to be one community and not be heard.&rdquo;</p>
-  <p class="meta" style="text-align:center"><b>Vice Mayor Gary Petersen</b>, welcoming fire-recovery neighbors from Lake County and elsewhere as Nevada City hosted the Northern California Fire Affected Communities learning exchange</p>
-  <p class="src" style="text-align:center">City Council, Dec. 10, 2026 · <a href="https://www.youtube.com/watch?v=W2vPrF5tgFY&t=600s">watch at 10:00</a> · <a href="https://nevadacitynugget.com/meetings/council-2026-12-10.html">full transcript</a>. Words as heard in the city's video via automatic captions; the video is the record.</p>
+<div class="daisq d5">
+  <p class="d5-label">From the Dais</p>
+<style>/* FIVE SEATS (Dec 2026): one quote per council seat, CSS-only slideshow; plays in turn, pauses on hover, tap a name to choose. */
+.d5{--d5t:9s;--d5gold:#c99a34}
+.d5 .d5-label{text-align:center;margin:0;font:900 12px/1.2 var(--display);text-transform:uppercase}
+.d5 .d5-dek{display:block !important;text-align:center;font:italic 400 14px/1.4 var(--body,Georgia,serif);color:var(--ink-mid);margin:6px 8% 0}
+.d5 .d5-r{display:block !important;position:absolute;opacity:0;width:1px;height:1px;margin:0;pointer-events:none}
+.d5 .d5-tabs{display:grid !important;grid-template-columns:repeat(5,1fr);gap:6px;margin:16px 2% 4px}
+.d5 .d5-tabs label{position:relative;cursor:pointer;text-align:center;border:1.5px solid var(--ink);background:var(--paper);color:var(--ink);padding:6px 2px 7px;font:900 clamp(9.5px,2.6vw,15px)/1.1 var(--display);letter-spacing:.01em;white-space:nowrap;box-shadow:2px 2px 0 var(--rule);overflow:hidden;transition:transform .15s}
+.d5 .d5-tabs label small{display:block;font:800 clamp(6.5px,1.8vw,9.5px)/1.2 var(--display);letter-spacing:.1em;text-transform:uppercase;color:inherit;opacity:.72;margin-bottom:2px}
+.d5 .d5-tabs label::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--d5gold);transform:scaleX(0);transform-origin:left}
+.d5 .d5-tabs label:hover{transform:translateY(-1px)}
+.d5 .d5-deck{display:grid;margin-top:6px}
+.d5 .d5-s{grid-area:1/1;margin:0;padding:14px 3% 4px;opacity:0;visibility:hidden;display:flex;flex-direction:column;justify-content:center}
+.d5 .d5-q{text-align:center;font-family:var(--display,Georgia,serif);font-style:italic;font-weight:900;font-size:clamp(26px,6.4vw,42px);line-height:1.12;letter-spacing:-.01em;margin:4px 3% 14px;text-wrap:balance}
+.d5 .d5-q.long{font-size:clamp(20px,4.6vw,30px);line-height:1.2}
+.d5 .d5-q.short{font-size:clamp(46px,13vw,88px);line-height:1;margin-bottom:24px}
+.d5 .d5-who{text-align:center;font:400 15.5px/1.45 var(--body);color:var(--ink);margin:0 4% 8px;padding-top:11px;background:linear-gradient(var(--d5gold),var(--d5gold)) top center/90px 3px no-repeat}
+.d5 .d5-who b{font:900 13px/1.3 var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.d5 .d5-src{text-align:center;margin:0 3%;font-size:12.5px;font-style:italic;color:var(--ink-mid)}
+.d5 .d5-next{display:block !important;align-self:center;margin:12px 0 2px;cursor:pointer;font:800 11px/1 var(--display);letter-spacing:.16em;text-transform:uppercase;color:var(--ink);border-bottom:2px solid var(--d5gold);padding-bottom:3px}
+.d5 .d5-next:hover{color:var(--red)}
+.d5 .d5-fine{text-align:center;margin:10px 4% 0;font-size:11.5px;font-style:italic;color:var(--ink-mid)}
+/* plays in turn */
+@keyframes d5show{0%{opacity:0;visibility:visible;transform:translateY(6px)}2%{opacity:1;transform:none}18.5%{opacity:1;visibility:visible}20%,100%{opacity:0;visibility:hidden}}
+@keyframes d5tab{0%,19.8%{background:var(--ink);color:var(--paper)}20%,100%{background:var(--paper);color:var(--ink)}}
+@keyframes d5bar{0%{transform:scaleX(0)}19.8%{transform:scaleX(1)}20%,100%{transform:scaleX(0)}}
+.d5 .d5-s,.d5 .d5-tabs label,.d5 .d5-tabs label::after{animation:d5show calc(var(--d5t)*5) linear infinite}
+.d5 .d5-tabs label{animation-name:d5tab}
+.d5 .d5-tabs label::after{animation-name:d5bar}
+.d5 .d5-s:nth-child(2),.d5 .d5-tabs label:nth-child(2),.d5 .d5-tabs label:nth-child(2)::after{animation-delay:calc(var(--d5t)*1)}
+.d5 .d5-s:nth-child(3),.d5 .d5-tabs label:nth-child(3),.d5 .d5-tabs label:nth-child(3)::after{animation-delay:calc(var(--d5t)*2)}
+.d5 .d5-s:nth-child(4),.d5 .d5-tabs label:nth-child(4),.d5 .d5-tabs label:nth-child(4)::after{animation-delay:calc(var(--d5t)*3)}
+.d5 .d5-s:nth-child(5),.d5 .d5-tabs label:nth-child(5),.d5 .d5-tabs label:nth-child(5)::after{animation-delay:calc(var(--d5t)*4)}
+.d5:hover .d5-s,.d5:hover .d5-tabs label,.d5:hover .d5-tabs label::after,.d5:focus-within .d5-s,.d5:focus-within .d5-tabs label,.d5:focus-within .d5-tabs label::after{animation-play-state:paused}
+/* chosen by hand: stop the show, keep the choice */
+.d5:has(.d5-r:checked) .d5-s,.d5:has(.d5-r:checked) .d5-tabs label,.d5:has(.d5-r:checked) .d5-tabs label::after{animation:none}
+.d5:has(#d5-1:checked) .d5-s:nth-child(1),.d5:has(#d5-2:checked) .d5-s:nth-child(2),.d5:has(#d5-3:checked) .d5-s:nth-child(3),.d5:has(#d5-4:checked) .d5-s:nth-child(4),.d5:has(#d5-5:checked) .d5-s:nth-child(5){opacity:1;visibility:visible}
+.d5:has(#d5-1:checked) .d5-tabs label:nth-child(1),.d5:has(#d5-2:checked) .d5-tabs label:nth-child(2),.d5:has(#d5-3:checked) .d5-tabs label:nth-child(3),.d5:has(#d5-4:checked) .d5-tabs label:nth-child(4),.d5:has(#d5-5:checked) .d5-tabs label:nth-child(5){background:var(--ink);color:var(--paper)}
+.d5:has(#d5-1:checked) .d5-tabs label:nth-child(1)::after,.d5:has(#d5-2:checked) .d5-tabs label:nth-child(2)::after,.d5:has(#d5-3:checked) .d5-tabs label:nth-child(3)::after,.d5:has(#d5-4:checked) .d5-tabs label:nth-child(4)::after,.d5:has(#d5-5:checked) .d5-tabs label:nth-child(5)::after{transform:none}
+.d5:has(#d5-1:focus-visible) .d5-tabs label:nth-child(1),.d5:has(#d5-2:focus-visible) .d5-tabs label:nth-child(2),.d5:has(#d5-3:focus-visible) .d5-tabs label:nth-child(3),.d5:has(#d5-4:focus-visible) .d5-tabs label:nth-child(4),.d5:has(#d5-5:focus-visible) .d5-tabs label:nth-child(5){outline:2px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.d5 .d5-s,.d5 .d5-tabs label,.d5 .d5-tabs label::after{animation:none !important}.d5:not(:has(.d5-r:checked)) .d5-s:nth-child(1){opacity:1;visibility:visible}.d5:not(:has(.d5-r:checked)) .d5-tabs label:nth-child(1){background:var(--ink);color:var(--paper)}}
+@media (max-width:560px){.d5 .d5-tabs{gap:3px;margin-inline:-9px}.d5 .d5-tabs label{padding:5px 0 6px;letter-spacing:-.025em;box-shadow:1px 1px 0 var(--rule)}.d5 .d5-s{padding-inline:0}.d5 .d5-who{font-size:14.5px;margin-inline:1%}}
+@media print{.d5 .d5-tabs,.d5 .d5-next,.d5 .d5-r{display:none !important}.d5 .d5-s{opacity:1 !important;visibility:visible !important;animation:none !important;grid-area:auto}}</style>
+  <p class="d5-dek" style="display:none">Five seats, five voices, fresh each morning. Tap a name, or let them speak in turn.</p>
+  <input class="d5-r" type="radio" name="d5" id="d5-1" aria-label="Mayor Daniela Fernández" style="display:none">
+  <input class="d5-r" type="radio" name="d5" id="d5-2" aria-label="Vice Mayor Gary Petersen" style="display:none">
+  <input class="d5-r" type="radio" name="d5" id="d5-3" aria-label="Council Member Adam Kline" style="display:none">
+  <input class="d5-r" type="radio" name="d5" id="d5-4" aria-label="Council Member Doug Fleming" style="display:none">
+  <input class="d5-r" type="radio" name="d5" id="d5-5" aria-label="Council Member Micayla Sortland" style="display:none">
+  <div class="d5-tabs" style="display:none"><label for="d5-1"><small>Mayor</small>Fernández</label><label for="d5-2"><small>Vice Mayor</small>Petersen</label><label for="d5-3"><small>Council</small>Kline</label><label for="d5-4"><small>Council</small>Fleming</label><label for="d5-5"><small>Council</small>Sortland</label></div>
+  <div class="d5-deck">
+    <figure class="d5-s">
+      <p class="d5-q">&ldquo;We were all lady leaders.&rdquo;</p>
+      <p class="d5-who"><b>Mayor Daniela Fernández</b>, on a county leadership panel she sat on with the chair of the Board of Supervisors and the mayors of Grass Valley and Truckee</p>
+      <p class="d5-src">City Council, Dec. 10, 2026 · <a href="https://www.youtube.com/watch?v=W2vPrF5tgFY&amp;t=1703s">watch at 28:23</a> · <a href="https://nevadacitynugget.com/meetings/council-2026-12-10.html">full transcript</a></p>
+      <label class="d5-next" for="d5-2" style="display:none">1 of 5 · Next, Petersen &#9656;</label>
+    </figure>
+    <figure class="d5-s">
+      <p class="d5-q">&ldquo;We&#x27;re so highly impacted by Victorian Christmas, which is going great guns this year.&rdquo;</p>
+      <p class="d5-who"><b>Vice Mayor Gary Petersen</b>, praising the Chamber&#x27;s new Hometown Christmas for locals on Spring Street</p>
+      <p class="d5-src">City Council, Dec. 10, 2026 · <a href="https://www.youtube.com/watch?v=W2vPrF5tgFY&amp;t=1464s">watch at 24:24</a> · <a href="https://nevadacitynugget.com/meetings/council-2026-12-10.html">full transcript</a></p>
+      <label class="d5-next" for="d5-3" style="display:none">2 of 5 · Next, Kline &#9656;</label>
+    </figure>
+    <figure class="d5-s">
+      <p class="d5-q short">&ldquo;Happily.&rdquo;</p>
+      <p class="d5-who"><b>Council Member Adam Kline</b>, when the mayor asked him to lead the Pledge of Allegiance</p>
+      <p class="d5-src">City Council, Dec. 10, 2026 · <a href="https://www.youtube.com/watch?v=W2vPrF5tgFY&amp;t=479s">watch at 7:59</a> · <a href="https://nevadacitynugget.com/meetings/council-2026-12-10.html">full transcript</a></p>
+      <label class="d5-next" for="d5-4" style="display:none">3 of 5 · Next, Fleming &#9656;</label>
+    </figure>
+    <figure class="d5-s">
+      <p class="d5-q">&ldquo;We were unsuccessful or they were unsuccessful, meaning we were unsuccessful, but it scored 87.5.&rdquo;</p>
+      <p class="d5-who"><b>Council Member Doug Fleming</b>, reporting that a state active transportation grant bid for Zion and Sacramento streets scored 87.5, with a cutoff of 94 this year</p>
+      <p class="d5-src">City Council, Dec. 10, 2026 · <a href="https://www.youtube.com/watch?v=W2vPrF5tgFY&amp;t=1893s">watch at 31:33</a> · <a href="https://nevadacitynugget.com/meetings/council-2026-12-10.html">full transcript</a></p>
+      <label class="d5-next" for="d5-5" style="display:none">4 of 5 · Next, Sortland &#9656;</label>
+    </figure>
+    <figure class="d5-s">
+      <p class="d5-q">&ldquo;December was our most successful repair cafe yet.&rdquo;</p>
+      <p class="d5-who"><b>Council Member Micayla Sortland</b>, thanking everyone who came to the year&#x27;s last Repair Café, held monthly since May</p>
+      <p class="d5-src">City Council, Dec. 10, 2026 · <a href="https://www.youtube.com/watch?v=W2vPrF5tgFY&amp;t=1632s">watch at 27:12</a> · <a href="https://nevadacitynugget.com/meetings/council-2026-12-10.html">full transcript</a></p>
+      <label class="d5-next" for="d5-1" style="display:none">5 of 5 · Next, Fernández &#9656;</label>
+    </figure>
+  </div>
+  <p class="d5-fine">Words as heard in the city's video via automatic captions; the video is the record. Quotes are picked to show what was said, flattering or not.</p>
 </div>
 
   <p class="ptr">Mayor Daniela Fernández · Vice Mayor Gary Petersen · Council Members Adam Kline, Doug Fleming and Micayla Sortland · City Manager Carrie J. Wright (appointed)</p>
