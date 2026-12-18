@@ -542,6 +542,16 @@
    "body": "Say you're reading the Blotter, hop over to the Visitor Guide to look something up, and come back: you used to land at the top of the paper and had to scroll to find your place. Not anymore. The Nugget now keeps your spot: come back from any other Nugget page and the paper opens right where you left off, with the stories you unfolded still unfolded. Want the top instead? The little slip at the foot of the screen has a Back to the Top button. It all stays in your own browser. nevadacitynugget.com",
    "link": "",
    "alt": "A cartoon newspaper in a black derby, with pie eyes, white gloves and big shoes, pressing one gloved finger on a gold-marked line of its own front page, a red silk bookmark ribbon hanging from its top fold, holding up a little signboard that reads Saved Your Spot"
+  },
+  {
+   "id": "0.9.44-holiday-happenings",
+   "version": "0.9.44",
+   "art": "0.9.44-holiday-happenings",
+   "head": "Hold the Phone, There's a Party Every Night!",
+   "deck": "The Visitor Guide now opens with a day-by-day calendar of holiday doings in Nevada City and Grass Valley, right through New Year's Day.",
+   "body": "Carols at the Miners Foundry, Little Women at the Nevada Theatre, the last Victorian Christmas, the ugly-sweater crawl, Christmas dinners and where to ring in 2027: it's all in one place now. Holiday Happenings sits at the top of the Nevada City Visitor Guide with a row for each day, and every morning the days gone by drop off. Every listing links straight to the folks putting it on. nevadacitynugget.com/visitor.html",
+   "link": "visitor.html",
+   "alt": "A cartoon tear-off desk calendar with pie eyes, white gloves and big shoes, wearing a paper party hat, strutting along with a string of colored Christmas lights over one shoulder and a champagne glass raised in the other hand"
   }
  ]
 }
