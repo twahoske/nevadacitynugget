@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-21",
+ "leads": [
+  {
+   "headline": "Snow Could Dust The Town This Morning, Then Three Freezing Nights",
+   "key": "52a382ab84",
+   "made": "2026-12-21T13:56:32+00:00",
+   "clara": {
+    "file": "lead-52a382ab84-clara.mp3",
+    "seconds": 203
+   },
+   "walt": {
+    "file": "lead-52a382ab84-walt.mp3",
+    "seconds": 220
+   }
+  }
+ ]
+}
