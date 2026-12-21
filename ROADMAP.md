@@ -955,6 +955,18 @@ Todd's new batch, grouped. Each item waits on his answers to the open questions 
     **Watch:** the repo's history grows about 2 MB a day; move the clips to outside storage (for example the
     Cloudflare account that runs the tally) if the repo gets heavy. **Next:** the top story of each section,
     then every story, then the podcast feed.
+    **Smoother reading, Dec 20, 2026 (Todd: Clara and Walt say "p ... m" with a gap, and the lead should read less
+    clunky out loud).** Done in `scripts/read_aloud.py`, no task-prompt change: (1) cleanup before the voices get
+    the text. Times become words ("8 p.m." reads "8 in the evening", "10 a.m." "10 in the morning", 12 p.m. "noon"),
+    so no a.m. or p.m. reaches the voice engine (the old script turned "PM" into "p.m.", which caused the gap);
+    also mph, percent, degrees, web addresses ("readynevadacounty dot org"), Dr., Jr., e.g., #, ", CA";
+    parentheses become a comma-set aside and semicolons a full stop. (2) An optional ear rewrite of the lead: if
+    the page carries `<script type="text/plain" id="lead-ear" data-headline="(exact lead headline)">` with
+    paragraphs separated by blank lines, Clara and Walt read that instead of the printed story (the cleanup still
+    runs on it, and it is ignored if the headline doesn't match). **Still to do:** add a line to the Morning
+    prompt so the task writes that block every day: short sentences, one idea each, times and numbers written
+    for the ear, no "according to" chains, same facts as the printed story. Note: the voices are Kokoro
+    (af_heart, am_michael), not ElevenLabs.
 
 ## Standing rules that don't change
 Accuracy over speed. Real sources, linked. Corrections printed, never silently rewritten.
