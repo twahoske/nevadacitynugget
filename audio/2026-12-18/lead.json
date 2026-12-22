@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-18",
+ "leads": [
+  {
+   "headline": "The City's Next Housing Target Is Three Times The Last One",
+   "key": "810f594151",
+   "made": "2026-12-18T13:56:39+00:00",
+   "clara": {
+    "file": "lead-810f594151-clara.mp3",
+    "seconds": 202
+   },
+   "walt": {
+    "file": "lead-810f594151-walt.mp3",
+    "seconds": 221
+   }
+  }
+ ]
+}

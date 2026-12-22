@@ -955,6 +955,55 @@ Todd's new batch, grouped. Each item waits on his answers to the open questions 
     **Watch:** the repo's history grows about 2 MB a day; move the clips to outside storage (for example the
     Cloudflare account that runs the tally) if the repo gets heavy. **Next:** the top story of each section,
     then every story, then the podcast feed.
+    **Smoother reading, Dec 20, 2026 (Todd: Clara and Walt say "p ... m" with a gap, and the lead should read less
+    clunky out loud).** Done in `scripts/read_aloud.py`, no task-prompt change: (1) cleanup before the voices get
+    the text. Times become words ("8 p.m." reads "8 in the evening", "10 a.m." "10 in the morning", 12 p.m. "noon"),
+    so no a.m. or p.m. reaches the voice engine (the old script turned "PM" into "p.m.", which caused the gap);
+    also mph, percent, degrees, web addresses ("readynevadacounty dot org"), Dr., Jr., e.g., #, ", CA";
+    parentheses become a comma-set aside and semicolons a full stop. (2) An optional ear rewrite of the lead: if
+    the page carries `<script type="text/plain" id="lead-ear" data-headline="(exact lead headline)">` with
+    paragraphs separated by blank lines, Clara and Walt read that instead of the printed story (the cleanup still
+    runs on it, and it is ignored if the headline doesn't match). **Still to do:** add a line to the Morning
+    prompt so the task writes that block every day: short sentences, one idea each, times and numbers written
+    for the ear, no "according to" chains, same facts as the printed story. Note: the voices are Kokoro
+    (af_heart, am_michael), not ElevenLabs.
+    **Voice engine decision (Todd, Dec 20, 2026: "let's stick with the free version for now").** Stay on Kokoro.
+    Revisit ElevenLabs only once the Nugget has income (item 40): first a side-by-side of the same lead read by
+    both, after the cleanup above is in, and if ElevenLabs wins clearly, use it for the lead story only.
+
+40. **Paying the Nugget's way: revenue ideas.** (Todd, Dec 20, 2026, voice chat: "where the main money is going
+    to be made is probably going to be through advertising"; "I'm just spitballing here.") A list of ideas, not
+    a plan yet. Paid placements still wait for the readership trigger and the rate card in item 37, and nothing
+    launches without the publisher's OK. Goal: cover running costs and pay for upgrades like ElevenLabs.
+    **The wall between ads and news:** sponsors never touch the news side, council and Planning Commission
+    coverage above all. Readers have to trust the stories aren't for sale.
+    - **Daily sponsor.** "Today's Nugget is brought to you by ..." One local sponsor a day, small price, easy
+      yes. Natural first buyers: the downtown merchants the publisher already knows through the Merchant Collective.
+    - **Elevation 2477 (cannabis dispensary).** Todd's top target: the name is Nevada City's elevation, and
+      "nugget" is a wink. Check first: California cannabis ad rules only allow ads where about 71.6% or more of
+      the audience is 21 or older, and the paper may need to show it. Confirm the current rule before selling.
+    - **Reader support.** A "buy the Nugget a coffee" button or a few dollars a month as a supporter. Rarely big
+      money, but enough for things like a paid voice.
+    - **Merch.** A Nugget hat first (the publisher owns a hat store); shirts, mugs later.
+    - **Legal notices.** Counties and courts pay papers to run public notices (fictitious business names,
+      probate, liens and sales). Needs the Nugget to be adjudicated a "newspaper of general circulation" by the
+      Superior Court, which takes a track record. Long-term, but steady money that keeps small papers alive.
+    - **Paid event listings.** Listing stays free; businesses can pay to feature theirs.
+    - **Classifieds and job posts.**
+    - **Sponsored weekly roundup.** "The Weekend in Nevada City, brought to you by ..."
+    - **The Nugget Smart Shopper.** (Todd: "I'm all in on that.") A revival of what the original Nugget became in
+      the 1940s and 50s, a classified shopping paper. Flat fee to list and a bit more to be featured; no cut of
+      sales, so no money for the goods passes through the Nugget (no payments, refunds or disputes).
+    - **Personals.** Old-school charm; a small town would read them for fun. Every ad screened by hand. Never
+      print a phone number or email: replies go through Nugget reply boxes ("reply to Box 42"). The easier version
+      is **Missed Connections** ("You, red scarf, Broad Street").
+    - **The back page.** City Pages style cheap text ads: musicians wanted, roommates, tarot and astrology,
+      healers, handymen, lessons, a guy who fixes old Volvos. Weird and local.
+    - **Adult and "saucy" listings, the line.** Fine: burlesque, lingerie shops, cheeky personals, adults-only
+      parties, kink and fetish nights, meetups, anything that advertises people getting together. Never: anything
+      that offers or hints at paying for sex (escorts, "massage" with a wink). That is what FOSTA-SESTA (2018)
+      makes a publisher liable for, and why Craigslist dropped its personals overnight. Get a lawyer's look
+      before this section opens.
 
 ## Standing rules that don't change
 Accuracy over speed. Real sources, linked. Corrections printed, never silently rewritten.

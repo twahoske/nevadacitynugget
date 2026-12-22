@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-17",
+ "leads": [
+  {
+   "headline": "Planners Weigh An 1856 Broad Street Building This Afternoon",
+   "key": "d62cd89ebf",
+   "made": "2026-12-17T13:56:26+00:00",
+   "clara": {
+    "file": "lead-d62cd89ebf-clara.mp3",
+    "seconds": 178
+   },
+   "walt": {
+    "file": "lead-d62cd89ebf-walt.mp3",
+    "seconds": 195
+   }
+  },
+  {
+   "headline": "Planners Weigh An 1856 Broad Street Building This Afternoon",
+   "key": "509309079e",
+   "made": "2026-12-18T01:56:16+00:00",
+   "clara": {
+    "file": "lead-509309079e-clara.mp3",
+    "seconds": 185
+   },
+   "walt": {
+    "file": "lead-509309079e-walt.mp3",
+    "seconds": 203
+   }
+  }
+ ]
+}
