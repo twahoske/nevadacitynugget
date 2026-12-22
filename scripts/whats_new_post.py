@@ -401,23 +401,32 @@ def publish(item, slot, dry_run=False):
                    f"cards/{key}-caption.txt": cap.encode()}, f"Cards for What's New {item['id']}")
     time.sleep(20)
     results, errors = dict(done), []
-    if not done.get("feed"):
-        try:
-            results["feed"] = sp.post(token, uid, sp.RAW + feed_rel, cap)
-        except Exception as err:
-            errors.append(f"feed: {err}")
-    if not done.get("story"):
-        try:
-            results["story"] = sp.post(token, uid, sp.RAW + story_rel, story=True)
-        except Exception as err:
-            errors.append(f"story: {err}")
-    if "facebook" in wanted() and not done.get("facebook"):
-        try:
-            results["facebook"] = sp.post_facebook(token, sp.RAW + feed_rel,
-                                                   cap.replace("nevadacitynugget.com/", "https://nevadacitynugget.com/")
-                                                      .replace("nevadacitynugget.com (link in bio)", "https://nevadacitynugget.com"))
-        except Exception as err:
-            errors.append(f"facebook: {err}")
+    fb_cap = (cap.replace("nevadacitynugget.com/", "https://nevadacitynugget.com/")
+                 .replace("nevadacitynugget.com (link in bio)", "https://nevadacitynugget.com"))
+    # Meta sometimes answers 500 "unknown/unexpected error, retry later" (codes 1
+    # and 2) for a few minutes at a time. Try the missing parts again once after a
+    # pause before failing the run, so one hiccup doesn't drop a post.
+    for attempt in range(2):
+        errors = []
+        if not results.get("feed"):
+            try:
+                results["feed"] = sp.post(token, uid, sp.RAW + feed_rel, cap)
+            except Exception as err:
+                errors.append(f"feed: {err}")
+        if not results.get("story"):
+            try:
+                results["story"] = sp.post(token, uid, sp.RAW + story_rel, story=True)
+            except Exception as err:
+                errors.append(f"story: {err}")
+        if "facebook" in wanted() and not results.get("facebook"):
+            try:
+                results["facebook"] = sp.post_facebook(token, sp.RAW + feed_rel, fb_cap)
+            except Exception as err:
+                errors.append(f"facebook: {err}")
+        if not errors or attempt or not all(re.search(r"\(code [12],", e) for e in errors):
+            break
+        print("Meta asked us to retry later; trying the missing parts again in 90 seconds", flush=True)
+        time.sleep(90)
     if results != done:
         results["at"] = now.isoformat(timespec="minutes")
         sp.push_files({f"posted/{key}.json": (json.dumps(results, indent=1) + "\n").encode()},
