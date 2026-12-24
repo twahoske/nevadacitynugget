@@ -1,0 +1,46 @@
+name: How-To video post
+
+# One How to Use The Nugget video on Instagram and Facebook each Monday and Thursday,
+# aimed at 12:30 PM Pacific (window 12:30-2:45 PM), from Dec 24 2026 (Todd's plan, Dec 23).
+# Order and captions: social/howto/queue.json. GitHub's timers run late, so there are
+# several, and any push to main inside the window is also a chance; one video a day at most.
+# A manual run is a dry run unless unticked, and keeps to the same days and window.
+on:
+  push:
+    branches: [main]
+  schedule:
+    # 12:32 PM on, Pacific Standard Time (the plan ends before clocks change)
+    - cron: "32 20 * * 1,4"
+    - cron: "47 20 * * 1,4"
+    - cron: "7 21 * * 1,4"
+    - cron: "32 21 * * 1,4"
+    - cron: "2 22 * * 1,4"
+    - cron: "27 22 * * 1,4"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (post nothing)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: howto-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'yes' || 'no' }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: gate
+        run: python3 scripts/howto_post.py gate
+      - if: steps.gate.outputs.go == 'yes'
+        run: python3 scripts/howto_post.py publish

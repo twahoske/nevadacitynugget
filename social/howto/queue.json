@@ -1,0 +1,50 @@
+{
+ "start": "2026-12-24",
+ "end": "2027-02-15",
+ "weekdays": [
+  0,
+  3
+ ],
+ "videos": [
+  {
+   "n": 7,
+   "title": "When the Power's Out",
+   "caption": "Storm coming? Open the Lite Edition once while you have signal, and your phone keeps the last copy. Emergency numbers, outage and road links, and KVMR 89.5, all on one small page.\n\nnevadacitynugget.com/lite\n\nIn an emergency, call 911.\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
+  },
+  {
+   "n": 1,
+   "title": "Finding Your Way",
+   "caption": "New to the Nugget? Here is the whole paper in about a minute. Free, every morning by six, at nevadacitynugget.com.\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
+  },
+  {
+   "n": 2,
+   "title": "Never Miss a Morning",
+   "caption": "Two easy ways to get every paper: by email, or right on your phone's home screen. Free either way.\n\nnevadacitynugget.com/subscribe.html\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
+  },
+  {
+   "n": 3,
+   "title": "Hear It Read",
+   "caption": "Hands full? Clara or Walt will read you the lead story. Pour the coffee and press play.\n\nnevadacitynugget.com\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
+  },
+  {
+   "n": 4,
+   "title": "Wire It to a Friend",
+   "caption": "Read something a neighbor should see? Every section has a Wire button. Who are you sending today's paper to?\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
+  },
+  {
+   "n": 5,
+   "title": "Just Visiting?",
+   "caption": "Parking, restrooms, supper and a place to stay. Send this to whoever is coming to see you.\n\nnevadacitynugget.com/visitor.html\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
+  },
+  {
+   "n": 6,
+   "title": "Strike Gold",
+   "caption": "Two gold nuggets are hidden in the paper every day. Cash value, nil. Bragging rights, considerable. How many have you found?\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
+  },
+  {
+   "n": 8,
+   "title": "Dig in the Archive",
+   "caption": "Missed a day? The back issues are all here, and there is a little filing drawer full of old clippings at the foot of the page.\n\nnevadacitynugget.com/editions\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
+  }
+ ]
+}
