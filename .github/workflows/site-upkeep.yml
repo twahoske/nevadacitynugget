@@ -5,7 +5,7 @@ name: Site upkeep
 on:
   push:
     branches: [main]
-    paths: ["**.html", "scripts/**", ".github/workflows/site-upkeep.yml"]
+    paths: ["**.html", "!weather/**", "scripts/**", ".github/workflows/site-upkeep.yml"]
   workflow_dispatch:
 
 permissions:

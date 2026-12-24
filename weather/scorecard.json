@@ -1,0 +1,7 @@
+{
+ "_about": "Keeping Score ledger, written by scripts/forecast_scorecard.py. Forecasts are recorded once and never rewritten. 'storms' names a storm by hand; its fc_lo, fc_hi (inches) and fc_src may be set by hand too, otherwise they fill in from the recorded forecast.",
+ "days": {},
+ "storms": [
+  {"id": "christmas-2026", "name": "The Christmas Storms", "start": "2026-12-24", "end": "2026-12-27"}
+ ]
+}

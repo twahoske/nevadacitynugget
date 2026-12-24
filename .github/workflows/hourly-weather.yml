@@ -1,0 +1,43 @@
+name: Hourly weather
+
+# Around the clock, once an hour: draw weather/ (the Hour by Hour page and the front-page card)
+# from the National Weather Service. GitHub may start a scheduled run some minutes late.
+on:
+  schedule:
+    - cron: "7 * * * *"
+  push:
+    branches: [main]
+    paths: ["scripts/hourly_weather.py", "scripts/wx_art.py", ".github/workflows/hourly-weather.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hourly-weather
+  cancel-in-progress: false
+
+jobs:
+  weather:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 scripts/hourly_weather.py
+      - name: Content guard
+        run: python3 scripts/content_guard.py
+      - name: Commit if anything changed
+        run: |
+          if [ -n "$(git status --porcelain weather)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add weather
+            git commit -m "Hourly weather"
+            # The publisher can push in the same second; retry instead of failing.
+            for attempt in 1 2 3 4 5; do
+              git pull --rebase origin main
+              if git push origin HEAD:main; then exit 0; fi
+              sleep $((attempt * 3))
+            done
+            exit 1
+          fi

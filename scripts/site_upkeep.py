@@ -144,6 +144,8 @@ def fix_edition(path, editions, tags=()):
         new = set_head_tag(new, pattern, tag, r'<meta name="viewport"[^>]*>')
     new = new.replace('<link rel="icon" href="favicon.svg"', '<link rel="icon" href="/favicon.svg"', 1)
     new = root_links(new)
+    # The hourly weather card always shows the present hour, so it has no place in a past edition.
+    new = re.sub(r"<!--WXCARD-->.*?<!--/WXCARD-->\n?", "", new, flags=re.S)
 
     day = folio_date(new)
     heads = headlines(new)
@@ -509,6 +511,9 @@ def main():
     for i, (loc, lastmod, freq, prio) in enumerate(urls):
         if loc == f"{SITE}visitor.html" and not lastmod:
             urls[i] = (loc, iso(today) if today else None, freq, prio)
+    # Keeping Score: scripts/forecast_scorecard.py owns the page, tags and all.
+    if (ROOT / "weather" / "scorecard.html").exists():
+        urls.append((f"{SITE}weather/scorecard.html", None, "daily", "0.6"))
     holiday = (f"{SITE}victorian-christmas-og.png",
                "A gas lamp wrapped in cedar and a red bow on a snowy night in Nevada City")
     for landing in ("join", "hello", "visit", "xmas", "radio"):
@@ -519,6 +524,9 @@ def main():
     # The Lite Edition: rebuilt from today's paper on every publish. It skips fix_page on purpose
     # (no font hints or extra tags on a page meant for one bar of signal).
     lite_edition.build(ROOT)
+    # Hour by Hour weather: scripts/hourly_weather.py owns the page, tags and all.
+    if (ROOT / "weather" / "index.html").exists():
+        urls.insert(1, (f"{SITE}weather/", None, "hourly", "0.8"))
     urls.insert(1, (f"{SITE}lite/", iso(today) if today else None, "hourly", "0.7"))
 
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',

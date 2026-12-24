@@ -1,0 +1,44 @@
+name: Forecast scorecard
+
+# Keeping Score: writes down each morning's National Weather Service forecast for Nevada City, then
+# scores it when the town's cooperative observer reports. Most runs find nothing new and commit nothing.
+# GitHub's timer can run hours late, so each hourly publish of the paper is also a chance to run.
+on:
+  schedule:
+    - cron: "23 * * * *"
+  push:
+    branches: [main]
+    paths: ["index.html", "scripts/forecast_scorecard.py", ".github/workflows/forecast-scorecard.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: forecast-scorecard
+  cancel-in-progress: false
+
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 scripts/forecast_scorecard.py
+      - name: Content guard
+        run: python3 scripts/content_guard.py
+      - name: Commit if anything changed
+        run: |
+          if [ -n "$(git status --porcelain weather)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add weather/scorecard.json weather/scorecard.html weather/scorecard-card.svg
+            git commit -m "Forecast scorecard"
+            # The publisher can push in the same second; retry instead of failing.
+            for attempt in 1 2 3 4 5; do
+              git pull --rebase origin main
+              if git push origin HEAD:main; then exit 0; fi
+              sleep $((attempt * 3))
+            done
+            exit 1
+          fi

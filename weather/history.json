@@ -1,0 +1,21 @@
+{
+ "_about": "Rolling log kept by scripts/hourly_weather.py. obs_*: observed at the station named, from midnight to midnight Pacific (obs_n readings). fc_*: the National Weather Service forecast for that day as it stood at fc_set (first hourly run after 5 AM Pacific). Temperatures in F, precipitation in inches. Precipitation is null when the station did not report it.",
+ "days": {
+  "2026-12-22": {
+   "obs_final": true,
+   "obs_hi": 41,
+   "obs_lo": 28,
+   "obs_n": 63,
+   "obs_precip_in": null,
+   "obs_station": "KGOO"
+  },
+  "2026-12-23": {
+   "obs_final": false,
+   "obs_hi": 45,
+   "obs_lo": 28,
+   "obs_n": 58,
+   "obs_precip_in": null,
+   "obs_station": "KGOO"
+  }
+ }
+}
