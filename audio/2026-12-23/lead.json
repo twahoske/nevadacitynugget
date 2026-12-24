@@ -13,6 +13,19 @@
     "file": "lead-a8a9d6b517-walt.mp3",
     "seconds": 230
    }
+  },
+  {
+   "headline": "One More Frosty Day, Then Rain For Christmas",
+   "key": "c62516a95f",
+   "made": "2026-12-24T00:56:14+00:00",
+   "clara": {
+    "file": "lead-c62516a95f-clara.mp3",
+    "seconds": 299
+   },
+   "walt": {
+    "file": "lead-c62516a95f-walt.mp3",
+    "seconds": 327
+   }
   }
  ]
 }
