@@ -1,0 +1,12 @@
+WHAT'S NEW AT THE NUGGET ✱ v0.9.41
+
+STEP RIGHT IN, EVERY READER!
+
+A paper is only as good as the folks who can read it. This week the Nugget held the door: screen readers get a main region, a skip-to-the-news link and buttons that say what they do; keyboard readers get a bold red ring that shows where they are; and if your device asks for less motion, every flourish holds still. Something still in your way? Write news@nevadacitynugget.com and it gets fixed. nevadacitynugget.com/standards.html#accessibility
+
+See it: nevadacitynugget.com/standards.html#accessibility
+Every change, big and small: nevadacitynugget.com/release-notes.html
+
+The Nevada City Nugget is free, every morning by 6. Still in beta, still adding things.
+
+#NevadaCity #NevadaCityCA #NevadaCounty #GoldCountry #LocalNews
