@@ -535,7 +535,6 @@ def render_page(data, now, stale_since=None):
     obs = data.get("now")
     first = hours[0]
     gen = iso(data["generated"]).astimezone(PT)
-    nxt = (gen + dt.timedelta(hours=1)).replace(minute=0)
     parts = []
 
     # warnings
@@ -735,7 +734,7 @@ def render_page(data, now, stale_since=None):
   <h1>Hour by Hour</h1>
   <p class="motto">Nevada City Weather, Set Fresh Every Hour</p>
 </div>
-<p class="stamp">Set at <b>{esc(clock(gen))}</b>, {esc(gen.strftime("%A, %B %-d"))} · next about {esc(clock(nxt))}</p>
+<p class="stamp">Set at <b>{esc(clock(gen))}</b>, {esc(gen.strftime("%A, %B %-d"))}</p>
 {stale}
 <a class="back" href="/">◂ Back to Today's Paper</a>
 
