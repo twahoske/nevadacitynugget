@@ -582,6 +582,13 @@
    "body": "New at the Nugget: How to Use The Nugget, eight short videos, most about half a minute. Find your way around the front page, get the paper every morning, hear it read aloud, wire a story to a friend, find the hidden gold and more. nevadacitynugget.com/howto.html",
    "link": "howto.html",
    "alt": "A cartoon hand-cranked movie camera with pie eyes, white gloves and big shoes, two film reels on its head like ears, cranking away with one glove and waving with the other while a curl of film unspools beside it"
+  },
+  {
+   "id": "0.9.47-more-sources",
+   "version": "0.9.47",
+   "skip": true,
+   "head": "More Places the Nugget Checks",
+   "note": "Sources housekeeping, like the Sierra Sun in 0.9.21; left out of social posts."
   }
  ]
 }
