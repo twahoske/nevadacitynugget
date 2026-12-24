@@ -52,7 +52,7 @@ def main():
     if fa and "https://buttondown.com" in fa.group(1) and "'self'" not in fa.group(1).split():
         problems.append("index.html: CSP form-action must include 'self' as well as https://buttondown.com "
                         "(Buttondown redirects signups back to subscribe-check.html)")
-    pages = sorted(ROOT.glob("*.html")) + sorted((ROOT / "editions").glob("*.html")) + sorted((ROOT / "meetings").glob("*.html")) + sorted((ROOT / "daytrip").glob("*.html")) + sorted((ROOT / "lite").glob("*.html"))
+    pages = sorted(ROOT.glob("*.html")) + sorted((ROOT / "editions").glob("*.html")) + sorted((ROOT / "meetings").glob("*.html")) + sorted((ROOT / "daytrip").glob("*.html")) + sorted((ROOT / "lite").glob("*.html")) + sorted((ROOT / "weather").glob("*.html"))
     for page in pages:
         html = page.read_text(encoding="utf-8")
         name = page.relative_to(ROOT)

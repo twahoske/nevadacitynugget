@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A cartoon rain cloud with pie eyes, white gloves and big shoes, striding along in the drizzle and holding up a gold pocket watch"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M22 180H178" stroke-width="2.5"/>
+<path d="M50 126l-5 14M150 124l-5 14M66 144l-5 14M136 146l-5 14M34 108l-4 12M172 128l-4 12" stroke="#3f6079" stroke-width="4"/>
+<path d="M88 118Q84 142 76 162M112 118Q118 140 128 158" stroke-width="5"/>
+<path d="M78 160q-22 -2 -24 14q0 5 6 5h22q5 0 4 -6z" fill="#7e2a18"/><path d="M124 156q22 -4 27 11q1 6 -5 7l-21 3q-5 0 -5 -6z" fill="#7e2a18"/>
+<path d="M46 92Q26 98 28 116" stroke-width="5"/><path d="M152 84Q172 78 168 56" stroke-width="5"/>
+<g fill="#f3ecd9"><circle cx="28" cy="120" r="8"/><path d="M22 116q-6 2 -5 8" /></g>
+<g stroke-width="7"><circle cx="66" cy="86" r="26"/><circle cx="100" cy="68" r="34"/><circle cx="134" cy="86" r="25"/><circle cx="84" cy="98" r="24"/><circle cx="116" cy="98" r="24"/></g><g fill="#faf6ea" stroke="none"><circle cx="66" cy="86" r="26"/><circle cx="100" cy="68" r="34"/><circle cx="134" cy="86" r="25"/><circle cx="84" cy="98" r="24"/><circle cx="116" cy="98" r="24"/></g>
+<path d="M112 112h24M122 105h18" stroke-width="2" opacity=".5"/>
+<ellipse cx="88" cy="76" rx="8" ry="13" fill="#fff" stroke-width="2.5"/><ellipse cx="110" cy="76" rx="8" ry="13" fill="#fff" stroke-width="2.5"/>
+<path d="M90 80m-5 0a5 7 0 1 0 10 0a5 7 0 1 0 -10 0zM112 80m-5 0a5 7 0 1 0 10 0a5 7 0 1 0 -10 0z" fill="#201c13" stroke="none"/>
+<path d="M90 80l7 -7v5zM112 80l7 -7v5z" fill="#fff" stroke="none"/>
+<path d="M80 97Q99 116 120 96Q100 104 80 97Z" fill="#7e2a18" stroke-width="3"/><circle cx="74" cy="94" r="6" fill="#c0533a" opacity=".5" stroke="none"/><circle cx="128" cy="92" r="6" fill="#c0533a" opacity=".5" stroke="none"/>
+<circle cx="166" cy="32" r="19" fill="#d9ab4a"/><circle cx="166" cy="32" r="13" fill="#faf6ea" stroke-width="2"/><path d="M166 32V23M166 32l6 4" stroke-width="2.5"/><path d="M166 13V8M162 6h8" stroke-width="3"/>
+<circle cx="168" cy="55" r="8" fill="#f3ecd9"/><path d="M161 52q-5 -4 -3 -9M174 50q5 -3 4 -8" stroke-width="3"/>
+</g></svg>
