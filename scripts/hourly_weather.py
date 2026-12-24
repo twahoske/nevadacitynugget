@@ -465,6 +465,7 @@ ol.wx-days .dn{font-family:var(--display);font-weight:800;font-size:15px;line-he
 ol.wx-days .dn small{display:block;margin-top:3px;font-weight:600;font-size:11.5px;color:var(--ink-mid);letter-spacing:.04em}
 ol.wx-days .wi{width:40px;height:40px}
 ol.wx-days .ds{font-size:14.5px;line-height:1.3}
+ol.wx-days .ds small{display:block;font-size:13px;color:var(--rain)}
 ol.wx-days .ds .p{color:var(--rain);font-weight:600;white-space:nowrap}
 ol.wx-days .rng{display:flex;align-items:center;gap:7px;font-family:var(--display);font-weight:800;font-size:15px;white-space:nowrap}
 ol.wx-days .rng .lo{color:var(--ink-mid);min-width:2em;text-align:right}
@@ -654,7 +655,9 @@ def render_page(data, now, stale_since=None):
         name = main["name"] if main["name"] in ("Today", "Tonight", "This Afternoon", "Overnight") else t.strftime("%A")
         hi = dd["temp"] if dd else None
         lo = nn["temp"] if nn else None
-        pop = max((p["pop"] for p in (dd, nn) if p), default=0)
+        pop = main["pop"]
+        # A dry day with a wet night says so, instead of pinning the night's chance on the day.
+        after = f'Night: {nn["short"]}, {nn["pop"]}%' if dd and nn and nn["pop"] >= max(pop + 20, 30) else ""
         if hi is not None and lo is not None:
             l, r = (lo - tlo) / tspan * 100, (hi - tlo) / tspan * 100
             bar = f'<span class="bar" aria-hidden="true"><span style="left:{l:.0f}%;right:{100 - r:.0f}%"></span></span>'
@@ -668,6 +671,7 @@ def render_page(data, now, stale_since=None):
             f'<li><span class="dn">{esc(name)}<small>{esc(t.strftime("%b %-d"))}</small></span>'
             f'{svg_glyph(main["kind"], dd is None, False)}'
             f'<span class="ds">{esc(main["short"])}{f" <span class=p>{pop}%</span>" if pop else ""}'
+            f'{f"<small>{esc(after)}</small>" if after else ""}'
             f'<span class="vh">, {said}{f", {pop} percent chance of rain or snow" if pop else ""}.</span></span>'
             f'<span class="rng" aria-hidden="true">{rng}</span></li>')
     parts.append('<section><h2 class="kicker"><span class="label">The Week Ahead</span></h2>'
@@ -831,6 +835,8 @@ def render_card(data, now, stale_since=None, phone=False):
     if data.get("amounts_ok", True) and water >= .01:
         amount = inches(round(water, 2)) + (" of rain" if snow < .1 else " of rain and melted snow")
         out.append(t(left if phone else x0 - 10, ty + 22, 14.5, "Coming: " + amount, "r"))
+    elif not any(h["pop"] for h in sub):
+        out.append(t(left if phone else x0 - 10, ty + 22, 14.5, "No rain or snow in the forecast", "r"))
     temps = [h["temp"] for h in sub]
     lo, spread = min(temps), max(max(temps) - min(temps), 6)
     step = (x1 - x0) / max(len(sub) - 1, 1)

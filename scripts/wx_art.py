@@ -174,10 +174,14 @@ def glyph(kind, night=False, face=False):
     p = []
     if kind == "clear":
         if night:
-            p.append(_moon(48, 50, 27))
+            if face:   # a round moon, so the whole face has somewhere to sit
+                p.append('<circle class="wi-moon" cx="48" cy="50" r="28"/>'
+                         '<path class="wi-hatch" d="M54 72A23 23 0 0 0 70 56M31 33a6 6 0 0 1 9 -4M60 31a4 4 0 1 0 5 5"/>')
+            else:
+                p.append(_moon(48, 50, 27))
             p.append(_star(80, 26, 6) + _star(84, 62, 4) + _star(20, 22, 3.5))
             if face:
-                p.append(_face(38, 50, .95, "sleepy"))
+                p.append(_face(48, 49, 1.25, "sleepy"))
         else:
             p.append(_sun(50, 50, 22))
             if face:
