@@ -509,6 +509,9 @@ def main():
     for i, (loc, lastmod, freq, prio) in enumerate(urls):
         if loc == f"{SITE}visitor.html" and not lastmod:
             urls[i] = (loc, iso(today) if today else None, freq, prio)
+    # Keeping Score: scripts/forecast_scorecard.py owns the page, tags and all.
+    if (ROOT / "weather" / "scorecard.html").exists():
+        urls.append((f"{SITE}weather/scorecard.html", None, "daily", "0.6"))
     holiday = (f"{SITE}victorian-christmas-og.png",
                "A gas lamp wrapped in cedar and a red bow on a snowy night in Nevada City")
     for landing in ("join", "hello", "visit", "xmas", "radio"):
