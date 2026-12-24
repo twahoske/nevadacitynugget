@@ -95,3 +95,18 @@ jobs:
           left=$(( next - $(date +%s) ))
           if [ "$left" -gt 0 ]; then sleep "$left"; fi
           gh workflow run hourly-weather.yml --repo "$GITHUB_REPOSITORY" --ref main -f relay=true
+      # GitHub's timers miss the How-To video window too (Dec 24 2026), so on Mondays and Thursdays
+      # the baton also starts that workflow when it lands inside the window (about 1 and 2 PM
+      # Pacific). howto_post.py still keeps to its days and window and posts one video a day at most.
+      - name: How-To video day? Start that workflow too
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          day=$(TZ=America/Los_Angeles date +%u)
+          mins=$(( 10#$(TZ=America/Los_Angeles date +%H) * 60 + 10#$(TZ=America/Los_Angeles date +%M) ))
+          if { [ "$day" = 1 ] || [ "$day" = 4 ]; } && [ "$mins" -ge 750 ] && [ "$mins" -le 885 ]; then
+            gh workflow run howto-post.yml --repo "$GITHUB_REPOSITORY" --ref main -f dry_run=false
+          else
+            echo "Not inside a How-To video window."
+          fi
