@@ -31,10 +31,6 @@ def wanted():
     return ["reel"] + ([] if token.startswith("IG") or not token else ["facebook"])
 
 
-def finished(rec):
-    return all(rec.get(k) for k in wanted())
-
-
 def save(name, rec, message):
     sp.push_files({f"posted/{name}.json": (json.dumps(rec, indent=1) + "\n").encode()}, message)
 
@@ -51,7 +47,10 @@ def choose(now, q, record=sp.record):
         if took and v["n"] != took:
             continue
         rec = record(f"howto-{v['n']}")
-        if not finished(rec) and any(not rec.get(k) and not rec.get(k + "_trying") for k in wanted()):
+        # A new day takes only a video nothing has gone out for, so a part Meta keeps
+        # refusing (say, video on the Facebook Page) can't hold the series on one video.
+        started = any(rec.get(k) or rec.get(k + "_trying") for k in wanted())
+        if (took or not started) and any(not rec.get(k) and not rec.get(k + "_trying") for k in wanted()):
             return v, f"No. {v['n']}, {v['title']}"
     return None, "today's video is done" if took else "every How-To video has been posted"
 
