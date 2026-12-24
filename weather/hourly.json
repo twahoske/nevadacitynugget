@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T05:49:50.392554+00:00",
- "ok": "2026-12-24T05:49:50.392554+00:00",
+ "generated": "2026-12-24T06:00:18.569511+00:00",
+ "ok": "2026-12-24T06:00:18.569511+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-23T21:01:11+00:00",
@@ -16,19 +16,6 @@
   "rh": 70
  },
  "hours": [
-  {
-   "t": "2026-12-23T21:00:00-08:00",
-   "temp": 36,
-   "pop": 0,
-   "rh": 82,
-   "wind": "1",
-   "dir": "ESE",
-   "short": "Mostly Cloudy",
-   "kind": "mostly",
-   "night": true,
-   "rain_in": 0.0,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-23T22:00:00-08:00",
    "temp": 36,
@@ -2048,12 +2035,12 @@
  "days": [
   {
    "name": "Tonight",
-   "t": "2026-12-23T19:00:00-08:00",
+   "t": "2026-12-23T18:00:00-08:00",
    "day": false,
    "temp": 35,
    "pop": 0,
    "short": "Areas Of Frost",
-   "detail": "Areas of frost before 2am. Mostly cloudy. Low around 35, with temperatures rising to around 37 overnight. East southeast wind around 1 mph.",
+   "detail": "Areas of frost between 7pm and 2am. Mostly cloudy. Low around 35, with temperatures rising to around 37 overnight. East southeast wind around 1 mph.",
    "kind": "mostly"
   },
   {
