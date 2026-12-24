@@ -109,6 +109,21 @@ def per_hour(layer, factor=1.0):
     return out
 
 
+def blocks(layer, now, factor=1 / 25.4):
+    """The Weather Service gives amounts for spans of hours (often six), not for single hours.
+    Keep its spans, so no single hour is shown an amount it was never given."""
+    out = []
+    for v in (layer or {}).get("values", []):
+        if v.get("value") is None:
+            continue
+        start, dur = v["validTime"].split("/")
+        t0 = iso(start)
+        t1 = t0 + dt.timedelta(hours=max(1, duration_hours(dur)))
+        if t1 > now:
+            out.append({"t": t0.isoformat(), "end": t1.isoformat(), "in": round(v["value"] * factor, 3)})
+    return out
+
+
 def num(x):
     if isinstance(x, dict):
         return x.get("value")
@@ -221,6 +236,7 @@ def collect(now):
         "office": pt.get("gridId"), "grid": f'{pt.get("gridId")} {pt.get("gridX")},{pt.get("gridY")}',
         "updated": hourly.get("updateTime") or hourly.get("updated"),
         "now": obs, "hours": hours, "days": days, "alerts": warn, "alerts_ok": alerts_ok, "amounts_ok": bool(rain),
+        "rain_spans": blocks(grid.get("quantitativePrecipitation"), now), "snow_spans": blocks(grid.get("snowfallAmount"), now),
     }, obs_list, rain, snow
 
 
@@ -328,7 +344,7 @@ def when(t, now):
     """'10 AM Sunday', or '4 PM today' / 'tomorrow'."""
     lt, ln = t.astimezone(PT), now.astimezone(PT)
     if lt.date() == ln.date():
-        day = "today"
+        day = "tonight" if lt.hour >= 18 else "today"
     elif lt.date() == ln.date() + dt.timedelta(days=1):
         day = "tomorrow"
     else:
@@ -383,6 +399,7 @@ h1{font-family:var(--display);font-weight:900;font-size:clamp(34px,9vw,60px);lin
 .kicker{display:flex;align-items:center;gap:14px;margin:0}
 .kicker::before,.kicker::after{content:"";height:3px;border-block:1px solid var(--ink);flex:1}
 .kicker .label{font-family:var(--display);font-weight:800;font-size:13px;letter-spacing:.3em;text-transform:uppercase;white-space:nowrap}
+@media (max-width:400px){.kicker{gap:8px}.kicker .label{letter-spacing:.16em}}
 section{display:flex;flex-direction:column;gap:12px}
 p{margin:0}
 .back{display:block;text-align:center;font-family:var(--display);font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;border:2px solid var(--ink);padding:7px 10px;text-decoration:none}
@@ -451,13 +468,26 @@ ol.wx-hours .h{font-family:var(--display);font-weight:800;font-size:11.5px;lette
 ol.wx-hours .wi{width:36px;height:36px}
 ol.wx-hours .p{color:var(--rain);font-weight:600}
 ol.wx-hours .w{color:var(--ink-mid);font-size:11.5px;white-space:nowrap}
-ol.wx-hours .amt{font-size:11px;color:var(--rain);font-weight:600;min-height:1.2em}
-ol.wx-hours .amt.sn{color:var(--ink)}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .swipe{font-size:12.5px;font-style:italic;color:var(--ink-mid);text-align:right;margin-top:-6px}
 .key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12.5px;color:var(--ink-mid);justify-content:center}
 .key i{display:inline-block;width:14px;height:10px;vertical-align:middle;margin-right:5px}
 .key .k1{background:var(--rain)}.key .k2{border-top:3px solid var(--ink);height:0;width:16px}.key .k3{background:var(--panel);border:1px solid var(--rule)}
+/* when it falls */
+.wx-when{font-family:var(--display);font-weight:900;font-size:clamp(21px,5.2vw,31px);line-height:1.12;text-align:center;text-wrap:balance;margin:2px 0 0}
+.wx-wet{display:block;width:100%;height:auto;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.wx-wet.ph{display:none}
+@media (max-width:600px){.wx-wet{display:none}.wx-wet.ph{display:block}}
+.wx-wet text{font-family:var(--display);font-weight:800;fill:var(--ink)}
+.wx-wet .ax,.wx-wet .hr{fill:var(--ink-mid);font-weight:600}
+.wx-wet .night{fill:var(--panel)}
+.wx-wet .grid{stroke:var(--rule-soft);stroke-width:1}.wx-wet .base{stroke:var(--ink);stroke-width:1.5}
+.wx-wet .day{stroke:var(--ink);stroke-width:1.5;stroke-dasharray:2 3}
+.wx-wet .rn{fill:var(--rain);fill-opacity:.42}.wx-wet .sn{fill:var(--cloud);stroke:none}
+.wx-wet .edge{fill:none;stroke:var(--rain);stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}
+.wx-wet .fl{stroke:var(--rain);stroke-width:1.6;stroke-linecap:round;fill:none}
+.wx-wet .box{fill:var(--rain)}.wx-wet .boxs{fill:var(--cloud);stroke:var(--rain);stroke-width:2}
+.wx-wet .bt{fill:var(--paper)}
 /* the week */
 ol.wx-days{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 ol.wx-days li{display:grid;grid-template-columns:5.6em 40px 1fr auto;gap:4px 12px;align-items:center;padding:8px 2px;border-bottom:1px solid var(--rule-soft)}
@@ -527,6 +557,145 @@ def chart(hours):
         out.append(f'<text class="tlab" x="{x:.1f}" y="{yy - 9:.1f}">{hours[i]["temp"]}°</text>')
     out.append("</svg>")
     return "".join(out)
+
+
+def fraction(span, a, b):
+    """Share of a span that falls between a and b."""
+    s, e = iso(span["t"]), iso(span["end"])
+    both = (min(e, b) - max(s, a)).total_seconds()
+    return max(both, 0) / (e - s).total_seconds()
+
+
+def wet_kind(hours):
+    kinds = {h["kind"] for h in hours}
+    snow = bool(kinds & {"snow", "mix"})
+    rain = bool(kinds & {"rain", "showers", "thunder", "mix"})
+    return "Rain and snow" if snow and rain else "Snow" if snow else "Rain" if rain else "Rain or snow"
+
+
+def wet_spell(hours):
+    """The first stretch when rain or snow is likely (55%+), else a chance (20%+): (words, first, end) or None."""
+    for floor, word in ((55, "likely"), (20, "possible")):
+        i = next((i for i, h in enumerate(hours) if h["pop"] >= floor), None)
+        if i is None:
+            continue
+        j = i
+        while j < len(hours) and hours[j]["pop"] >= floor:
+            j += 1
+        return f"{wet_kind(hours[i:j])} {word}", hours[i], hours[j] if j < len(hours) else None
+    return None
+
+
+def spell_words(spell, hours, now, short=False):
+    words, first, end = spell
+    t0 = iso(first["t"])
+    running = first is hours[0]
+    a = "" if running else f" from {hlabel(t0.astimezone(PT)) if short else when(t0, now)}"
+    if not end:
+        return f"{words}{a or ' now'}{'' if short else ', and on past this chart'}"
+    t1 = iso(end["t"])
+    same = t0.astimezone(PT).date() == t1.astimezone(PT).date()
+    b = hlabel(t1.astimezone(PT)) if short or (same and not running) else when(t1, now)
+    b = b.replace("Midnight", "midnight").replace("Noon", "noon")
+    a = a.replace("Midnight", "midnight").replace("Noon", "noon")
+    return f"{words}{a} until {b}" if running else f"{words}{a} to {b}"
+
+
+def area(points, base):
+    return (f"M{points[0][0]:.1f} {base}L" + " ".join(f"{x:.1f} {y:.1f}" for x, y in points)
+            + f"L{points[-1][0]:.1f} {base}Z")
+
+
+def wet_graph(data, hours, phone=False):
+    """Chance of rain or snow as a filled curve over the hours, with the amounts expected beneath
+    it in the Weather Service's own spans of time."""
+    W = 360 if phone else 760
+    x0, x1, top, base = 8, W - (42 if phone else 52), 26, 150
+    n = len(hours)
+    t0 = iso(hours[0]["t"])
+    X = lambda t: x0 + (x1 - x0) * min(max((t - t0).total_seconds() / 3600 / (n - 1), 0), 1)
+    Y = lambda pop: base - (base - top) * pop / 100
+    fs = 12 if phone else 13
+    rows = [(k, sp) for k, sp in (("rain", data.get("rain_spans")), ("snow", data.get("snow_spans")))
+            if sp and sum(s["in"] * fraction(s, t0, t0 + dt.timedelta(hours=n - 1)) for s in sp) >= (.01 if k == "rain" else .1)]
+    H = base + 28 + 48 * len(rows) + (6 if rows else 0)
+    out = [f'<svg class="wx-wet{" ph" if phone else ""}" viewBox="0 0 {W} {H}" aria-hidden="true" focusable="false">']
+    for h in hours[:-1]:
+        t = iso(h["t"])
+        if h["night"]:
+            out.append(f'<rect class="night" x="{X(t):.1f}" y="0" width="{X(t + dt.timedelta(hours=1)) - X(t) + .4:.1f}" height="{base}"/>')
+    for pct in (50, 100):
+        out.append(f'<path class="grid" d="M{x0} {Y(pct):.1f}H{x1}"/><text class="ax" font-size="{fs}" x="{x1 + 6}" y="{Y(pct) + 4:.1f}">{pct}%</text>')
+    pts = [(X(iso(h["t"])), Y(h["pop"])) for h in hours]
+    # fill hour by hour, snow hours in white with flakes, the rest in rain blue
+    i = 0
+    snowy = lambda h: h["kind"] == "snow"
+    while i < n - 1:
+        j = i
+        while j < n - 1 and snowy(hours[j]) == snowy(hours[i]):
+            j += 1
+        out.append(f'<path class="{"sn" if snowy(hours[i]) else "rn"}" d="{area(pts[i:j + 1], base)}"/>')
+        if snowy(hours[i]):
+            for k in range(i, j):
+                x, y = (pts[k][0] + pts[k + 1][0]) / 2, max(pts[k][1], pts[k + 1][1])
+                yy = y + 14 + (k % 2) * 10
+                while yy < base - 6 and (k % 2 == 0 or not phone):
+                    out.append(f'<path class="fl" d="M{x:.1f} {yy - 4:.1f}v8M{x - 3.5:.1f} {yy - 2:.1f}l7 4M{x + 3.5:.1f} {yy - 2:.1f}l-7 4"/>')
+                    yy += 22
+        i = j
+    out.append('<path class="edge" d="M' + " ".join(f"{x:.1f} {y:.1f}" for x, y in pts) + '"/>')
+    out.append(f'<path class="base" d="M{x0} {base}H{x1}"/>')
+    peak = max(range(n), key=lambda k: hours[k]["pop"])
+    px = min(max(pts[peak][0], x0 + 22), x1 - 22)
+    out.append(f'<text font-size="{fs + 5}" x="{px:.1f}" y="{pts[peak][1] - 8:.1f}" text-anchor="middle">{hours[peak]["pop"]}%</text>')
+    out.append(f'<text class="hr" font-size="{fs}" x="{x0}" y="{base + 17}">Now</text>')
+    for h in hours[1:]:
+        t = iso(h["t"]).astimezone(PT)
+        if t.hour == 0:
+            out.append(f'<path class="day" d="M{X(t):.1f} 0V{base}"/>')
+        if t.hour % (12 if phone else 6) == 0 and x0 + 44 < X(t) < x1 - 10:
+            label = t.strftime("%a") if t.hour == 0 else hlabel(t)
+            out.append(f'<text class="{"" if t.hour == 0 else "hr"}" font-size="{fs}" x="{X(t):.1f}" y="{base + 17}" text-anchor="middle">{label}</text>')
+    y = base + 30
+    for kind, spans in rows:
+        name = "Snow, inches" if kind == "snow" else ("Rain and melted snow, inches" if len(rows) > 1 else "Rain, inches")
+        out.append(f'<text class="ax" font-size="{fs}" x="{x0}" y="{y + 13}">{name}</text>')
+        for s in spans:
+            a, b = X(iso(s["t"])), X(iso(s["end"]))
+            if s["in"] < (.01 if kind == "rain" else .1) or b - a < 3 or iso(s["t"]) >= t0 + dt.timedelta(hours=n - 1):
+                continue
+            words = f'{s["in"]:.1f}' if kind == "snow" else f'{s["in"]:.2f}'.removeprefix("0")
+            out.append(f'<rect class="{"box" if kind == "rain" else "boxs"}" x="{a + 1:.1f}" y="{y + 19}" width="{b - a - 2:.1f}" height="21"/>')
+            if b - a >= len(words) * fs * .62 + 3:
+                out.append(f'<text class="{"bt" if kind == "rain" else ""}" font-size="{fs + 1}" x="{(a + b) / 2:.1f}" y="{y + 34}" text-anchor="middle">{words}</text>')
+        y += 48
+    out.append("</svg>")
+    return "".join(out)
+
+
+def wet_section(data, now):
+    """When the rain or snow comes. Nothing at all in a dry spell."""
+    hours = data["hours"][:49]
+    spell = wet_spell(hours)
+    if not spell:
+        return ""
+    title = {"Rain": "When the Rain Comes", "Snow": "When the Snow Comes"}.get(spell[0].rsplit(" ", 1)[0], "When It Comes")
+    if spell[1] is hours[0]:
+        title = title.replace("Comes", "Falls")
+    head = spell_words(spell, hours, now) + "."
+    a11y = "; ".join(f'{when(iso(h["t"]), now)} {h["pop"]}%' for h in hours[::3])
+    parts = [f'<p class="wx-when">{esc(head)}</p>{wet_graph(data, hours)}{wet_graph(data, hours, True)}'
+             f'<p class="vh">Chance of rain or snow every three hours: {esc(a11y)}.</p>']
+    amounts = []
+    for kind, spans, least in (("rain", data.get("rain_spans") or [], .01), ("snow", data.get("snow_spans") or [], .1)):
+        for s in spans:
+            if s["in"] >= least and iso(s["t"]) < iso(hours[-1]["t"]):
+                amounts.append(f'{s["in"]:.2f} inches of {kind if kind == "snow" else "water"} by {when(iso(s["end"]), now)}')
+    if amounts:
+        parts.append(f'<p class="vh">Amounts by period: {esc("; ".join(amounts))}.</p>')
+    parts.append('<p class="src" style="text-align:center">The curve is the chance in each hour, for the next two days. '
+                 'The blocks show how much the Weather Service expects over each stretch of hours.</p>')
+    return f'<section id="when"><h2 class="kicker"><span class="label">{title}</span></h2>{"".join(parts)}</section>'
 
 
 def render_page(data, now, stale_since=None):
@@ -601,28 +770,23 @@ def render_page(data, now, stale_since=None):
         f'<div><span class="n">{peak_txt}</span><span class="k">Highest chance of either</span></div>'
         '</div></section>')
 
+    wet = wet_section(data, now)
+    if wet:
+        parts.append(wet)
+
     # hour by hour
     lis = []
     for h in hours:
         t = iso(h["t"]).astimezone(PT)
-        amt, amt_txt = "", ""
-        if h["snow_in"] >= .1:
-            amt = f'<span class="amt sn">{h["snow_in"]:.1f}" snow</span>'
-            amt_txt = f', about {h["snow_in"]:.1f} inches of snow'
-        elif h["rain_in"] >= .01:
-            amt = f'<span class="amt">{h["rain_in"]:.2f}"</span>'
-            amt_txt = f', {h["rain_in"]:.2f} inches of rain'
-        else:
-            amt = '<span class="amt"></span>'
         w = wind_text(h["wind"], h["dir"])
         said = (f'{hlabel(t)}: {h["short"]}, {h["temp"]} degrees, {h["pop"]} percent chance of rain or snow'
-                f'{", wind " + w + " miles an hour" if w and w != "Calm" else ""}{amt_txt}.')
+                f'{", wind " + w + " miles an hour" if w and w != "Calm" else ""}.')
         lis.append(
             f'<li class="{"nt" if h["night"] else ""}"><span class="vh">{esc(said)}</span>'
             f'<span class="h" aria-hidden="true">{esc(hlabel(t).replace("Midnight", "12 AM"))}</span>'
             f'{svg_glyph(h["kind"], h["night"], False)}'
             f'<span class="p" aria-hidden="true">{h["pop"]}%</span>'
-            f'<span class="w" aria-hidden="true">{esc(w)}</span>{amt.replace("<span", "<span aria-hidden=\"true\"", 1)}</li>')
+            f'<span class="w" aria-hidden="true">{esc(w)}</span></li>')
     parts.append(
         '<section><h2 class="kicker"><span class="label">The Next 24 Hours</span></h2>'
         '<p class="swipe" aria-hidden="true">Swipe along for later hours ▸</p>'
@@ -774,7 +938,7 @@ INK, CREAM, GOLD, RAIN, RED = "#16130c", "#f3ecd9", "#d9ab4a", "#9cc0da", "#a534
 def render_card(data, now, stale_since=None, phone=False):
     """The ink-slab poster for the front page, legible on light and dark pages alike.
     Wide is 720x300; phone is 400 wide and stacks, so its type stays readable at arm's length."""
-    obs, first, sub = data.get("now"), data["hours"][0], data["hours"][1:13]
+    obs, first, sub = data.get("now"), data["hours"][0], data["hours"][:25]
     if obs:
         temp, cond = obs["temp"], obs["text"] or first["short"]
         kind = wx_art.kind_from_icon("", cond) if obs["text"] else first["kind"]
@@ -826,35 +990,33 @@ def render_card(data, now, stale_since=None, phone=False):
                f'<tspan font-size="48" dy="-44" class="g">°</tspan></text>')
     out.append(t(tx + 2, y0 + 172, 21, c))
 
-    # the next twelve hours
+    # the next day, hour by hour
     x0, x1 = (36, W - 36) if phone else (420, W - 40)
     ty = y0 + (232 if phone else 38)
-    out.append(t(left if phone else x0 - 10, ty, 14, "THE NEXT 12 HOURS", "g", spacing))
-    water, snow = sum(h["rain_in"] for h in sub), sum(h["snow_in"] for h in sub)
-    if data.get("amounts_ok", True) and water >= .01:
-        amount = inches(round(water, 2)) + (" of rain" if snow < .1 else " of rain and melted snow")
-        out.append(t(left if phone else x0 - 10, ty + 22, 14.5, "Coming: " + amount, "r"))
-    elif not any(h["pop"] for h in sub):
-        out.append(t(left if phone else x0 - 10, ty + 22, 14.5, "No rain or snow in the forecast", "r"))
+    out.append(t(left if phone else x0 - 10, ty, 14, "THE NEXT 24 HOURS", "g", spacing))
+    spell = wet_spell(sub)
+    line = spell_words(spell, sub, now, short=True) if spell else "No rain or snow likely"
+    out.append(t(left if phone else x0 - 10, ty + 22, 14.5, line, "r"))
     temps = [h["temp"] for h in sub]
     lo, spread = min(temps), max(max(temps) - min(temps), 6)
     step = (x1 - x0) / max(len(sub) - 1, 1)
-    y_low, base = ty + 104, ty + 172
-    pts = [(x0 + i * step, y_low - (h["temp"] - lo) / spread * 46) for i, h in enumerate(sub)]
+    y_low, base = ty + 94, ty + 172
+    pts = [(x0 + i * step, y_low - (h["temp"] - lo) / spread * 34) for i, h in enumerate(sub)]
     out.append(f'<path d="M{x0 - 10} {base}H{x1 + 10}" stroke="{CREAM}" stroke-opacity=".4"/>')
-    for (x, _), h in zip(pts, sub):
-        if h["pop"]:
-            bh = h["pop"] / 100 * 36
-            out.append(f'<rect x="{x - 7:.1f}" y="{base - bh:.1f}" width="14" height="{bh:.1f}" rx="2" fill="{RAIN}" fill-opacity=".85"/>')
+    if spell:
+        chance = [(x, base - h["pop"] / 100 * 44) for (x, _), h in zip(pts, sub)]
+        out.append(f'<path d="{area(chance, base)}" fill="{RAIN}" fill-opacity=".45"/>')
+        out.append('<path d="M' + " ".join(f"{x:.1f} {y:.1f}" for x, y in chance)
+                   + f'" fill="none" stroke="{RAIN}" stroke-width="3" stroke-linejoin="round"/>')
+        top_i = max(range(len(sub)), key=lambda k: sub[k]["pop"])
+        out.append(t(min(max(chance[top_i][0], x0 + 8), x1 - 12), chance[top_i][1] - 6, 13, f'{sub[top_i]["pop"]}%', "m r"))
     out.append('<path d="M' + " ".join(f"{x:.1f} {y:.1f}" for x, y in pts)
                + f'" fill="none" stroke="{CREAM}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>')
     for i, ((x, y), h) in enumerate(zip(pts, sub)):
-        out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.5" fill="{INK}" stroke="{CREAM}" stroke-width="2"/>')
-        if i % 3 == 0:
-            hour = hlabel(iso(h["t"]).astimezone(PT)).replace("Midnight", "12 AM").replace("Noon", "12 PM")
+        if i % 6 == 0:
+            hour = "Now" if i == 0 else hlabel(iso(h["t"]).astimezone(PT)).replace("Midnight", "12 AM").replace("Noon", "12 PM")
+            out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="{INK}" stroke="{CREAM}" stroke-width="2"/>')
             out += [t(x, y - 10, 15, f'{h["temp"]}°', "m"), t(x, base + 18, 13, hour, "m")]
-            if h["pop"]:
-                out.append(t(x, base - h["pop"] / 100 * 36 - 5, 12, f'{h["pop"]}%', "m r"))
     if stale_since:
         foot = f"Last word from the Weather Service, {clock(gen)}"
     else:

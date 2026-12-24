@@ -1,8 +1,14 @@
 name: Hourly weather
 
 # Around the clock, once an hour: draw weather/ (the Hour by Hour page and the front-page card)
-# from the National Weather Service. GitHub drops and delays many scheduled runs, so this asks
-# six times an hour; the first run to arrive in a clock hour sets the weather and the rest stop.
+# from the National Weather Service.
+#
+# GitHub drops most scheduled runs here (one arrived in the first ten hours), so the runs pass
+# a baton instead: each one that sets the weather waits for the next hour, then starts the next.
+# The schedule is only there to pick the baton up again if it is ever dropped.
+# The wait belongs to the "hourly-weather" environment (repo Settings > Environments, wait timer
+# 55 minutes), which holds no machine. Without that timer the relay job sleeps on a machine instead.
+# To stop the hourly weather altogether, disable this workflow in the Actions tab.
 on:
   schedule:
     - cron: "2,12,22,32,42,52 * * * *"
@@ -10,28 +16,43 @@ on:
     branches: [main]
     paths: ["scripts/hourly_weather.py", "scripts/wx_art.py", ".github/workflows/hourly-weather.yml"]
   workflow_dispatch:
+    inputs:
+      relay:
+        description: "Started by the hour before (leave off when running by hand)"
+        type: boolean
+        default: false
 
 permissions:
-  contents: write
-
-concurrency:
-  group: hourly-weather
-  cancel-in-progress: false
+  contents: read
 
 jobs:
   weather:
+    permissions:
+      contents: write
+    concurrency:
+      group: hourly-weather
+      cancel-in-progress: false
+    outputs:
+      started: ${{ steps.gate.outputs.started }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main
       - name: Already set this hour?
         id: gate
+        env:
+          BY_HAND: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && !inputs.relay) }}
         run: |
           set_at=$(python3 -c "import json; print(json.load(open('weather/hourly.json'))['ok'][:13])" 2>/dev/null || true)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$set_at" = "$(date -u +%Y-%m-%dT%H)" ]; then
-            echo "Already set this hour."; echo "go=no" >> "$GITHUB_OUTPUT"
-          else
+          # Every run that sets the weather passes the baton. If two ever run side by side, the
+          # second to arrive next hour finds the weather already set and stops, so one is left.
+          if [ "$set_at" != "$(date -u +%Y-%m-%dT%H)" ] || [ "$BY_HAND" = "true" ]; then
             echo "go=yes" >> "$GITHUB_OUTPUT"
+            echo "started=$(date +%s)" >> "$GITHUB_OUTPUT"
+          else
+            echo "Already set this hour."
           fi
       - if: steps.gate.outputs.go == 'yes'
         run: python3 scripts/hourly_weather.py
@@ -54,3 +75,23 @@ jobs:
             done
             exit 1
           fi
+
+  relay:
+    needs: weather
+    # Even if this hour's weather failed, the next hour should still get its try.
+    if: always() && needs.weather.outputs.started != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    environment: hourly-weather
+    permissions:
+      actions: write
+    steps:
+      - name: Wait for the next hour, then start it
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STARTED: ${{ needs.weather.outputs.started }}
+        run: |
+          next=$(( (STARTED / 3600 + 1) * 3600 + 60 ))
+          left=$(( next - $(date +%s) ))
+          if [ "$left" -gt 0 ]; then sleep "$left"; fi
+          gh workflow run hourly-weather.yml --repo "$GITHUB_REPOSITORY" --ref main -f relay=true
