@@ -531,7 +531,7 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
 <main class="wrap">
 <a class="skip" href="#section-a">Skip to today's news</a>
 
-<p class="beta-bar"><a href="https://nevadacitynugget.com/release-notes.html" title="What is new at the Nugget"><span class="beta-stamp">Beta Mode</span><span class="beta-v">v0.9.45</span><span class="beta-note">Fresh ink, still drying. <u>Read the release notes</u> ▸</span></a></p>
+<p class="beta-bar"><a href="https://nevadacitynugget.com/release-notes.html" title="What is new at the Nugget"><span class="beta-stamp">Beta Mode</span><span class="beta-v">v0.9.46</span><span class="beta-note">Fresh ink, still drying. <u>Read the release notes</u> ▸</span></a></p>
 
 <p class="banner">Evening Edition</p>
 <header class="masthead">
@@ -3252,6 +3252,82 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
   });
   function later(){ if (slip.contains(document.activeElement)) setTimeout(later, 2000); else hide(); }
   setTimeout(later, 7000);
+})();
+/* FRESH EDITION (Dec 23, 2026, Todd): a paper left open in a browser tab or on a phone's home screen keeps showing the copy it first loaded, so the morning paper could still be on screen hours after the Evening Edition landed. When the reader comes back to the front page (or every ten minutes while it stays open), the Nugget quietly reads the top of the newest copy; if its banner or folio date differ from the page on screen, a slip offers the new edition. "Read it" reloads, and Keep Your Place holds the reader's spot. Front page only. Carry unchanged. */
+(function(){
+  var p = location.pathname;
+  if ((p !== "/" && p !== "/index.html") || !window.fetch || !window.DOMParser) return;
+  function stamp(doc){
+    var b = doc.querySelector(".banner"), f = doc.querySelectorAll(".folio b");
+    return { ed: b ? b.textContent.trim() : "", day: f.length ? f[f.length - 1].textContent.trim() : "" };
+  }
+  var mine = stamp(document);
+  if (!mine.day) return;
+  var busy = false, shown = false, last = Date.now(), away = 0;
+
+  function check(){
+    if (busy || shown || navigator.onLine === false) return;
+    busy = true; last = Date.now();
+    fetch("/?fresh=" + Date.now(), { cache: "no-store", headers: { Range: "bytes=0-180000" } })
+      .then(function(r){ return (r.ok || r.status === 206) ? r.text() : ""; })
+      .then(function(t){
+        busy = false;
+        if (!t) return;
+        var now = stamp(new DOMParser().parseFromString(t, "text/html"));
+        if (!now.day || (now.day === mine.day && now.ed === mine.ed)) return;
+        offer(now);
+      })
+      .catch(function(){ busy = false; });
+  }
+
+  function offer(now){
+    shown = true;
+    var css = document.createElement("style");
+    css.textContent =
+      ".freshslip{position:fixed;left:0;right:0;top:calc(12px + env(safe-area-inset-top,0px));z-index:32;margin:0 auto;width:max-content;max-width:calc(100% - 32px);box-sizing:border-box;transform:rotate(1deg);display:flex;align-items:center;gap:12px;padding:8px 8px 8px 14px;background:var(--paper);color:var(--ink);border:1px solid var(--ink);box-shadow:inset 0 0 0 3px var(--paper),inset 0 0 0 4px var(--ink),0 8px 18px -10px rgba(0,0,0,.6);font-family:var(--display);font-size:13px;line-height:1.3;transition:opacity .4s ease,transform .4s ease}" +
+      ".freshslip span{white-space:normal}.freshslip i{font-style:italic}" +
+      ".freshslip b{color:var(--red);font-size:15px}" +
+      ".freshslip button{font:inherit;font-weight:800;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--red);background:none;border:1px solid var(--red);padding:5px 8px 4px;cursor:pointer;white-space:nowrap}" +
+      ".freshslip button.x{border-color:transparent;color:var(--ink);font-size:16px;letter-spacing:0;padding:2px 6px}" +
+      ".freshslip.gone{opacity:0;transform:translateY(-12px) rotate(1deg);pointer-events:none}" +
+      "@media (prefers-reduced-motion:reduce){.freshslip,.freshslip.gone{transition:none;transform:none}}" +
+      "@media print{.freshslip{display:none}}";
+    document.head.appendChild(css);
+    var slip = document.createElement("div");
+    slip.className = "freshslip";
+    slip.setAttribute("role", "status");
+    var msg = document.createElement("span");
+    var mk = document.createElement("b");
+    mk.textContent = "✱ ";
+    mk.setAttribute("aria-hidden", "true");
+    var words = document.createElement("i");
+    words.textContent = (now.day === mine.day && /evening/i.test(now.ed)) ? "The Evening Edition is out."
+      : (now.day !== mine.day) ? "A new Nugget is out: " + now.day + "."
+      : "The paper has been updated.";
+    msg.appendChild(mk); msg.appendChild(words);
+    var go = document.createElement("button");
+    go.type = "button";
+    go.textContent = "Read it";
+    var x = document.createElement("button");
+    x.type = "button";
+    x.className = "x";
+    x.textContent = "×";
+    x.setAttribute("aria-label", "Not now");
+    slip.appendChild(msg); slip.appendChild(go); slip.appendChild(x);
+    document.body.appendChild(slip);
+    go.addEventListener("click", function(){ location.reload(); });
+    x.addEventListener("click", function(){
+      slip.classList.add("gone");
+      setTimeout(function(){ if (slip.parentNode) slip.parentNode.removeChild(slip); }, 600);
+    });
+  }
+
+  document.addEventListener("visibilitychange", function(){
+    if (document.visibilityState === "hidden") away = Date.now();
+    else if (away && Date.now() - away > 60000) check();
+  });
+  window.addEventListener("pageshow", function(e){ if (e.persisted) check(); });
+  setInterval(function(){ if (document.visibilityState === "visible" && Date.now() - last > 600000) check(); }, 60000);
 })();
 </script>
 
