@@ -1,10 +1,11 @@
 name: Hourly weather
 
 # Around the clock, once an hour: draw weather/ (the Hour by Hour page and the front-page card)
-# from the National Weather Service. GitHub may start a scheduled run some minutes late.
+# from the National Weather Service. GitHub drops and delays many scheduled runs, so this asks
+# six times an hour; the first run to arrive in a clock hour sets the weather and the rest stop.
 on:
   schedule:
-    - cron: "7 * * * *"
+    - cron: "2,12,22,32,42,52 * * * *"
   push:
     branches: [main]
     paths: ["scripts/hourly_weather.py", "scripts/wx_art.py", ".github/workflows/hourly-weather.yml"]
@@ -23,10 +24,22 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
-      - run: python3 scripts/hourly_weather.py
+      - name: Already set this hour?
+        id: gate
+        run: |
+          set_at=$(python3 -c "import json; print(json.load(open('weather/hourly.json'))['ok'][:13])" 2>/dev/null || true)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$set_at" = "$(date -u +%Y-%m-%dT%H)" ]; then
+            echo "Already set this hour."; echo "go=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=yes" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.gate.outputs.go == 'yes'
+        run: python3 scripts/hourly_weather.py
       - name: Content guard
+        if: steps.gate.outputs.go == 'yes'
         run: python3 scripts/content_guard.py
       - name: Commit if anything changed
+        if: steps.gate.outputs.go == 'yes'
         run: |
           if [ -n "$(git status --porcelain weather)" ]; then
             git config user.name "github-actions[bot]"
