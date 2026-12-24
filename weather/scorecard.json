@@ -1,7 +1,72 @@
 {
  "_about": "Keeping Score ledger, written by scripts/forecast_scorecard.py. Forecasts are recorded once and never rewritten. 'storms' names a storm by hand; its fc_lo, fc_hi (inches) and fc_src may be set by hand too, otherwise they fill in from the recorded forecast.",
- "days": {},
+ "days": {
+  "2026-12-24": {
+   "fc": {
+    "src": "point",
+    "issued": "2026-12-24T09:00:59+00:00",
+    "hi": 48,
+    "lo": 39,
+    "pop": 100,
+    "sky": "Mostly Cloudy",
+    "sky_night": "Rain",
+    "text": "Mostly cloudy. High near 48, with temperatures falling to around 45 in the afternoon. South southeast wind 2 to 6 mph. New rainfall amounts between a tenth and quarter of an inch possible. Tonight: Rain before 1am, then rain and patchy fog. Cloudy, with a low around 39. Southeast wind 7 to 10 mph, with gusts as high as 24 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+    "qpf": 1.16,
+    "snow": 0.0,
+    "qpf_next": {
+     "2026-12-24": 1.16,
+     "2026-12-25": 0.46,
+     "2026-12-26": 1.91,
+     "2026-12-27": 0.05,
+     "2026-12-28": 0.82,
+     "2026-12-29": 2.11,
+     "2026-12-30": 3.45,
+     "2026-12-31": 1.4
+    },
+    "snow_next": {},
+    "captured": "2026-12-24T05:30-08:00"
+   }
+  }
+ },
  "storms": [
-  {"id": "christmas-2026", "name": "The Christmas Storms", "start": "2026-12-24", "end": "2026-12-27"}
+  {
+   "id": "christmas-2026",
+   "name": "The Christmas Storms",
+   "start": "2026-12-24",
+   "end": "2026-12-27"
+  }
+ ],
+ "tally": {
+  "hi": [
+   0,
+   0
+  ],
+  "lo": [
+   0,
+   0
+  ],
+  "rain": [
+   0,
+   0
+  ],
+  "days": 0,
+  "avg": null,
+  "calls": 0,
+  "hits": 0,
+  "hi_bias": null
+ },
+ "updated": "2026-12-24T05:30-08:00",
+ "storms_view": [
+  {
+   "id": "christmas-2026",
+   "name": "The Christmas Storms",
+   "start": "2026-12-24",
+   "end": "2026-12-27",
+   "fell": null,
+   "complete": false,
+   "fc_lo": 3.58,
+   "fc_hi": 3.58,
+   "fc_src": "Weather Service gridded rain total, recorded the morning of Thu., Dec. 24"
+  }
  ]
 }

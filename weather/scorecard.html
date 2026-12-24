@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="description" content="Keeping Score: the National Weather Service forecast for Nevada City, printed next to what the town's rain gauge and thermometer measured. Day by day, storm by storm.">
+<meta property="og:title" content="Keeping Score: Forecast vs. Fact">
+<meta property="og:description" content="What the forecast said for Nevada City, next to what really happened.">
+<meta property="og:image" content="https://nevadacitynugget.com/og-image.png">
+<meta property="og:url" content="https://nevadacitynugget.com/weather/scorecard.html">
+<link rel="canonical" href="https://nevadacitynugget.com/weather/scorecard.html">
+<link rel="icon" href="/favicon.ico?v=2" sizes="32x32">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+<title>Keeping Score: Forecast vs. Fact · Nevada City Nugget</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,400;0,600;0,800;0,900;1,400;1,600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;family=Grenze+Gotisch:wght@800;900&amp;display=swap">
+<style>
+:root{--paper:#f0ead9;--ink:#201c13;--ink-mid:#564e3b;--rule:#9c927a;--rule-soft:#c9c0a8;--panel:#e7e0cb;--red:#7e2a18;--gold:#c8962e;--rain:#3f6079;--display:"Besley","Georgia",serif;--body:"Source Serif 4","Georgia",serif}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#17150f;--ink:#e6dfcc;--ink-mid:#bdb299;--rule:#5d5440;--rule-soft:#3a362a;--panel:#201d14;--red:#d08a6a;--gold:#d9a640;--rain:#8fb0c8;color-scheme:dark}}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.55;margin:0;padding:0 max(16px,env(safe-area-inset-left,0px)) 56px}
+.wrap{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:26px}
+a{color:var(--ink);text-decoration-color:var(--rule);text-underline-offset:3px}a:hover{color:var(--red)}
+a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:var(--paper);padding:6px 10px;border:2px solid var(--ink);z-index:9}
+.banner{margin-top:26px;text-align:center;font-family:var(--display);font-weight:900;font-size:clamp(12px,3vw,15px);letter-spacing:.3em;text-transform:uppercase;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:5px 0}
+.slab{background:var(--ink);color:var(--paper);text-align:center;padding:18px 14px 16px;border:3px double var(--paper);outline:3px solid var(--ink)}
+.slab h1{font-family:"Grenze Gotisch",var(--display);font-weight:900;font-size:clamp(44px,12vw,84px);line-height:.9;margin:0;letter-spacing:.01em}
+.slab p{margin:8px 0 0;font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.26em;text-transform:uppercase}
+.lede{font-size:18px;text-align:center;text-wrap:balance;margin:0}
+.kicker{display:flex;align-items:center;gap:14px;margin:0}
+.kicker::before,.kicker::after{content:"";height:3px;border-block:1px solid var(--ink);flex:1}
+.kicker .label{font-family:var(--display);font-weight:800;font-size:13px;letter-spacing:.3em;text-transform:uppercase;white-space:nowrap}
+section{display:flex;flex-direction:column;gap:14px}
+p{margin:0}
+.box{display:grid;grid-template-columns:repeat(4,1fr);border:3px double var(--ink);background:var(--panel)}
+.box div{padding:12px 8px 10px;text-align:center;border-left:1px solid var(--rule)}.box div:first-child{border-left:0}
+.box b{display:block;font-family:var(--display);font-weight:900;font-size:clamp(28px,7vw,46px);line-height:1}
+.box span{display:block;font-family:var(--display);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;margin-top:6px}
+.box small{display:block;font-size:12.5px;color:var(--ink-mid);margin-top:2px}
+.box .avg b{color:var(--red)}
+@media (max-width:560px){.box{grid-template-columns:1fr 1fr}.box div:nth-child(3){border-left:0}.box div:nth-child(n+3){border-top:1px solid var(--rule)}}
+figure{margin:0;border:1px solid var(--rule);padding:10px 8px 6px;background:var(--paper)}
+figure svg{display:block;width:100%;height:auto}figure svg text{font-family:var(--display)}.slim{display:none!important}@media (max-width:560px){.wide{display:none!important}.slim{display:block!important}}
+figcaption{font-size:13px;color:var(--ink-mid);text-align:center;margin-top:4px}
+.key{display:inline-block;width:14px;height:10px;vertical-align:-1px;margin:0 4px 0 10px}
+.key.f{border:1.6px dashed var(--ink)}.key.o{background:var(--ink)}.key.m{background:var(--red)}
+.ink{fill:var(--ink)}.paper{fill:var(--paper)}.panel{fill:var(--panel)}.red{fill:var(--red)}.rain{fill:var(--rain)}.gold{fill:var(--gold)}.rule{fill:var(--rule)}
+.sk{stroke:var(--ink)}.sr{stroke:var(--rule)}.srain{stroke:var(--rain)}.sred{stroke:var(--red)}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+caption{text-align:left;font-family:var(--display);font-weight:800;font-size:15px;padding-bottom:6px}
+th,td{padding:7px 6px;border-bottom:1px solid var(--rule-soft);text-align:center;white-space:nowrap}
+th{font-family:var(--display);font-size:11px;letter-spacing:.12em;text-transform:uppercase;border-bottom:2px solid var(--ink);font-weight:800}
+td:first-child,th:first-child{text-align:left}tbody th{font-family:var(--body);font-size:14.5px;letter-spacing:0;text-transform:none;font-weight:400;border-bottom:1px solid var(--rule-soft)}
+td.miss{color:var(--red);font-weight:700}td.hit{font-weight:700}
+.storm{border:3px double var(--ink);padding:14px 16px;background:var(--panel);display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
+.storm h3{font-family:var(--display);font-weight:900;font-size:22px;line-height:1.15;margin:0;grid-column:1/-1}
+.storm .w,.storm .v{grid-column:1/-1;color:var(--ink-mid);font-size:14.5px}.storm .w{margin-top:-6px}.storm .v{font-style:italic}
+.storm .n{display:block;font-family:var(--display);font-weight:900;font-size:clamp(23px,6.4vw,36px);line-height:1.1}
+.storm .n.r{color:var(--rain)}
+.storm .l{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-family:var(--display)}
+.open{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}.open svg{width:clamp(110px,30vw,170px);height:auto;display:block}
+.open p{font-size:18px}.open b{display:block;font-family:var(--display);font-weight:900;font-size:clamp(22px,6vw,32px);line-height:1.1;color:var(--red);margin-bottom:6px}
+.notebox{border:1px solid var(--rule);background:var(--panel);padding:12px 14px;font-size:14.5px}
+.notebox p+p{margin-top:8px}
+.src{font-size:13px;color:var(--ink-mid);font-style:italic}
+.back{display:block;text-align:center;font-family:var(--display);font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;border:2px solid var(--ink);padding:8px 10px;text-decoration:none}
+.back:hover{background:var(--panel);color:var(--red)}
+footer{border-top:3px double var(--ink);padding-top:14px;font-size:13px;color:var(--ink-mid);text-align:center;font-family:var(--display)}
+.stars{text-align:center;letter-spacing:1.2em;color:var(--ink-mid);font-size:13px;margin:0;padding-left:1.2em}
+@media (prefers-reduced-motion:no-preference){.box b{animation:ink .9s ease-out both}@keyframes ink{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+<a class="skip" href="#score">Skip to the box score</a>
+<main class="wrap">
+<p class="banner"><a href="/" style="text-decoration:none">Nevada City Nugget</a> · The Weather Desk</p>
+<div class="slab"><h1>Keeping Score</h1><p>Forecast vs. Fact · Nevada City, Cal.</p></div>
+<p class="lede">Every morning the Nugget writes down the National Weather Service forecast for Nevada City. Then the town's own rain gauge and thermometer report what really happened. Right or wrong, we print both.</p>
+
+<section id="score" aria-labelledby="k1">
+<h2 class="kicker" id="k1"><span class="label">The Box Score</span></h2>
+<div class="open"><svg viewBox="0 0 200 200" role="img" aria-label="A cartoon rain gauge in an umpire cap, holding a scorecard and raising one finger"><g transform="translate(0 0) scale(1.0)"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="100" cy="100" r="97" fill="#f0ead9"/><path d="M100 100 L196.6 91.5 L196.6 108.5 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L193.7 125.1 L187.9 141.0 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L179.5 155.6 L168.6 168.6 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L155.6 179.5 L141.0 187.9 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L125.1 193.7 L108.5 196.6 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L91.5 196.6 L74.9 193.7 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L59.0 187.9 L44.4 179.5 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L31.4 168.6 L20.5 155.6 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L12.1 141.0 L6.3 125.1 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L3.4 108.5 L3.4 91.5 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L6.3 74.9 L12.1 59.0 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L20.5 44.4 L31.4 31.4 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L44.4 20.5 L59.0 12.1 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L74.9 6.3 L91.5 3.4 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L108.5 3.4 L125.1 6.3 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L141.0 12.1 L155.6 20.5 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L168.6 31.4 L179.5 44.4 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L187.9 59.0 L193.7 74.9 Z" fill="#dcb869" stroke="none"/><circle cx="100" cy="100" r="97"/>
+<path d="M26 163 H174" stroke-width="2.5"/>
+<path d="M90 140 L82 158 M112 140 L120 158" stroke-width="6"/>
+<ellipse cx="73" cy="160" rx="14" ry="7" fill="#201c13"/><ellipse cx="129" cy="160" rx="14" ry="7" fill="#201c13"/>
+<ellipse cx="69" cy="157" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/><ellipse cx="133" cy="157" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/>
+<path d="M80 50 V136 Q80 144 88 144 H114 Q122 144 122 136 V50 Z" fill="#fbf8ee"/>
+<path d="M82 110 Q91 104 101 110 T120 110 V135 Q120 142 113 142 H89 Q82 142 82 135 Z" fill="#3f6079" stroke="none"/>
+<path d="M82 110 Q91 104 101 110 T120 110" stroke-width="2.5"/>
+<path d="M122 96 h-9 M122 106 h-6 M122 116 h-9 M122 126 h-6 M122 136 h-9" stroke-width="2"/>
+<ellipse cx="94" cy="69" rx="5" ry="9" fill="#201c13" stroke="none"/><ellipse cx="109" cy="69" rx="5" ry="9" fill="#201c13" stroke="none"/>
+<path d="M94 69 L99 63 L99.5 70 Z M109 69 L114 63 L114.5 70 Z" fill="#fbf8ee" stroke="none"/>
+<path d="M88 57 L97 56 M106 55 L115 57" stroke-width="2.5"/>
+<path d="M90 84 Q102 97 114 83 Q102 88 90 84 Z" fill="#7e2a18" stroke-width="2.5"/>
+<path d="M74 50 Q74 26 101 26 Q128 26 128 50 Z" fill="#201c13"/><path d="M72 50 Q101 42 130 50 Q146 53 144 58 Q110 50 72 55 Z" fill="#201c13"/>
+<text x="101" y="44" text-anchor="middle" font-size="16" font-weight="800" fill="#f0ead9" stroke="none">N</text>
+<path d="M80 92 Q58 98 56 116" stroke-width="5"/>
+<g transform="rotate(-12 50 124)"><rect x="30" y="106" width="36" height="44" rx="2" fill="#fbf8ee"/><rect x="40" y="101" width="16" height="8" rx="2" fill="#c8962e" stroke-width="2.5"/>
+<path d="M36 119 l3 3 l5 -7 M36 131 l3 3 l5 -7 M37 139 l6 6 M43 139 l-6 6" stroke-width="2"/><path d="M49 119 h11 M49 131 h11 M49 142 h11" stroke-width="2"/></g>
+<circle cx="61" cy="121" r="7.5" fill="#fbf8ee" stroke-width="3"/><path d="M57 119 h6 M57 123 h6" stroke-width="1.6"/>
+<path d="M122 90 Q150 94 152 68" stroke-width="5"/><circle cx="153" cy="62" r="9.5" fill="#fbf8ee" stroke-width="3"/>
+<path d="M149 55 V38 Q153 33 157 38 V55" fill="#fbf8ee" stroke-width="3"/><path d="M149 63 h6 M149 67 h5" stroke-width="1.6"/>
+<path d="M30 62 q-7 10 0 13 q7 -3 0 -13 Z M46 40 q-6 9 0 11.5 q6 -2.500 0 -11.5 Z M172 92 q-6 9 0 11.5 q6 -2.500 0 -11.5 Z" fill="#3f6079" stroke-width="2.2"/>
+</g></g></svg><p><b>The ledger is open.</b>The forecast is written down below. The first score goes up when the town's gauge has been read.</p></div>
+</section>
+
+
+<section aria-labelledby="k3">
+<h2 class="kicker" id="k3"><span class="label">The Storm Ledger</span></h2>
+<div class="storm"><h3>The Christmas Storms</h3><p class="w">Thu., Dec. 24 to Sun., Dec. 27</p><p><span class="l">Forecast</span><span class="n">3.58″</span></p><p><span class="l">Fell</span><span class="n r">on the way</span></p><p class="v">Weather Service gridded rain total, recorded the morning of Thu., Dec. 24.</p></div>
+</section>
+
+<section aria-labelledby="k4">
+<h2 class="kicker" id="k4"><span class="label">Day by Day</span></h2>
+<div class="tbl" role="region" aria-label="Day by day table" tabindex="0"><table>
+<caption>What the forecast said, and what happened</caption>
+<thead><tr><th scope="col">Day</th><th scope="col">High said</th><th scope="col">Got</th><th scope="col">Low said</th><th scope="col">Got</th><th scope="col">Rain chance</th><th scope="col">Fell</th><th scope="col">Sky said</th></tr></thead>
+<tbody>
+<tr><th scope="row">Thu., Dec. 24</th><td>48°</td><td>…</td><td>39°</td><td>…</td><td>100%</td><td class="">…</td><td>Mostly Cloudy</td></tr>
+</tbody></table></div>
+<p class="src">… means the gauge reading is not in yet. A day fills in after the next day's reading. Red with a plus or minus is a miss, and by how many degrees.</p>
+</section>
+
+<section aria-labelledby="k5">
+<h2 class="kicker" id="k5"><span class="label">How We Keep Score</span></h2>
+<div class="notebox">
+<p><b>The forecast.</b> Each morning we record the National Weather Service forecast for downtown Nevada City: the day's high, the night's low, the chance of rain, and the Weather Service's own rain and snow totals for the week ahead. Once a day is written down it is never changed.</p>
+<p><b>What happened.</b> The Weather Service's cooperative weather observer in Nevada City reads a thermometer and rain gauge once a day, late morning or early afternoon, and the reading goes into the national record. A reading covers the 24 hours before it, so we match each day's forecast with the next day's reading, which holds the afternoon high, the night's low and the rain in between. When the observer's reading is missing, we use the Nevada County Air Park weather station and mark the day with a star.</p>
+<p><b>The rules.</b> A high or low is on the mark within 3 degrees. A chance of rain of 50 percent or more is a call for rain, and it is right if at least a hundredth of an inch falls. 20 percent or less is a call for a dry day. Anything in between is a toss-up and not scored. The batting average is every right call divided by every call. A storm's forecast is the Weather Service's rain total for it, as written down no later than the morning it began, and it is on the mark if the gauge lands within a quarter of it, or a quarter inch, whichever is more.</p>
+<p><b>Why.</b> The Nugget prints the Weather Service's forecast, never one of its own. Keeping score is how readers can see for themselves how far to trust it, especially in a big storm.</p>
+</div>
+<p class="src">Sources: National Weather Service forecast for Nevada City (<a href="https://forecast.weather.gov/MapClick.php?lat=39.2616&amp;lon=-121.0161" target="_blank" rel="noopener">forecast.weather.gov</a>); NWS cooperative observer, Nevada City, and Nevada County Air Park station, through the <a href="https://mesonet.agron.iastate.edu/sites/site.php?station=NVDC1&amp;network=CA_COOP" target="_blank" rel="noopener">Iowa Environmental Mesonet</a>.</p>
+</section>
+
+<a class="back" href="/">Back to today's paper</a>
+<p class="stars" aria-hidden="true">★ ★ ★</p>
+<footer>Nevada City Nugget · Write the Nugget: <a href="mailto:news@nevadacitynugget.com">news@nevadacitynugget.com</a></footer>
+</main>
+</body>
+</html>
