@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-24",
+ "leads": [
+  {
+   "headline": "The Christmas Storm Arrives Tonight",
+   "key": "e25e1fb596",
+   "made": "2026-12-24T13:56:48+00:00",
+   "clara": {
+    "file": "lead-e25e1fb596-clara.mp3",
+    "seconds": 280
+   },
+   "walt": {
+    "file": "lead-e25e1fb596-walt.mp3",
+    "seconds": 306
+   }
+  }
+ ]
+}
