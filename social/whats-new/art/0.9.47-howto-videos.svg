@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A cartoon hand-cranked movie camera with pie eyes, white gloves and big shoes, two film reels on its head like ears, cranking away with one glove and waving with the other while a curl of film unspools beside it"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<!-- ground -->
+<path d="M22 182H178" stroke-width="2.5"/>
+<!-- film curl -->
+<path d="M150 118q30 4 26 30q-4 22 -30 22" stroke-width="12" stroke="#201c13"/>
+<path d="M150 118q30 4 26 30q-4 22 -30 22" stroke-width="5" stroke="#f0ead9" stroke-dasharray="5 6"/>
+<!-- reels -->
+<g stroke-width="3.5"><circle cx="72" cy="40" r="24" fill="#201c13"/><circle cx="124" cy="36" r="27" fill="#201c13"/></g>
+<g fill="#f0ead9" stroke="none"><circle cx="72" cy="40" r="5"/><circle cx="62" cy="32" r="4.5"/><circle cx="82" cy="32" r="4.5"/><circle cx="62" cy="49" r="4.5"/><circle cx="82" cy="49" r="4.5"/>
+<circle cx="124" cy="36" r="5.5"/><circle cx="112" cy="27" r="5"/><circle cx="136" cy="27" r="5"/><circle cx="112" cy="46" r="5"/><circle cx="136" cy="46" r="5"/></g>
+<path d="M86 58L96 66M114 60L106 66" stroke-width="3"/>
+<!-- tripod legs + shoes -->
+<path d="M86 120L68 166M100 122V168M116 120L134 166" stroke-width="5"/>
+<path d="M70 164q-22 -2 -24 13q0 5 6 5h22q5 0 4 -6z" fill="#7e2a18"/>
+<path d="M98 166q-12 0 -13 11q0 5 5 5h16q5 0 4 -6z" fill="#7e2a18"/>
+<path d="M132 164q22 -3 26 12q1 6 -5 6h-21q-5 0 -5 -6z" fill="#7e2a18"/>
+<!-- body -->
+<rect x="62" y="64" width="80" height="58" rx="9" fill="#b8862f"/>
+<path d="M70 114h64" stroke-width="2" opacity=".45"/>
+<!-- lens snout -->
+<path d="M62 84h-14l-12 -8v34l12 -8h14" fill="#7e2a18"/>
+<ellipse cx="36" cy="93" rx="5" ry="17" fill="#f0ead9" stroke-width="3"/>
+<!-- eyes -->
+<ellipse cx="90" cy="86" rx="8" ry="13" fill="#fff" stroke-width="2.5"/><ellipse cx="112" cy="86" rx="8" ry="13" fill="#fff" stroke-width="2.5"/>
+<path d="M88 90m-5 0a5 7 0 1 0 10 0a5 7 0 1 0 -10 0zM110 90m-5 0a5 7 0 1 0 10 0a5 7 0 1 0 -10 0z" fill="#201c13" stroke="none"/>
+<path d="M88 90l7 -7v5zM110 90l7 -7v5z" fill="#fff" stroke="none"/>
+<!-- grin -->
+<path d="M86 104Q101 118 118 103Q101 110 86 104Z" fill="#7e2a18" stroke-width="3"/>
+<circle cx="80" cy="102" r="5" fill="#c0533a" opacity=".5" stroke="none"/><circle cx="124" cy="100" r="5" fill="#c0533a" opacity=".5" stroke="none"/>
+<!-- crank arm -->
+<path d="M142 90Q160 92 162 76" stroke-width="5"/>
+<path d="M150 98v0" />
+<circle cx="164" cy="72" r="9" fill="#f3ecd9"/><path d="M157 69q-5 -4 -3 -9M171 67q5 -3 4 -8" stroke-width="3"/>
+<path d="M142 100h12v10" stroke-width="4"/>
+<!-- waving arm -->
+<path d="M64 108Q44 122 30 132" stroke-width="5"/>
+<circle cx="26" cy="135" r="9" fill="#f3ecd9"/><path d="M19 130q-4 -5 0 -9M24 127q-1 -6 4 -8" stroke-width="3"/>
+<!-- motion ticks -->
+<path d="M178 60l8 -4M180 76h9M174 46l5 -7" stroke-width="2.5"/>
+</g></svg>
