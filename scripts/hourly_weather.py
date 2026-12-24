@@ -180,7 +180,7 @@ def collect(now):
             "kind": wx_art.kind_from_icon(p.get("icon"), p.get("shortForecast")),
         })
 
-    obs, obs_list, station = None, [], None
+    obs, obs_list = None, []
     try:
         stations = get(pt["observationStations"]).get("features", [])[:8]
         start = (now.astimezone(PT).replace(hour=0, minute=0, second=0, microsecond=0)
@@ -194,14 +194,15 @@ def collect(now):
             fresh = [r for r in rows if r.get("timestamp") and now - iso(r["timestamp"]) < dt.timedelta(hours=2)
                      and num(r.get("temperature")) is not None]
             if fresh:
-                station = sid
+                sky, from_forecast = sky_words(max(fresh, key=lambda r: r["timestamp"]).get("textDescription"),
+                                               grid.get("skyCover"), now)
                 obs_list = rows
                 r = max(fresh, key=lambda r: r["timestamp"])
                 obs = {
                     "station": sid, "where": st["properties"].get("name") or sid,
                     "t": iso(r["timestamp"]).isoformat(),
                     "temp": round(c_to_f(num(r["temperature"]))),
-                    "text": r.get("textDescription") or "",
+                    "text": sky, "sky_from_forecast": from_forecast, "sensor": r.get("textDescription") or "",
                     "wind": None if kmh_to_mph(num(r.get("windSpeed"))) is None else round(kmh_to_mph(num(r.get("windSpeed")))),
                     "gust": None if kmh_to_mph(num(r.get("windGust"))) is None else round(kmh_to_mph(num(r.get("windGust")))),
                     "dir": compass(num(r.get("windDirection"))),
@@ -246,6 +247,32 @@ def nearby(st):
     km = math.hypot((lat - LAT) * 111.2, (lon - LON) * 111.2 * math.cos(math.radians(LAT)))
     elev = num(st["properties"].get("elevation"))
     return km <= 15 and (elev is None or abs(elev - HOME_ELEV_M) <= 300)
+
+
+# Sky words by share of sky covered, the Weather Service's own eighths.
+SKY = [(12.5, "Clear"), (37.5, "Mostly Clear"), (62.5, "Partly Cloudy"), (87.5, "Mostly Cloudy"), (101, "Cloudy")]
+SKY_RANK = {"clear": 0, "fair": 0, "sunny": 0, "mostly clear": 1, "mostly sunny": 1, "a few clouds": 1,
+            "partly cloudy": 2, "partly sunny": 2, "mostly cloudy": 3, "cloudy": 4, "overcast": 4}
+
+
+def sky_words(station_text, layer, now):
+    """What to call the sky. The airport's sensor looks straight up and misses high cloud, so its "Clear"
+    can be wrong; take whichever is cloudier, the sensor or the Weather Service's cloud cover for this
+    hour. Rain, snow, fog and the like, which the sensor does see, stand as reported.
+    Returns (words, True when the forecast supplied them)."""
+    said = (station_text or "").strip()
+    rank = SKY_RANK.get(said.lower())
+    if said and rank is None:
+        return said, False
+    for v in (layer or {}).get("values", []):
+        start, dur = v["validTime"].split("/")
+        t0 = iso(start)
+        if v.get("value") is not None and t0 <= now < t0 + dt.timedelta(hours=max(1, duration_hours(dur))):
+            words = next(w for top, w in SKY if v["value"] <= top)
+            if rank is None or SKY_RANK[words.lower()] > rank:
+                return words, True
+            break
+    return said, False
 
 
 def compass(deg):
@@ -908,7 +935,7 @@ def render_page(data, now, stale_since=None):
 
 <div class="notebox">
   <p><b>How this page works.</b> About once an hour, day and night, the Nugget asks the National Weather Service for its latest forecast for the Nevada City grid square, and for the most recent reading at the nearest weather station, and sets this page fresh. Every number here is the Weather Service's; the Nugget only draws them. In a fast-moving storm, the Weather Service itself is the first word.{upd}</p>
-  <p class="src">Sources: National Weather Service Sacramento, <a href="{POINT_PAGE}">forecast for Nevada City</a> (grid {esc(data.get("grid", ""))}) and <a href="{OFFICE_PAGE}">Sacramento forecast office</a>; current conditions from the station named above.</p>
+  <p class="src">Sources: National Weather Service Sacramento, <a href="{POINT_PAGE}">forecast for Nevada City</a> (grid {esc(data.get("grid", ""))}) and <a href="{OFFICE_PAGE}">Sacramento forecast office</a>; temperature, wind and humidity from the station named above. Its sensor looks straight up and misses high cloud, so cloud cover is taken from the Weather Service\u2019s figure for this hour when that is cloudier.</p>
 </div>
 
 <a class="back" href="/">◂ Back to Today's Paper</a>
