@@ -96,6 +96,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://nevadacitynugget.com/howto.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://nevadacitynugget.com/puzzler.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
