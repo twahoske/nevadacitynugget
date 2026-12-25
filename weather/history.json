@@ -27,10 +27,17 @@
    "obs_final": true,
    "obs_hi": 45,
    "obs_lo": 36,
-   "obs_n": 63,
-   "obs_precip_in": null,
+   "obs_n": 65,
+   "obs_precip_in": 0.01,
    "obs_station": "KGOO"
   },
-  "2026-12-25": {}
+  "2026-12-25": {
+   "obs_final": false,
+   "obs_hi": 36,
+   "obs_lo": 36,
+   "obs_n": 1,
+   "obs_precip_in": null,
+   "obs_station": "KGOO"
+  }
  }
 }
