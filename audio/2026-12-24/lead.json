@@ -13,6 +13,19 @@
     "file": "lead-e25e1fb596-walt.mp3",
     "seconds": 306
    }
+  },
+  {
+   "headline": "The Christmas Storm Arrives Tonight",
+   "key": "58049fefff",
+   "made": "2026-12-25T00:57:34+00:00",
+   "clara": {
+    "file": "lead-58049fefff-clara.mp3",
+    "seconds": 309
+   },
+   "walt": {
+    "file": "lead-58049fefff-walt.mp3",
+    "seconds": 338
+   }
   }
  ]
 }
