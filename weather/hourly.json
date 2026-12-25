@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-25T17:01:15.955760+00:00",
- "ok": "2026-12-25T17:01:15.955760+00:00",
+ "generated": "2026-12-25T18:01:15.401100+00:00",
+ "ok": "2026-12-25T18:01:15.401100+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-25T09:01:12+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-25T16:15:00+00:00",
+  "t": "2026-12-25T17:35:00+00:00",
   "temp": 37,
-  "text": "Cloudy",
-  "sky_from_forecast": false,
-  "sensor": "Cloudy",
-  "wind": 3,
+  "text": "Mostly Cloudy",
+  "sky_from_forecast": true,
+  "sensor": "",
+  "wind": 5,
   "gust": null,
-  "dir": "",
-  "rh": 93
+  "dir": "SE",
+  "rh": 100
  },
  "hours": [
-  {
-   "t": "2026-12-25T09:00:00-08:00",
-   "temp": 39,
-   "pop": 11,
-   "rh": 100,
-   "wind": "2",
-   "dir": "SSE",
-   "short": "Mostly Cloudy",
-   "kind": "mostly",
-   "night": false,
-   "rain_in": 0.032,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-25T10:00:00-08:00",
    "temp": 40,
@@ -2032,17 +2019,43 @@
    "night": true,
    "rain_in": 0.16,
    "snow_in": 0.0
+  },
+  {
+   "t": "2026-12-31T20:00:00-08:00",
+   "temp": 42,
+   "pop": 98,
+   "rh": 93,
+   "wind": "7",
+   "dir": "S",
+   "short": "Rain",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.16,
+   "snow_in": 0.0
+  },
+  {
+   "t": "2026-12-31T21:00:00-08:00",
+   "temp": 43,
+   "pop": 98,
+   "rh": 91,
+   "wind": "7",
+   "dir": "S",
+   "short": "Rain",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.16,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
    "name": "Christmas Day",
-   "t": "2026-12-25T08:00:00-08:00",
+   "t": "2026-12-25T06:00:00-08:00",
    "day": true,
    "temp": 46,
-   "pop": 23,
-   "short": "Patchy Fog then Partly Sunny",
-   "detail": "Patchy fog and a slight chance of rain before 9am. Partly sunny. High near 46, with temperatures falling to around 42 in the afternoon. South southeast wind around 2 mph. Chance of precipitation is 20%. New rainfall amounts between a tenth and quarter of an inch possible.",
+   "pop": 36,
+   "short": "Areas Of Fog then Partly Sunny",
+   "detail": "Areas of fog and a chance of rain before 9am. Partly sunny. High near 46, with temperatures falling to around 42 in the afternoon. South southeast wind 1 to 5 mph. Chance of precipitation is 40%. New rainfall amounts between a tenth and quarter of an inch possible.",
    "kind": "rain"
   },
   {
@@ -2180,11 +2193,6 @@
  "alerts_ok": true,
  "amounts_ok": true,
  "rain_spans": [
-  {
-   "t": "2026-12-25T12:00:00+00:00",
-   "end": "2026-12-25T18:00:00+00:00",
-   "in": 0.19
-  },
   {
    "t": "2026-12-25T18:00:00+00:00",
    "end": "2026-12-26T00:00:00+00:00",
@@ -2337,11 +2345,6 @@
   }
  ],
  "snow_spans": [
-  {
-   "t": "2026-12-25T12:00:00+00:00",
-   "end": "2026-12-25T18:00:00+00:00",
-   "in": 0.0
-  },
   {
    "t": "2026-12-25T18:00:00+00:00",
    "end": "2026-12-26T00:00:00+00:00",
