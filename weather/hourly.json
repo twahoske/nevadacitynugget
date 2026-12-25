@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-25T01:01:13.119068+00:00",
- "ok": "2026-12-25T01:01:13.119068+00:00",
+ "generated": "2026-12-25T02:01:16.047411+00:00",
+ "ok": "2026-12-25T02:01:16.047411+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-24T21:01:16+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-24T23:55:00+00:00",
-  "temp": 41,
+  "t": "2026-12-25T01:15:00+00:00",
+  "temp": 39,
   "text": "Mostly Cloudy",
   "sky_from_forecast": true,
   "sensor": "",
-  "wind": 0,
+  "wind": 3,
   "gust": null,
-  "dir": "N",
-  "rh": 48
+  "dir": "SE",
+  "rh": 56
  },
  "hours": [
-  {
-   "t": "2026-12-24T17:00:00-08:00",
-   "temp": 44,
-   "pop": 8,
-   "rh": 60,
-   "wind": "6",
-   "dir": "SE",
-   "short": "Mostly Cloudy",
-   "kind": "mostly",
-   "night": false,
-   "rain_in": 0.015,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-24T18:00:00-08:00",
    "temp": 43,
@@ -2032,19 +2019,35 @@
    "night": true,
    "rain_in": 0.12,
    "snow_in": 0.0
+  },
+  {
+   "t": "2026-12-31T04:00:00-08:00",
+   "temp": 44,
+   "pop": 99,
+   "rh": 93,
+   "wind": "8",
+   "dir": "S",
+   "short": "Rain",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.1,
+   "snow_in": 0.0
+  },
+  {
+   "t": "2026-12-31T05:00:00-08:00",
+   "temp": 43,
+   "pop": 99,
+   "rh": 94,
+   "wind": "8",
+   "dir": "S",
+   "short": "Rain",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.1,
+   "snow_in": 0.0
   }
  ],
  "days": [
-  {
-   "name": "This Afternoon",
-   "t": "2026-12-24T14:00:00-08:00",
-   "day": true,
-   "temp": 48,
-   "pop": 8,
-   "short": "Mostly Cloudy",
-   "detail": "Mostly cloudy. High near 48, with temperatures falling to around 44 in the afternoon. South southeast wind around 6 mph. New rainfall amounts less than a tenth of an inch possible.",
-   "kind": "mostly"
-  },
   {
    "name": "Tonight",
    "t": "2026-12-24T18:00:00-08:00",
@@ -2072,7 +2075,7 @@
    "temp": 38,
    "pop": 96,
    "short": "Patchy Fog then Rain",
-   "detail": "Patchy fog before 7pm, then rain. Mostly cloudy, with a low around 38. East southeast wind 1 to 10 mph, with gusts as high as 26 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible.",
+   "detail": "Patchy fog before 7pm, then rain. Mostly cloudy. Low around 38, with temperatures rising to around 44 overnight. East southeast wind 1 to 10 mph, with gusts as high as 26 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible.",
    "kind": "fog"
   },
   {
@@ -2082,7 +2085,7 @@
    "temp": 44,
    "pop": 100,
    "short": "Showers And Thunderstorms",
-   "detail": "Rain before 7am, then showers and thunderstorms between 7am and 1pm, then rain. Cloudy, with a high near 44. South southeast wind 5 to 13 mph, with gusts as high as 32 mph. Chance of precipitation is 100%.",
+   "detail": "Rain before 7am, then showers and thunderstorms between 7am and 1pm, then rain. Cloudy, with a high near 44. South southeast wind 5 to 13 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New rainfall amounts between 2 and 3 inches possible.",
    "kind": "thunder"
   },
   {
@@ -2092,7 +2095,7 @@
    "temp": 35,
    "pop": 73,
    "short": "Light Rain Likely then Patchy Fog",
-   "detail": "Rain likely before 10pm, then patchy fog between 10pm and 1am, then areas of frost. Partly cloudy, with a low around 35. Chance of precipitation is 70%.",
+   "detail": "Rain likely before 10pm, then patchy fog between 10pm and 1am, then areas of frost. Partly cloudy, with a low around 35. East southeast wind 1 to 5 mph. Chance of precipitation is 70%.",
    "kind": "rain"
   },
   {
@@ -2173,6 +2176,16 @@
    "pop": 99,
    "short": "Rain",
    "detail": "Rain. Cloudy, with a low around 42.",
+   "kind": "rain"
+  },
+  {
+   "name": "Thursday",
+   "t": "2026-12-31T06:00:00-08:00",
+   "day": true,
+   "temp": 46,
+   "pop": 99,
+   "short": "Rain",
+   "detail": "Rain before 5pm. Cloudy, with a high near 46.",
    "kind": "rain"
   }
  ],
