@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-25T13:01:17.572637+00:00",
- "ok": "2026-12-25T13:01:17.572637+00:00",
+ "generated": "2026-12-25T14:01:18.441859+00:00",
+ "ok": "2026-12-25T14:01:18.441859+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-25T09:01:12+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-25T11:55:00+00:00",
+  "t": "2026-12-25T13:15:00+00:00",
   "temp": 36,
-  "text": "Mostly Cloudy",
-  "sky_from_forecast": true,
-  "sensor": "",
-  "wind": 5,
+  "text": "Fog/Mist",
+  "sky_from_forecast": false,
+  "sensor": "Fog/Mist",
+  "wind": 6,
   "gust": null,
-  "dir": "",
+  "dir": "ESE",
   "rh": 100
  },
  "hours": [
-  {
-   "t": "2026-12-25T05:00:00-08:00",
-   "temp": 39,
-   "pop": 41,
-   "rh": 97,
-   "wind": "6",
-   "dir": "SSE",
-   "short": "Areas Of Fog",
-   "kind": "rain",
-   "night": true,
-   "rain_in": 0.032,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-25T06:00:00-08:00",
    "temp": 39,
@@ -2045,19 +2032,22 @@
    "night": false,
    "rain_in": 0.16,
    "snow_in": 0.0
+  },
+  {
+   "t": "2026-12-31T17:00:00-08:00",
+   "temp": 43,
+   "pop": 98,
+   "rh": 100,
+   "wind": "7",
+   "dir": "S",
+   "short": "Rain",
+   "kind": "rain",
+   "night": false,
+   "rain_in": 0.16,
+   "snow_in": 0.0
   }
  ],
  "days": [
-  {
-   "name": "Overnight",
-   "t": "2026-12-25T02:00:00-08:00",
-   "day": false,
-   "temp": 38,
-   "pop": 99,
-   "short": "Rain",
-   "detail": "Rain and patchy fog before 5am, then areas of fog and a chance of rain. Cloudy, with a low around 38. Southeast wind 6 to 10 mph, with gusts as high as 22 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
-   "kind": "rain"
-  },
   {
    "name": "Christmas Day",
    "t": "2026-12-25T06:00:00-08:00",
@@ -2069,7 +2059,7 @@
    "kind": "rain"
   },
   {
-   "name": "Friday Night",
+   "name": "Tonight",
    "t": "2026-12-25T18:00:00-08:00",
    "day": false,
    "temp": 38,
@@ -2095,7 +2085,7 @@
    "temp": 34,
    "pop": 65,
    "short": "Light Rain Likely then Widespread Frost",
-   "detail": "Rain likely before 10pm, then widespread frost. Partly cloudy, with a low around 34. East southeast wind 1 to 5 mph. Chance of precipitation is 70%.",
+   "detail": "Rain likely before 10pm, then widespread frost. Partly cloudy, with a low around 34. East southeast wind 1 to 5 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
    "kind": "rain"
   },
   {
@@ -2105,7 +2095,7 @@
    "temp": 54,
    "pop": 0,
    "short": "Widespread Frost then Sunny",
-   "detail": "Widespread frost before 9am. Sunny, with a high near 54.",
+   "detail": "Widespread frost before 9am. Sunny, with a high near 54. Northeast wind 1 to 5 mph.",
    "kind": "clear"
   },
   {
@@ -2115,7 +2105,7 @@
    "temp": 37,
    "pop": 22,
    "short": "Areas Of Frost then Slight Chance Light Rain",
-   "detail": "Areas of frost between 7pm and 10pm, then a slight chance of rain. Partly cloudy, with a low around 37.",
+   "detail": "Areas of frost between 7pm and 10pm, then a slight chance of rain. Partly cloudy, with a low around 37. Chance of precipitation is 20%.",
    "kind": "partly"
   },
   {
@@ -2186,6 +2176,16 @@
    "pop": 99,
    "short": "Rain",
    "detail": "Rain. Cloudy, with a high near 45.",
+   "kind": "rain"
+  },
+  {
+   "name": "Thursday Night",
+   "t": "2026-12-31T18:00:00-08:00",
+   "day": false,
+   "temp": 38,
+   "pop": 98,
+   "short": "Rain",
+   "detail": "Rain. Cloudy, with a low around 38.",
    "kind": "rain"
   }
  ],
