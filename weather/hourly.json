@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-25T11:01:16.020716+00:00",
- "ok": "2026-12-25T11:01:16.020716+00:00",
+ "generated": "2026-12-25T12:01:19.027418+00:00",
+ "ok": "2026-12-25T12:01:19.027418+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-25T09:01:12+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-25T10:15:00+00:00",
-  "temp": 37,
-  "text": "Cloudy",
-  "sky_from_forecast": true,
-  "sensor": "",
-  "wind": 9,
+  "t": "2026-12-25T11:35:00+00:00",
+  "temp": 34,
+  "text": "Fog/Mist",
+  "sky_from_forecast": false,
+  "sensor": "Fog/Mist",
+  "wind": 0,
   "gust": null,
-  "dir": "SE",
-  "rh": 93
+  "dir": "N",
+  "rh": 100
  },
  "hours": [
-  {
-   "t": "2026-12-25T03:00:00-08:00",
-   "temp": 38,
-   "pop": 85,
-   "rh": 99,
-   "wind": "9",
-   "dir": "SE",
-   "short": "Rain",
-   "kind": "rain",
-   "night": true,
-   "rain_in": 0.155,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-25T04:00:00-08:00",
    "temp": 38,
@@ -2032,17 +2019,43 @@
    "night": false,
    "rain_in": 0.16,
    "snow_in": 0.0
+  },
+  {
+   "t": "2026-12-31T14:00:00-08:00",
+   "temp": 45,
+   "pop": 99,
+   "rh": 95,
+   "wind": "8",
+   "dir": "SSW",
+   "short": "Rain",
+   "kind": "rain",
+   "night": false,
+   "rain_in": 0.16,
+   "snow_in": 0.0
+  },
+  {
+   "t": "2026-12-31T15:00:00-08:00",
+   "temp": 45,
+   "pop": 99,
+   "rh": 98,
+   "wind": "8",
+   "dir": "SSW",
+   "short": "Rain",
+   "kind": "rain",
+   "night": false,
+   "rain_in": 0.16,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
    "name": "Overnight",
-   "t": "2026-12-25T02:00:00-08:00",
+   "t": "2026-12-25T01:00:00-08:00",
    "day": false,
    "temp": 38,
-   "pop": 99,
+   "pop": 100,
    "short": "Rain",
-   "detail": "Rain and patchy fog before 5am, then areas of fog and a chance of rain. Cloudy, with a low around 38. Southeast wind 6 to 10 mph, with gusts as high as 22 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+   "detail": "Rain and patchy fog before 5am, then areas of fog and a chance of rain. Cloudy, with a low around 38. Southeast wind 6 to 10 mph, with gusts as high as 25 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
    "kind": "rain"
   },
   {
@@ -2180,11 +2193,6 @@
  "alerts_ok": true,
  "amounts_ok": true,
  "rain_spans": [
-  {
-   "t": "2026-12-25T06:00:00+00:00",
-   "end": "2026-12-25T12:00:00+00:00",
-   "in": 0.93
-  },
   {
    "t": "2026-12-25T12:00:00+00:00",
    "end": "2026-12-25T18:00:00+00:00",
@@ -2342,11 +2350,6 @@
   }
  ],
  "snow_spans": [
-  {
-   "t": "2026-12-25T06:00:00+00:00",
-   "end": "2026-12-25T12:00:00+00:00",
-   "in": 0.0
-  },
   {
    "t": "2026-12-25T12:00:00+00:00",
    "end": "2026-12-25T18:00:00+00:00",
