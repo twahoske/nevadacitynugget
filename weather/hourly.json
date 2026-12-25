@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T05:01:23.219615+00:00",
- "ok": "2026-12-25T05:01:23.219615+00:00",
+ "generated": "2026-12-25T06:01:19.993645+00:00",
+ "ok": "2026-12-25T06:01:19.993645+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-24T21:01:16+00:00",
@@ -9,28 +9,15 @@
   "where": "Nevada County Air Park",
   "t": "2026-12-25T04:35:00+00:00",
   "temp": 41,
-  "text": "Mostly Cloudy",
-  "sky_from_forecast": false,
-  "sensor": "Mostly Cloudy",
+  "text": "Cloudy",
+  "sky_from_forecast": true,
+  "sensor": "",
   "wind": 6,
-  "gust": 14,
+  "gust": null,
   "dir": "",
   "rh": 45
  },
  "hours": [
-  {
-   "t": "2026-12-24T21:00:00-08:00",
-   "temp": 41,
-   "pop": 56,
-   "rh": 70,
-   "wind": "8",
-   "dir": "SSE",
-   "short": "Light Rain Likely",
-   "kind": "rain",
-   "night": true,
-   "rain_in": 0.015,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-24T22:00:00-08:00",
    "temp": 41,
@@ -2045,17 +2032,30 @@
    "night": false,
    "rain_in": 0.1,
    "snow_in": 0.0
+  },
+  {
+   "t": "2026-12-31T09:00:00-08:00",
+   "temp": 43,
+   "pop": 99,
+   "rh": 98,
+   "wind": "10",
+   "dir": "S",
+   "short": "Rain",
+   "kind": "rain",
+   "night": false,
+   "rain_in": 0.1,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
    "name": "Tonight",
-   "t": "2026-12-24T19:00:00-08:00",
+   "t": "2026-12-24T18:00:00-08:00",
    "day": false,
    "temp": 38,
    "pop": 100,
    "short": "Rain then Showers And Thunderstorms",
-   "detail": "Rain before 1am, then showers and thunderstorms between 1am and 4am, then rain. Cloudy, with a low around 38. Southeast wind 6 to 10 mph, with gusts as high as 25 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+   "detail": "Rain between 7pm and 1am, then showers and thunderstorms between 1am and 4am, then rain. Cloudy, with a low around 38. Southeast wind 6 to 10 mph, with gusts as high as 25 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
    "kind": "rain"
   },
   {
@@ -2193,11 +2193,6 @@
  "alerts_ok": true,
  "amounts_ok": true,
  "rain_spans": [
-  {
-   "t": "2026-12-25T00:00:00+00:00",
-   "end": "2026-12-25T06:00:00+00:00",
-   "in": 0.09
-  },
   {
    "t": "2026-12-25T06:00:00+00:00",
    "end": "2026-12-25T12:00:00+00:00",
@@ -2340,11 +2335,6 @@
   }
  ],
  "snow_spans": [
-  {
-   "t": "2026-12-25T00:00:00+00:00",
-   "end": "2026-12-25T06:00:00+00:00",
-   "in": 0.0
-  },
   {
    "t": "2026-12-25T06:00:00+00:00",
    "end": "2026-12-25T12:00:00+00:00",
