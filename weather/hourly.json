@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-26T19:01:16.016377+00:00",
- "ok": "2026-12-26T19:01:16.016377+00:00",
+ "generated": "2026-12-26T20:01:15.779046+00:00",
+ "ok": "2026-12-26T20:01:15.779046+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-26T18:31:48+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-26T18:35:00+00:00",
-  "temp": 37,
+  "t": "2026-12-26T19:35:00+00:00",
+  "temp": 39,
   "text": "Cloudy",
   "sky_from_forecast": true,
   "sensor": "",
-  "wind": 15,
+  "wind": 11,
   "gust": null,
   "dir": "SSE",
-  "rh": 100
+  "rh": 93
  },
  "hours": [
-  {
-   "t": "2026-12-26T11:00:00-08:00",
-   "temp": 42,
-   "pop": 100,
-   "rh": 100,
-   "wind": "13",
-   "dir": "S",
-   "short": "Showers And Thunderstorms",
-   "kind": "thunder",
-   "night": false,
-   "rain_in": 0.242,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-26T12:00:00-08:00",
    "temp": 43,
@@ -2045,17 +2032,30 @@
    "night": true,
    "rain_in": 0.01,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-01T23:00:00-08:00",
+   "temp": 38,
+   "pop": 58,
+   "rh": 96,
+   "wind": "0",
+   "dir": "",
+   "short": "Light Rain Likely",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.01,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
-   "name": "Today",
-   "t": "2026-12-26T11:00:00-08:00",
+   "name": "This Afternoon",
+   "t": "2026-12-26T12:00:00-08:00",
    "day": true,
    "temp": 44,
    "pop": 100,
    "short": "Showers And Thunderstorms",
-   "detail": "Showers and thunderstorms before 1pm, then rain between 1pm and 4pm, then rain and patchy fog. Cloudy, with a high near 44. South southwest wind 5 to 13 mph, with gusts as high as 31 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+   "detail": "Showers and thunderstorms before 1pm, then rain between 1pm and 4pm, then rain and patchy fog. Cloudy, with a high near 44. South southwest wind 5 to 12 mph, with gusts as high as 31 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
    "kind": "thunder"
   },
   {
