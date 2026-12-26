@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-26",
+ "leads": [
+  {
+   "headline": "The Windy Second Storm Lands This Morning",
+   "key": "28e80a6b0b",
+   "made": "2026-12-26T13:56:55+00:00",
+   "clara": {
+    "file": "lead-28e80a6b0b-clara.mp3",
+    "seconds": 276
+   },
+   "walt": {
+    "file": "lead-28e80a6b0b-walt.mp3",
+    "seconds": 303
+   }
+  }
+ ]
+}
