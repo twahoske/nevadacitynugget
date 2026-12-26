@@ -13,6 +13,19 @@
     "file": "lead-eb6c3070da-walt.mp3",
     "seconds": 311
    }
+  },
+  {
+   "headline": "A Quiet Christmas, Then A Windier Storm Saturday",
+   "key": "69bbd1c9be",
+   "made": "2026-12-26T00:56:30+00:00",
+   "clara": {
+    "file": "lead-69bbd1c9be-clara.mp3",
+    "seconds": 349
+   },
+   "walt": {
+    "file": "lead-69bbd1c9be-walt.mp3",
+    "seconds": 381
+   }
   }
  ]
 }
