@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A cartoon rain gauge with pie eyes, white gloves and big shoes, wearing an umpire's cap, holding a scorecard and raising one finger to make the call">
+<g transform="translate(0 0) scale(1.0)"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="100" cy="100" r="97" fill="#f0ead9"/><path d="M100 100 L196.6 91.5 L196.6 108.5 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L193.7 125.1 L187.9 141.0 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L179.5 155.6 L168.6 168.6 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L155.6 179.5 L141.0 187.9 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L125.1 193.7 L108.5 196.6 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L91.5 196.6 L74.9 193.7 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L59.0 187.9 L44.4 179.5 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L31.4 168.6 L20.5 155.6 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L12.1 141.0 L6.3 125.1 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L3.4 108.5 L3.4 91.5 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L6.3 74.9 L12.1 59.0 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L20.5 44.4 L31.4 31.4 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L44.4 20.5 L59.0 12.1 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L74.9 6.3 L91.5 3.4 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L108.5 3.4 L125.1 6.3 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L141.0 12.1 L155.6 20.5 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L168.6 31.4 L179.5 44.4 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L187.9 59.0 L193.7 74.9 Z" fill="#dcb869" stroke="none"/><circle cx="100" cy="100" r="97"/>
+<path d="M26 163 H174" stroke-width="2.5"/>
+<path d="M90 140 L82 158 M112 140 L120 158" stroke-width="6"/>
+<ellipse cx="73" cy="160" rx="14" ry="7" fill="#201c13"/><ellipse cx="129" cy="160" rx="14" ry="7" fill="#201c13"/>
+<ellipse cx="69" cy="157" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/><ellipse cx="133" cy="157" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/>
+<path d="M80 50 V136 Q80 144 88 144 H114 Q122 144 122 136 V50 Z" fill="#fbf8ee"/>
+<path d="M82 110 Q91 104 101 110 T120 110 V135 Q120 142 113 142 H89 Q82 142 82 135 Z" fill="#3f6079" stroke="none"/>
+<path d="M82 110 Q91 104 101 110 T120 110" stroke-width="2.5"/>
+<path d="M122 96 h-9 M122 106 h-6 M122 116 h-9 M122 126 h-6 M122 136 h-9" stroke-width="2"/>
+<ellipse cx="94" cy="69" rx="5" ry="9" fill="#201c13" stroke="none"/><ellipse cx="109" cy="69" rx="5" ry="9" fill="#201c13" stroke="none"/>
+<path d="M94 69 L99 63 L99.5 70 Z M109 69 L114 63 L114.5 70 Z" fill="#fbf8ee" stroke="none"/>
+<path d="M88 57 L97 56 M106 55 L115 57" stroke-width="2.5"/>
+<path d="M90 84 Q102 97 114 83 Q102 88 90 84 Z" fill="#7e2a18" stroke-width="2.5"/>
+<path d="M74 50 Q74 26 101 26 Q128 26 128 50 Z" fill="#201c13"/><path d="M72 50 Q101 42 130 50 Q146 53 144 58 Q110 50 72 55 Z" fill="#201c13"/>
+<text x="101" y="44" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="800" fill="#f0ead9" stroke="none">N</text>
+<path d="M80 92 Q58 98 56 116" stroke-width="5"/>
+<g transform="rotate(-12 50 124)"><rect x="30" y="106" width="36" height="44" rx="2" fill="#fbf8ee"/><rect x="40" y="101" width="16" height="8" rx="2" fill="#c8962e" stroke-width="2.5"/>
+<path d="M36 119 l3 3 l5 -7 M36 131 l3 3 l5 -7 M37 139 l6 6 M43 139 l-6 6" stroke-width="2"/><path d="M49 119 h11 M49 131 h11 M49 142 h11" stroke-width="2"/></g>
+<circle cx="61" cy="121" r="7.5" fill="#fbf8ee" stroke-width="3"/><path d="M57 119 h6 M57 123 h6" stroke-width="1.6"/>
+<path d="M122 90 Q150 94 152 68" stroke-width="5"/><circle cx="153" cy="62" r="9.5" fill="#fbf8ee" stroke-width="3"/>
+<path d="M149 55 V38 Q153 33 157 38 V55" fill="#fbf8ee" stroke-width="3"/><path d="M149 63 h6 M149 67 h5" stroke-width="1.6"/>
+<path d="M30 62 q-7 10 0 13 q7 -3 0 -13 Z M46 40 q-6 9 0 11.5 q6 -2.500 0 -11.5 Z M172 92 q-6 9 0 11.5 q6 -2.500 0 -11.5 Z" fill="#3f6079" stroke-width="2.2"/>
+</g></g>
+</svg>
