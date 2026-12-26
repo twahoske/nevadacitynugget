@@ -599,6 +599,23 @@
    "body": "Every morning we write down the National Weather Service forecast for Nevada City. Once the observer in town has read the thermometer and rain gauge, we print what happened right beside it, misses in red. There's a batting average and a storm ledger, too. nevadacitynugget.com/weather/scorecard.html",
    "link": "weather/scorecard.html",
    "alt": "A cartoon rain gauge with pie eyes, white gloves and big shoes, wearing an umpire's cap, holding a scorecard and raising one finger to make the call"
+  },
+  {
+   "id": "0.9.49-city-hall",
+   "version": "0.9.49",
+   "art": "0.9.49-city-hall",
+   "head": "The Ayes Have It!",
+   "deck": "What the City Council and the Planning Commission did with 2026, vote by vote and street by street.",
+   "body": "The yoga studio, the skatepark, the price of water, and the two times somebody wanted to paint Broad Street black. The Nugget has gathered the whole year at City Hall on one page: the long arguments, the paint chips, and every vote we could find, month by month. Look for your street. nevadacitynugget.com/2026-city-hall.html",
+   "link": "2026-city-hall.html",
+   "alt": "A cartoon gavel with pie eyes, white gloves and big shoes, raising one hand high to vote and holding a little sign that says AYE"
+  },
+  {
+   "id": "0.9.49-porch-light",
+   "version": "0.9.49",
+   "skip": true,
+   "head": "The Porch Light",
+   "note": "Call for reader thank-yous closes Dec 30; it would likely post too late, so it is left out of social posts."
   }
  ]
 }

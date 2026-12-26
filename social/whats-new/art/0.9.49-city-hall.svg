@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A cartoon gavel with pie eyes, white gloves and big shoes, raising one hand high to vote and holding a little sign that says AYE">
+<g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="100" cy="100" r="97" fill="#f0ead9"/><path d="M100 100 L196.6 91.5 L196.6 108.5 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L193.7 125.1 L187.9 141.0 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L179.5 155.6 L168.6 168.6 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L155.6 179.5 L141.0 187.9 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L125.1 193.7 L108.5 196.6 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L91.5 196.6 L74.9 193.7 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L59.0 187.9 L44.4 179.5 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L31.4 168.6 L20.5 155.6 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L12.1 141.0 L6.3 125.1 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L3.4 108.5 L3.4 91.5 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L6.3 74.9 L12.1 59.0 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L20.5 44.4 L31.4 31.4 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L44.4 20.5 L59.0 12.1 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L74.9 6.3 L91.5 3.4 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L108.5 3.4 L125.1 6.3 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L141.0 12.1 L155.6 20.5 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L168.6 31.4 L179.5 44.4 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L187.9 59.0 L193.7 74.9 Z" fill="#dcb869" stroke="none"/><circle cx="100" cy="100" r="97"/>
+<path d="M28 166 H172" stroke-width="2.5"/>
+<path d="M95 146 L86 160 M107 146 L116 160" stroke-width="6"/>
+<ellipse cx="78" cy="163" rx="14" ry="7" fill="#201c13"/><ellipse cx="125" cy="163" rx="14" ry="7" fill="#201c13"/>
+<ellipse cx="74" cy="160" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/><ellipse cx="129" cy="160" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/>
+<path d="M92 104 H110 L113 146 Q101 153 89 146 Z" fill="#9a6335"/><path d="M91 118 H111 M90 126 H112" stroke-width="2.5"/>
+<path d="M63 56 H139 V104 H63 Z" fill="#7a4a26"/>
+<path d="M46 50 H66 V110 H46 Q40 80 46 50 Z M136 50 H156 Q162 80 156 110 H136 Z" fill="#9a6335"/>
+<path d="M66 56 V104 M136 56 V104" stroke="#c8962e" stroke-width="5"/>
+<path d="M74 64 H128" stroke="#9a6335" stroke-width="3"/>
+<ellipse cx="92" cy="75" rx="6" ry="10" fill="#fbf8ee" stroke-width="2.5"/><ellipse cx="110" cy="75" rx="6" ry="10" fill="#fbf8ee" stroke-width="2.5"/>
+<ellipse cx="92" cy="77" rx="3.4" ry="6" fill="#201c13" stroke="none"/><ellipse cx="110" cy="77" rx="3.4" ry="6" fill="#201c13" stroke="none"/>
+<path d="M92 77 L96 71 L96 78 Z M110 77 L114 71 L114 78 Z" fill="#fbf8ee" stroke="none"/>
+<path d="M88 91 Q101 104 114 90 Q101 95 88 91 Z" fill="#f0ead9" stroke-width="2.5"/>
+<path d="M112 116 Q168 112 164 52" stroke-width="5"/><path d="M155 38 V22 M163 34 V15 M171 38 V21" stroke-width="11"/><path d="M155 38 V22 M163 34 V15 M171 38 V21" stroke="#fbf8ee" stroke-width="6"/><circle cx="163" cy="42" r="11" fill="#fbf8ee" stroke-width="3"/><path d="M152 45 Q144 42 146 35" stroke-width="9"/><path d="M152 45 Q144 42 146 35" stroke="#fbf8ee" stroke-width="4.500"/><path d="M155 53 H171" stroke-width="5"/>
+<path d="M90 116 Q58 116 46 132" stroke-width="5"/>
+<path d="M42 160 V122" stroke-width="5"/><g transform="rotate(-7 42 104)"><rect x="17" y="86" width="50" height="36" rx="2" fill="#fbf8ee"/><text x="42" y="111" text-anchor="middle" font-family="Georgia,serif" font-size="20" font-weight="800" fill="#7e2a18" stroke="none">AYE</text></g>
+<circle cx="43" cy="137" r="8" fill="#fbf8ee" stroke-width="3"/><path d="M39 135 h7 M39 139 h7" stroke-width="1.600"/>
+<path d="M36 60 L28 52 M34 70 L22 68 M40 48 L36 38" stroke-width="3"/>
+</g>
+</svg>
