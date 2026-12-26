@@ -4,33 +4,8 @@
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-26T00:46:44+00:00",
- "now": {
-  "station": "KGOO",
-  "where": "Nevada County Air Park",
-  "t": "2026-12-26T04:15:00+00:00",
-  "temp": 41,
-  "text": "Mostly Cloudy",
-  "sky_from_forecast": true,
-  "sensor": "",
-  "wind": 7,
-  "gust": null,
-  "dir": "E",
-  "rh": 81
- },
+ "now": null,
  "hours": [
-  {
-   "t": "2026-12-25T21:00:00-08:00",
-   "temp": 37,
-   "pop": 0,
-   "rh": 94,
-   "wind": "2",
-   "dir": "ESE",
-   "short": "Mostly Cloudy",
-   "kind": "mostly",
-   "night": true,
-   "rain_in": 0.0,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-25T22:00:00-08:00",
    "temp": 38,
