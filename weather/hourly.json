@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-25T23:01:14.947238+00:00",
- "ok": "2026-12-25T23:01:14.947238+00:00",
+ "generated": "2026-12-26T00:01:16.906254+00:00",
+ "ok": "2026-12-26T00:01:16.906254+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-25T21:00:53+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-25T22:35:00+00:00",
-  "temp": 43,
-  "text": "Mostly Clear",
+  "t": "2026-12-25T23:35:00+00:00",
+  "temp": 45,
+  "text": "Partly Cloudy",
   "sky_from_forecast": true,
-  "sensor": "",
-  "wind": 7,
+  "sensor": "Clear",
+  "wind": 0,
   "gust": null,
-  "dir": "",
-  "rh": 87
+  "dir": "N",
+  "rh": 81
  },
  "hours": [
-  {
-   "t": "2026-12-25T15:00:00-08:00",
-   "temp": 46,
-   "pop": 3,
-   "rh": 84,
-   "wind": "1",
-   "dir": "S",
-   "short": "Mostly Sunny",
-   "kind": "partly",
-   "night": false,
-   "rain_in": 0.005,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-25T16:00:00-08:00",
    "temp": 45,
@@ -2050,13 +2037,13 @@
  "days": [
   {
    "name": "Christmas Day",
-   "t": "2026-12-25T15:00:00-08:00",
+   "t": "2026-12-25T16:00:00-08:00",
    "day": true,
    "temp": 46,
-   "pop": 3,
-   "short": "Mostly Sunny",
-   "detail": "Mostly sunny. High near 46, with temperatures falling to around 43 in the afternoon. South southeast wind around 1 mph. New rainfall amounts less than a tenth of an inch possible.",
-   "kind": "partly"
+   "pop": 0,
+   "short": "Partly Sunny",
+   "detail": "Partly sunny. High near 46, with temperatures falling to around 43 in the afternoon. South southeast wind around 1 mph.",
+   "kind": "mostly"
   },
   {
    "name": "Tonight",
@@ -2193,11 +2180,6 @@
  "alerts_ok": true,
  "amounts_ok": true,
  "rain_spans": [
-  {
-   "t": "2026-12-25T18:00:00+00:00",
-   "end": "2026-12-26T00:00:00+00:00",
-   "in": 0.03
-  },
   {
    "t": "2026-12-26T00:00:00+00:00",
    "end": "2026-12-26T06:00:00+00:00",
@@ -2345,11 +2327,6 @@
   }
  ],
  "snow_spans": [
-  {
-   "t": "2026-12-25T18:00:00+00:00",
-   "end": "2026-12-26T00:00:00+00:00",
-   "in": 0.0
-  },
   {
    "t": "2026-12-26T00:00:00+00:00",
    "end": "2026-12-26T06:00:00+00:00",
