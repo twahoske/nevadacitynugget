@@ -54,9 +54,9 @@
    "fc_snow_in": 0.0,
    "obs_final": false,
    "obs_hi": 45,
-   "obs_lo": 39,
-   "obs_n": 21,
-   "obs_precip_in": 0.03,
+   "obs_lo": 36,
+   "obs_n": 25,
+   "obs_precip_in": 0.1,
    "obs_station": "KGOO"
   }
  }
