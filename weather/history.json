@@ -45,6 +45,13 @@
    "obs_precip_in": 0.56,
    "obs_station": "KGOO"
   },
-  "2026-12-26": {}
+  "2026-12-26": {
+   "obs_final": false,
+   "obs_hi": 41,
+   "obs_lo": 41,
+   "obs_n": 3,
+   "obs_precip_in": null,
+   "obs_station": "KGOO"
+  }
  }
 }
