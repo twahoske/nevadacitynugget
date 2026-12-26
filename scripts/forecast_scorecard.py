@@ -15,7 +15,7 @@ Every run (hourly from the workflow, plus every push to main):
      once a day around midday, so the reading dated the next day holds a day's afternoon
      high, that night's low and its rain. Backup: the Nevada County Air Park ASOS (KGOO).
   3. SCORE + DRAW. Writes weather/scorecard.json (the ledger), weather/scorecard.html (the
-     full page) and weather/scorecard-card.svg (the card the paper shows).
+     full page) and weather/scorecard-card.svg (the card the Hour by Hour page shows).
 
 Standard library only. Run with --render-only to redraw from the saved ledger without
 touching the network (used for previews and tests).
@@ -663,6 +663,7 @@ def page_html(ledger, t, storms, updated):
 <p class="src">Sources: National Weather Service forecast for Nevada City (<a href="https://forecast.weather.gov/MapClick.php?lat={LAT}&amp;lon={LON}" target="_blank" rel="noopener">forecast.weather.gov</a>); NWS cooperative observer, Nevada City, and Nevada County Air Park station, through the <a href="https://mesonet.agron.iastate.edu/sites/site.php?station=NVDC1&amp;network=CA_COOP" target="_blank" rel="noopener">Iowa Environmental Mesonet</a>.</p>
 </section>
 
+<a class="back" href="/weather/">Back to the Hour by Hour weather</a>
 <a class="back" href="/">Back to today's paper</a>
 <p class="stars" aria-hidden="true">★ ★ ★</p>
 <footer>Nevada City Nugget · Write the Nugget: <a href="mailto:news@nevadacitynugget.com">news@nevadacitynugget.com</a></footer>

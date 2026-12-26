@@ -18,6 +18,7 @@ import html
 import json
 import math
 import pathlib
+import re
 import sys
 import time
 import urllib.error
@@ -725,6 +726,22 @@ def wet_section(data, now):
     return f'<section id="when"><h2 class="kicker"><span class="label">{title}</span></h2>{"".join(parts)}</section>'
 
 
+def keeping_score():
+    """The forecast scorecard, drawn by scripts/forecast_scorecard.py (moved here from the front page, Dec 26, 2026).
+    The picture's own description becomes its alt text, so the numbers are there for every reader."""
+    try:
+        card = (OUT / "scorecard-card.svg").read_text(encoding="utf-8")
+    except FileNotFoundError:
+        return ""
+    m = re.search(r'<desc id="d">(.*?)</desc>', card, re.S)
+    w, h = re.search(r'viewBox="0 0 (\d+) (\d+)"', card).groups()
+    return ('<section id="score"><h2 class="kicker"><span class="label">Was the Forecast Right?</span></h2>'
+            '<a href="/weather/scorecard.html" style="display:block;width:100%;max-width:480px;margin:0 auto">'
+            f'<img src="/weather/scorecard-card.svg" width="{w}" height="{h}" loading="lazy" '
+            f'alt="Keeping Score. {m.group(1) if m else ""}" style="display:block;width:100%;height:auto"></a>'
+            '<p class="src" style="text-align:center"><a href="/weather/scorecard.html">See every day and every storm on the full scorecard ▸</a></p></section>')
+
+
 def render_page(data, now, stale_since=None):
     hours = data["hours"][:HOURS]
     n = len(hours)
@@ -866,6 +883,8 @@ def render_page(data, now, stale_since=None):
             f'<span class="rng" aria-hidden="true">{rng}</span></li>')
     parts.append('<section><h2 class="kicker"><span class="label">The Week Ahead</span></h2>'
                  f'<ol class="wx-days">{"".join(rows)}</ol></section>')
+
+    parts.append(keeping_score())
 
     # in their words
     words = "".join(f'<p><b>{esc(p["name"])}.</b> {esc(p["detail"])}</p>' for p in days[:3] if p["detail"])
