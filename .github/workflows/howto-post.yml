@@ -4,6 +4,8 @@ name: How-To video post
 # aimed at 12:30 PM Pacific (window 12:30-2:45 PM), from Dec 24 2026 (Todd's plan, Dec 23).
 # Order and captions: social/howto/queue.json. GitHub's timers run late, so there are
 # several, and any push to main inside the window is also a chance; one video a day at most.
+# The hourly weather relay also starts this workflow about 1 and 2 PM on posting days
+# (.github/workflows/hourly-weather.yml), since these timers ran no job in the window on Dec 24.
 # A manual run is a dry run unless unticked, and keeps to the same days and window.
 on:
   push:
