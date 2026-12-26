@@ -589,6 +589,16 @@
    "skip": true,
    "head": "More Places the Nugget Checks",
    "note": "Sources housekeeping, like the Sierra Sun in 0.9.21; left out of social posts."
+  },
+  {
+   "id": "0.9.48-keeping-score",
+   "version": "0.9.48",
+   "art": "0.9.48-keeping-score",
+   "head": "The Forecast Has Met Its Umpire!",
+   "deck": "The Nugget now prints what the forecast said next to what really happened, day by day and storm by storm.",
+   "body": "Every morning we write down the National Weather Service forecast for Nevada City. Once the observer in town has read the thermometer and rain gauge, we print what happened right beside it, misses in red. There's a batting average and a storm ledger, too. nevadacitynugget.com/weather/scorecard.html",
+   "link": "weather/scorecard.html",
+   "alt": "A cartoon rain gauge with pie eyes, white gloves and big shoes, wearing an umpire's cap, holding a scorecard and raising one finger to make the call"
   }
  ]
 }
