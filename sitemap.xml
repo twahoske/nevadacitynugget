@@ -102,6 +102,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://nevadacitynugget.com/2026-city-hall.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://nevadacitynugget.com/puzzler.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
