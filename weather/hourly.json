@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-26T20:01:15.779046+00:00",
- "ok": "2026-12-26T20:01:15.779046+00:00",
+ "generated": "2026-12-26T21:01:21.782056+00:00",
+ "ok": "2026-12-26T21:01:21.782056+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-26T18:31:48+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-26T19:35:00+00:00",
-  "temp": 39,
+  "t": "2026-12-26T20:15:00+00:00",
+  "temp": 41,
   "text": "Cloudy",
   "sky_from_forecast": true,
   "sensor": "",
-  "wind": 11,
+  "wind": 8,
   "gust": null,
-  "dir": "SSE",
+  "dir": "S",
   "rh": 93
  },
  "hours": [
-  {
-   "t": "2026-12-26T12:00:00-08:00",
-   "temp": 43,
-   "pop": 100,
-   "rh": 100,
-   "wind": "12",
-   "dir": "S",
-   "short": "Showers And Thunderstorms",
-   "kind": "thunder",
-   "night": false,
-   "rain_in": 0.242,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-26T13:00:00-08:00",
    "temp": 44,
@@ -2049,13 +2036,13 @@
  ],
  "days": [
   {
-   "name": "This Afternoon",
-   "t": "2026-12-26T12:00:00-08:00",
+   "name": "Today",
+   "t": "2026-12-26T10:00:00-08:00",
    "day": true,
    "temp": 44,
    "pop": 100,
    "short": "Showers And Thunderstorms",
-   "detail": "Showers and thunderstorms before 1pm, then rain between 1pm and 4pm, then rain and patchy fog. Cloudy, with a high near 44. South southwest wind 5 to 12 mph, with gusts as high as 31 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+   "detail": "Showers and thunderstorms before 1pm, then rain between 1pm and 4pm, then rain and patchy fog. Cloudy, with a high near 44. South southwest wind 5 to 13 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
    "kind": "thunder"
   },
   {
