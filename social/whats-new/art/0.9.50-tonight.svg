@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A cartoon gas street lamp with pie eyes, white gloves and big shoes, tipping a little top hat with one hand and holding up a theatre ticket with the other, under a crescent moon">
+<g transform="translate(0 0) scale(1.0)"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="100" cy="100" r="97" fill="#f0ead9"/><path d="M100 100 L196.6 91.5 L196.6 108.5 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L193.7 125.1 L187.9 141.0 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L179.5 155.6 L168.6 168.6 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L155.6 179.5 L141.0 187.9 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L125.1 193.7 L108.5 196.6 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L91.5 196.6 L74.9 193.7 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L59.0 187.9 L44.4 179.5 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L31.4 168.6 L20.5 155.6 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L12.1 141.0 L6.3 125.1 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L3.4 108.5 L3.4 91.5 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L6.3 74.9 L12.1 59.0 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L20.5 44.4 L31.4 31.4 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L44.4 20.5 L59.0 12.1 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L74.9 6.3 L91.5 3.4 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L108.5 3.4 L125.1 6.3 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L141.0 12.1 L155.6 20.5 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L168.6 31.4 L179.5 44.4 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L187.9 59.0 L193.7 74.9 Z" fill="#dcb869" stroke="none"/><circle cx="100" cy="100" r="97"/>
+<path d="M26 163 H174" stroke-width="2.5"/>
+<path d="M150 34a14 14 0 1 0 11 23 11.5 11.5 0 1 1-11-23z" fill="#fbf8ee" stroke-width="2.5"/>
+<path d="M92 150 L84 158 M108 150 L116 158" stroke-width="6"/>
+<ellipse cx="75" cy="160" rx="14" ry="7" fill="#201c13"/><ellipse cx="125" cy="160" rx="14" ry="7" fill="#201c13"/>
+<ellipse cx="71" cy="157" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/><ellipse cx="129" cy="157" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/>
+<path d="M88 150 H112 L108 140 H92 Z" fill="#201c13"/>
+<path d="M95 140 V104 H105 V140" fill="#201c13"/>
+<path d="M90 104 H110" stroke-width="4"/>
+<path d="M76 58 L84 104 H116 L124 58 Z" fill="#f6d77a"/>
+<path d="M100 58 V104 M88 58 L92 104 M112 58 L108 104" stroke-width="2"/>
+<path d="M70 58 H130 L100 40 Z" fill="#201c13"/>
+<circle cx="100" cy="37" r="4" fill="#201c13"/>
+<ellipse cx="93" cy="72" rx="4.5" ry="8" fill="#201c13" stroke="none"/><ellipse cx="107" cy="72" rx="4.5" ry="8" fill="#201c13" stroke="none"/>
+<path d="M93 72 L97.5 66.5 L98 73 Z M107 72 L111.5 66.5 L112 73 Z" fill="#fbf8ee" stroke="none"/>
+<path d="M90 88 Q100 99 110 88 Q100 92 90 88 Z" fill="#7e2a18" stroke-width="2.5"/>
+<path d="M80 66 Q62 58 54 42" stroke-width="5"/>
+<path d="M44 40 H64 M48 40 V22 H60 V40" fill="#201c13" stroke-width="3"/>
+<circle cx="53" cy="44" r="7" fill="#fbf8ee"/>
+<path d="M120 76 Q138 82 148 96" stroke-width="5"/>
+<g transform="rotate(-14 156 104)"><path d="M140 94 H172 V100 a4 4 0 0 0 0 8 V114 H140 V108 a4 4 0 0 0 0-8 Z" fill="#7e2a18"/><path d="M146 104 H166" stroke="#f6d77a" stroke-width="2.5"/></g>
+<circle cx="148" cy="98" r="7" fill="#fbf8ee"/>
+<path d="M60 74 l3 -6 M140 66 l5 -4 M64 92 l-6 0 M140 84 l6 1" stroke="#7e2a18" stroke-width="2.5"/>
+</g></g></svg>

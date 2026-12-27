@@ -616,6 +616,16 @@
    "skip": true,
    "head": "The Porch Light",
    "note": "Call for reader thank-yous closes Dec 30; it would likely post too late, so it is left out of social posts."
+  },
+  {
+   "id": "0.9.50-tonight",
+   "version": "0.9.50",
+   "art": "0.9.50-tonight",
+   "head": "The Lamps Are Lit!",
+   "deck": "What's going on tonight in Nevada City, Thursday through Sunday, from 5 PM on.",
+   "body": "Live music, stage shows and dancing downtown, in order of the downbeat, with a red Free tag on anything that costs nothing. At the bottom, Late Bites: the kitchens still cooking after 9. Look for it atop Amusements in the paper and in the Visitor Guide. nevadacitynugget.com",
+   "link": "",
+   "alt": "A cartoon gas street lamp with pie eyes, white gloves and big shoes, tipping a little top hat with one hand and holding up a theatre ticket with the other, under a crescent moon"
   }
  ]
 }
