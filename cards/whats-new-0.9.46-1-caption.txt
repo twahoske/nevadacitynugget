@@ -1,0 +1,12 @@
+WHAT'S NEW AT THE NUGGET ✱ v0.9.46
+
+THE NEWEST PAPER FINDS YOU
+
+The newest paper finds you. If you leave the Nugget open in a browser tab or on your phone’s home screen, it used to keep showing the copy it first loaded, so the morning paper could still be on screen long after the Evening Edition came out. Now, when you come back to the front page, it checks for a newer edition, and if there is one a small slip at the top says so. Press Read it and the new paper opens where you were reading.
+
+See it: nevadacitynugget.com (link in bio)
+Every change, big and small: nevadacitynugget.com/release-notes.html
+
+The Nevada City Nugget is free, every morning by 6. Still in beta, still adding things.
+
+#NevadaCity #NevadaCityCA #NevadaCounty #GoldCountry #LocalNews
