@@ -109,6 +109,22 @@
     },
     "snow_next": {},
     "captured": "2026-12-26T05:56-08:00"
+   },
+   "obs": {
+    "src": "NVDC1",
+    "report": "2026-12-27",
+    "hi": 50.0,
+    "lo": 33.0,
+    "precip": 0.55,
+    "snow": null,
+    "final": true
+   },
+   "score": {
+    "hi_off": 6,
+    "hi_ok": false,
+    "lo_off": -2,
+    "lo_ok": true,
+    "rain": "called"
    }
   },
   "2026-12-27": {
@@ -149,30 +165,30 @@
  "tally": {
   "hi": [
    2,
-   2
+   3
   ],
   "lo": [
-   1,
-   2
+   2,
+   3
   ],
   "rain": [
-   2,
-   2
+   3,
+   3
   ],
-  "days": 2,
-  "avg": 0.8333333333333334,
-  "calls": 6,
-  "hits": 5,
-  "hi_bias": -3.0
+  "days": 3,
+  "avg": 0.7777777777777778,
+  "calls": 9,
+  "hits": 7,
+  "hi_bias": 0.0
  },
- "updated": "2026-12-27T05:56-08:00",
+ "updated": "2026-12-27T15:56-08:00",
  "storms_view": [
   {
    "id": "christmas-2026",
    "name": "The Christmas Storms",
    "start": "2026-12-24",
    "end": "2026-12-27",
-   "fell": 2.95,
+   "fell": 3.5,
    "complete": false,
    "fc_lo": 3.58,
    "fc_hi": 3.58,
