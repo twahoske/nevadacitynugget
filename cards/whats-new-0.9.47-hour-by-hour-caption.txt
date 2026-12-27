@@ -1,0 +1,12 @@
+WHAT'S NEW AT THE NUGGET ✱ v0.9.47
+
+THIS CLOUD PUNCHES A CLOCK!
+
+The Nugget now has a Weather Desk that never goes home. Hour by Hour shows Nevada City right now, the next 24 hours, the week ahead and any warning in force, drawn in our own hand, with a graph of when the rain or snow will fall and reset about once an hour straight from the National Weather Service. nevadacitynugget.com/weather
+
+See it: nevadacitynugget.com/weather/
+Every change, big and small: nevadacitynugget.com/release-notes.html
+
+The Nevada City Nugget is free, every morning by 6. Still in beta, still adding things.
+
+#NevadaCity #NevadaCityCA #NevadaCounty #GoldCountry #LocalNews
