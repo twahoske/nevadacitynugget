@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-27",
+ "leads": [
+  {
+   "headline": "One Dry Day, Then A Week Of Wind, Rain And Mountain Snow",
+   "key": "0a7b8c13e0",
+   "made": "2026-12-27T13:56:49+00:00",
+   "clara": {
+    "file": "lead-0a7b8c13e0-clara.mp3",
+    "seconds": 332
+   },
+   "walt": {
+    "file": "lead-0a7b8c13e0-walt.mp3",
+    "seconds": 362
+   }
+  }
+ ]
+}
