@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-27T01:01:16.671001+00:00",
- "ok": "2026-12-27T01:01:16.671001+00:00",
+ "generated": "2026-12-27T02:01:17.606285+00:00",
+ "ok": "2026-12-27T02:01:17.606285+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-27T00:11:38+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-27T00:35:00+00:00",
+  "t": "2026-12-27T01:35:00+00:00",
   "temp": 43,
   "text": "Mostly Cloudy",
   "sky_from_forecast": true,
   "sensor": "",
-  "wind": 7,
-  "gust": 14,
-  "dir": "",
-  "rh": 93
+  "wind": 5,
+  "gust": null,
+  "dir": "SSE",
+  "rh": 100
  },
  "hours": [
-  {
-   "t": "2026-12-26T17:00:00-08:00",
-   "temp": 44,
-   "pop": 44,
-   "rh": 100,
-   "wind": "5",
-   "dir": "SSW",
-   "short": "Chance Light Rain",
-   "kind": "rain",
-   "night": false,
-   "rain_in": 0.027,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-26T18:00:00-08:00",
    "temp": 43,
@@ -2045,19 +2032,22 @@
    "night": true,
    "rain_in": 0.008,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-02T05:00:00-08:00",
+   "temp": 35,
+   "pop": 43,
+   "rh": 95,
+   "wind": "0",
+   "dir": "",
+   "short": "Chance Light Rain",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.008,
+   "snow_in": 0.0
   }
  ],
  "days": [
-  {
-   "name": "This Afternoon",
-   "t": "2026-12-26T17:00:00-08:00",
-   "day": true,
-   "temp": 44,
-   "pop": 44,
-   "short": "Chance Light Rain",
-   "detail": "A chance of rain and patchy fog. Mostly cloudy, with a high near 44. South southwest wind around 5 mph. Chance of precipitation is 40%. New rainfall amounts between a tenth and quarter of an inch possible.",
-   "kind": "rain"
-  },
   {
    "name": "Tonight",
    "t": "2026-12-26T18:00:00-08:00",
@@ -2085,7 +2075,7 @@
    "temp": 39,
    "pop": 11,
    "short": "Partly Cloudy",
-   "detail": "Partly cloudy, with a low around 39. East southeast wind 1 to 6 mph. New rainfall amounts less than a tenth of an inch possible.",
+   "detail": "Partly cloudy. Low around 39, with temperatures rising to around 43 overnight. East southeast wind 1 to 6 mph. New rainfall amounts less than a tenth of an inch possible.",
    "kind": "partly"
   },
   {
@@ -2095,7 +2085,7 @@
    "temp": 52,
    "pop": 100,
    "short": "Rain",
-   "detail": "Rain after 10am. Mostly cloudy, with a high near 52. Southeast wind around 8 mph, with gusts as high as 23 mph. Chance of precipitation is 100%.",
+   "detail": "Rain after 10am. Mostly cloudy, with a high near 52. Southeast wind around 8 mph, with gusts as high as 23 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible.",
    "kind": "rain"
   },
   {
@@ -2105,7 +2095,7 @@
    "temp": 40,
    "pop": 100,
    "short": "Rain",
-   "detail": "Rain. Cloudy, with a low around 40. Chance of precipitation is 100%.",
+   "detail": "Rain. Cloudy, with a low around 40. South southeast wind around 6 mph. Chance of precipitation is 100%.",
    "kind": "rain"
   },
   {
@@ -2115,7 +2105,7 @@
    "temp": 43,
    "pop": 100,
    "short": "Rain",
-   "detail": "Rain. Cloudy, with a high near 43.",
+   "detail": "Rain. Cloudy, with a high near 43. Chance of precipitation is 100%.",
    "kind": "rain"
   },
   {
@@ -2186,6 +2176,16 @@
    "pop": 78,
    "short": "Light Rain",
    "detail": "Rain. Mostly cloudy, with a low around 35.",
+   "kind": "rain"
+  },
+  {
+   "name": "Saturday",
+   "t": "2027-01-02T06:00:00-08:00",
+   "day": true,
+   "temp": 45,
+   "pop": 43,
+   "short": "Chance Light Rain",
+   "detail": "A chance of rain before 5pm. Partly sunny, with a high near 45.",
    "kind": "rain"
   }
  ],
