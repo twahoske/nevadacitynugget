@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-27T09:01:17.956373+00:00",
- "ok": "2026-12-27T09:01:17.956373+00:00",
+ "generated": "2026-12-27T10:01:16.312702+00:00",
+ "ok": "2026-12-27T10:01:16.312702+00:00",
  "office": "STO",
  "grid": "STO 63,95",
- "updated": "2026-12-27T07:47:09+00:00",
+ "updated": "2026-12-27T09:31:27+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-27T08:35:00+00:00",
+  "t": "2026-12-27T09:35:00+00:00",
   "temp": 37,
   "text": "Partly Cloudy",
   "sky_from_forecast": true,
@@ -19,26 +19,13 @@
  },
  "hours": [
   {
-   "t": "2026-12-27T01:00:00-08:00",
-   "temp": 41,
-   "pop": 3,
-   "rh": 97,
-   "wind": "2",
-   "dir": "E",
-   "short": "Patchy Fog",
-   "kind": "fog",
-   "night": true,
-   "rain_in": 0.0,
-   "snow_in": 0.0
-  },
-  {
    "t": "2026-12-27T02:00:00-08:00",
    "temp": 40,
    "pop": 0,
    "rh": 97,
    "wind": "2",
    "dir": "E",
-   "short": "Patchy Fog",
+   "short": "Areas Of Fog",
    "kind": "fog",
    "night": true,
    "rain_in": 0.0,
@@ -51,7 +38,7 @@
    "rh": 95,
    "wind": "2",
    "dir": "E",
-   "short": "Patchy Fog",
+   "short": "Areas Of Fog",
    "kind": "fog",
    "night": true,
    "rain_in": 0.0,
@@ -64,7 +51,7 @@
    "rh": 94,
    "wind": "2",
    "dir": "E",
-   "short": "Patchy Fog",
+   "short": "Areas Of Fog",
    "kind": "fog",
    "night": true,
    "rain_in": 0.0,
@@ -77,7 +64,7 @@
    "rh": 91,
    "wind": "3",
    "dir": "E",
-   "short": "Patchy Fog",
+   "short": "Areas Of Fog",
    "kind": "fog",
    "night": true,
    "rain_in": 0.0,
@@ -2045,17 +2032,30 @@
    "night": false,
    "rain_in": 0.002,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-02T13:00:00-08:00",
+   "temp": 45,
+   "pop": 27,
+   "rh": 70,
+   "wind": "2",
+   "dir": "SW",
+   "short": "Chance Light Rain",
+   "kind": "rain",
+   "night": false,
+   "rain_in": 0.002,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
    "name": "Overnight",
-   "t": "2026-12-27T01:00:00-08:00",
+   "t": "2026-12-27T02:00:00-08:00",
    "day": false,
    "temp": 37,
-   "pop": 3,
-   "short": "Patchy Fog",
-   "detail": "Patchy fog. Partly cloudy, with a low around 37. East wind around 3 mph.",
+   "pop": 0,
+   "short": "Areas Of Fog",
+   "detail": "Areas of fog. Partly cloudy, with a low around 37. East wind around 3 mph.",
    "kind": "fog"
   },
   {
@@ -2189,7 +2189,16 @@
    "kind": "snow"
   }
  ],
- "alerts": [],
+ "alerts": [
+  {
+   "event": "High Wind Watch",
+   "severity": "Severe",
+   "ends": "2026-12-30T19:00:00-08:00",
+   "onset": "2026-12-29T13:00:00-08:00",
+   "what": "Southeast winds 25 to 40 mph with gusts up to 60 mph possible.",
+   "sender": "NWS Sacramento CA"
+  }
+ ],
  "alerts_ok": true,
  "amounts_ok": true,
  "rain_spans": [
