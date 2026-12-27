@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-27T06:01:29.470409+00:00",
- "ok": "2026-12-27T06:01:29.470409+00:00",
+ "generated": "2026-12-27T07:01:17.953976+00:00",
+ "ok": "2026-12-27T07:01:17.953976+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-27T00:11:38+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-27T05:35:00+00:00",
-  "temp": 41,
-  "text": "Fog/Mist",
-  "sky_from_forecast": false,
-  "sensor": "Fog/Mist",
+  "t": "2026-12-27T06:15:00+00:00",
+  "temp": 43,
+  "text": "Partly Cloudy",
+  "sky_from_forecast": true,
+  "sensor": "",
   "wind": 0,
   "gust": null,
   "dir": "N",
-  "rh": 100
+  "rh": 93
  },
  "hours": [
-  {
-   "t": "2026-12-26T22:00:00-08:00",
-   "temp": 42,
-   "pop": 3,
-   "rh": 100,
-   "wind": "1",
-   "dir": "SE",
-   "short": "Mostly Cloudy",
-   "kind": "mostly",
-   "night": true,
-   "rain_in": 0.002,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-26T23:00:00-08:00",
    "temp": 41,
@@ -2050,13 +2037,13 @@
  "days": [
   {
    "name": "Tonight",
-   "t": "2026-12-26T21:00:00-08:00",
+   "t": "2026-12-26T18:00:00-08:00",
    "day": false,
    "temp": 37,
-   "pop": 3,
-   "short": "Mostly Cloudy then Patchy Frost",
-   "detail": "Patchy frost after 3am. Mostly cloudy, with a low around 37. East southeast wind around 3 mph. New rainfall amounts between a tenth and quarter of an inch possible.",
-   "kind": "mostly"
+   "pop": 18,
+   "short": "Slight Chance Light Rain then Patchy Frost",
+   "detail": "A slight chance of rain before 7pm, then patchy frost. Mostly cloudy, with a low around 37. East southeast wind 1 to 5 mph. Chance of precipitation is 20%. New rainfall amounts between a tenth and quarter of an inch possible.",
+   "kind": "rain"
   },
   {
    "name": "Sunday",
