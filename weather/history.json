@@ -66,12 +66,13 @@
    "fc_rain_in": 0.0,
    "fc_set": "2026-12-27T05:01",
    "fc_snow_in": 0.0,
-   "obs_final": false,
+   "obs_final": true,
    "obs_hi": 52,
    "obs_lo": 37,
-   "obs_n": 64,
+   "obs_n": 65,
    "obs_precip_in": null,
    "obs_station": "KGOO"
-  }
+  },
+  "2026-12-28": {}
  }
 }
