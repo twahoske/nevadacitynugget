@@ -626,6 +626,16 @@
    "body": "Live music, stage shows and dancing downtown, in order of the downbeat, with a red Free tag on anything that costs nothing. At the bottom, Late Bites: the kitchens still cooking after 9. Look for it atop Amusements in the paper and in the Visitor Guide. nevadacitynugget.com",
    "link": "",
    "alt": "A cartoon gas street lamp with pie eyes, white gloves and big shoes, tipping a little top hat with one hand and holding up a theatre ticket with the other, under a crescent moon"
+  },
+  {
+   "id": "0.9.51-eat",
+   "version": "0.9.51",
+   "art": "0.9.51-eat",
+   "head": "Come and Get It!",
+   "deck": "Every place to eat in Nevada City, sorted by who is open right now.",
+   "body": "53 restaurants, cafés, delis and sweet shops on one page. Pick a day, a meal, a neighborhood, a price or a craving, full bar or beer and wine, and see who is cooking. Can't decide? Press Pick for me and let the Nugget choose supper. nevadacitynugget.com/eat.html",
+   "link": "eat.html",
+   "alt": "A cartoon hamburger with pie eyes and big shoes, in a paper soda-jerk hat, striding along with a covered dish held high on a tray"
   }
  ]
 }

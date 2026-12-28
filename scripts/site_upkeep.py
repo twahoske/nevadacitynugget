@@ -451,6 +451,8 @@ def main():
             (f"{SITE}sources.html", None, "monthly", "0.5")]
     if (ROOT / "drinks.html").exists():
         urls.append((f"{SITE}drinks.html", None, "monthly", "0.7"))
+    if (ROOT / "eat.html").exists():
+        urls.append((f"{SITE}eat.html", None, "weekly", "0.8"))
     if (ROOT / "trails.html").exists():
         urls.append((f"{SITE}trails.html", None, "monthly", "0.7"))
     if (ROOT / "stay.html").exists():

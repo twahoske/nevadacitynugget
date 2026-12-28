@@ -1005,6 +1005,14 @@ Todd's new batch, grouped. Each item waits on his answers to the open questions 
       makes a publisher liable for, and why Craigslist dropped its personals overnight. Get a lawyer's look
       before this section opens.
 
+41. **Where to Eat guide.** (Todd, Dec 28, 2026: turn the Visitor Guide's Eat button into "a comprehensive page
+    with all the places to eat with filters.") `eat.html`: 53 places with filters for open now / any day, meal,
+    area (Downtown, Seven Hills, Farther Out), price, food, bar, and extras, plus search and "Pick for me."
+    Filters live in the link after the #, so `eat.html#d=today&m=dinner` can be shared. Roster and generator:
+    project files `eat-guide/` (`places.py`, then `python3 build.py <repo>`); never hand-edit `eat.html`, because its
+    script is pinned by hash in the page's CSP. Recheck hours each season and holiday hours before each holiday;
+    bar labels come from the state ABC license report for 95959.
+
 ## Standing rules that don't change
 Accuracy over speed. Real sources, linked. Corrections printed, never silently rewritten.
 The horoscope is the only invented content in the paper. No relation to the historical
