@@ -638,6 +638,16 @@
    "alt": "Poster: a fried egg, a noodle bowl, a slice of pizza, an ice cream cone, a coffee cup, a hamburger and a taco in a sombrero, all with faces and big shoes, march under a lit-up marquee reading Come and Get It",
    "next": true,
    "caption": "COME AND GET IT, NEVADA CITY!\n\nHungry? The Nugget has a new food guide: 53 places to eat in and around town, from a 6 AM bagel to late tacos.\n\n🍳 See who's open right now, today or any day this week\n🌮 Pick a meal, a part of town, a price or a craving\n🍸 Full bar, or beer and wine\n🐕 Dog-friendly patios, kids menus and live music\n🛵 Takeout, or delivery by DoorDash or Uber Eats\n🎲 Can't decide? Press Pick for Me and let the Nugget choose supper\n\nFree, and no app needed: nevadacitynugget.com/eat.html (link in bio)\n\nKitchens change their hours, so if you spot one we have wrong, tell us and we'll fix it. Where are you eating tonight?\n\n#NevadaCity #NevadaCityCA #NevadaCounty #GoldCountry #NevadaCityEats"
+  },
+  {
+   "id": "0.9.51-wear",
+   "version": "0.9.51",
+   "art": "0.9.51-wear",
+   "head": "Hats Off, Nevada City!",
+   "deck": "What should I wear today? The Nugget checks the sky and tells you.",
+   "body": "A new wardrobe guide reads the hourly forecast and suggests an outfit, down to the hat of the day. Then the four seasons of the foothill closet, seven local looks, what to wear to Victorian Christmas, the Constitution Day Parade and Burning Man, and where in town to shop for it. The only dress code: there is none. nevadacitynugget.com/wear.html",
+   "link": "wear.html",
+   "alt": "A cartoon top hat with pie eyes, white gloves and big shoes, strutting along under a red umbrella while a few raindrops fall"
   }
  ]
 }

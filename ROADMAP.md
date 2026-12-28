@@ -1012,6 +1012,14 @@ Todd's new batch, grouped. Each item waits on his answers to the open questions 
     project files `eat-guide/` (`places.py`, then `python3 build.py <repo>`); never hand-edit `eat.html`, because its
     script is pinned by hash in the page's CSP. Recheck hours each season and holiday hours before each holiday;
     bar labels come from the state ABC license report for 95959.
+42. **What Should I Wear Today?** (Todd, Dec 28, 2026: "A guide for how to dress for the conditions. But also,
+    give fashion, style guidance that is Nevada City-centric... We are silly, somewhat casual, but our people are free
+    to dress how they want.") `wear.html`: Today's Getup reads `/weather/hourly.json` and suggests an outfit and a
+    hat of the day; then house rules, four seasons (NOAA 1991-2020 normals), seven local looks, big occasions with
+    dates, the Hat Rack, and shops from the Downtown and Seven Hills directories. Wear tile in the Visitor Guide,
+    entry in every More Guides list. Generator: project files `wear-guide/` (`python3 build.py <repo>`); its script
+    is pinned by hash in index.html's CSP. Refresh event dates each January; The Hat Store line keeps its
+    publisher's-shop note.
 
 ## Standing rules that don't change
 Accuracy over speed. Real sources, linked. Corrections printed, never silently rewritten.
