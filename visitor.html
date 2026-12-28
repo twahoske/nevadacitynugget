@@ -3001,7 +3001,11 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
       "html[data-pdf] .pdf-flow{display:block !important}" +
       "html[data-pdf] .pdf-flow > * + *{margin-top:var(--pdf-gap,16px)}" +
       "html[data-pdf] figure,html[data-pdf] img,html[data-pdf] svg,html[data-pdf] table,html[data-pdf] blockquote,html[data-pdf] aside,html[data-pdf] .ad,html[data-pdf] .ear{break-inside:avoid}" +
-      "html[data-pdf] h2,html[data-pdf] h3,html[data-pdf] .kicker{break-after:avoid}" +
+      "html[data-pdf] h1,html[data-pdf] h2,html[data-pdf] h3,html[data-pdf] h4,html[data-pdf] h5,html[data-pdf] .kicker{break-after:avoid;break-inside:avoid}" +
+      "html[data-pdf] li,html[data-pdf] tr,html[data-pdf] dt,html[data-pdf] dd,html[data-pdf] figcaption,html[data-pdf] .pdf-keep{break-inside:avoid}" +
+      "html[data-pdf] .pdf-next{break-after:avoid}" +
+      "html[data-pdf] img,html[data-pdf] video,html[data-pdf] canvas{max-height:8.4in;object-fit:contain}" +
+      "html[data-pdf] svg{max-height:8.4in}" +
       "html[data-pdf] a{text-decoration:none}" +
       "html[data-pdf] .pdf-foot{display:block !important}" +
     "}" +
@@ -3025,6 +3029,7 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
     b.opened.forEach(function(d){ d.open = false; });
     b.eager.forEach(function(i){ i.setAttribute("loading", "lazy"); });
     b.flow.forEach(function(n){ n.classList.remove("pdf-flow"); n.style.removeProperty("--pdf-gap"); });
+    b.keep.forEach(function(n){ n.classList.remove("pdf-keep", "pdf-next"); });
     if (b.theme === null) root.removeAttribute("data-theme"); else root.setAttribute("data-theme", b.theme);
     root.removeAttribute("data-pdf");
     if (b.foot) b.foot.remove();
@@ -3052,7 +3057,7 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
   function save(sec, name, btn){
     if (busy) clean();
     var scope = sec || main;
-    busy = { hidden: [], opened: [], eager: [], flow: [], theme: root.getAttribute("data-theme"), foot: null, title: document.title };
+    busy = { hidden: [], opened: [], eager: [], flow: [], keep: [], theme: root.getAttribute("data-theme"), foot: null, title: document.title };
     root.setAttribute("data-pdf", sec ? "section" : "paper");
     root.setAttribute("data-theme", "light");
     scope.querySelectorAll("details:not([open])").forEach(function(d){ d.open = true; busy.opened.push(d); });
@@ -3068,6 +3073,29 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
         n.classList.add("pdf-flow");
         busy.flow.push(n);
       }
+    });
+    /* Keep whole: pictures, drawings, ads and boxed items that fit on one printed page are never cut across a page break. */
+    var MEDIA = "img,svg,picture,canvas,video,iframe";
+    Array.prototype.forEach.call(scope.querySelectorAll("*"), function(n){
+      if (n.parentElement && n.parentElement.closest("svg")) return;
+      var cs = getComputedStyle(n);
+      if (cs.display === "none" || /^inline/.test(cs.display) && !n.matches(MEDIA)) return;
+      var r = n.getBoundingClientRect();
+      if (!r.width || !r.height) return;
+      var pic = n.matches(MEDIA + ",figure") || cs.backgroundImage !== "none" || !!n.querySelector(MEDIA);
+      var box = pic || parseFloat(cs.borderTopWidth) > 0 && parseFloat(cs.borderBottomWidth) > 0 || !/rgba\(0, 0, 0, 0\)|transparent/.test(cs.backgroundColor) || n.matches("blockquote,table,aside");
+      if (!box) return;
+      /* Guess the printed height: pictures scale with the page width, words reflow against it. */
+      var est = pic ? r.height * 700 / r.width : r.height * Math.min(r.width, 700) / 700;
+      var panel = pic || cs.backgroundImage !== "none" || !/rgba\(0, 0, 0, 0\)|transparent/.test(cs.backgroundColor);
+      if (est < (panel ? 860 : 600)){ n.classList.add("pdf-keep"); busy.keep.push(n); }
+    });
+    /* A short title band stays with the picture or box under it. */
+    busy.keep.slice().forEach(function(n){
+      var p = n.previousElementSibling;
+      if (!p || p.classList.contains("pdf-next")) return;
+      var r = p.getBoundingClientRect();
+      if (r.height && r.height < 180){ p.classList.add("pdf-next"); busy.keep.push(p); }
     });
     if (sec){
       busy.hidden = keepAbove(sec);
