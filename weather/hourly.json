@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-28T19:01:19.775542+00:00",
- "ok": "2026-12-28T19:01:19.775542+00:00",
+ "generated": "2026-12-28T20:01:18.329529+00:00",
+ "ok": "2026-12-28T20:01:18.329529+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-28T18:27:10+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-28T17:55:00+00:00",
-  "temp": 48,
-  "text": "Partly Cloudy",
+  "t": "2026-12-28T19:15:00+00:00",
+  "temp": 50,
+  "text": "Mostly Cloudy",
   "sky_from_forecast": true,
-  "sensor": "Clear",
-  "wind": 7,
+  "sensor": "",
+  "wind": 10,
   "gust": null,
-  "dir": "",
-  "rh": 46
+  "dir": "SSE",
+  "rh": 43
  },
  "hours": [
-  {
-   "t": "2026-12-28T11:00:00-08:00",
-   "temp": 54,
-   "pop": 3,
-   "rh": 52,
-   "wind": "6",
-   "dir": "SSE",
-   "short": "Partly Sunny",
-   "kind": "mostly",
-   "night": false,
-   "rain_in": 0.013,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-28T12:00:00-08:00",
    "temp": 53,
@@ -2199,11 +2186,11 @@
    "sender": "NWS Sacramento CA"
   },
   {
-   "event": "High Wind Watch",
+   "event": "High Wind Warning",
    "severity": "Severe",
    "ends": "2026-12-30T19:00:00-08:00",
    "onset": "2026-12-29T13:00:00-08:00",
-   "what": "Southeast winds 25 to 40 mph with gusts up to 60 mph possible.",
+   "what": "South winds 20 to 30 mph with gusts 50 to 60 mph expected.",
    "sender": "NWS Sacramento CA"
   }
  ],
