@@ -640,6 +640,17 @@
    "caption": "COME AND GET IT, NEVADA CITY!\n\nHungry? The Nugget has a new food guide: 53 places to eat in and around town, from a 6 AM bagel to late tacos.\n\n🍳 See who's open right now, today or any day this week\n🌮 Pick a meal, a part of town, a price or a craving\n🍸 Full bar, or beer and wine\n🐕 Dog-friendly patios, kids menus and live music\n🛵 Takeout, or delivery by DoorDash or Uber Eats\n🎲 Can't decide? Press Pick for Me and let the Nugget choose supper\n\nFree, and no app needed: nevadacitynugget.com/eat.html (link in bio)\n\nKitchens change their hours, so if you spot one we have wrong, tell us and we'll fix it. Where are you eating tonight?\n\n#NevadaCity #NevadaCityCA #NevadaCounty #GoldCountry #NevadaCityEats"
   },
   {
+   "id": "0.9.51-wheel",
+   "version": "0.9.51",
+   "next": true,
+   "art": "0.9.51-wheel",
+   "head": "Wheel of ... LUNCH!",
+   "deck": "Nobody can agree on where to eat? Give it a spin and let the wheel decide.",
+   "body": "Our food guide has a carnival wheel now. Pick a meal, narrow it by part of town, price, takeout or delivery, and spin. It lands on a real Nevada City kitchen, with the hours, a map and a phone number. Don't like the answer? You may veto, but the wheel has feelings. What did you land on?",
+   "link": "eat.html#wheel",
+   "alt": "A carnival prize wheel ringed with light bulbs, with a cartoon hamburger and a taco in a sombrero waving beside it"
+  },
+  {
    "id": "0.9.51-wear",
    "version": "0.9.51",
    "art": "0.9.51-wear",

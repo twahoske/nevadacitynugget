@@ -1005,7 +1005,7 @@ Todd's new batch, grouped. Each item waits on his answers to the open questions 
       makes a publisher liable for, and why Craigslist dropped its personals overnight. Get a lawyer's look
       before this section opens.
 
-41. **Where to Eat guide.** (Todd, Dec 28, 2026: turn the Visitor Guide's Eat button into "a comprehensive page
+41. **Where to Eat guide**, with the Wheel of ... LUNCH! (`eat.html#wheel`, `wheel.py/.js/.css`). (Todd, Dec 28, 2026: turn the Visitor Guide's Eat button into "a comprehensive page
     with all the places to eat with filters.") `eat.html`: 53 places with filters for open now / any day, meal,
     area (Downtown, Seven Hills, Farther Out), price, food, bar, and extras, plus search and "Pick for me."
     Filters live in the link after the #, so `eat.html#d=today&m=dinner` can be shared. Roster and generator:
@@ -1020,6 +1020,23 @@ Todd's new batch, grouped. Each item waits on his answers to the open questions 
     entry in every More Guides list. Generator: project files `wear-guide/` (`python3 build.py <repo>`); its script
     is pinned by hash in index.html's CSP. Refresh event dates each January; The Hat Store line keeps its
     publisher's-shop note.
+
+42. **Readers' Favorites of Nevada City, with a Nugget tap plaque for the winners.** (Todd, Dec 28, 2026: "reader
+    polls for favorites of Nevada City. An excuse to give the award winners a Nugget NFC for their biz.") An idea,
+    not built. Readers vote for their favorites by category (coffee, breakfast, burger, bar, bookstore, gallery,
+    trail, place to take visitors, and so on); the paper announces the winners, and each winning business gets a
+    Nugget award to put in its window or by the register.
+    - **The award is a tap plaque.** Read here as a small Modern-Vintage plaque or window cling with an NFC tag
+      inside: a phone tapped on it opens that business's Nugget page (its winner write-up, or its Visitor Guide
+      or Where to Eat entry), which brings new readers to the paper. Print a QR code on the same plaque for phones
+      that don't read NFC. Cheap stock tags (NTAG213/215) hold one web link and can be locked so no one rewrites it.
+    - **Voting has to fit the site.** The site has no forms and a strict CSP, so the ballot needs a plan: a small
+      tally Worker like the word-of-mouth counter, or Buttondown subscribers voting by email reply. One vote per
+      reader per category, with a check against ballot stuffing, and readers nominate before the final round.
+    - **Fair play.** No one pays to win or to be on the ballot. Suggested: The Hat Store sits out (the publisher owns it), and
+      any winner tied to the publisher gets the standard disclosure.
+    - **Open questions for the publisher:** yearly or seasonal; which categories; who designs the plaque (house
+      art or a named local artist with written OK); tags bought in bulk or plaques made locally; launch timing.
 
 ## Standing rules that don't change
 Accuracy over speed. Real sources, linked. Corrections printed, never silently rewritten.
