@@ -1005,7 +1005,7 @@ Todd's new batch, grouped. Each item waits on his answers to the open questions 
       makes a publisher liable for, and why Craigslist dropped its personals overnight. Get a lawyer's look
       before this section opens.
 
-41. **Where to Eat guide.** (Todd, Dec 28, 2026: turn the Visitor Guide's Eat button into "a comprehensive page
+41. **Where to Eat guide**, with the Wheel of ... LUNCH! (`eat.html#wheel`, `wheel.py/.js/.css`). (Todd, Dec 28, 2026: turn the Visitor Guide's Eat button into "a comprehensive page
     with all the places to eat with filters.") `eat.html`: 53 places with filters for open now / any day, meal,
     area (Downtown, Seven Hills, Farther Out), price, food, bar, and extras, plus search and "Pick for me."
     Filters live in the link after the #, so `eat.html#d=today&m=dinner` can be shared. Roster and generator:
