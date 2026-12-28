@@ -659,6 +659,16 @@
    "body": "A new wardrobe guide reads the hourly forecast and suggests an outfit, down to the hat of the day. Then the four seasons of the foothill closet, seven local looks, what to wear to Victorian Christmas, the Constitution Day Parade and Burning Man, and where in town to shop for it. The only dress code: there is none. nevadacitynugget.com/wear.html",
    "link": "wear.html",
    "alt": "A cartoon top hat with pie eyes, white gloves and big shoes, strutting along under a red umbrella while a few raindrops fall"
+  },
+  {
+   "id": "0.9.51-services",
+   "version": "0.9.51",
+   "art": "0.9.51-services",
+   "head": "At Your Service!",
+   "deck": "Need a haircut, a stamp, a mechanic or a vet? The Nugget has a list.",
+   "body": "A new services guide lists 54 places in and around Nevada City that fix it, cut it, mail it, wash it, fill it or bank it: the post office and libraries, salons and the barbershop, vets, mechanics and gas, laundry, the pharmacy, gyms and more. Pick a trade or a part of town, or just search. nevadacitynugget.com/services.html",
+   "link": "services.html",
+   "alt": "A cartoon barber pole with pie eyes, white gloves and big shoes, tipping a wave, while a comb and a wrench fly past"
   }
  ]
 }

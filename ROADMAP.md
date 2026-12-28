@@ -1038,6 +1038,16 @@ Todd's new batch, grouped. Each item waits on his answers to the open questions 
     - **Open questions for the publisher:** yearly or seasonal; which categories; who designs the plaque (house
       art or a named local artist with written OK); tags bought in bulk or plaques made locally; launch timing.
 
+44. **At Your Service, the services guide.** (Todd, Dec 28, 2026: "a separate guide for all the service businesses
+    in Nevada City", to the standard of the Where to Eat guide.) `services.html`: 54 listings in eight trades (town
+    hall, mail and books; money, property and insurance; hair, nails, skin and ink; pets; car care and fuel; fix,
+    clean and frame; pharmacy and doctors; gyms, dance and martial arts), filters by trade and part of town, search,
+    map links, and Quick Help (restrooms, parking, ER). Shops that sell goods belong to the Shop guide (item 43);
+    wellness stays on `wellness.html`, lodging on `stay.html`. Services tile in the Visitor Guide, entry in every
+    More Guides list. Roster and generator: project files `services-guide/` (`roster.py`, then
+    `python3 build.py <repo>`); never hand-edit `services.html`, its script is pinned by hash in index.html's CSP.
+    Recheck listings each quarter; directory listings go stale.
+
 ## Standing rules that don't change
 Accuracy over speed. Real sources, linked. Corrections printed, never silently rewritten.
 The horoscope is the only invented content in the paper. No relation to the historical
