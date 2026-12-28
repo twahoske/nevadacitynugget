@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-28T01:01:17.407479+00:00",
- "ok": "2026-12-28T01:01:17.407479+00:00",
+ "generated": "2026-12-28T02:01:20.077022+00:00",
+ "ok": "2026-12-28T02:01:20.077022+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-27T22:51:51+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-27T23:55:00+00:00",
-  "temp": 48,
-  "text": "Mostly Clear",
+  "t": "2026-12-28T01:15:00+00:00",
+  "temp": 45,
+  "text": "Partly Cloudy",
   "sky_from_forecast": true,
   "sensor": "",
-  "wind": 3,
+  "wind": 5,
   "gust": null,
-  "dir": "SSE",
-  "rh": 71
+  "dir": "E",
+  "rh": 81
  },
  "hours": [
-  {
-   "t": "2026-12-27T17:00:00-08:00",
-   "temp": 48,
-   "pop": 0,
-   "rh": 85,
-   "wind": "1",
-   "dir": "ESE",
-   "short": "Mostly Sunny",
-   "kind": "partly",
-   "night": false,
-   "rain_in": 0.0,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-27T18:00:00-08:00",
    "temp": 44,
@@ -2032,19 +2019,22 @@
    "night": true,
    "rain_in": 0.0,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-03T04:00:00-08:00",
+   "temp": 37,
+   "pop": 22,
+   "rh": 79,
+   "wind": "2",
+   "dir": "E",
+   "short": "Slight Chance Light Rain",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.005,
+   "snow_in": 0.0
   }
  ],
  "days": [
-  {
-   "name": "This Afternoon",
-   "t": "2026-12-27T15:00:00-08:00",
-   "day": true,
-   "temp": 55,
-   "pop": 0,
-   "short": "Mostly Sunny",
-   "detail": "Mostly sunny. High near 55, with temperatures falling to around 48 in the afternoon. Southeast wind around 2 mph.",
-   "kind": "partly"
-  },
   {
    "name": "Tonight",
    "t": "2026-12-27T18:00:00-08:00",
@@ -2082,7 +2072,7 @@
    "temp": 43,
    "pop": 100,
    "short": "Rain",
-   "detail": "Rain. Cloudy, with a high near 43. South southeast wind 6 to 12 mph, with gusts as high as 32 mph. Chance of precipitation is 100%.",
+   "detail": "Rain. Cloudy, with a high near 43. South southeast wind 6 to 12 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
    "kind": "rain"
   },
   {
@@ -2092,7 +2082,7 @@
    "temp": 41,
    "pop": 100,
    "short": "Rain then Showers And Thunderstorms",
-   "detail": "Rain before 4am, then showers and thunderstorms. Cloudy, with a low around 41. Chance of precipitation is 100%.",
+   "detail": "Rain before 4am, then showers and thunderstorms. Cloudy, with a low around 41. South southeast wind 12 to 15 mph, with gusts as high as 37 mph. Chance of precipitation is 100%.",
    "kind": "rain"
   },
   {
@@ -2102,7 +2092,7 @@
    "temp": 47,
    "pop": 100,
    "short": "Showers And Thunderstorms",
-   "detail": "Showers and thunderstorms. Cloudy, with a high near 47.",
+   "detail": "Showers and thunderstorms. Cloudy, with a high near 47. Chance of precipitation is 100%.",
    "kind": "thunder"
   },
   {
@@ -2173,6 +2163,16 @@
    "pop": 22,
    "short": "Slight Chance Light Rain",
    "detail": "A slight chance of rain. Partly cloudy, with a low around 35.",
+   "kind": "rain"
+  },
+  {
+   "name": "Sunday",
+   "t": "2027-01-03T06:00:00-08:00",
+   "day": true,
+   "temp": 47,
+   "pop": 80,
+   "short": "Light Rain",
+   "detail": "Rain before 5pm. Mostly cloudy, with a high near 47.",
    "kind": "rain"
   }
  ],
