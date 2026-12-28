@@ -679,6 +679,16 @@
    "body": "The Nugget has a new shopping guide: 41 Nevada City shops, from hats and leather to vintage, toys, crystals, records, art supplies and bikes. Pick what you're after, downtown or Seven Hills, or shops that take the Community Card, or press Surprise Me. nevadacitynugget.com/shop.html",
    "link": "shop.html",
    "alt": "A cartoon red shopping bag with pie eyes, white gloves and big shoes, strutting along with a ribboned hatbox held high"
+  },
+  {
+   "id": "0.9.51-services",
+   "version": "0.9.51",
+   "art": "0.9.51-services",
+   "head": "At Your Service!",
+   "deck": "Need a haircut, a stamp, a mechanic or a vet? The Nugget has a list.",
+   "body": "A new services guide lists 54 places in and around Nevada City that fix it, cut it, mail it, wash it, fill it or bank it: the post office and libraries, salons and the barbershop, vets, mechanics and gas, laundry, the pharmacy, gyms and more. Pick a trade or a part of town, or just search. nevadacitynugget.com/services.html",
+   "link": "services.html",
+   "alt": "A cartoon barber pole with pie eyes, white gloves and big shoes, tipping a wave, while a comb and a wrench fly past"
   }
  ]
 }
