@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-28",
+ "leads": [
+  {
+   "headline": "Rain Returns Today, And The Big Storm Starts Tuesday",
+   "key": "2dea70c704",
+   "made": "2026-12-28T13:56:41+00:00",
+   "clara": {
+    "file": "lead-2dea70c704-clara.mp3",
+    "seconds": 381
+   },
+   "walt": {
+    "file": "lead-2dea70c704-walt.mp3",
+    "seconds": 416
+   }
+  }
+ ]
+}
