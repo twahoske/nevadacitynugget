@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-FL/5ceDIc1SYXNF80ZlX/bSeSyTFSC8C7ug9gKlvUZw=' 'sha256-zfO0k3Bix33VS0GyW/Ua4nzhISuGIGUnT2MAcFLj6wk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-mTP0XxqQTn5v9+468Tm+31xvty9fIzm56/iUCPbxMfM=' 'sha256-zfO0k3Bix33VS0GyW/Ua4nzhISuGIGUnT2MAcFLj6wk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="description" content="Every place to eat in Nevada City, California: 53 restaurants, cafés, delis and sweet shops, sorted by what is open today, neighborhood, price, food, and bar.">
 <link rel="canonical" href="https://nevadacitynugget.com/eat.html">
 <link rel="icon" href="/favicon.ico?v=2" sizes="32x32">
@@ -177,7 +177,7 @@ ul.eats{list-style:none;margin:0;padding:0;display:grid;gap:0 34px}
 
 <p class="lede">53 places to put your feet under a table, from a 6 AM bagel to a late plate of tacos. Many kitchens here rest a day or two each week, so tell us when you're hungry and we'll show who's cooking.</p>
 
-<form class="filt" id="filt" role="search" aria-label="Find a place to eat" hidden>
+<div class="filt" id="filt" role="search" aria-label="Find a place to eat" hidden>
   <div class="f-row" role="group" aria-label="When"><span class="f-k" aria-hidden="true">When</span><span class="f-c"><button type="button" class="chip" aria-pressed="false" data-g="d" data-v="now">Open right now</button><button type="button" class="chip" aria-pressed="false" data-g="d" data-v="0">Mon</button><button type="button" class="chip" aria-pressed="false" data-g="d" data-v="1">Tue</button><button type="button" class="chip" aria-pressed="false" data-g="d" data-v="2">Wed</button><button type="button" class="chip" aria-pressed="false" data-g="d" data-v="3">Thu</button><button type="button" class="chip" aria-pressed="false" data-g="d" data-v="4">Fri</button><button type="button" class="chip" aria-pressed="false" data-g="d" data-v="5">Sat</button><button type="button" class="chip" aria-pressed="false" data-g="d" data-v="6">Sun</button></span></div>
   <div class="f-row" role="group" aria-label="Meal"><span class="f-k" aria-hidden="true">Meal</span><span class="f-c"><button type="button" class="chip" aria-pressed="false" data-g="m" data-v="breakfast">Breakfast</button><button type="button" class="chip" aria-pressed="false" data-g="m" data-v="lunch">Lunch</button><button type="button" class="chip" aria-pressed="false" data-g="m" data-v="dinner">Dinner</button><button type="button" class="chip" aria-pressed="false" data-g="m" data-v="late">Late night</button><button type="button" class="chip" aria-pressed="false" data-g="m" data-v="coffee">Coffee &amp; tea</button><button type="button" class="chip" aria-pressed="false" data-g="m" data-v="snacks">Snacks &amp; sweets</button></span></div>
   <div class="f-row" role="group" aria-label="Where"><span class="f-k" aria-hidden="true">Where</span><span class="f-c"><button type="button" class="chip" aria-pressed="false" data-g="a" data-v="downtown">Downtown</button><button type="button" class="chip" aria-pressed="false" data-g="a" data-v="sevenhills">Seven Hills</button><button type="button" class="chip" aria-pressed="false" data-g="a" data-v="out">Farther Out</button></span></div>
@@ -188,7 +188,7 @@ ul.eats{list-style:none;margin:0;padding:0;display:grid;gap:0 34px}
   <div class="f-row" role="group" aria-label="Extras"><span class="f-k" aria-hidden="true">Extras</span><span class="f-c"><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="veg">Vegetarian or vegan choices</button><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="gf">Gluten-free choices</button><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="kids">Kids menu</button><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="patio">Outdoor seating</button><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="dog">Dog-friendly patio</button><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="music">Live music</button><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="reserve">Takes reservations</button><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="togo">Good to go</button><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="wc">Wheelchair entrance</button></span></div>
   </details>
   <div class="f-row"><label class="f-k" for="q">Search</label><input id="q" type="search" autocomplete="off" placeholder="Ramen, creek, Reuben…"></div>
-</form>
+</div>
 <div class="bar" id="bar" hidden>
   <p id="count" role="status" aria-live="polite"></p>
   <button type="button" id="pick">Pick for me</button>
@@ -925,7 +925,6 @@ chips.forEach(function(c){c.addEventListener("click",function(){
   if(g==="d")S.d=S.d===v?"":v;else{i=S[g].indexOf(v);if(i<0)S[g].push(v);else S[g].splice(i,1)}
   draw()})});
 $("q").addEventListener("input",function(){q=norm(this.value.trim());draw()});
-$("filt").addEventListener("submit",function(e){e.preventDefault()});
 $("clear").addEventListener("click",function(){S={d:"",m:[],a:[],p:[],b:[],f:[],x:[]};q="";$("q").value="";draw();chips[0].focus()});
 $("pick").addEventListener("click",function(){
   var l=cards.filter(function(c){return !c.hidden&&!c.classList.contains("picked")});if(!l.length)return;
