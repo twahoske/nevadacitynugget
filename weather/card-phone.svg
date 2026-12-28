@@ -1,34 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 534" width="400" height="534" class="c" role="img" aria-label="Nevada City weather: 43 degrees, Mostly Clear. Set at 12:01 AM.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 534" width="400" height="534" class="c" role="img" aria-label="Nevada City weather: 45 degrees, Partly Cloudy. Set at 1:01 AM.">
 <style>.c .wi-ol{fill:#0b0a07;stroke:#0b0a07;stroke-linejoin:round}.c .wi-cloud{fill:#faf6ea}.c .wi-cloud2{fill:#d9d0b8}.c .wi-dark{fill:#8a8270}.c .wi-sun{fill:#d9ab4a;stroke:#0b0a07;stroke-width:2.6}.c .wi-moon{fill:#e6d49b;stroke:#0b0a07;stroke-width:2.6;stroke-linejoin:round}.c .wi-star{fill:#d9ab4a;stroke:#0b0a07;stroke-width:1.2;stroke-linejoin:round}.c .wi-ray{stroke:#0b0a07;stroke-width:3.2;stroke-linecap:round}.c .wi-hatch{fill:none;stroke:#0b0a07;stroke-width:1.6;stroke-linecap:round;opacity:.55}.c .wi-rain{stroke:#9cc0da;stroke-width:4;stroke-linecap:round;fill:none}.c .wi-snow{stroke:#ffffff;stroke-linecap:round;fill:none}.c .wi-ol[stroke-width]{fill:none;stroke-linecap:round}.c .wi-bolt{fill:#d9ab4a;stroke:#0b0a07;stroke-width:2.4;stroke-linejoin:round}.c .wi-fog,.c .wi-gust{fill:none;stroke:#0b0a07;stroke-width:3.6;stroke-linecap:round}.c .wi-face{fill:none;stroke:#0b0a07;stroke-width:2.4;stroke-linecap:round}.c .wi-eye,.c .wi-mouth{fill:#0b0a07}.c .wi-glint{stroke:#f3ecd9;stroke-width:1.2;stroke-linecap:round}.c .wi-cheek{fill:#c0533a;opacity:.55}.c .wi-fog,.c .wi-gust,.c .wi-ray{stroke:#f3ecd9}.st-far{fill:#2b2618}.st-roof{fill:#453c28}.st-lit{fill:#e2b04e}text{font-family:Georgia,'Times New Roman',serif;fill:#f3ecd9;font-weight:700}.g{fill:#d9ab4a}.r{fill:#9cc0da}.m{text-anchor:middle}.e{text-anchor:end}@media (prefers-reduced-motion:no-preference){.bob{animation:b 5s ease-in-out infinite}@keyframes b{50%{transform:translateY(-4px)}}}</style><rect width="400" height="534" fill="#16130c"/>
 <rect x="7" y="7" width="386" height="520" fill="none" stroke="#f3ecd9" stroke-opacity=".35"/>
 <rect width="400" height="54" fill="#a5341b"/>
 <text x="200.0" y="24.0" font-size="18" class="m" letter-spacing="1">FLOOD WATCH</text>
 <text x="200.0" y="44.0" font-size="15" class="m">From 4 PM tomorrow · 1 more inside</text>
 <text x="24.0" y="92.0" font-size="14" class="g" letter-spacing="3">RIGHT NOW IN NEVADA CITY</text>
-<g class="bob"><svg x="18" y="104" width="140" height="140" viewBox="0 0 100 100"><circle class="wi-moon" cx="48" cy="50" r="28"/><path class="wi-hatch" d="M54 72A23 23 0 0 0 70 56M31 33a6 6 0 0 1 9 -4M60 31a4 4 0 1 0 5 5"/><path class="wi-star" d="M80 20L81.7 24.3L86 26L81.7 27.7L80 32L78.3 27.7L74 26L78.3 24.3Z"/><path class="wi-star" d="M84 58L85.1 60.9L88 62L85.1 63.1L84 66L82.9 63.1L80 62L82.9 60.9Z"/><path class="wi-star" d="M20 18.5L21 21L23.5 22L21 23L20 25.5L19 23L16.5 22L19 21Z"/><path class="wi-face" d="M34.8 49q4.5 4.2 9 0"/><path class="wi-face" d="M52.2 49q4.5 4.2 9 0"/><path class="wi-face" d="M44.2 59q3.8 3.1 7.5 0"/><circle class="wi-cheek" cx="33" cy="55.2" r="4"/><circle class="wi-cheek" cx="63" cy="55.2" r="4"/></svg></g>
-<text x="172" y="196" font-size="104" letter-spacing="-4" style="font-weight:900">43<tspan font-size="48" dy="-44" class="g">°</tspan></text>
-<text x="174.0" y="226.0" font-size="21" class="">Mostly Clear</text>
+<g class="bob"><svg x="18" y="104" width="140" height="140" viewBox="0 0 100 100"><path class="wi-moon" d="M42.6 16.1A19 19 0 1 0 42.6 51.9A14.8 14.8 0 0 1 42.6 16.1Z"/><path class="wi-star" d="M78 13.5L79.3 16.7L82.5 18L79.3 19.3L78 22.5L76.7 19.3L73.5 18L76.7 16.7Z"/><g><circle class="wi-ol" cx="43.6" cy="63.8" r="11.7" stroke-width="5.4"/><circle class="wi-ol" cx="58" cy="54.8" r="16.2" stroke-width="5.4"/><circle class="wi-ol" cx="72.4" cy="63.8" r="10.8" stroke-width="5.4"/><circle class="wi-ol" cx="52.6" cy="65.6" r="12.6" stroke-width="5.4"/><rect class="wi-ol" x="31.9" y="63.8" width="52.2" height="12.6" rx="6.3" stroke-width="5.4"/><circle class="wi-cloud" cx="43.6" cy="63.8" r="11.7"/><circle class="wi-cloud" cx="58" cy="54.8" r="16.2"/><circle class="wi-cloud" cx="72.4" cy="63.8" r="10.8"/><circle class="wi-cloud" cx="52.6" cy="65.6" r="12.6"/><rect class="wi-cloud" x="31.9" y="63.8" width="52.2" height="12.6" rx="6.3"/></g><path class="wi-face" d="M45.4 61q3.6 3.4 7.2 0"/><path class="wi-face" d="M59.4 61q3.6 3.4 7.2 0"/><path class="wi-face" d="M51.5 68q4.5 4.5 9 0"/><circle class="wi-cheek" cx="44" cy="66" r="3.2"/><circle class="wi-cheek" cx="68" cy="66" r="3.2"/></svg></g>
+<text x="172" y="196" font-size="104" letter-spacing="-4" style="font-weight:900">45<tspan font-size="48" dy="-44" class="g">°</tspan></text>
+<text x="174.0" y="226.0" font-size="21" class="">Partly Cloudy</text>
 <text x="24.0" y="286.0" font-size="14" class="g" letter-spacing="3">THE NEXT 24 HOURS</text>
 <text x="24.0" y="308.0" font-size="14.5" class="r">Rain likely from 3 PM to 11 PM</text>
 <path d="M26 458H374" stroke="#f3ecd9" stroke-opacity=".4"/>
-<path d="M36.0 458L36.0 458.0 49.7 458.0 63.3 458.0 77.0 458.0 90.7 458.0 104.3 458.0 118.0 458.0 131.7 457.6 145.3 457.1 159.0 457.1 172.7 456.7 186.3 456.7 200.0 456.7 213.7 448.3 227.3 441.3 241.0 432.0 254.7 414.4 268.3 414.4 282.0 418.4 295.7 418.0 309.3 420.6 323.0 430.3 336.7 431.2 350.3 437.8 364.0 423.7L364.0 458Z" fill="#9cc0da" fill-opacity=".45"/>
-<path d="M36.0 458.0 49.7 458.0 63.3 458.0 77.0 458.0 90.7 458.0 104.3 458.0 118.0 458.0 131.7 457.6 145.3 457.1 159.0 457.1 172.7 456.7 186.3 456.7 200.0 456.7 213.7 448.3 227.3 441.3 241.0 432.0 254.7 414.4 268.3 414.4 282.0 418.4 295.7 418.0 309.3 420.6 323.0 430.3 336.7 431.2 350.3 437.8 364.0 423.7" fill="none" stroke="#9cc0da" stroke-width="3" stroke-linejoin="round"/>
-<text x="254.7" y="408.4" font-size="13" class="m r">99%</text>
-<path d="M36.0 380.0 49.7 380.0 63.3 380.0 77.0 377.6 90.7 377.6 104.3 380.0 118.0 375.1 131.7 372.7 145.3 370.3 159.0 363.0 172.7 355.7 186.3 348.4 200.0 346.0 213.7 348.4 227.3 348.4 241.0 353.3 254.7 365.4 268.3 370.3 282.0 375.1 295.7 377.6 309.3 377.6 323.0 377.6 336.7 377.6 350.3 375.1 364.0 377.6" fill="none" stroke="#f3ecd9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M36.0 458L36.0 458.0 49.7 458.0 63.3 458.0 77.0 458.0 90.7 458.0 104.3 458.0 118.0 457.6 131.7 457.1 145.3 457.1 159.0 456.7 172.7 456.7 186.3 456.7 200.0 448.3 213.7 441.3 227.3 432.0 241.0 414.4 254.7 414.4 268.3 418.4 282.0 418.0 295.7 420.6 309.3 430.3 323.0 431.2 336.7 437.8 350.3 423.7 364.0 423.7L364.0 458Z" fill="#9cc0da" fill-opacity=".45"/>
+<path d="M36.0 458.0 49.7 458.0 63.3 458.0 77.0 458.0 90.7 458.0 104.3 458.0 118.0 457.6 131.7 457.1 145.3 457.1 159.0 456.7 172.7 456.7 186.3 456.7 200.0 448.3 213.7 441.3 227.3 432.0 241.0 414.4 254.7 414.4 268.3 418.4 282.0 418.0 295.7 420.6 309.3 430.3 323.0 431.2 336.7 437.8 350.3 423.7 364.0 423.7" fill="none" stroke="#9cc0da" stroke-width="3" stroke-linejoin="round"/>
+<text x="241.0" y="408.4" font-size="13" class="m r">99%</text>
+<path d="M36.0 380.0 49.7 380.0 63.3 377.6 77.0 377.6 90.7 380.0 104.3 375.1 118.0 372.7 131.7 370.3 145.3 363.0 159.0 355.7 172.7 348.4 186.3 346.0 200.0 348.4 213.7 348.4 227.3 353.3 241.0 365.4 254.7 370.3 268.3 375.1 282.0 377.6 295.7 377.6 309.3 377.6 323.0 377.6 336.7 375.1 350.3 377.6 364.0 377.6" fill="none" stroke="#f3ecd9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="36.0" cy="380.0" r="4" fill="#16130c" stroke="#f3ecd9" stroke-width="2"/>
 <text x="36.0" y="370.0" font-size="15" class="m">40°</text>
 <text x="36.0" y="476.0" font-size="13" class="m">Now</text>
-<circle cx="118.0" cy="375.1" r="4" fill="#16130c" stroke="#f3ecd9" stroke-width="2"/>
-<text x="118.0" y="365.1" font-size="15" class="m">42°</text>
-<text x="118.0" y="476.0" font-size="13" class="m">6 AM</text>
-<circle cx="200.0" cy="346.0" r="4" fill="#16130c" stroke="#f3ecd9" stroke-width="2"/>
-<text x="200.0" y="336.0" font-size="15" class="m">54°</text>
-<text x="200.0" y="476.0" font-size="13" class="m">12 PM</text>
-<circle cx="282.0" cy="375.1" r="4" fill="#16130c" stroke="#f3ecd9" stroke-width="2"/>
-<text x="282.0" y="365.1" font-size="15" class="m">42°</text>
-<text x="282.0" y="476.0" font-size="13" class="m">6 PM</text>
+<circle cx="118.0" cy="372.7" r="4" fill="#16130c" stroke="#f3ecd9" stroke-width="2"/>
+<text x="118.0" y="362.7" font-size="15" class="m">43°</text>
+<text x="118.0" y="476.0" font-size="13" class="m">7 AM</text>
+<circle cx="200.0" cy="348.4" r="4" fill="#16130c" stroke="#f3ecd9" stroke-width="2"/>
+<text x="200.0" y="338.4" font-size="15" class="m">53°</text>
+<text x="200.0" y="476.0" font-size="13" class="m">1 PM</text>
+<circle cx="282.0" cy="377.6" r="4" fill="#16130c" stroke="#f3ecd9" stroke-width="2"/>
+<text x="282.0" y="367.6" font-size="15" class="m">41°</text>
+<text x="282.0" y="476.0" font-size="13" class="m">7 PM</text>
 <circle cx="364.0" cy="377.6" r="4" fill="#16130c" stroke="#f3ecd9" stroke-width="2"/>
 <text x="364.0" y="367.6" font-size="15" class="m">41°</text>
-<text x="364.0" y="476.0" font-size="13" class="m">12 AM</text>
-<text x="24.0" y="516.0" font-size="13" class="">Set at 12:01 AM · National Weather Service</text>
+<text x="364.0" y="476.0" font-size="13" class="m">1 AM</text>
+<text x="24.0" y="516.0" font-size="13" class="">Set at 1:01 AM · National Weather Service</text>
 </svg>

@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-28T08:01:22.518039+00:00",
- "ok": "2026-12-28T08:01:22.518039+00:00",
+ "generated": "2026-12-28T09:01:21.127391+00:00",
+ "ok": "2026-12-28T09:01:21.127391+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-28T06:31:46+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-28T07:15:00+00:00",
-  "temp": 43,
-  "text": "Mostly Clear",
+  "t": "2026-12-28T08:35:00+00:00",
+  "temp": 45,
+  "text": "Partly Cloudy",
   "sky_from_forecast": true,
   "sensor": "Clear",
-  "wind": 0,
+  "wind": 5,
   "gust": null,
-  "dir": "N",
-  "rh": 81
+  "dir": "SE",
+  "rh": 66
  },
  "hours": [
-  {
-   "t": "2026-12-28T00:00:00-08:00",
-   "temp": 40,
-   "pop": 0,
-   "rh": 65,
-   "wind": "2",
-   "dir": "ESE",
-   "short": "Partly Cloudy",
-   "kind": "partly",
-   "night": true,
-   "rain_in": 0.0,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-28T01:00:00-08:00",
    "temp": 40,
@@ -2032,18 +2019,44 @@
    "night": false,
    "rain_in": 0.033,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-03T11:00:00-08:00",
+   "temp": 42,
+   "pop": 65,
+   "rh": 85,
+   "wind": "5",
+   "dir": "SE",
+   "short": "Light Rain Likely",
+   "kind": "rain",
+   "night": false,
+   "rain_in": 0.033,
+   "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-03T12:00:00-08:00",
+   "temp": 44,
+   "pop": 65,
+   "rh": 79,
+   "wind": "5",
+   "dir": "SE",
+   "short": "Light Rain Likely",
+   "kind": "rain",
+   "night": false,
+   "rain_in": 0.033,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
-   "name": "Tonight",
-   "t": "2026-12-27T23:00:00-08:00",
+   "name": "Overnight",
+   "t": "2026-12-28T01:00:00-08:00",
    "day": false,
    "temp": 38,
    "pop": 0,
-   "short": "Partly Cloudy",
-   "detail": "Partly cloudy. Low around 38, with temperatures rising to around 40 overnight. East southeast wind around 5 mph.",
-   "kind": "partly"
+   "short": "Mostly Cloudy",
+   "detail": "Mostly cloudy. Low around 38, with temperatures rising to around 40 overnight. Southeast wind around 5 mph.",
+   "kind": "mostly"
   },
   {
    "name": "Monday",
