@@ -2982,6 +2982,152 @@ html .gra-band .gra-m{opacity:1}html .gra-band .gra-m b{color:#c99a3e}
   window.addEventListener("pageshow", function(e){ if (e.persisted) check(); });
   setInterval(function(){ if (document.visibilityState === "visible" && Date.now() - last > 600000) check(); }, 60000);
 })();
+/* PDF CLIPPING: adds "Save PDF" to every Wire menu. A section's Wire saves just that section, with the nameplate and date on top and a clipping line at the foot; the whole-paper Wire saves the whole paper. It uses the browser's own print window ("Save as PDF"), so fonts, colors, drawings and photos come through as they look on screen, always in daytime paper colors. Fold-outs open for the printout and close again after. Part of the wire service block; carry unchanged. */
+(function(){
+  var main = document.querySelector("main") || document.body;
+  var root = document.documentElement;
+  var css = document.createElement("style");
+  css.textContent =
+    "@media print{" +
+      "@page{size:letter;margin:.5in .55in .55in}" +
+      "html[data-pdf],html[data-pdf] body{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:var(--paper)}" +
+      "html[data-pdf] body{padding:0;font-size:15px}" +
+      "html[data-pdf] main.wrap{max-width:none;display:block}" +
+      "html[data-pdf] main.wrap > * + *{margin-top:24px}" +
+      "html[data-pdf] *,html[data-pdf] *::before,html[data-pdf] *::after{animation-duration:0s !important;animation-delay:0s !important;animation-iteration-count:1 !important;transition:none !important}" +
+      "html[data-pdf] .wire-btn,html[data-pdf] .wire-menu,html[data-pdf] .plink,html[data-pdf] .topbar,html[data-pdf] .skip,html[data-pdf] .freshslip,html[data-pdf] .placeslip,html[data-pdf] .ra,html[data-pdf] dialog,html[data-pdf] .pdf-hide,html[data-pdf=section] .topdesk,html[data-pdf=section] .ear{display:none !important}" +
+      "html[data-pdf=section] .masthead{grid-template-columns:1fr}" +
+      "html[data-pdf] p{orphans:3;widows:3}" +
+      "html[data-pdf] .pdf-flow{display:block !important}" +
+      "html[data-pdf] .pdf-flow > * + *{margin-top:var(--pdf-gap,16px)}" +
+      "html[data-pdf] figure,html[data-pdf] img,html[data-pdf] svg,html[data-pdf] table,html[data-pdf] blockquote,html[data-pdf] aside,html[data-pdf] .ad,html[data-pdf] .ear{break-inside:avoid}" +
+      "html[data-pdf] h2,html[data-pdf] h3,html[data-pdf] .kicker{break-after:avoid}" +
+      "html[data-pdf] a{text-decoration:none}" +
+      "html[data-pdf] .pdf-foot{display:block !important}" +
+    "}" +
+    ".pdf-foot{display:none;margin:6px 0 0;padding-top:8px;border-top:2px solid var(--ink);text-align:center;font-family:var(--display);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-mid);break-inside:avoid}" +
+    ".pdf-foot b{color:var(--ink);font-weight:800}" +
+    ".pdf-foot i{display:block;margin-top:3px;text-transform:none;letter-spacing:.02em;font-size:12px}";
+  document.head.appendChild(css);
+
+  var dateLine = "";
+  var folio = document.querySelector(".folio");
+  if (folio){
+    var bs = folio.querySelectorAll("b");
+    if (bs.length) dateLine = bs[bs.length - 1].textContent.trim();
+  }
+  var busy = null;
+
+  function clean(){
+    if (!busy) return;
+    var b = busy; busy = null;
+    b.hidden.forEach(function(n){ n.classList.remove("pdf-hide"); });
+    b.opened.forEach(function(d){ d.open = false; });
+    b.eager.forEach(function(i){ i.setAttribute("loading", "lazy"); });
+    b.flow.forEach(function(n){ n.classList.remove("pdf-flow"); n.style.removeProperty("--pdf-gap"); });
+    if (b.theme === null) root.removeAttribute("data-theme"); else root.setAttribute("data-theme", b.theme);
+    root.removeAttribute("data-pdf");
+    if (b.foot) b.foot.remove();
+    document.title = b.title;
+  }
+  window.addEventListener("afterprint", function(){ setTimeout(clean, 300); });
+
+  function keepAbove(sec){
+    var hidden = [], n = sec;
+    while (n && n !== main && n.parentElement){
+      var p = n.parentElement;
+      for (var i = 0; i < p.children.length; i++){
+        var c = p.children[i];
+        if (c === n || c.tagName === "SCRIPT" || c.tagName === "STYLE") continue;
+        if (p === main && (c.tagName === "HEADER" || c.tagName === "H1" || c.querySelector("h1") || c.classList.contains("folio"))) continue;
+        c.classList.add("pdf-hide");
+        hidden.push(c);
+      }
+      if (p === main) break;
+      n = p;
+    }
+    return hidden;
+  }
+
+  function save(sec, name, btn){
+    if (busy) clean();
+    var scope = sec || main;
+    busy = { hidden: [], opened: [], eager: [], flow: [], theme: root.getAttribute("data-theme"), foot: null, title: document.title };
+    root.setAttribute("data-pdf", sec ? "section" : "paper");
+    root.setAttribute("data-theme", "light");
+    scope.querySelectorAll("details:not([open])").forEach(function(d){ d.open = true; busy.opened.push(d); });
+    var imgs = Array.prototype.slice.call(scope.querySelectorAll("img"));
+    imgs.forEach(function(i){ if (i.getAttribute("loading") === "lazy"){ i.setAttribute("loading", "eager"); busy.eager.push(i); } });
+    /* Stacked (column) sections print as plain flowing blocks, so page breaks fall between paragraphs, not before a whole section. */
+    var stacks = Array.prototype.slice.call(scope.querySelectorAll("section"));
+    if (sec) stacks.unshift(sec);
+    stacks.forEach(function(n){
+      var cs = getComputedStyle(n);
+      if (cs.display === "flex" && cs.flexDirection === "column"){
+        n.style.setProperty("--pdf-gap", (parseFloat(cs.rowGap) || 0) + "px");
+        n.classList.add("pdf-flow");
+        busy.flow.push(n);
+      }
+    });
+    if (sec){
+      busy.hidden = keepAbove(sec);
+      var foot = document.createElement("p");
+      foot.className = "pdf-foot";
+      var b = document.createElement("b");
+      b.textContent = "Clipped from the Nevada City Nugget";
+      foot.appendChild(b);
+      foot.appendChild(document.createTextNode(dateLine ? " · " + dateLine : ""));
+      var i = document.createElement("i");
+      i.textContent = "Read the whole paper, free and new every morning, at " + (window.NuggetLink ? window.NuggetLink(sec) : "nevadacitynugget.com").replace(/^https?:\/\//, "");
+      foot.appendChild(i);
+      sec.insertAdjacentElement("afterend", foot);
+      busy.foot = foot;
+    }
+    document.title = "Nevada City Nugget" + (name ? " · " + name : "") + (dateLine ? " · " + dateLine : "");
+    var label = btn.textContent;
+    btn.textContent = "Setting type…";
+    var waited = 0;
+    (function go(){
+      var waiting = imgs.some(function(i){ return !i.complete; });
+      if (waiting && waited < 2500){ waited += 150; setTimeout(go, 150); return; }
+      btn.textContent = label;
+      try { window.print(); } catch(e){ clean(); }
+      /* Some phones never say the print window closed; tidy up when the reader comes back. */
+      setTimeout(function(){
+        function back(){ window.removeEventListener("focus", back); document.removeEventListener("pointerdown", back); clean(); }
+        window.addEventListener("focus", back);
+        document.addEventListener("pointerdown", back);
+      }, 1500);
+    })();
+  }
+
+  function pdfButton(menu, sec, name){
+    var b = document.createElement("button");
+    b.type = "button";
+    b.textContent = "Save PDF";
+    b.setAttribute("aria-label", sec ? "Save the " + name + " section as a PDF" : "Save the whole paper as a PDF");
+    b.addEventListener("click", function(){ save(sec, name, b); });
+    menu.appendChild(b);
+  }
+
+  document.querySelectorAll("section").forEach(function(sec){
+    var btn = sec.querySelector(".kicker .wire-btn");
+    var menu = btn && btn.closest(".kicker").nextElementSibling;
+    var label = sec.querySelector(".kicker .label");
+    if (!btn || !menu || !menu.classList.contains("wire-menu")) return;
+    var name = label ? label.textContent.trim() : "";
+    btn.addEventListener("click", function(){
+      if (menu.classList.contains("open")) pdfButton(menu, sec, name);
+    });
+  });
+  document.querySelectorAll(".circ .wire-btn,.passiton .wire-btn").forEach(function(btn){
+    var menu = btn.nextElementSibling;
+    if (!menu || !menu.classList.contains("wire-menu")) return;
+    btn.addEventListener("click", function(){
+      if (menu.classList.contains("open")) pdfButton(menu, null, "");
+    });
+  });
+})();
 </script>
 
 </body>

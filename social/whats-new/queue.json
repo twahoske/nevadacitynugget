@@ -689,6 +689,16 @@
    "body": "A new services guide lists 54 places in and around Nevada City that fix it, cut it, mail it, wash it, fill it or bank it: the post office and libraries, salons and the barbershop, vets, mechanics and gas, laundry, the pharmacy, gyms and more. Pick a trade or a part of town, or just search. nevadacitynugget.com/services.html",
    "link": "services.html",
    "alt": "A cartoon barber pole with pie eyes, white gloves and big shoes, tipping a wave, while a comb and a wrench fly past"
+  },
+  {
+   "id": "0.9.51-wire-pdf",
+   "version": "0.9.51",
+   "art": "0.9.51-wire-pdf",
+   "head": "Clip and Keep!",
+   "deck": "Save any section of the Nugget as a PDF.",
+   "body": "Scissors not required. Tap Wire on any section of the Nugget, in the paper or the Visitor Guide, and choose Save PDF. You get just that section, nameplate and date on top, with its drawings, photos and boxes as they look on screen. Tuck it in a file, print it for the fridge, or mail it to a cousin back East. nevadacitynugget.com",
+   "link": "",
+   "alt": "A cartoon newspaper in a black derby, with pie eyes, white gloves and big shoes, snipping a column out of its own front page with a big pair of shears, while the clipping sails off wearing a red tag that reads Clip and Keep"
   }
  ]
 }
