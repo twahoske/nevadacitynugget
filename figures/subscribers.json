@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-27T11:52-08:00",
- "active": 402,
+ "updated": "2026-12-28T03:40-08:00",
+ "active": 407,
  "leftDates": "buttondown",
  "months": [
   {
    "month": "2026-12",
-   "joined": 268,
-   "left": 4,
-   "start": 138
+   "joined": 273,
+   "left": 3,
+   "start": 137
   },
   {
    "month": "2026-11",
-   "joined": 136,
+   "joined": 135,
    "left": 0,
    "start": 2
   },
@@ -157,6 +157,11 @@
    "day": "2026-12-27",
    "active": 402,
    "left": 4
+  },
+  {
+   "day": "2026-12-28",
+   "active": 407,
+   "left": 3
   }
  ]
 }
