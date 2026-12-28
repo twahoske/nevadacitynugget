@@ -5,9 +5,10 @@ venues/venues.json this reads:
   * its own calendar feed (iCal), when it has one: dated events, the best source;
   * its recent Instagram posts, through Meta's Business Discovery lookup, which
     returns the public posts and captions of business and creator accounts.
-    Nobody logs in and nothing is scraped. It needs IG_ACCESS_TOKEN to be a
-    Facebook-login token (not one that starts with "IG") with instagram_basic,
-    and IG_USER_ID, the Nugget's own Instagram account id.
+    Nobody logs in and nothing is scraped. It needs its own secret,
+    VENUE_IG_TOKEN (a Facebook-login key with instagram_basic), kept apart from
+    IG_ACCESS_TOKEN so the daily posts can never be broken by it, and
+    IG_USER_ID, the Nugget's own Instagram account id.
 It writes venue-posts.json: per venue, upcoming calendar events and the last
 posts with captions. It does not decide what prints. The Morning run reads the
 file and checks every date and time before anything goes in the paper.
@@ -152,11 +153,11 @@ def read_instagram(token, uid, handle):
 def collect():
     now = datetime.now(PT)
     venues = json.loads((ROOT / "venues" / "venues.json").read_text())["venues"]
-    token = os.environ.get("IG_ACCESS_TOKEN", "").strip()
+    token = os.environ.get("VENUE_IG_TOKEN", "").strip()
     uid = os.environ.get("IG_USER_ID", "").strip()
     ig_note = None
     if not token or not uid:
-        ig_note = "no IG_ACCESS_TOKEN / IG_USER_ID; Instagram skipped"
+        ig_note = "no VENUE_IG_TOKEN secret yet; Instagram skipped"
     elif token.startswith("IG"):
         ig_note = ("the Nugget's key is an Instagram-login key; Meta's Business Discovery "
                    "lookup needs a Facebook-login key, so Instagram was skipped")

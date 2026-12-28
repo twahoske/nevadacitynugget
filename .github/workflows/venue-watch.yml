@@ -31,7 +31,7 @@ jobs:
       - uses: actions/checkout@v5
       - run: python3 scripts/venue_watch.py collect
         env:
-          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          VENUE_IG_TOKEN: ${{ secrets.VENUE_IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
       - uses: actions/upload-artifact@v4
         with:
