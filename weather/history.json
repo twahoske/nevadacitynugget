@@ -81,9 +81,9 @@
    "fc_set": "2026-12-28T05:01",
    "fc_snow_in": 0.0,
    "obs_final": false,
-   "obs_hi": 50,
+   "obs_hi": 52,
    "obs_lo": 45,
-   "obs_n": 25,
+   "obs_n": 29,
    "obs_precip_in": null,
    "obs_station": "KGOO"
   }

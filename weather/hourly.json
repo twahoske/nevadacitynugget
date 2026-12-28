@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-28T21:01:16.071450+00:00",
- "ok": "2026-12-28T21:01:16.071450+00:00",
+ "generated": "2026-12-28T22:01:18.447351+00:00",
+ "ok": "2026-12-28T22:01:18.447351+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-28T19:16:31+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-28T19:35:00+00:00",
+  "t": "2026-12-28T21:15:00+00:00",
   "temp": 50,
   "text": "Mostly Cloudy",
   "sky_from_forecast": true,
-  "sensor": "",
+  "sensor": "Clear",
   "wind": 8,
-  "gust": 16,
-  "dir": "SE",
-  "rh": 43
+  "gust": 18,
+  "dir": "S",
+  "rh": 46
  },
  "hours": [
-  {
-   "t": "2026-12-28T13:00:00-08:00",
-   "temp": 53,
-   "pop": 19,
-   "rh": 51,
-   "wind": "8",
-   "dir": "SSE",
-   "short": "Slight Chance Light Rain",
-   "kind": "rain",
-   "night": false,
-   "rain_in": 0.013,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-28T14:00:00-08:00",
    "temp": 53,
@@ -2032,17 +2019,30 @@
    "night": true,
    "rain_in": 0.112,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-04T00:00:00-08:00",
+   "temp": 41,
+   "pop": 98,
+   "rh": 94,
+   "wind": "7",
+   "dir": "SSE",
+   "short": "Rain",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.112,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
    "name": "This Afternoon",
-   "t": "2026-12-28T12:00:00-08:00",
+   "t": "2026-12-28T13:00:00-08:00",
    "day": true,
    "temp": 55,
    "pop": 97,
    "short": "Rain",
-   "detail": "Rain after 1pm. Mostly cloudy. High near 55, with temperatures falling to around 44 in the afternoon. South wind around 8 mph, with gusts as high as 23 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
+   "detail": "Rain. Mostly cloudy. High near 55, with temperatures falling to around 44 in the afternoon. South wind around 8 mph, with gusts as high as 23 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
    "kind": "rain"
   },
   {
