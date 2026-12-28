@@ -74,10 +74,16 @@
    "obs_station": "KGOO"
   },
   "2026-12-28": {
+   "fc_hi": 55,
+   "fc_lo_tonight": 38,
+   "fc_pop_max": 99,
+   "fc_rain_in": 0.72,
+   "fc_set": "2026-12-28T05:01",
+   "fc_snow_in": 0.0,
    "obs_final": false,
    "obs_hi": 48,
    "obs_lo": 45,
-   "obs_n": 9,
+   "obs_n": 11,
    "obs_precip_in": null,
    "obs_station": "KGOO"
   }
