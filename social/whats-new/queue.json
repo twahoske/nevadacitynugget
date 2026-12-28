@@ -669,6 +669,16 @@
    "body": "The wardrobe guide has filters now. Choose indoors or outdoors, a mood, and how dressed you care to be, and get an outfit plus local places to wear it: creek trails, dance floors, galleries, the theater, the lake. And yes, there is a button for folks who would rather wear only the hat. nevadacitynugget.com/wear.html",
    "link": "wear.html#activities",
    "alt": "A cartoon gentleman wearing a wooden barrel held up by red suspenders, tipping his top hat"
+  },
+  {
+   "id": "0.9.51-shop",
+   "version": "0.9.51",
+   "art": "0.9.51-shop",
+   "head": "Open for Business, Nevada City!",
+   "deck": "Every shop in town, in one guide.",
+   "body": "The Nugget has a new shopping guide: 41 Nevada City shops, from hats and leather to vintage, toys, crystals, records, art supplies and bikes. Pick what you're after, downtown or Seven Hills, or shops that take the Community Card, or press Surprise Me. nevadacitynugget.com/shop.html",
+   "link": "shop.html",
+   "alt": "A cartoon red shopping bag with pie eyes, white gloves and big shoes, strutting along with a ribboned hatbox held high"
   }
  ]
 }

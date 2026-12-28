@@ -1025,6 +1025,12 @@ Todd's new batch, grouped. Each item waits on his answers to the open questions 
     (`wear.html#do=in,night` can be shared). Cards live in `wear-guide/activities.py`; `rebuild.sh <repo>` builds and
     updates the script hash. Never tag a clothing-optional card for kids. Recheck clothing-optional places and rules each
     season; drop the Sierra Hot Springs line after its January 3, 2027 closing.
+43. **Where to Shop** (Todd, Dec 28, 2026: "Should we do a comprehensive shop guide similar to the Food guide where
+    you check for the latest in shopping?") `shop.html`: every shop that mainly sells goods, by what it sells, downtown
+    or Seven Hills, Community Card, kids, local makers, plus search and Surprise Me. Service businesses get their own
+    guide; food, drink, wellness and lodging keep theirs. The Visitor Guide Shop tile opens it. Generator: project files
+    `shop-guide/` (`shops.py`, then `python3 build.py <repo>`); its script is pinned by hash in index.html's CSP. Hours
+    still to confirm on Google listings; recheck the roster monthly. The Hat Store line keeps its publisher's-shop note.
 
 42. **Readers' Favorites of Nevada City, with a Nugget tap plaque for the winners.** (Todd, Dec 28, 2026: "reader
     polls for favorites of Nevada City. An excuse to give the award winners a Nugget NFC for their biz.") An idea,
