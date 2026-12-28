@@ -14,7 +14,9 @@ and is recorded in social-cards:posted/whats-new-ID.json; each slot posts at mos
 item a day (social-cards:posted/whats-new-DATE-SLOT.json). A release in
 release-notes.html at or after the queue's "start" that has no queue entries is
 posted straight from its bullets, with the NEW stamp drawing, so the posts keep
-coming even if a thread forgets the queue. When the queue runs dry, nothing posts.
+coming even if a thread forgets the queue. An item marked "next": true goes ahead of the
+line, and one with its own poster in social/whats-new/promo/ID.html (body class feed or
+story) posts that in place of the usual card. When the queue runs dry, nothing posts.
 Holiday posts (social/holiday/holiday.json, Nov 21 2026) are dated: on its date, in its
 slot, a holiday post goes ahead of the queue; on other days they never post.
 
@@ -84,7 +86,7 @@ def queue():
         if vkey(v) >= start and v not in have:
             items += [auto_item(v, i, li) for i, li in enumerate(lis)]
     order = {x["id"]: n for n, x in enumerate(items)}
-    items.sort(key=lambda x: (vkey(x["version"]), order[x["id"]]))
+    items.sort(key=lambda x: (not x.get("next"), vkey(x["version"]), order[x["id"]]))
     for x in items:
         for k in ("head", "deck", "body"):
             x[k] = (x.get(k) or "").replace("—", ",").replace("–", "-")
@@ -157,6 +159,8 @@ def caption(item):
     if item.get("series") == "tour":
         return tour_caption(item)
     url = "nevadacitynugget.com/" + item["link"] if item.get("link") else "nevadacitynugget.com (link in bio)"
+    if item.get("caption"):
+        return item["caption"].replace("—", ",")[:2100]
     lines = [f"WHAT'S NEW AT THE NUGGET ✱ v{item['version']}", "", item["head"].upper(), "",
              item["body"], "", f"See it: {url}",
              "Every change, big and small: nevadacitynugget.com/release-notes.html", "",
@@ -289,6 +293,9 @@ def card_html(kind, item):
                 .replace("What's New at the Nugget", "The Grand Tour ✱ Howdy, Stranger!")
                 .replace('<div class="stamp">Beta<small>v</small></div>',
                          f'<div class="stamp">Stop {item["n"]} of {item["total"]}<small>{where}</small></div>'))
+    poster = HERE / "promo" / f"{item['id']}.html"
+    if poster.exists():
+        return poster.read_text(encoding="utf-8").replace("__KIND__", kind)
     return _card_html(kind, item)
 
 
@@ -326,6 +333,7 @@ def render(item, out=OUT):
             pg.wait_for_timeout(500)
             # shrink the words, then the drawing, if a long one crowds the frame
             pg.evaluate("""() => { const f = document.querySelector('.frame'), h = document.querySelector('h1');
+              if (!f) return;  // a poster of its own, already fitted
               const dk = document.querySelector('.deck'), a = document.querySelector('.art');
               const over = () => f.scrollHeight > f.clientHeight + 1;
               let t = dk ? parseFloat(getComputedStyle(dk).fontSize) : 0, s = parseFloat(getComputedStyle(h).fontSize), m = a.offsetWidth;
