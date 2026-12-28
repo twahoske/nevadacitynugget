@@ -1,0 +1,15 @@
+{
+  "_note": "Venues whose events The Nugget watches. scripts/venue_watch.py reads this. Add a venue by adding an entry; leave out what you don't know. instagram = handle without @ (public business or creator accounts only). ical = the venue's own calendar feed. page = its events page, for a person to check.",
+  "venues": [
+    {"name": "Crazy Horse Saloon & Grill", "address": "230 Commercial St", "instagram": "crazylikeahorse",
+     "ical": "https://crazyhorsenc.com/shows/?ical=1", "page": "https://crazyhorsenc.com/shows/"},
+    {"name": "Miners Foundry Cultural Center", "address": "325 Spring St", "instagram": "minersfoundry",
+     "ical": "https://minersfoundry.org/events/?ical=1", "page": "https://minersfoundry.org/events/"},
+    {"name": "Nevada Theatre", "address": "401 Broad St", "instagram": "nevadatheatre",
+     "page": "https://nevadatheatre.com/events/"},
+    {"name": "Stardust Station", "address": "792 Nevada St", "instagram": "starduststation",
+     "page": "https://starduststation.com/"},
+    {"name": "Off Broadstreet", "address": "305 Commercial St",
+     "page": "https://offbroadstreet.com/calendar.htm"}
+  ]
+}

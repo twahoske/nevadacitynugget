@@ -1,0 +1,42 @@
+name: Venue Watch
+
+# Gathers what Nevada City venues have announced (their calendar feeds and their
+# recent public Instagram posts, through Meta's Business Discovery lookup) into
+# venue-posts.json on the venue-posts branch, before the 5:09 AM Morning run.
+# The venue list is venues/venues.json. Nothing here prints anything: the Morning
+# run checks every date and time first. A push to the test branch runs it and
+# shows the result in the run's summary without publishing.
+on:
+  schedule:
+    - cron: "20 11,12 * * *"
+  push:
+    branches: [claude/venue-watch]
+    paths: ["venues/**", "scripts/venue_watch.py", ".github/workflows/venue-watch.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: venue-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 scripts/venue_watch.py collect
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: venue-posts
+          path: out/
+          retention-days: 7
+      - if: github.ref == 'refs/heads/main'
+        run: python3 scripts/venue_watch.py publish
