@@ -661,6 +661,16 @@
    "alt": "A cartoon top hat with pie eyes, white gloves and big shoes, strutting along under a red umbrella while a few raindrops fall"
   },
   {
+   "id": "0.9.51-plans",
+   "version": "0.9.51",
+   "art": "0.9.51-plans",
+   "head": "What Are You Up To?",
+   "deck": "Tell the Nugget your plans. It will pick your outfit.",
+   "body": "The wardrobe guide has filters now. Choose indoors or outdoors, a mood, and how dressed you care to be, and get an outfit plus local places to wear it: creek trails, dance floors, galleries, the theater, the lake. And yes, there is a button for folks who would rather wear only the hat. nevadacitynugget.com/wear.html",
+   "link": "wear.html#activities",
+   "alt": "A cartoon gentleman wearing a wooden barrel held up by red suspenders, tipping his top hat"
+  },
+  {
    "id": "0.9.51-services",
    "version": "0.9.51",
    "art": "0.9.51-services",

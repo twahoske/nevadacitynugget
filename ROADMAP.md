@@ -1020,6 +1020,11 @@ Todd's new batch, grouped. Each item waits on his answers to the open questions 
     entry in every More Guides list. Generator: project files `wear-guide/` (`python3 build.py <repo>`); its script
     is pinned by hash in index.html's CSP. Refresh event dates each January; The Hat Store line keeps its
     publisher's-shop note.
+    Added the same day (Todd: "add filters for various indoor/outdoor local activities... Include nudity as an
+    option and give places to go for that"): What Are You Up To?, 17 activity cards with where, mood and dress filters
+    (`wear.html#do=in,night` can be shared). Cards live in `wear-guide/activities.py`; `rebuild.sh <repo>` builds and
+    updates the script hash. Never tag a clothing-optional card for kids. Recheck clothing-optional places and rules each
+    season; drop the Sierra Hot Springs line after its January 3, 2027 closing.
 
 42. **Readers' Favorites of Nevada City, with a Nugget tap plaque for the winners.** (Todd, Dec 28, 2026: "reader
     polls for favorites of Nevada City. An excuse to give the award winners a Nugget NFC for their biz.") An idea,
