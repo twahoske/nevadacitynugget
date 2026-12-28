@@ -1013,6 +1013,23 @@ Todd's new batch, grouped. Each item waits on his answers to the open questions 
     script is pinned by hash in the page's CSP. Recheck hours each season and holiday hours before each holiday;
     bar labels come from the state ABC license report for 95959.
 
+42. **Readers' Favorites of Nevada City, with a Nugget tap plaque for the winners.** (Todd, Dec 28, 2026: "reader
+    polls for favorites of Nevada City. An excuse to give the award winners a Nugget NFC for their biz.") An idea,
+    not built. Readers vote for their favorites by category (coffee, breakfast, burger, bar, bookstore, gallery,
+    trail, place to take visitors, and so on); the paper announces the winners, and each winning business gets a
+    Nugget award to put in its window or by the register.
+    - **The award is a tap plaque.** Read here as a small Modern-Vintage plaque or window cling with an NFC tag
+      inside: a phone tapped on it opens that business's Nugget page (its winner write-up, or its Visitor Guide
+      or Where to Eat entry), which brings new readers to the paper. Print a QR code on the same plaque for phones
+      that don't read NFC. Cheap stock tags (NTAG213/215) hold one web link and can be locked so no one rewrites it.
+    - **Voting has to fit the site.** The site has no forms and a strict CSP, so the ballot needs a plan: a small
+      tally Worker like the word-of-mouth counter, or Buttondown subscribers voting by email reply. One vote per
+      reader per category, with a check against ballot stuffing, and readers nominate before the final round.
+    - **Fair play.** No one pays to win or to be on the ballot. Suggested: The Hat Store sits out (the publisher owns it), and
+      any winner tied to the publisher gets the standard disclosure.
+    - **Open questions for the publisher:** yearly or seasonal; which categories; who designs the plaque (house
+      art or a named local artist with written OK); tags bought in bulk or plaques made locally; launch timing.
+
 ## Standing rules that don't change
 Accuracy over speed. Real sources, linked. Corrections printed, never silently rewritten.
 The horoscope is the only invented content in the paper. No relation to the historical
