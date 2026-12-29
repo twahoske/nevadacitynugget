@@ -126,8 +126,14 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://nevadacitynugget.com/2026.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://nevadacitynugget.com/2026-city-hall.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -271,7 +277,7 @@
   </url>
   <url>
     <loc>https://nevadacitynugget.com/release-notes.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.3</priority>
   </url>
