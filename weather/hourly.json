@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-29T07:46:46.399793+00:00",
- "ok": "2026-12-29T07:46:46.399793+00:00",
+ "generated": "2026-12-29T08:42:28.370032+00:00",
+ "ok": "2026-12-29T08:42:28.370032+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-29T06:31:52+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-29T06:35:00+00:00",
+  "t": "2026-12-29T07:55:00+00:00",
   "temp": 36,
-  "text": "Cloudy",
-  "sky_from_forecast": false,
-  "sensor": "Cloudy",
+  "text": "Mostly Cloudy",
+  "sky_from_forecast": true,
+  "sensor": "",
   "wind": 6,
   "gust": null,
-  "dir": "ESE",
+  "dir": "",
   "rh": 100
  },
  "hours": [
-  {
-   "t": "2026-12-28T23:00:00-08:00",
-   "temp": 41,
-   "pop": 77,
-   "rh": 96,
-   "wind": "3",
-   "dir": "SE",
-   "short": "Light Rain",
-   "kind": "rain",
-   "night": true,
-   "rain_in": 0.02,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-29T00:00:00-08:00",
    "temp": 41,
@@ -2045,12 +2032,25 @@
    "night": false,
    "rain_in": 0.023,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-04T11:00:00-08:00",
+   "temp": 42,
+   "pop": 81,
+   "rh": 93,
+   "wind": "6",
+   "dir": "S",
+   "short": "Light Rain",
+   "kind": "rain",
+   "night": false,
+   "rain_in": 0.023,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
-   "name": "Tonight",
-   "t": "2026-12-28T22:00:00-08:00",
+   "name": "Overnight",
+   "t": "2026-12-29T00:00:00-08:00",
    "day": false,
    "temp": 39,
    "pop": 86,
