@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-29",
+ "leads": [
+  {
+   "headline": "The Wind Arrives This Afternoon, With Heavy Rain Behind It",
+   "key": "074fae0975",
+   "made": "2026-12-29T13:57:06+00:00",
+   "clara": {
+    "file": "lead-074fae0975-clara.mp3",
+    "seconds": 354
+   },
+   "walt": {
+    "file": "lead-074fae0975-walt.mp3",
+    "seconds": 387
+   }
+  }
+ ]
+}
