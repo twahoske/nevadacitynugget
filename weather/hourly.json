@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-29T02:01:17.856383+00:00",
- "ok": "2026-12-29T02:01:17.856383+00:00",
+ "generated": "2026-12-29T03:01:15.615766+00:00",
+ "ok": "2026-12-29T03:01:15.615766+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-28T21:00:59+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-29T01:35:00+00:00",
-  "temp": 41,
-  "text": "Fog/Mist",
-  "sky_from_forecast": false,
-  "sensor": "Fog/Mist",
-  "wind": 7,
-  "gust": 13,
+  "t": "2026-12-29T02:15:00+00:00",
+  "temp": 39,
+  "text": "Cloudy",
+  "sky_from_forecast": true,
+  "sensor": "",
+  "wind": 5,
+  "gust": null,
   "dir": "",
-  "rh": 93
+  "rh": 100
  },
  "hours": [
-  {
-   "t": "2026-12-28T18:00:00-08:00",
-   "temp": 42,
-   "pop": 100,
-   "rh": 93,
-   "wind": "6",
-   "dir": "S",
-   "short": "Rain",
-   "kind": "rain",
-   "night": true,
-   "rain_in": 0.095,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-28T19:00:00-08:00",
    "temp": 42,
@@ -2032,19 +2019,22 @@
    "night": true,
    "rain_in": 0.062,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-04T05:00:00-08:00",
+   "temp": 40,
+   "pop": 92,
+   "rh": 93,
+   "wind": "6",
+   "dir": "S",
+   "short": "Light Rain",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.062,
+   "snow_in": 0.0
   }
  ],
  "days": [
-  {
-   "name": "This Afternoon",
-   "t": "2026-12-28T13:00:00-08:00",
-   "day": true,
-   "temp": 55,
-   "pop": 97,
-   "short": "Rain",
-   "detail": "Rain. Mostly cloudy. High near 55, with temperatures falling to around 44 in the afternoon. South wind around 8 mph, with gusts as high as 23 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
-   "kind": "rain"
-  },
   {
    "name": "Tonight",
    "t": "2026-12-28T18:00:00-08:00",
@@ -2072,7 +2062,7 @@
    "temp": 41,
    "pop": 100,
    "short": "Rain then Showers And Thunderstorms",
-   "detail": "Rain before 1am, then showers and thunderstorms between 1am and 4am, then rain. Cloudy, with a low around 41. South southeast wind 13 to 16 mph, with gusts as high as 41 mph. Chance of precipitation is 100%. New rainfall amounts between 2 and 3 inches possible.",
+   "detail": "Rain before 1am, then showers and thunderstorms between 1am and 4am, then rain. Cloudy. Low around 41, with temperatures rising to around 46 overnight. South southeast wind 13 to 16 mph, with gusts as high as 41 mph. Chance of precipitation is 100%. New rainfall amounts between 2 and 3 inches possible.",
    "kind": "rain"
   },
   {
@@ -2082,7 +2072,7 @@
    "temp": 46,
    "pop": 100,
    "short": "Showers And Thunderstorms",
-   "detail": "Rain before 7am, then showers and thunderstorms. Cloudy, with a high near 46. South wind 12 to 16 mph, with gusts as high as 40 mph. Chance of precipitation is 100%.",
+   "detail": "Rain before 7am, then showers and thunderstorms. Cloudy, with a high near 46. South wind 12 to 16 mph, with gusts as high as 40 mph. Chance of precipitation is 100%. New rainfall amounts between 2 and 3 inches possible.",
    "kind": "thunder"
   },
   {
@@ -2092,7 +2082,7 @@
    "temp": 41,
    "pop": 100,
    "short": "Showers And Thunderstorms then Rain",
-   "detail": "Showers and thunderstorms before 7pm, then rain. Cloudy, with a low around 41. Chance of precipitation is 100%.",
+   "detail": "Showers and thunderstorms before 7pm, then rain. Cloudy, with a low around 41. South wind 10 to 14 mph, with gusts as high as 31 mph. Chance of precipitation is 100%.",
    "kind": "thunder"
   },
   {
@@ -2102,7 +2092,7 @@
    "temp": 45,
    "pop": 100,
    "short": "Rain",
-   "detail": "Rain. Cloudy, with a high near 45.",
+   "detail": "Rain. Cloudy, with a high near 45. Chance of precipitation is 100%.",
    "kind": "rain"
   },
   {
@@ -2173,6 +2163,16 @@
    "pop": 98,
    "short": "Rain",
    "detail": "Rain. Cloudy, with a low around 39.",
+   "kind": "rain"
+  },
+  {
+   "name": "Monday",
+   "t": "2027-01-04T06:00:00-08:00",
+   "day": true,
+   "temp": 45,
+   "pop": 92,
+   "short": "Light Rain",
+   "detail": "Rain before 5pm. Cloudy, with a high near 45.",
    "kind": "rain"
   }
  ],
