@@ -1088,6 +1088,1060 @@
     "label": "Thompson & West, History of Nevada County (1880)",
     "url": "https://archive.org/details/historyofnevadac00well"
    }
+  },
+  {
+   "date": "2027-01-01",
+   "theme": "The First Cabin",
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "In September 1849 the first cabin in the basin where Nevada City stands went up beside which stream?",
+     "choices": [
+      "Deer Creek",
+      "Little Deer Creek",
+      "Rock Creek",
+      "Gold Run"
+     ],
+     "answer": 3,
+     "fact": "Captain John Pennington, Thomas Cross and William McCaig built it on Gold Run."
+    },
+    {
+     "type": "tale",
+     "claim": "James W. Marshall was the first white man known to have been at Nevada City, in the summer of 1848.",
+     "truth": true,
+     "fact": "True. The 1880 county history names Marshall, who found gold on Deer Creek that summer."
+    },
+    {
+     "type": "scramble",
+     "hint": "What Pennington, Cross and McCaig built on Gold Run",
+     "word": "CABIN",
+     "fact": "A man named Stockman came to the site in August 1849 and found three men already at work on Gold Run."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "theme": "Madame Penn Rocks The Cradle",
+   "source": {
+    "label": "Thompson & West, History of Nevada County (1880)",
+    "url": "https://archive.org/details/historyofnevadac00well"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "Madame Penn came to the diggings in the fall of 1849. What job did she share with her husband?",
+     "choices": [
+      "Rocking the gold cradle",
+      "Driving the stage",
+      "Running a saloon",
+      "Preaching on Sundays"
+     ],
+     "answer": 0,
+     "fact": "She took her turn with her husband rocking the cradle, the wooden box miners shook to wash out gold."
+    },
+    {
+     "type": "tale",
+     "claim": "By March 1850 the camp was mostly brick buildings.",
+     "truth": false,
+     "fact": "Tall tale. In March 1850 it was tents, brush shanties and a few board houses."
+    },
+    {
+     "type": "scramble",
+     "hint": "The rocking box Madame Penn took her turn at",
+     "word": "CRADLE",
+     "fact": "John Truesdale had one of the first cabins, on Broad Street."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "theme": "A Fast Place",
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "Up to March 1850, Nevada City went by \"Caldwell's Upper Store\" and what other name?",
+     "choices": [
+      "Coyote Town",
+      "Gold Run City",
+      "Deer Creek Dry Diggings",
+      "Pine Flat"
+     ],
+     "answer": 2,
+     "fact": "It was \"Caldwell's Upper Store\" or \"Deer Creek Dry Diggings\" until an election for an alcalde was called that March."
+    },
+    {
+     "type": "tale",
+     "claim": "In 1850 the Placer Times called Nevada City a sleepy little place.",
+     "truth": false,
+     "fact": "Tall tale. The Placer Times wrote in August 1850: \"This must be a fast place.\""
+    },
+    {
+     "type": "scramble",
+     "hint": "Deer Creek Dry ___, the camp's early name",
+     "word": "DIGGINGS",
+     "fact": "The Placer Times said the town and its neighborhood held six to eight thousand people at one point."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "theme": "A Hotel From One Tree",
+   "source": {
+    "label": "Thompson & West, History of Nevada County (1880)",
+    "url": "https://archive.org/details/historyofnevadac00well"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "The Nevada Hotel, the first frame hotel in town, opened May 1, 1850. Its lumber came from how many trees?",
+     "choices": [
+      "Ten",
+      "A hundred",
+      "None, it was shipped from Oregon",
+      "One"
+     ],
+     "answer": 3,
+     "fact": "J. N. Turner's hotel on Main Street measured 38 by 48 feet, and all the lumber came from one tree."
+    },
+    {
+     "type": "tale",
+     "claim": "A week at the Nevada Hotel cost $25.",
+     "truth": true,
+     "fact": "True. The rate was $25 a week."
+    },
+    {
+     "type": "scramble",
+     "hint": "What J. N. Turner opened on Main Street in May 1850",
+     "word": "HOTEL",
+     "fact": "The hotel stood on Main Street near where the Union Hotel later went up."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "theme": "Lumber At Gold Rush Prices",
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "In the rush of summer 1850, what did a thousand feet of lumber cost in Nevada City?",
+     "choices": [
+      "$2",
+      "$20",
+      "$200",
+      "$2,000"
+     ],
+     "answer": 2,
+     "fact": "Two or three sawmills were running, and lumber still went for $200 a thousand feet."
+    },
+    {
+     "type": "tale",
+     "claim": "On one October day in 1850, a preacher sang a hymn on the street while an auctioneer sold a mule nearby.",
+     "truth": true,
+     "fact": "True. The 1867 history adds a Swiss girl turning a hand organ, with another on the tambourine."
+    },
+    {
+     "type": "scramble",
+     "hint": "What the town's two or three mills sawed",
+     "word": "LUMBER",
+     "fact": "The same summer, the Methodist society organized in town."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "theme": "A Reading Room Upstairs",
+   "source": {
+    "label": "Thompson & West, History of Nevada County (1880)",
+    "url": "https://archive.org/details/historyofnevadac00well"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "In August 1850 the Placer Times reported Brown, Davis & Co. opening what over their store?",
+     "choices": [
+      "A reading room",
+      "A bank",
+      "A dance hall",
+      "A jail"
+     ],
+     "answer": 0,
+     "fact": "A reading room, upstairs over the store."
+    },
+    {
+     "type": "tale",
+     "claim": "Hamlet Davis put up the first brick building in town, on Broad Street.",
+     "truth": true,
+     "fact": "True. Davis, who also had the first store on Broad, built the first brick building there."
+    },
+    {
+     "type": "scramble",
+     "hint": "What you did in the room over Brown, Davis & Co.",
+     "word": "READING",
+     "fact": "The Nevada Library Association organized in January 1858 with one hundred members. By 1867 it had about two thousand books."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "theme": "The Lodge From Wisconsin",
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "The first Masonic lodge in the county met in Nevada City in November 1850 by leave of which state's Grand Lodge?",
+     "choices": [
+      "New York",
+      "Massachusetts",
+      "Missouri",
+      "Wisconsin"
+     ],
+     "answer": 3,
+     "fact": "It worked under a dispensation from the Grand Lodge of Wisconsin until its California charter as Nevada Lodge No. 13 in May 1851."
+    },
+    {
+     "type": "tale",
+     "claim": "Nevada Lodge No. 13 kept its old records safe through every fire.",
+     "truth": false,
+     "fact": "Tall tale. Its records burned in July 1856 and again in November 1863."
+    },
+    {
+     "type": "scramble",
+     "hint": "Masons meet in one",
+     "word": "LODGE",
+     "fact": "The Masonic Hall was finished in 1864 at a cost of about $10,000."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "theme": "Named For An Explorer",
+   "source": {
+    "label": "Thompson & West, History of Nevada County (1880)",
+    "url": "https://archive.org/details/historyofnevadac00well"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "A Masonic lodge started in Nevada City in 1855 was named for what kind of man?",
+     "choices": [
+      "A president",
+      "A gold miner",
+      "An Arctic explorer",
+      "A governor"
+     ],
+     "answer": 2,
+     "fact": "Kane Lodge No. 72 was named for the Arctic explorer. Its dispensation came January 29, 1855."
+    },
+    {
+     "type": "tale",
+     "claim": "The Odd Fellows' Oustomah Lodge grew out of an informal group that met in a little log cabin.",
+     "truth": true,
+     "fact": "True. The group met from 1851 and became Oustomah Lodge No. 16 in November 1853."
+    },
+    {
+     "type": "scramble",
+     "hint": "The frozen north Kane explored",
+     "word": "ARCTIC",
+     "fact": "Oustomah Lodge lost its hall in the fire of 1856."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "theme": "News By Wire",
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "In what year did the first telegraph message reach Nevada City?",
+     "choices": [
+      "1849",
+      "1853",
+      "1869",
+      "1880"
+     ],
+     "answer": 1,
+     "fact": "The first message came in October 1853, the county's first wire to the cities below."
+    },
+    {
+     "type": "tale",
+     "claim": "Downieville got the telegraph before Nevada City.",
+     "truth": false,
+     "fact": "Tall tale. Downieville got it two years after Nevada County did."
+    },
+    {
+     "type": "scramble",
+     "hint": "The wire that came to town in 1853",
+     "word": "TELEGRAPH",
+     "fact": "Grass Valley's first newspaper, issued in 1853, was named the Telegraph."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "theme": "Mr. Frisbie's Concert Hall",
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "Who built Concert Hall in 1853, where nearly every famous actor touring the coast appeared?",
+     "choices": [
+      "L. P. Frisbie",
+      "Charles Lovell",
+      "Hamlet Davis",
+      "J. J. Ott"
+     ],
+     "answer": 0,
+     "fact": "L. P. Frisbie built it, on the spot where the gas works stood by 1867."
+    },
+    {
+     "type": "tale",
+     "claim": "Nevada City didn't get gas lights until the 1880s.",
+     "truth": false,
+     "fact": "Tall tale. The town was lit by gas for good in August 1861."
+    },
+    {
+     "type": "scramble",
+     "hint": "What the 1853 hall was built for",
+     "word": "CONCERT",
+     "fact": "Grass Valley first lit up with gas on the evening of September 27, 1862."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-11",
+   "theme": "Two Days Short",
+   "source": {
+    "label": "Thompson & West, History of Nevada County (1880)",
+    "url": "https://archive.org/details/historyofnevadac00well"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "The new courthouse was set to open its first District Court term on July 21, 1856. What happened two days before?",
+     "choices": [
+      "A flood",
+      "The county seat moved",
+      "An earthquake",
+      "The great fire"
+     ],
+     "answer": 3,
+     "fact": "The July 19 fire left the building, which cost nearly $50,000, a heap of ashes and brick."
+    },
+    {
+     "type": "tale",
+     "claim": "County officers had already moved into the new courthouse before the fire.",
+     "truth": true,
+     "fact": "True. They moved in that June, when it was nearly done."
+    },
+    {
+     "type": "scramble",
+     "hint": "The building the 1856 fire took two days before court",
+     "word": "COURTHOUSE",
+     "fact": "The town trustees used the fire to widen and straighten streets and raise the grade of Main and Broad."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-12",
+   "theme": "Sixty-Five In A Month",
+   "source": {
+    "label": "Thompson & West, History of Nevada County (1880)",
+    "url": "https://archive.org/details/historyofnevadac00well"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "After the fire of May 23, 1858, how many new frame buildings went up in less than a month?",
+     "choices": [
+      "Six",
+      "Twenty-five",
+      "Sixty-five",
+      "Three hundred"
+     ],
+     "answer": 2,
+     "fact": "Sixty-five frame buildings, with half a dozen brick ones begun."
+    },
+    {
+     "type": "tale",
+     "claim": "The 1856 fire started in a blacksmith shop on Pine Street.",
+     "truth": true,
+     "fact": "True. It began in Hughes' blacksmith shop at about four in the afternoon."
+    },
+    {
+     "type": "scramble",
+     "hint": "Wood-built, like the 65 new buildings",
+     "word": "FRAME",
+     "fact": "After the fire of November 8, 1863, the Union Hotel and the National Exchange Hotel were built."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-13",
+   "theme": "The Reservoir On Lost Hill",
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "Where did the Nevada Water Company put its reservoir in 1860?",
+     "choices": [
+      "Sugarloaf",
+      "Banner Mountain",
+      "Lost Hill",
+      "Cement Hill"
+     ],
+     "answer": 2,
+     "fact": "On Lost Hill, with a large pipe down to the corner of Broad and Pine."
+    },
+    {
+     "type": "tale",
+     "claim": "The 1860 water pipe ran all the way to Grass Valley.",
+     "truth": false,
+     "fact": "Tall tale. It ran to Broad and Pine with two or three small hydrants. By June 1861 the town had nearly two miles of pipe."
+    },
+    {
+     "type": "scramble",
+     "hint": "Where a fire company hooked up its hose",
+     "word": "HYDRANT",
+     "fact": "An 1861 law let the city levy twenty cents per $100 to pay for its fire department."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "theme": "Hooks And Ladders",
+   "source": {
+    "label": "Thompson & West, History of Nevada County (1880)",
+    "url": "https://archive.org/details/historyofnevadac00well"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "Which Nevada City fire company was formed on June 23, 1860?",
+     "choices": [
+      "Eagle Hose No. 2",
+      "Eureka Hose No. 2",
+      "Tiger Hook and Ladder",
+      "Protection Hook and Ladder"
+     ],
+     "answer": 3,
+     "fact": "Protection Hook and Ladder, ten days after Eureka Hose No. 2 and eleven after Nevada Hose No. 1."
+    },
+    {
+     "type": "tale",
+     "claim": "Grass Valley's first fire company, formed in 1858, was a hook and ladder company.",
+     "truth": true,
+     "fact": "True. It formed June 7, 1858, with 41 members."
+    },
+    {
+     "type": "scramble",
+     "hint": "What a hook and ladder company climbed",
+     "word": "LADDER",
+     "fact": "Nevada Hose Company No. 1 formed on June 12, 1860."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "theme": "Mr. Greeley Comes To Town",
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "Which famous New York editor visited Nevada City in August 1859?",
+     "choices": [
+      "Horace Greeley",
+      "Mark Twain",
+      "Bret Harte",
+      "Walt Whitman"
+     ],
+     "answer": 0,
+     "fact": "Horace Greeley came through in August 1859."
+    },
+    {
+     "type": "tale",
+     "claim": "In 1865 the town gave Schuyler Colfax a public dinner at the National Exchange.",
+     "truth": true,
+     "fact": "True. Colfax came that summer with Governor Bross and Samuel Bowles."
+    },
+    {
+     "type": "scramble",
+     "hint": "The editor who visited in 1859",
+     "word": "GREELEY",
+     "fact": "Around then, the boys running the Journal hoisted the Democratic ticket as a joke."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-16",
+   "theme": "First Daily In The Mountains",
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "Which Nevada City paper, started in September 1860, was the first daily printed in the mountains?",
+     "choices": [
+      "The Journal",
+      "The Union",
+      "The Gazette",
+      "The Transcript"
+     ],
+     "answer": 3,
+     "fact": "The Daily Nevada Transcript, started by N. P. Brown & Co."
+    },
+    {
+     "type": "tale",
+     "claim": "The Transcript was the first paper on the coast to say it had lost confidence in General McClellan.",
+     "truth": true,
+     "fact": "True. It said so in October 1861, when it came out strongly for the war."
+    },
+    {
+     "type": "scramble",
+     "hint": "A paper that comes out every day",
+     "word": "DAILY",
+     "fact": "The Nevada Journal, the first paper in the county, appeared in April 1851."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-17",
+   "theme": "Neighbors Save The Paper",
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "When fire wiped out Grass Valley's National in June 1862 with no insurance, how much did townspeople lend to restart it?",
+     "choices": [
+      "$9",
+      "$90",
+      "$900",
+      "$9,000"
+     ],
+     "answer": 2,
+     "fact": "They lent $900, and the paper was back on July 19, 1862."
+    },
+    {
+     "type": "tale",
+     "claim": "The fire that burned the National started in its own press room.",
+     "truth": false,
+     "fact": "Tall tale. It started in Shultz's carpenter shop next door."
+    },
+    {
+     "type": "scramble",
+     "hint": "The Grass Valley paper that came back from the ashes",
+     "word": "NATIONAL",
+     "fact": "On August 1, 1864, the National became the first daily in Grass Valley."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-18",
+   "theme": "Beginner's Luck",
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "The Gold Tunnel ledge was found in October 1850 by four young men from which city?",
+     "choices": [
+      "New York",
+      "Philadelphia",
+      "Boston",
+      "Baltimore"
+     ],
+     "answer": 2,
+     "fact": "Joseph Wiggins, Horace Holt and two brothers named Barker, all from Boston."
+    },
+    {
+     "type": "tale",
+     "claim": "They found the ledge after years of prospecting.",
+     "truth": false,
+     "fact": "Tall tale. They struck it on their very first day of mining."
+    },
+    {
+     "type": "scramble",
+     "hint": "Hometown of the four lucky beginners",
+     "word": "BOSTON",
+     "fact": "The Gold Tunnel was worked until 1865 and gave up more gold than any other mine in the district."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-19",
+   "theme": "The Boston Ravine Company",
+   "source": {
+    "label": "Thompson & West, History of Nevada County (1880)",
+    "url": "https://archive.org/details/historyofnevadac00well"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "The first religious service in Nevada County, on September 28, 1849, was what?",
+     "choices": [
+      "A burial",
+      "A baptism",
+      "A wedding",
+      "A Christmas mass"
+     ],
+     "answer": 0,
+     "fact": "The Rev. H. Cummings gave an emigrant a Christian burial at Boston Ravine."
+    },
+    {
+     "type": "tale",
+     "claim": "The Boston company built four cabins on the south side of the ravine and spent the winter there.",
+     "truth": true,
+     "fact": "True. They named the ravine after their company."
+    },
+    {
+     "type": "scramble",
+     "hint": "Boston ___, near Grass Valley",
+     "word": "RAVINE",
+     "fact": "The Boston company reached the ravine on September 23, 1849."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-20",
+   "theme": "The Mountain Home",
+   "source": {
+    "label": "Thompson & West, History of Nevada County (1880)",
+    "url": "https://archive.org/details/historyofnevadac00well"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "J. B. Underwood built a double log cabin hotel in Grass Valley in 1850. What did he call it?",
+     "choices": [
+      "The Beatty House",
+      "The Grass Valley House",
+      "The Holbrooke",
+      "The Mountain Home"
+     ],
+     "answer": 3,
+     "fact": "He named it the Mountain Home, on Mill Street."
+    },
+    {
+     "type": "tale",
+     "claim": "Grass Valley's first store opened in a brick building.",
+     "truth": false,
+     "fact": "Tall tale. Morey kept his stock in a tent on Main Street in 1850."
+    },
+    {
+     "type": "scramble",
+     "hint": "The hotel man who started cutting trees the day after he arrived",
+     "word": "UNDERWOOD",
+     "fact": "Underwood came with a large family on September 10, 1850, and began cutting trees the next day."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-21",
+   "theme": "Gold Mountain",
+   "source": {
+    "label": "Thompson & West, History of Nevada County (1880)",
+    "url": "https://archive.org/details/historyofnevadac00well"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "By March 1851, after McKnight's find on Gold Hill, about how many buildings stood in Grass Valley?",
+     "choices": [
+      "15",
+      "50",
+      "150",
+      "1,500"
+     ],
+     "answer": 2,
+     "fact": "There were 15 to 20 cabins after the October 1850 find, and about 150 buildings by March."
+    },
+    {
+     "type": "tale",
+     "claim": "Gold Hill used to be called Gold Mountain.",
+     "truth": true,
+     "fact": "True. It was Gold Mountain when McKnight found the ledge."
+    },
+    {
+     "type": "scramble",
+     "hint": "A vein of gold-bearing rock",
+     "word": "LEDGE",
+     "fact": "McKnight was camped on top of the hill when he found the Gold Hill ledge."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-22",
+   "theme": "Mines For Sale",
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "What did the Eureka mine at Grass Valley sell for in the fall of 1865?",
+     "choices": [
+      "$4,000",
+      "$40,000",
+      "$400,000",
+      "$4 million"
+     ],
+     "answer": 2,
+     "fact": "It sold for $400,000 in gold coin, and gave up $1,200,000 in the next two years."
+    },
+    {
+     "type": "tale",
+     "claim": "The Empire mine yielded over a million dollars between 1852 and 1864.",
+     "truth": true,
+     "fact": "True. Over $1,000,000 in those years."
+    },
+    {
+     "type": "scramble",
+     "hint": "The mine that topped a million by 1864",
+     "word": "EMPIRE",
+     "fact": "A partner named Rush sold his share in the Empire on May 4, 1854, for $12,000."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "theme": "Men From Shellsburg",
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "The Rough and Ready company that arrived in the fall of 1849 came from where?",
+     "choices": [
+      "Shellsburg, Wisconsin",
+      "Boston",
+      "Oregon",
+      "Missouri"
+     ],
+     "answer": 0,
+     "fact": "About a dozen men from Shellsburg, Wisconsin, under Captain Townsend, over the Truckee route."
+    },
+    {
+     "type": "tale",
+     "claim": "Rough and Ready cast nearly 1,000 votes in October 1850.",
+     "truth": true,
+     "fact": "True. A little less than 1,000."
+    },
+    {
+     "type": "scramble",
+     "hint": "The captain of the Rough and Ready company",
+     "word": "TOWNSEND",
+     "fact": "Townsend and two brothers took out over $40,000 before the water failed in the spring of 1850."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-24",
+   "theme": "Bowling In Rough And Ready",
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "What did James Dunleavy open in Rough and Ready in the fall of 1850?",
+     "choices": [
+      "A sawmill",
+      "A bank",
+      "A tenpin saloon",
+      "A school"
+     ],
+     "answer": 2,
+     "fact": "A tenpin saloon with a 90-foot alley."
+    },
+    {
+     "type": "tale",
+     "claim": "The Dunleavys came across from Missouri.",
+     "truth": false,
+     "fact": "Tall tale. James S. Dunleavy and his wife came from Oregon in January 1850."
+    },
+    {
+     "type": "scramble",
+     "hint": "The bowling game at Dunleavy's",
+     "word": "TENPIN",
+     "fact": "In April 1850 the Dunleavys built the first frame house in Rough and Ready."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-25",
+   "theme": "The Meadow Lake Rush",
+   "source": {
+    "label": "Thompson & West, History of Nevada County (1880)",
+    "url": "https://archive.org/details/historyofnevadac00well"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "In the summer of 1865, about how many claims were staked in the Meadow Lake district?",
+     "choices": [
+      "12",
+      "120",
+      "1,200",
+      "12,000"
+     ],
+     "answer": 2,
+     "fact": "Twelve hundred. By the end of fall the village had at least 150 houses and three crowded hotels."
+    },
+    {
+     "type": "tale",
+     "claim": "Meadow Lake had its own newspaper, the Sun.",
+     "truth": true,
+     "fact": "True. It started in June 1866 as a daily and went weekly when the excitement died down."
+    },
+    {
+     "type": "scramble",
+     "hint": "The Pennsylvanian who first spotted the ledges",
+     "word": "HARTLEY",
+     "fact": "H. H. Hartley first noticed the ledges in June 1863."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-26",
+   "theme": "Snow In May",
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "How deep was the snow measured at Bear Valley in the winter of 1858 and 1859?",
+     "choices": [
+      "4 feet",
+      "12 feet",
+      "24 feet",
+      "48 feet"
+     ],
+     "answer": 2,
+     "fact": "Twenty-four feet. On April 19 it was still eighteen feet deep."
+    },
+    {
+     "type": "tale",
+     "claim": "Late spring snow never reaches Nevada City.",
+     "truth": false,
+     "fact": "Tall tale. Wet, heavy snow fell on Nevada City and Grass Valley on May 21, 1861, and broke fruit trees before it melted a few hours later."
+    },
+    {
+     "type": "scramble",
+     "hint": "What Meadow Lake saw almost every night",
+     "word": "FROST",
+     "fact": "At Meadow Lake there was scarcely a night without frost, the 1867 history said."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "theme": "Fine Table Wines",
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "In 1867, what did local wine sell for, by the gallon?",
+     "choices": [
+      "25 cents",
+      "$2.50 to $3",
+      "$25",
+      "$100"
+     ],
+     "answer": 1,
+     "fact": "The county history said the soil and climate suited the finest table wines, at $2.50 to $3 a gallon."
+    },
+    {
+     "type": "tale",
+     "claim": "In the spring of 1859, a large number of fruit trees were planted around Nevada City.",
+     "truth": true,
+     "fact": "True. That spring was known for it."
+    },
+    {
+     "type": "scramble",
+     "hint": "What the foothill soil was said to suit: fine table ___",
+     "word": "WINES",
+     "fact": "Copper caused a stir on Greenhorn Creek near Bear River in the summer of 1866."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-28",
+   "theme": "The Flour Mill",
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "Bennett & Tilley's flour mill opened in the spring of 1856. About how many barrels a day could it grind?",
+     "choices": [
+      "15",
+      "150",
+      "1,500",
+      "15,000"
+     ],
+     "answer": 1,
+     "fact": "About 150 barrels a day, on four run of stones."
+    },
+    {
+     "type": "tale",
+     "claim": "Edward Coker started the Nevada Foundry on Spring Street in 1855.",
+     "truth": true,
+     "fact": "True."
+    },
+    {
+     "type": "scramble",
+     "hint": "What the mill ground",
+     "word": "FLOUR",
+     "fact": "The 1880 county history put the mill's output at about 15,000 barrels a year."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-29",
+   "theme": "The County Hospital",
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "In what year was the Nevada County Hospital built?",
+     "choices": [
+      "1850",
+      "1860",
+      "1880",
+      "1900"
+     ],
+     "answer": 1,
+     "fact": "It went up in the spring of 1860."
+    },
+    {
+     "type": "tale",
+     "claim": "The county hospital was built right downtown on Broad Street.",
+     "truth": false,
+     "fact": "Tall tale. It stood three-quarters of a mile northeast of town."
+    },
+    {
+     "type": "scramble",
+     "hint": "What the county built in 1860",
+     "word": "HOSPITAL",
+     "fact": "A doctor named Hunt was appointed County Physician in February 1859."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "theme": "Glee Clubs And Lodges",
+   "source": {
+    "label": "Bean's History and Directory of Nevada County (1867)",
+    "url": "https://archive.org/details/beanshistorydire00bean"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "Grass Valley's B'nai B'rith lodge, organized in October 1860, took what name?",
+     "choices": [
+      "Zion",
+      "Sinai",
+      "Hebron",
+      "Garizim"
+     ],
+     "answer": 3,
+     "fact": "Garizim Lodge No. 43, with twenty charter members."
+    },
+    {
+     "type": "tale",
+     "claim": "Nevada City had a German glee club by 1866.",
+     "truth": true,
+     "fact": "True. The Nevada German Glee Club organized in May 1866."
+    },
+    {
+     "type": "scramble",
+     "hint": "A ___ club sings in parts",
+     "word": "GLEE",
+     "fact": "The Nevada Hebrew Benevolent Society organized in November 1863."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "theme": "The Town Gets Its Deed",
+   "source": {
+    "label": "Thompson & West, History of Nevada County (1880)",
+    "url": "https://archive.org/details/historyofnevadac00well"
+   },
+   "pans": [
+    {
+     "type": "pick",
+     "q": "When the federal government finally granted Nevada City its land in 1869, how many acres did the patent cover?",
+     "choices": [
+      "64",
+      "644.68",
+      "6,446",
+      "64,000"
+     ],
+     "answer": 1,
+     "fact": "The patent covered 644.68 acres."
+    },
+    {
+     "type": "tale",
+     "claim": "Nevada City was surveyed and mapped in March 1863.",
+     "truth": true,
+     "fact": "True. Ostram & Coswell did the survey."
+    },
+    {
+     "type": "scramble",
+     "hint": "The federal deed the town sought",
+     "word": "PATENT",
+     "fact": "Citizens first met about getting the patent on Friday, July 26, 1866."
+    }
+   ]
   }
  ]
 }
