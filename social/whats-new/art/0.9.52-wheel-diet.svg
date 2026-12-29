@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A cartoon carrot with pie eyes, white gloves and big shoes, in a black derby, giving a little lunch wheel a spin, while a stalk of wheat behind a red no sign floats overhead">
+<g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="100" cy="100" r="97" fill="#f0ead9"/><path d="M100 100 L196.6 91.5 L196.6 108.5 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L193.7 125.1 L187.9 141.0 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L179.5 155.6 L168.6 168.6 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L155.6 179.5 L141.0 187.9 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L125.1 193.7 L108.5 196.6 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L91.5 196.6 L74.9 193.7 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L59.0 187.9 L44.4 179.5 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L31.4 168.6 L20.5 155.6 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L12.1 141.0 L6.3 125.1 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L3.4 108.5 L3.4 91.5 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L6.3 74.9 L12.1 59.0 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L20.5 44.4 L31.4 31.4 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L44.4 20.5 L59.0 12.1 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L74.9 6.3 L91.5 3.4 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L108.5 3.4 L125.1 6.3 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L141.0 12.1 L155.6 20.5 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L168.6 31.4 L179.5 44.4 Z" fill="#dcb869" stroke="none"/><path d="M100 100 L187.9 59.0 L193.7 74.9 Z" fill="#dcb869" stroke="none"/><circle cx="100" cy="100" r="97"/>
+<path d="M30 168 H170" stroke-width="2.5"/>
+<path d="M130 122 L126 150 H150 L146 122" fill="#8a5a2c"/><path d="M120 150 H156" stroke-width="5"/>
+<circle cx="138" cy="92" r="36" fill="#201c13"/><path d="M138 92 L138.0 62.0 A30 30 0 0 1 159.2 70.8Z" fill="#a63c22" stroke-width="2"/><path d="M138 92 L159.2 70.8 A30 30 0 0 1 168.0 92.0Z" fill="#fbf4df" stroke-width="2"/><path d="M138 92 L168.0 92.0 A30 30 0 0 1 159.2 113.2Z" fill="#e2b64a" stroke-width="2"/><path d="M138 92 L159.2 113.2 A30 30 0 0 1 138.0 122.0Z" fill="#5d7a48" stroke-width="2"/><path d="M138 92 L138.0 122.0 A30 30 0 0 1 116.8 113.2Z" fill="#a63c22" stroke-width="2"/><path d="M138 92 L116.8 113.2 A30 30 0 0 1 108.0 92.0Z" fill="#fbf4df" stroke-width="2"/><path d="M138 92 L108.0 92.0 A30 30 0 0 1 116.8 70.8Z" fill="#e2b64a" stroke-width="2"/><path d="M138 92 L116.8 70.8 A30 30 0 0 1 138.0 62.0Z" fill="#5d7a48" stroke-width="2"/><circle cx="138" cy="92" r="6" fill="#e2b64a"/>
+<path d="M130 46 H146 L138 62Z" fill="#fbf4df"/>
+<path d="M178 76 q4 -6 10 -4 M180 90 q5 -3 9 1" stroke-width="2.5"/>
+<g transform="translate(40 52)"><path d="M0 18 V-14" stroke-width="2.5"/><path d="M0 -14 q-6 -4 -5 -11 q6 3 5 11 Z M0 -14 q6 -4 5 -11 q-6 3 -5 11 Z M0 -4 q-7 -3 -7 -10 q7 2 7 10 Z M0 -4 q7 -3 7 -10 q-7 2 -7 10 Z M0 6 q-7 -3 -7 -10 q7 2 7 10 Z M0 6 q7 -3 7 -10 q-7 2 -7 10 Z" fill="#e2b64a" stroke-width="2"/>
+<circle r="17" stroke="#a63c22" stroke-width="4"/><path d="M-12 -12 L12 12" stroke="#a63c22" stroke-width="4"/></g>
+<path d="M70 146 L66 160 M86 146 L90 160" stroke-width="6"/>
+<ellipse cx="58" cy="164" rx="14" ry="7" fill="#201c13"/><ellipse cx="98" cy="164" rx="14" ry="7" fill="#201c13"/>
+<ellipse cx="53" cy="161" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/><ellipse cx="103" cy="161" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/>
+<path d="M56 74 Q78 64 100 74 Q104 100 84 150 Q78 156 72 150 Q52 100 56 74 Z" fill="#d9782d"/>
+<path d="M62 92 h7 M90 100 h-6 M66 114 h6 M86 124 h-5" stroke-width="2.5"/>
+<path d="M70 72 q-10 -14 -4 -24 q6 10 8 24 M78 70 q0 -16 8 -22 q2 12 -4 22 M86 72 q8 -12 18 -12 q-4 10 -14 14" fill="#5d7a48" stroke-width="2.5"/>
+<path d="M60 66 Q78 58 98 66 L96 72 Q78 66 62 72 Z" fill="#201c13"/><path d="M64 66 Q66 46 78 46 Q90 46 92 66" fill="#201c13"/><path d="M66 60 Q78 56 90 60" stroke="#a63c22" stroke-width="3"/>
+<ellipse cx="72" cy="86" rx="5" ry="8" fill="#fbf8ee"/><ellipse cx="84" cy="86" rx="5" ry="8" fill="#fbf8ee"/><path d="M73 87 v4 M85 87 v4" stroke-width="3.5"/>
+<path d="M70 102 Q78 110 86 102" stroke-width="3"/>
+<path d="M98 92 Q110 84 112 76" stroke-width="5"/><g transform="translate(114 72) rotate(30)"><circle r="8" fill="#fbf8ee" stroke-width="3"/><path d="M-4 -8 V-14 M1 -9 V-15" stroke-width="3"/></g>
+<path d="M58 96 Q44 104 44 118" stroke-width="5"/><circle cx="44" cy="122" r="7" fill="#fbf8ee" stroke-width="3"/>
+</g>
+</svg>
