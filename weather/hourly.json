@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-29T12:24:37.844267+00:00",
- "ok": "2026-12-29T12:24:37.844267+00:00",
+ "generated": "2026-12-29T13:20:08.909747+00:00",
+ "ok": "2026-12-29T13:20:08.909747+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-29T11:26:39+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-29T11:55:00+00:00",
+  "t": "2026-12-29T12:35:00+00:00",
   "temp": 39,
   "text": "Fog",
   "sky_from_forecast": false,
   "sensor": "Fog",
-  "wind": 3,
-  "gust": 16,
+  "wind": 7,
+  "gust": 14,
   "dir": "",
-  "rh": 93
+  "rh": 100
  },
  "hours": [
-  {
-   "t": "2026-12-29T04:00:00-08:00",
-   "temp": 41,
-   "pop": 84,
-   "rh": 95,
-   "wind": "5",
-   "dir": "SSE",
-   "short": "Light Rain",
-   "kind": "rain",
-   "night": true,
-   "rain_in": 0.017,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-29T05:00:00-08:00",
    "temp": 41,
@@ -2045,17 +2032,30 @@
    "night": false,
    "rain_in": 0.023,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-04T16:00:00-08:00",
+   "temp": 44,
+   "pop": 63,
+   "rh": 93,
+   "wind": "2",
+   "dir": "S",
+   "short": "Light Rain Likely",
+   "kind": "rain",
+   "night": false,
+   "rain_in": 0.008,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
    "name": "Overnight",
-   "t": "2026-12-29T03:00:00-08:00",
+   "t": "2026-12-29T04:00:00-08:00",
    "day": false,
    "temp": 39,
-   "pop": 86,
+   "pop": 84,
    "short": "Light Rain",
-   "detail": "Rain. Mostly cloudy. Low around 39, with temperatures rising to around 41 overnight. South southeast wind around 5 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
+   "detail": "Rain. Mostly cloudy. Low around 39, with temperatures rising to around 41 overnight. South southeast wind around 5 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible.",
    "kind": "rain"
   },
   {
