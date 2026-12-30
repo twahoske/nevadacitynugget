@@ -235,6 +235,22 @@
     },
     "snow_next": {},
     "captured": "2026-12-29T04:53-08:00"
+   },
+   "obs": {
+    "src": "NVDC1",
+    "report": "2026-12-30",
+    "hi": 46.0,
+    "lo": 38.0,
+    "precip": 2.75,
+    "snow": null,
+    "final": true
+   },
+   "score": {
+    "hi_off": 2,
+    "hi_ok": true,
+    "lo_off": -3,
+    "lo_ok": true,
+    "rain": "called"
    }
   },
   "2026-12-30": {
@@ -274,36 +290,36 @@
  ],
  "tally": {
   "hi": [
-   3,
-   5
+   4,
+   6
   ],
   "lo": [
-   3,
-   5
+   4,
+   6
   ],
   "rain": [
-   5,
-   5
+   6,
+   6
   ],
-  "days": 5,
-  "avg": 0.7333333333333333,
-  "calls": 15,
-  "hits": 11,
-  "hi_bias": -2.8
+  "days": 6,
+  "avg": 0.7777777777777778,
+  "calls": 18,
+  "hits": 14,
+  "hi_bias": -2.0
  },
- "updated": "2026-12-30T05:56-08:00",
+ "updated": "2026-12-30T12:56-08:00",
  "storms_view": [
   {
    "id": "storm-2026-12-28",
    "name": null,
    "start": "2026-12-28",
-   "end": "2026-12-28",
-   "fell": 1.92,
+   "end": "2026-12-29",
+   "fell": 4.67,
    "complete": true,
-   "fc_lo": 0.87,
-   "fc_hi": 0.87,
+   "fc_lo": 3.74,
+   "fc_hi": 3.74,
    "fc_src": "Weather Service gridded rain total, recorded the morning of Sun., Dec. 27",
-   "verdict": "wetter than forecast"
+   "verdict": "on the mark"
   },
   {
    "id": "christmas-2026",
