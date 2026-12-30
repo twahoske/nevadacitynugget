@@ -676,7 +676,7 @@
    "art": "0.9.51-shop",
    "head": "Open for Business, Nevada City!",
    "deck": "Every shop in town, in one guide.",
-   "body": "The Nugget has a new shopping guide: 41 Nevada City shops, from hats and leather to vintage, toys, crystals, records, art supplies and bikes. Pick what you're after, downtown or Seven Hills, or shops that take the Community Card, or press Surprise Me. nevadacitynugget.com/shop.html",
+   "body": "The Nugget has a new shopping guide: 48 Nevada City shops, from hats and leather to vintage, toys, crystals, records, art supplies and bikes. Pick what you're after, downtown or Seven Hills, or shops that take the Community Card, or press Surprise Me. nevadacitynugget.com/shop.html",
    "link": "shop.html",
    "alt": "A cartoon red shopping bag with pie eyes, white gloves and big shoes, strutting along with a ribboned hatbox held high"
   },
@@ -686,7 +686,7 @@
    "art": "0.9.51-services",
    "head": "At Your Service!",
    "deck": "Need a haircut, a stamp, a mechanic or a vet? The Nugget has a list.",
-   "body": "A new services guide lists 50 places in and around Nevada City that fix it, cut it, mail it, wash it, fill it or bank it: the post office and libraries, salons and the barbershop, vets, mechanics and gas, laundry, the pharmacy, gyms and more. Pick a trade or a part of town, or just search. nevadacitynugget.com/services.html",
+   "body": "A new services guide lists 70 places in and around Nevada City that fix it, cut it, mail it, wash it, fill it or bank it: the post office and libraries, salons and the barbershop, vets, mechanics and gas, laundry, the pharmacy, gyms and more. Pick a trade or a part of town, or just search. nevadacitynugget.com/services.html",
    "link": "services.html",
    "alt": "A cartoon barber pole with pie eyes, white gloves and big shoes, tipping a wave, while a comb and a wrench fly past"
   },
@@ -780,6 +780,66 @@
    "body": "Every sign on the Nevada City Visitor Guide now opens a full guide: eat, drink, nightlife, arts, walk, shop, wear, services and stay. The page itself is short, with what's on, where to park, where the restrooms are and how to get here. nevadacitynugget.com/visitor.html",
    "link": "visitor.html",
    "alt": "A cartoon brass hotel desk bell with a smiling face, white gloves and big shoes, waving hello and ringing"
+  },
+  {
+   "id": "0.9.52-stay",
+   "version": "0.9.52",
+   "art": "0.9.52-stay",
+   "head": "Sleep Tight!",
+   "deck": "Where to Stay has a new look and a new trick.",
+   "body": "A suitcase, an alarm clock and a moon in a nightcap walk into an inn. The Nugget's lodging guide now sorts hotels, inns, cottages, cabins and campgrounds by where they are, whether they take pets, and whether there's a pool, a kitchen or breakfast. Can't choose? Press Pick for me. nevadacitynugget.com/stay.html",
+   "link": "stay.html",
+   "alt": "A cartoon suitcase with pie eyes, white gloves and big shoes, waving under a crescent moon while two sleepy letter Zs drift by"
+  },
+  {
+   "id": "0.9.52-trails",
+   "version": "0.9.52",
+   "art": "0.9.52-trails",
+   "head": "Take a Hike!",
+   "deck": "Trails & Vistas, sorted for your legs and your dog.",
+   "body": "Pick easy or moderate, a walk from Broad Street or one by the river, with the dog, bikes, water or a view. Every walk says where it starts and how far it goes, and the closures the land managers have posted come first. Check before you go. nevadacitynugget.com/trails.html",
+   "link": "trails.html",
+   "alt": "A cartoon hiking boot with pie eyes and white gloves, striding past a mountain while a bird flies over"
+  },
+  {
+   "id": "0.9.52-good-works",
+   "version": "0.9.52",
+   "art": "0.9.52-good-works",
+   "head": "Many Hands!",
+   "deck": "Good Works, the guide to Nevada City's helping hands.",
+   "body": "Want to give, join, volunteer, or find some help? The Nugget's nonprofit guide sorts the groups by what you want to do and the cause you care about, from the arts to rivers and forests to neighbors and kids. Not sure where to start? Press Pick a good deed. nevadacitynugget.com/nonprofits.html",
+   "link": "nonprofits.html",
+   "alt": "A cartoon red heart with pie eyes, white gloves and big shoes, waving, with a gift tied in ribbon beside it"
+  },
+  {
+   "id": "0.9.52-tonics",
+   "version": "0.9.52",
+   "art": "0.9.52-tonics",
+   "head": "Good for What Ails You!",
+   "deck": "Tonics & Tinctures, step right up.",
+   "body": "Say what you need, a sip, a class, a treatment or a shop, and the Nugget will show you who has it: apothecaries, tea rooms, yoga studios and rock shops in and around town. Or press Prescribe one. Not medical advice. The Nugget cures nothing, but it means well. nevadacitynugget.com/wellness.html",
+   "link": "wellness.html",
+   "alt": "A cartoon teapot with pie eyes, white gloves and big shoes, steaming cheerfully beside an amber tonic bottle"
+  },
+  {
+   "id": "0.9.52-day-trips",
+   "version": "0.9.52",
+   "art": "0.9.52-day-trips",
+   "head": "Up the Hill We Go!",
+   "deck": "Two day trips to Nevada City, planned for you.",
+   "body": "Know somebody in Sacramento or Truckee? Send them the Nugget's day trip guide: the road, turn by turn, where to park, and a whole day in town from morning coffee to supper. From Truckee, look for nevadacitynugget.com/daytrip/truckee.html. From Sacramento, nevadacitynugget.com/daytrip/sacramento.html",
+   "link": "daytrip/sacramento.html",
+   "alt": "A cartoon camera with pie eyes, white gloves and big shoes, out sightseeing beside a two-way signpost"
+  },
+  {
+   "id": "0.9.52-more-howto",
+   "version": "0.9.52",
+   "art": "0.9.52-more-howto",
+   "head": "Roll the Film!",
+   "deck": "Eleven new videos show you around the town guides.",
+   "body": "Shops, services, bars, nightlife, art, trails, beds for the night and what to wear today. Each video is well under a minute, and each one walks you through a guide, button by button. There's a transcript under each if you'd rather read. nevadacitynugget.com/howto.html",
+   "link": "howto.html",
+   "alt": "A cartoon movie camera with red and gold film reels, pie eyes, white gloves and big shoes, waving hello"
   }
  ]
 }

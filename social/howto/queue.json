@@ -1,6 +1,6 @@
 {
  "start": "2026-12-24",
- "end": "2027-02-15",
+ "end": "2027-04-15",
  "weekdays": [
   0,
   3
@@ -27,9 +27,64 @@
    "caption": "Nobody can agree on lunch? The Nugget has a wheel for that. Pick a meal, narrow it down, and give it a spin. You may veto, but the wheel has feelings.\n\nnevadacitynugget.com/eat.html#wheel\n\nWhere did it send you?\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
   },
   {
+   "n": 5,
+   "title": "Just Visiting?",
+   "caption": "Parking, restrooms, supper and a place to stay. Send this to whoever is coming to see you.\n\nnevadacitynugget.com/visitor.html\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
+  },
+  {
+   "n": 11,
+   "title": "Open for Business",
+   "caption": "Hats, books, records, kites, crystals. Every shop we could find in town is in one guide now, and it knows who's open right now.\n\nnevadacitynugget.com/shop.html\n\nWhich shop do you send visitors to first?\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
+  },
+  {
+   "n": 15,
+   "title": "After Dark",
+   "caption": "Karaoke, trivia, live music, theatre, films. Pick a night of the week and see who has something on. Bands and nights change, so call first.\n\nnevadacitynugget.com/nightlife.html\n\nWhat's your karaoke song?\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
+  },
+  {
+   "n": 13,
+   "title": "What Should I Wear?",
+   "caption": "Frost at breakfast, shirtsleeves by noon. The Nugget reads the hourly forecast and lays out your clothes, down to the hat of the day.\n\nnevadacitynugget.com/wear.html\n\nWhat are you wearing today?\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
+  },
+  {
+   "n": 14,
+   "title": "Belly Up",
+   "caption": "Saloons, cocktails, taps and tasting rooms, and which ones have the lights on right now. Please drink responsibly, and pick a driver before you pick a bar.\n\nnevadacitynugget.com/drinks.html\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
+  },
+  {
+   "n": 12,
+   "title": "At Your Service",
+   "caption": "Haircut, stamp, vet, new tires. Whatever needs doing, the Nugget has a list of who does it in and around Nevada City.\n\nnevadacitynugget.com/services.html\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
+  },
+  {
+   "n": 16,
+   "title": "Come See the Pictures",
+   "caption": "Galleries, theatres, pottery wheels and museums. For a small town, Nevada City keeps an awful lot of art. Tap Free if you're watching your pennies.\n\nnevadacitynugget.com/arts.html\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
+  },
+  {
    "n": 2,
    "title": "Never Miss a Morning",
    "caption": "Two easy ways to get every paper: by email, or right on your phone's home screen. Free either way.\n\nnevadacitynugget.com/subscribe.html\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
+  },
+  {
+   "n": 17,
+   "title": "Sleep Tight",
+   "caption": "Company coming? Grand old hotels, inns, cottages and a tent under the pines, all in one guide. Tap Takes Pets if the dog is coming too.\n\nnevadacitynugget.com/stay.html\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
+  },
+  {
+   "n": 20,
+   "title": "Good for What Ails You",
+   "caption": "Stiff of neck? Pale of spirit? The town's apothecaries, tea rooms, yoga studios and rock shops, in one guide. Not medical advice. The Nugget cures nothing, but it means well.\n\nnevadacitynugget.com/wellness.html\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
+  },
+  {
+   "n": 21,
+   "title": "Up the Hill",
+   "caption": "Know somebody in Sacramento or Truckee? Send them this. The road, the parking, and a whole day in Nevada City laid out from coffee to supper.\n\nnevadacitynugget.com/daytrip/sacramento.html\nnevadacitynugget.com/daytrip/truckee.html\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
+  },
+  {
+   "n": 19,
+   "title": "Many Hands",
+   "caption": "This town runs on volunteers. Pick a cause, find a group, lend a hand. Or find help, if you need some.\n\nnevadacitynugget.com/nonprofits.html\n\nWho should we all know about?\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
   },
   {
    "n": 3,
@@ -42,14 +97,14 @@
    "caption": "Read something a neighbor should see? Every section has a Wire button. Who are you sending today's paper to?\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
   },
   {
-   "n": 5,
-   "title": "Just Visiting?",
-   "caption": "Parking, restrooms, supper and a place to stay. Send this to whoever is coming to see you.\n\nnevadacitynugget.com/visitor.html\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
-  },
-  {
    "n": 6,
    "title": "Strike Gold",
    "caption": "Two gold nuggets are hidden in the paper every day. Cash value, nil. Bragging rights, considerable. How many have you found?\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
+  },
+  {
+   "n": 18,
+   "title": "Take a Hike",
+   "caption": "Easy walks, river walks, walks for the dog. Read the Trail Conditions first, pack some water, and off you go.\n\nnevadacitynugget.com/trails.html\n\nWhat's your favorite walk around town?\n\n#NevadaCity #NevadaCityCA #NevadaCityNugget"
   },
   {
    "n": 8,
