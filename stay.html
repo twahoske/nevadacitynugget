@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-tUmtHB+XmKYyjvyhwAcuqgkbM7u8PBqUWORQosjpCmg=' 'sha256-zfO0k3Bix33VS0GyW/Ua4nzhISuGIGUnT2MAcFLj6wk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="description" content="Where to stay in Nevada City, California: historic hotels, inns, cottages and campgrounds, with details as each place posts them, plus how vacation rentals and Measure Q work.">
 <link rel="canonical" href="https://nevadacitynugget.com/stay.html">
 <link rel="icon" href="/favicon.ico?v=2" sizes="32x32">
@@ -107,35 +108,83 @@ footer{border-top:3px double var(--ink);padding-top:14px;font-size:13px;color:va
 .notebox h3 + p{margin-top:0}
 .notebox p + h3,.notebox ul + h3{margin-top:12px}
 .policynav{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:center;margin:8px 0 0}
-
-ul.drinks{list-style:none;margin:0;padding:0}
-ul.drinks li{padding:11px 2px;border-bottom:1px solid var(--rule-soft);display:flex;flex-direction:column;gap:3px}
-ul.drinks li:first-child{border-top:1px solid var(--rule)}
-.d-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;align-items:baseline}
-.d-name{font-family:var(--display);font-weight:800;font-size:17px}
-.d-addr{font-size:13.5px;font-style:italic;color:var(--ink-mid)}
-.d-hours{font-family:var(--display);font-weight:600;font-size:13.5px;letter-spacing:.02em}
-.d-note{font-size:15px}
+ul.drinks{list-style:none}
+/* GUIDE LOOK (Dec 29, 2026): parade, filters and two-column cards, shared by the older guides. Built by guide-redesign/build.py. */
+.wrap{max-width:1000px}
+[hidden]{display:none!important}
+.lede{font-size:16px;text-align:center;font-style:italic;margin:0 auto;max-width:44em}
+.grp-dek{font-style:italic;color:var(--ink-mid);text-align:center}
 .d-src{font-size:13px;color:var(--ink-mid)}
-.lede{font-size:16px;text-align:center;font-style:italic;margin:0}
-.chk{font-size:13px;color:var(--red);border-left:3px solid var(--red);padding-left:8px}
-.draft{border:2px dashed var(--red);color:var(--red);font-family:var(--display);font-weight:600;font-size:13px;padding:8px 10px}
-.draft b{display:block;text-align:center;margin-bottom:4px}
-.draft ol{margin:0;padding-left:20px}
 .kicker .label{white-space:normal;text-align:center}
-.grp-dek{font-style:italic;color:var(--ink-mid);font-size:14.5px;text-align:center}
-.jump{text-align:center;font-size:14.5px;margin:0}
-.story h3{font-family:var(--display);font-weight:900;font-size:clamp(20px,4.5vw,25px);line-height:1.15;text-align:center;margin:4px 0 6px}
-.story .subdeck{font-style:italic;text-align:center;color:var(--ink-mid);font-size:14.5px;margin:0 0 10px}
-.story p{font-size:15.5px;line-height:1.55}
-.story p + p{margin-top:9px}
-.story .src{font-size:13px;color:var(--ink-mid);overflow-wrap:anywhere}
+.hero{display:block;width:100%;height:auto;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--red);box-sizing:border-box}
+.quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:4px 0 0}
+.quick>*{display:flex;gap:10px;align-items:center;border:2px solid var(--ink);background:var(--panel);padding:10px 12px;text-decoration:none;color:var(--ink);font:800 15px/1.25 var(--display)}
+.quick a:hover{box-shadow:3px 3px 0 var(--red)}
+.quick a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.quick svg{width:30px;height:30px;flex:none;color:var(--red)}
+.quick small{display:block;font:400 13px/1.3 var(--body);color:var(--ink-mid)}
+.filt{border:2px solid var(--ink);background:var(--panel);padding:14px 14px 12px;display:flex;flex-direction:column;gap:12px}
+.f-row{display:flex;gap:6px 12px;align-items:baseline}
+.f-k{font:900 12px/1.2 var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--red);flex:0 0 74px}
+.f-c{display:flex;flex-wrap:wrap;gap:7px}
+.chip,.bar button{font:700 14px/1.2 var(--display);color:var(--ink);background:var(--paper);border:1.5px solid var(--ink);border-radius:0;padding:8px 11px;min-height:36px;cursor:pointer}
+.chip:hover,.bar button:hover{border-color:var(--red);color:var(--red)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);box-shadow:3px 3px 0 var(--red)}
+.chip[aria-pressed="true"]::before{content:"\2713\00a0"}
+.chip:focus-visible,.bar button:focus-visible,#q:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+#q{flex:1;min-width:0;font:16px var(--body);color:var(--ink);background:var(--paper);border:1.5px solid var(--ink);border-radius:0;padding:8px 10px}
+#q::placeholder{color:var(--ink-soft);opacity:1}
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;background:var(--paper);border-block:3px solid var(--ink);padding:9px 0;margin-top:-8px}
+#count{flex:1;font:900 clamp(17px,4.6vw,24px)/1.15 var(--display);margin:0}
+.bar #pick{background:var(--red);color:var(--paper);border-color:var(--red)}
+.bar #pick:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+#pick:disabled{opacity:.45;cursor:default}
+.none{border:2px solid var(--red);text-align:center;font:700 18px/1.4 var(--display);padding:22px 14px}
+.cat{scroll-margin-top:70px}
+.cat .kicker svg{width:26px;height:26px;margin-right:2px;color:var(--red);flex:none}
+ul.ents{list-style:none;margin:0;padding:0;display:grid;gap:0 34px}
+.ent{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;padding:16px 4px;border-bottom:1px solid var(--rule);scroll-margin-top:76px;align-content:start}
+.ent .bd{display:flex;flex-direction:column;gap:4px}
+.ic{width:52px;height:52px;border:2px solid var(--ink);border-radius:50%;background:var(--panel);display:grid;place-items:center;color:var(--ink);box-sizing:border-box}
+.ic svg{width:36px;height:36px}
+.ent h3{margin:0;line-height:1.15}
+.ent h3:focus{outline:0}
+.ent .d-name{font-family:var(--display);font-weight:900;font-size:19px;line-height:1.15}
+.ent .d-name a{text-decoration-thickness:1px}
+.adr,.ent .d-addr{font-size:14px;color:var(--ink-mid);font-style:normal}
+.tel{white-space:nowrap}
+.now{align-self:flex-start;font:800 13px/1.25 var(--display);padding:3px 8px;margin:4px 0 2px;border:1.5px solid var(--ink)}
+.now.y{background:#2f5a35;border-color:#2f5a35;color:#fff}
+.now.s,.now.c{background:var(--panel)}
+.now.n{border-color:var(--rule);color:var(--ink-mid)}
+.now.w{background:var(--red);border-color:var(--red);color:var(--paper)}
+.ent .d-hours{font-family:var(--display);font-weight:600;font-size:13.5px;line-height:1.45;letter-spacing:0}
+.ent .d-note{font-size:15.5px;line-height:1.45}
+.ent .d-help{font-size:14.5px;line-height:1.45}
+.d-help b{font-family:var(--display);color:var(--red)}
+.d-barker{font:italic 600 15px/1.4 var(--display);color:var(--red)}
+.d-barker::before{content:"\261E\00a0";font-style:normal}
+.d-disc{font-size:13px;font-style:italic;color:var(--ink-mid);border-left:3px solid var(--rule);padding-left:8px}
+.ent .d-src{font-size:12.5px;line-height:1.4;overflow-wrap:anywhere}
+.tags{font:700 12.5px/1.45 var(--display);color:var(--ink-mid)}
+.picked{background:var(--panel);box-shadow:0 0 0 3px var(--red);border-bottom-color:transparent}
+.picked .ic{animation:hop .5s ease-in-out 2}
+@keyframes hop{50%{transform:translateY(-9px) rotate(-8deg)}}
+@media (min-width:860px){ul.ents{grid-template-columns:1fr 1fr}.ent .d-name{font-size:21px}}
+@media (max-width:560px){.f-row{flex-direction:column}.f-k{flex:none}#q{width:100%;box-sizing:border-box;flex:none}.chip{min-height:40px}.bar button{padding:8px 9px;font-size:13px}}
+@media (prefers-reduced-motion:reduce){.picked .ic,.hero *{animation:none!important}}
+@media print{.filt,.bar,p.now:not(.w){display:none!important}}
+.story{display:flex;flex-direction:column;gap:12px;max-width:44em;margin:0 auto}.story h3{font-size:clamp(22px,4vw,30px);line-height:1.15;text-align:center;text-wrap:balance}.story .subdeck{font:italic 600 16px/1.4 var(--display);text-align:center;color:var(--ink-mid)}.story .src{font-size:13px;color:var(--ink-mid);overflow-wrap:anywhere}
 </style>
 <link rel="stylesheet" href="guide-bold.css">
 <!-- OUTSIDE LINKS (Dec 3, 2026): links to other sites open in a new tab. Carry unchanged. -->
 <script>(function(){var H=/(^|\.)nevadacitynugget\.com$/i;function f(a){if(!a||!a.href)return;var p=a.protocol;if((p==="http:"||p==="https:")&&!H.test(a.hostname)&&a.hostname!==location.hostname){a.target="_blank";if(!/noopener/.test(a.rel))a.rel=(a.rel?a.rel+" ":"")+"noopener"}}document.addEventListener("click",function(e){var t=e.target;f(t&&t.closest&&t.closest("a[href]"))},true);document.addEventListener("DOMContentLoaded",function(){var l=document.querySelectorAll("a[href]"),i;for(i=0;i<l.length;i++)f(l[i])})})();</script>
+<script type="application/ld+json" id="ld-places">
+{"@context":"https://schema.org","@type":"ItemList","@id":"https://nevadacitynugget.com/stay.html#places","name":"Where to Stay","numberOfItems":20,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"LodgingBusiness","name":"The National Exchange Hotel","telephone":"(530) 362-7605","url":"https://www.thenationalexchangehotel.com/rooms/"}},{"@type":"ListItem","position":2,"item":{"@type":"LodgingBusiness","name":"1856 Speakeasy Suites","url":"https://www.the1856speakeasy.com/"}},{"@type":"ListItem","position":3,"item":{"@type":"LodgingBusiness","name":"The Parsonage 1865","telephone":"(530) 798-6061","url":"https://www.theparsonage1865.com"}},{"@type":"ListItem","position":4,"item":{"@type":"LodgingBusiness","name":"Two Room Inn","url":"http://www.tworoominn.com"}},{"@type":"ListItem","position":5,"item":{"@type":"LodgingBusiness","name":"Moonrise on Mill St.","telephone":"(530) 264-8810","url":"https://moonriseonmillst.com/"}},{"@type":"ListItem","position":6,"item":{"@type":"LodgingBusiness","name":"Broad Street Inn","telephone":"(530) 265-2239","url":"http://www.broadstreetinn.com"}},{"@type":"ListItem","position":7,"item":{"@type":"LodgingBusiness","name":"Piety Hill Cottages","telephone":"(530) 265-2245","url":"http://www.pietyhillcottages.com"}},{"@type":"ListItem","position":8,"item":{"@type":"LodgingBusiness","name":"Nevada City Inn","telephone":"(530) 265-2253"}},{"@type":"ListItem","position":9,"item":{"@type":"LodgingBusiness","name":"Outside Inn","telephone":"(530) 265-2233","url":"https://www.outsideinn.com/"}},{"@type":"ListItem","position":10,"item":{"@type":"LodgingBusiness","name":"Flume's End","telephone":"(510) 779-8083","url":"https://www.flumesend.com/"}},{"@type":"ListItem","position":11,"item":{"@type":"LodgingBusiness","name":"Northern Queen Inn","telephone":"(530) 265-5824","url":"http://www.northernqueeninn.com"}},{"@type":"ListItem","position":12,"item":{"@type":"LodgingBusiness","name":"Inn Town Campground","telephone":"(530) 265-9900","url":"http://www.inntowncampground.com"}},{"@type":"ListItem","position":13,"item":{"@type":"LodgingBusiness","name":"Scotts Flat Lake","telephone":"(530) 265-5302","url":"https://www.nidwater.com/scotts-flat-lake"}},{"@type":"ListItem","position":14,"item":{"@type":"LodgingBusiness","name":"South Yuba Campground","url":"https://www.blm.gov/visit/south-yuba-recreation-area"}},{"@type":"ListItem","position":15,"item":{"@type":"LodgingBusiness","name":"Malakoff Diggins State Historic Park","telephone":"(530) 265-2740","url":"https://www.parks.ca.gov/?page_id=494"}},{"@type":"ListItem","position":16,"item":{"@type":"LodgingBusiness","name":"Harmony Ridge Resort","url":"http://www.harmonyridgeresort.com"}},{"@type":"ListItem","position":17,"item":{"@type":"LodgingBusiness","name":"Harmony Ridge Lodge","telephone":"(530) 478-0615"}},{"@type":"ListItem","position":18,"item":{"@type":"LodgingBusiness","name":"Gold Miners Inn","telephone":"(530) 477-1700"}},{"@type":"ListItem","position":19,"item":{"@type":"LodgingBusiness","name":"Grass Valley Courtyard Suites","telephone":"(530) 272-7696"}},{"@type":"ListItem","position":20,"item":{"@type":"LodgingBusiness","name":"Best Western Gold Country Inn","telephone":"(530) 273-1393"}}]}
+</script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="g-hotel" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="6" width="28" height="36"/><path d="M20 42v-9h8v9M17 13h3M28 13h3M17 20h3M28 20h3M17 27h3M28 27h3"/></g></symbol><symbol id="g-bed" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12v28M5 32h38v8M43 32v-6q0-5-6-5H20v11M5 28h15"/><circle cx="12" cy="23" r="4"/></g></symbol><symbol id="g-house" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 23 24 8l18 15M11 20v21h26V20M20 41V29h8v12"/><path d="M33 15V8h4v10"/></g></symbol><symbol id="g-cottage" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 24 24 9l20 15M9 21v20h30V21M20 41V30h8v11M14 28h1M34 28h1"/><path d="M24 9V4"/></g></symbol><symbol id="g-tent" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 9 44 40H4ZM24 20l9 20H15ZM21 5l3 4 3-4"/></g></symbol><symbol id="g-rv" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 34V20q0-9 10-9h22q8 0 8 9v14H4ZM4 27h40"/><circle cx="15" cy="36" r="5"/><path d="M10 17h9v6h-9ZM30 17h7v17M44 34h3"/></g></symbol><symbol id="g-cabin" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 22 24 8l19 14M9 20v21h30V20M9 27h30M9 34h30M20 41V30h8v11"/></g></symbol><symbol id="g-pine" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 4 34 18h-5l8 10h-5l7 9H9l7-9h-5l8-10h-5ZM24 37v7"/></g></symbol><symbol id="g-phone" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6h8l3 10-5 4q4 8 10 10l4-5 10 4v8q-2 5-8 5Q10 38 6 14q0-7 6-8Z"/></g></symbol><symbol id="g-plate" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="25" r="12"/><circle cx="24" cy="25" r="6.5"/><path d="M6 8v8q0 4 0 4v20M3 8v7q0 3 3 3t3-3V8M42 40V8q-5 4-4 17h4"/></g></symbol><symbol id="g-mug" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h22v23H9Z"/><path d="M31 23h6q4 0 4 5v3q0 5-4 5h-6M16 25v10M24 25v10M8 18q-3-7 4-8 3-6 9-3 6-3 9 3 5 1 2 8"/></g></symbol><symbol id="g-boot" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5h14v18l12 6q4 2 4 8v3H12V26ZM12 34h32M20 12h8M20 18h8"/></g></symbol></defs></svg>
 <main class="wrap">
 
 <div class="banner">The Visitor's Lodging Guide</div>
@@ -143,134 +192,269 @@ ul.drinks li:first-child{border-top:1px solid var(--rule)}
   <h1>Where to Stay</h1>
   <p class="motto">Nevada City Nugget · Hotels, Inns, Cottages &amp; Camps</p>
 </div>
+<svg class="hero" viewBox="0 0 1000 236" role="img" aria-label="Cartoon: a suitcase, an alarm clock, a brass key, a tent, a lantern, a camper trailer and a full moon in a nightcap, all with faces and big shoes, march down Broad Street under a red banner reading Sleep Tight, Nevada City"><style>.mk{animation:mk 1.1s ease-in-out infinite alternate}@keyframes mk{from{transform:translateY(2px)}to{transform:translateY(-5px)}}</style><rect width="1000" height="236" fill="#f0ead9"/><g fill="#ead6a0" opacity=".75"><path d="M500 210 L1399 165 L1391 84Z"/><path d="M500 210 L1376 5 L1354 -73Z"/><path d="M500 210 L1325 -149 L1290 -221Z"/><path d="M500 210 L1248 -291 L1200 -356Z"/><path d="M500 210 L1146 -417 L1087 -472Z"/><path d="M500 210 L1024 -522 L956 -566Z"/><path d="M500 210 L884 -604 L809 -635Z"/><path d="M500 210 L732 -660 L653 -677Z"/><path d="M500 210 L573 -687 L492 -690Z"/><path d="M500 210 L411 -686 L331 -674Z"/><path d="M500 210 L252 -655 L175 -629Z"/><path d="M500 210 L101 -597 L30 -558Z"/><path d="M500 210 L-37 -512 L-100 -461Z"/><path d="M500 210 L-158 -405 L-210 -343Z"/><path d="M500 210 L-257 -277 L-298 -207Z"/><path d="M500 210 L-332 -133 L-359 -57Z"/><path d="M500 210 L-380 21 L-393 101Z"/></g><g fill="none" stroke="#201c13" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 80 l20 32 h-8 l17 38 h-56 l17 -38 h-8Z" fill="#b9b295" stroke="none"/><path d="M66 54 l27 43 h-12 l23 53 h-77 l23 -53 h-12Z" fill="#b9b295" stroke="none"/><path d="M118 86 l18 29 h-8 l15 35 h-51 l15 -35 h-8Z" fill="#b9b295" stroke="none"/><path d="M890 76 l21 33 h-9 l18 41 h-59 l18 -41 h-9Z" fill="#b9b295" stroke="none"/><path d="M938 50 l28 45 h-12 l24 55 h-80 l24 -55 h-12Z" fill="#b9b295" stroke="none"/><path d="M985 84 l18 30 h-8 l16 36 h-53 l16 -36 h-8Z" fill="#b9b295" stroke="none"/><path d="M480 90 l17 27 h-7 l14 33 h-48 l14 -33 h-7Z" fill="#b9b295" stroke="none"/><path d="M520 72 l22 35 h-9 l19 43 h-62 l19 -43 h-9Z" fill="#b9b295" stroke="none"/><path d="M700 88 l17 28 h-7 l15 34 h-50 l15 -34 h-7Z" fill="#b9b295" stroke="none"/><path d="M330 84 l18 30 h-8 l16 36 h-53 l16 -36 h-8Z" fill="#b9b295" stroke="none"/><g stroke="#8d8468" stroke-width="2"><rect x="150" y="92" width="96" height="104" fill="#d9d0b4"/><path d="M146 92 h104 v-8 h-104Z" fill="#d9d0b4"/><path d="M162 126 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M192 126 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M222 126 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M154 142 h88 l6 18 h-100Z" fill="#d8bf80"/><rect x="252" y="108" width="70" height="88" fill="#d9d0b4"/><path d="M248 108 h78 v-8 h-78Z" fill="#d9d0b4"/><path d="M264 142 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M294 142 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M256 158 h62 l6 18 h-74Z" fill="#c9a28c"/><rect x="328" y="74" width="104" height="122" fill="#d9d0b4"/><path d="M324 74 h112 v-8 h-112Z" fill="#d9d0b4"/><path d="M340 108 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M370 108 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M400 108 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M332 124 h96 l6 18 h-108Z" fill="#d8bf80"/><rect x="440" y="104" width="72" height="92" fill="#d9d0b4"/><path d="M436 104 h80 v-8 h-80Z" fill="#d9d0b4"/><path d="M452 138 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M482 138 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M444 154 h64 l6 18 h-76Z" fill="#c9a28c"/><rect x="518" y="84" width="98" height="112" fill="#d9d0b4"/><path d="M514 84 h106 v-8 h-106Z" fill="#d9d0b4"/><path d="M530 118 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M560 118 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M590 118 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M522 134 h90 l6 18 h-102Z" fill="#d8bf80"/><rect x="622" y="110" width="74" height="86" fill="#d9d0b4"/><path d="M618 110 h82 v-8 h-82Z" fill="#d9d0b4"/><path d="M634 144 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M664 144 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M626 160 h66 l6 18 h-78Z" fill="#c9a28c"/><rect x="702" y="78" width="106" height="118" fill="#d9d0b4"/><path d="M698 78 h114 v-8 h-114Z" fill="#d9d0b4"/><path d="M714 112 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M744 112 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M774 112 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M706 128 h98 l6 18 h-110Z" fill="#d8bf80"/><rect x="814" y="102" width="74" height="94" fill="#d9d0b4"/><path d="M810 102 h82 v-8 h-82Z" fill="#d9d0b4"/><path d="M826 136 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M856 136 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M818 152 h66 l6 18 h-78Z" fill="#c9a28c"/></g><path d="M0 196 H1000 V236 H0Z" fill="#cfc4a2" stroke="none"/><path d="M0 196 H1000" stroke-width="2.5"/><path d="M30 224 h50 M190 226 h40 M330 222 h60 M480 227 h44 M620 223 h56 M770 227 h40 M900 223 h50" stroke="#a89c78" stroke-width="2.5"/><path d="M118 16 Q500 62 882 16 L882 44 Q500 90 118 44Z" fill="#a63c22"/><path id="gbn" d="M130 39 Q500 84 870 39" stroke="none"/><text fill="#fbf8ee" stroke="none" style="font:900 23px Besley,Georgia,serif;letter-spacing:.17em"><textPath href="#gbn" startOffset="50%" text-anchor="middle">SLEEP TIGHT, NEVADA CITY</textPath></text><g class="mk" style="animation-delay:-0.0s"><g transform="translate(78 204) scale(0.86) translate(-78 -204)"><path d="M68 166 Q64.6 187.0 51 201" stroke-width="4.5"/><path d="M44 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M88 166 Q91.4 187.0 105 201" stroke-width="4.5"/><path d="M98 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M36 134 Q12 132 16 106" stroke-width="4.5"/><circle cx="16" cy="106" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M13 103v5M18 103v5" stroke-width="1.6"/><path d="M120 134 Q140 142 134 164" stroke-width="4.5"/><circle cx="134" cy="164" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M131 161v5M136 161v5" stroke-width="1.6"/><path d="M64 88 v-14 h28 v14" stroke-width="6"/><rect x="36" y="88" width="84" height="80" rx="8" fill="#c98f4e"/><path d="M50 88 v80 M106 88 v80" stroke="#7a4b2a" stroke-width="7"/><path d="M36 100 v-4 q0 -8 8 -8 h6 v12Z M120 100 v-4 q0 -8 -8 -8 h-6 v12Z M36 156 v4 q0 8 8 8 h6 v-12Z M120 156 v4 q0 8 -8 8 h-6 v-12Z" fill="#a63c22" stroke-width="2.4"/><ellipse cx="70.875" cy="116" rx="6.0" ry="9.4" fill="#fbf8ee" stroke-width="2.5"/><path d="M70.875 117 L75.5 110.4 A4.7 7.1 0 1 1 71.6 109.1 Z" fill="#201c13" stroke="none"/><ellipse cx="85.125" cy="116" rx="6.0" ry="9.4" fill="#fbf8ee" stroke-width="2.5"/><path d="M85.125 117 L89.8 110.4 A4.7 7.1 0 1 1 85.9 109.1 Z" fill="#201c13" stroke="none"/><path d="M66.8 128.0 Q78 140.8 89.2 128.0 Z" fill="#a63c22" stroke-width="2.5"/><g transform="translate(80 152) rotate(-8)"><rect x="-15" y="-7" width="30" height="13" fill="#fbf8ee" stroke-width="2"/><path d="M-10 0 h20" stroke="#a63c22" stroke-width="2.5"/></g></g></g><g class="mk" style="animation-delay:-0.37s"><g transform="translate(214 204) scale(0.86) translate(-214 -204)"><path d="M204 164 Q201.0 186.0 189 201" stroke-width="4.5"/><path d="M182 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M224 164 Q227.0 186.0 239 201" stroke-width="4.5"/><path d="M232 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M254 134 Q278 132 274 106" stroke-width="4.5"/><circle cx="274" cy="106" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M271 103v5M276 103v5" stroke-width="1.6"/><path d="M174 134 Q154 142 160 164" stroke-width="4.5"/><circle cx="160" cy="164" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M157 161v5M162 161v5" stroke-width="1.6"/><path d="M180 104 a17 17 0 0 1 24 -22Z M248 104 a17 17 0 0 0 -24 -22Z" fill="#dcb869"/><path d="M214 86 v-14 M205 70 h18" stroke-width="5"/><circle cx="214" cy="130" r="42" fill="#a63c22"/><circle cx="214" cy="130" r="33" fill="#fbf8ee"/><path d="M214 100 v5 M214 155 v5 M184 130 h5 M239 130 h5" stroke-width="3"/><ellipse cx="206.875" cy="124" rx="6.0" ry="9.4" fill="#fbf8ee" stroke-width="2.5"/><path d="M206.875 125 L211.5 118.4 A4.7 7.1 0 1 1 207.6 117.1 Z" fill="#201c13" stroke="none"/><ellipse cx="221.125" cy="124" rx="6.0" ry="9.4" fill="#fbf8ee" stroke-width="2.5"/><path d="M221.125 125 L225.8 118.4 A4.7 7.1 0 1 1 221.9 117.1 Z" fill="#201c13" stroke="none"/><path d="M202.8 136.0 Q214 148.8 225.2 136.0 Z" fill="#a63c22" stroke-width="2.5"/></g></g><g class="mk" style="animation-delay:-0.74s"><g transform="translate(356 204) scale(0.86) translate(-356 -204)"><path d="M352 180 Q348.4 194.0 334 201" stroke-width="4.5"/><path d="M327 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M360 180 Q363.6 194.0 378 201" stroke-width="4.5"/><path d="M371 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M328 112 Q300 112 302 84" stroke-width="4.5"/><circle cx="302" cy="84" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M299 81v5M304 81v5" stroke-width="1.6"/><path d="M384 112 Q408 120 404 144" stroke-width="4.5"/><circle cx="404" cy="144" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M401 141v5M406 141v5" stroke-width="1.6"/><path d="M350 134 h12 v48 h-12Z M362 152 h16 v9 h-7 v6 h7 v9 h-16Z" fill="#dcb869"/><path d="M356 66 q14 -12 24 4 q18 2 13 20 q12 14 -4 24 q-2 18 -20 14 q-13 12 -26 0 q-18 4 -20 -14 q-16 -10 -4 -24 q-5 -18 13 -20 q10 -16 24 -4Z" fill="#dcb869"/><circle cx="356" cy="102" r="22" fill="#f0dca4" stroke-width="2.4"/><ellipse cx="349.825" cy="96" rx="5.2" ry="8.1" fill="#fbf8ee" stroke-width="2.5"/><path d="M349.825 97 L353.9 91.1 A4.0 6.2 0 1 1 350.5 90.0 Z" fill="#201c13" stroke="none"/><ellipse cx="362.175" cy="96" rx="5.2" ry="8.1" fill="#fbf8ee" stroke-width="2.5"/><path d="M362.175 97 L366.2 91.1 A4.0 6.2 0 1 1 362.8 90.0 Z" fill="#201c13" stroke="none"/><path d="M346.2 106.4 Q356 117.5 365.8 106.4 Z" fill="#a63c22" stroke-width="2.5"/></g></g><g class="mk" style="animation-delay:-1.11s"><g transform="translate(500 204) scale(0.86) translate(-500 -204)"><path d="M490 166 Q486.4 187.0 472 201" stroke-width="4.5"/><path d="M465 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M510 166 Q513.6 187.0 528 201" stroke-width="4.5"/><path d="M521 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M456 140 Q432 138 436 112" stroke-width="4.5"/><circle cx="436" cy="112" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M433 109v5M438 109v5" stroke-width="1.6"/><path d="M544 140 Q564 148 558 170" stroke-width="4.5"/><circle cx="558" cy="170" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M555 167v5M560 167v5" stroke-width="1.6"/><path d="M492 74 L500 84 L508 74" /><path d="M500 82 L560 170 H440Z" fill="#6f8a52"/><path d="M500 82 L560 170 H534Z" fill="#52703f"/><path d="M500 106 Q522 140 526 170 H474 Q478 140 500 106Z" fill="#fbf8ee"/><ellipse cx="493.35" cy="132" rx="5.6" ry="8.8" fill="#fbf8ee" stroke-width="2.5"/><path d="M493.35 133 L497.7 126.8 A4.3 6.6 0 1 1 494.1 125.6 Z" fill="#201c13" stroke="none"/><ellipse cx="506.65" cy="132" rx="5.6" ry="8.8" fill="#fbf8ee" stroke-width="2.5"/><path d="M506.65 133 L511.0 126.8 A4.3 6.6 0 1 1 507.3 125.6 Z" fill="#201c13" stroke="none"/><path d="M489.5 143.2 Q500 155.1 510.5 143.2 Z" fill="#a63c22" stroke-width="2.5"/></g></g><g class="mk" style="animation-delay:-1.48s"><g transform="translate(644 204) scale(0.86) translate(-644 -204)"><path d="M634 172 Q631.0 190.0 619 201" stroke-width="4.5"/><path d="M612 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M654 172 Q657.0 190.0 669 201" stroke-width="4.5"/><path d="M662 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M674 134 Q698 132 694 106" stroke-width="4.5"/><circle cx="694" cy="106" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M691 103v5M696 103v5" stroke-width="1.6"/><path d="M614 134 Q594 142 600 164" stroke-width="4.5"/><circle cx="600" cy="164" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M597 161v5M602 161v5" stroke-width="1.6"/><path d="M620 92 q-4 -34 24 -34 q28 0 24 34" stroke-width="3.5"/><path d="M630 76 h28 l6 14 h-40Z" fill="#a63c22"/><path d="M620 90 h48 q12 30 0 62 h-48 q-12 -32 0 -62Z" fill="#f6dc8c"/><path d="M616 152 h56 l5 20 h-66Z" fill="#a63c22"/><path d="M644 146 q-12 -8 0 -22 q12 14 0 22Z" fill="#eeb63c" stroke-width="2"/><ellipse cx="637.35" cy="106" rx="5.6" ry="8.8" fill="#fbf8ee" stroke-width="2.5"/><path d="M637.35 107 L641.7 100.8 A4.3 6.6 0 1 1 638.1 99.6 Z" fill="#201c13" stroke="none"/><ellipse cx="650.65" cy="106" rx="5.6" ry="8.8" fill="#fbf8ee" stroke-width="2.5"/><path d="M650.65 107 L655.0 100.8 A4.3 6.6 0 1 1 651.4 99.6 Z" fill="#201c13" stroke="none"/><path d="M633.5 117.2 Q644 129.1 654.5 117.2 Z" fill="#a63c22" stroke-width="2.5"/></g></g><g class="mk" style="animation-delay:-1.85s"><g transform="translate(786 204) scale(0.86) translate(-786 -204)"><path d="M766 170 Q764.0 189.0 756 201" stroke-width="4.5"/><path d="M749 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M806 170 Q808.8 189.0 820 201" stroke-width="4.5"/><path d="M813 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M732 138 Q714 130 718 104" stroke-width="4.5"/><circle cx="718" cy="104" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M715 101v5M720 101v5" stroke-width="1.6"/><path d="M840 140 Q856 148 850 168" stroke-width="4.5"/><circle cx="850" cy="168" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M847 165v5M852 165v5" stroke-width="1.6"/><path d="M730 164 V126 Q730 86 776 86 H810 Q844 86 844 126 V164Z" fill="#cfe0dc"/><path d="M730 136 H844 V150 H730Z" fill="#a63c22"/><rect x="812" y="104" width="20" height="58" rx="3" fill="#fbf8ee" stroke-width="2.5"/><circle cx="817" cy="136" r="1.8" fill="#201c13" stroke="none"/><path d="M816 112 h12 v14 h-12Z" fill="#eeb63c" stroke-width="2"/><circle cx="762" cy="164" r="12" fill="#201c13"/><circle cx="762" cy="164" r="4.5" fill="#fbf8ee"/><rect x="740" y="96" width="60" height="38" rx="12" fill="#fbf8ee" stroke-width="2.5"/><ellipse cx="763.35" cy="108" rx="5.6" ry="8.8" fill="#fbf8ee" stroke-width="2.5"/><path d="M763.35 109 L767.7 102.8 A4.3 6.6 0 1 1 764.1 101.6 Z" fill="#201c13" stroke="none"/><ellipse cx="776.65" cy="108" rx="5.6" ry="8.8" fill="#fbf8ee" stroke-width="2.5"/><path d="M776.65 109 L781.0 102.8 A4.3 6.6 0 1 1 777.4 101.6 Z" fill="#201c13" stroke="none"/><path d="M759.5 119.2 Q770 131.1 780.5 119.2 Z" fill="#a63c22" stroke-width="2.5"/></g></g><g class="mk" style="animation-delay:-2.22s"><g transform="translate(922 204) scale(0.86) translate(-922 -204)"><path d="M912 164 Q909.0 186.0 897 201" stroke-width="4.5"/><path d="M890 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M932 164 Q935.0 186.0 947 201" stroke-width="4.5"/><path d="M940 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M888 136 Q864 134 868 108" stroke-width="4.5"/><circle cx="868" cy="108" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M865 105v5M870 105v5" stroke-width="1.6"/><path d="M956 136 Q976 144 970 166" stroke-width="4.5"/><circle cx="970" cy="166" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M967 163v5M972 163v5" stroke-width="1.6"/><circle cx="922" cy="130" r="40" fill="#f3dc94"/><circle cx="898" cy="150" r="5" fill="#dcc070" stroke-width="2"/><circle cx="946" cy="152" r="3.6" fill="#dcc070" stroke-width="2"/><path d="M885 110 Q914 62 956 74 Q972 80 974 100 Q962 90 952 92 Q958 100 960 112 Q922 92 885 110Z" fill="#3d5f7a"/><path d="M882 112 Q922 92 962 113 l-2 9 Q922 102 883 121Z" fill="#fbf8ee"/><circle cx="974" cy="104" r="7" fill="#fbf8ee"/><ellipse cx="914.875" cy="126" rx="6.0" ry="9.4" fill="#fbf8ee" stroke-width="2.5"/><path d="M914.875 127 L919.5 120.4 A4.7 7.1 0 1 1 915.6 119.1 Z" fill="#201c13" stroke="none"/><ellipse cx="929.125" cy="126" rx="6.0" ry="9.4" fill="#fbf8ee" stroke-width="2.5"/><path d="M929.125 127 L933.8 120.4 A4.7 7.1 0 1 1 929.9 119.1 Z" fill="#201c13" stroke="none"/><path d="M910.8 138.0 Q922 150.8 933.2 138.0 Z" fill="#a63c22" stroke-width="2.5"/></g></g></g></svg>
+<a class="back" href="visitor.html">◂ Back to the Visitor Guide</a>
 
-<a class="back" href="./">◂ Back to Today's Paper</a>
-
-<p class="lede">Nevada City is small enough to walk end to end, and its grandest hotel dates to 1856. Book early for <a href="victorian-christmas.html">Victorian Christmas</a> and summer weekends. Details are as each place posts them; call before you count on anything.</p>
-<p class="jump">Booking a house instead? Read <a href="#vacation-rentals">Vacation Rentals &amp; Measure Q</a> below.</p>
+<p class="lede">20 places to lay your head, from an 1856 grand hotel to a tent under the pines. The town is small enough to walk end to end. Book early for <a href="victorian-christmas.html">Victorian Christmas</a> and summer weekends, and call before you count on anything.</p>
 <p class="eff">Last checked October 28, 2026</p>
 
 <section>
-  <h2 class="kicker" id="right-downtown"><span class="label">Right Downtown</span></h2>
+  <h2 class="kicker"><span class="label">Before You Turn In</span></h2>
+  <div class="quick"><a href="eat.html"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-plate"/></svg><span>Supper first?<small>Where to Eat shows who is cooking today</small></span></a><a href="drinks.html"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-mug"/></svg><span>A nightcap?<small>The Bar Guide knows who is open now</small></span></a><a href="visitor.html#where-to-park"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-rv"/></svg><span>Where do I park?<small>Free and metered lots, in the Visitor Guide</small></span></a><a href="#vacation-rentals"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-house"/></svg><span>Booking a house?<small>Vacation rentals and Measure Q</small></span></a></div>
+</section>
+
+<div class="filt" id="filt" role="search" aria-label="Find a place to stay" hidden>
+  <div class="f-row" role="group" aria-label="Bed"><span class="f-k" aria-hidden="true">Bed</span><span class="f-c"><button type="button" class="chip" aria-pressed="false" data-g="k" data-v="hotel">Hotel</button><button type="button" class="chip" aria-pressed="false" data-g="k" data-v="inn">Inn or B&amp;B</button><button type="button" class="chip" aria-pressed="false" data-g="k" data-v="house">House or cottage</button><button type="button" class="chip" aria-pressed="false" data-g="k" data-v="cabin">Cabin</button><button type="button" class="chip" aria-pressed="false" data-g="k" data-v="tent">Tent</button><button type="button" class="chip" aria-pressed="false" data-g="k" data-v="rv">RV</button></span></div><div class="f-row" role="group" aria-label="Where"><span class="f-k" aria-hidden="true">Where</span><span class="f-c"><button type="button" class="chip" aria-pressed="false" data-g="c" data-v="right-downtown">Right downtown</button><button type="button" class="chip" aria-pressed="false" data-g="c" data-v="a-short-walk">Short walk</button><button type="button" class="chip" aria-pressed="false" data-g="c" data-v="camp-rv">Camp &amp; RV</button><button type="button" class="chip" aria-pressed="false" data-g="c" data-v="a-short-drive">Short drive</button></span></div><div class="f-row" role="group" aria-label="Must have"><span class="f-k" aria-hidden="true">Must have</span><span class="f-c"><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="pets">Takes pets</button><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="pool">Pool</button><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="kitchen">Kitchen</button><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="breakfast">Breakfast</button></span></div>
+  <div class="f-row"><label class="f-k" for="q">Search</label><input id="q" type="search" autocomplete="off" placeholder="Creekside, yurt, downtown…"></div>
+</div>
+<div class="bar" id="bar" hidden>
+  <p id="count" role="status" aria-live="polite" data-one="place to stay" data-many="places to stay"></p>
+  <button type="button" id="pick">Pick for me</button>
+  <button type="button" id="clear" hidden>Clear all</button>
+</div>
+<p class="none" id="none" hidden>No room at that inn. Drop a filter and knock again.</p>
+
+<section class="cat" id="right-downtown">
+  <h2 class="kicker"><span class="label"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-hotel"/></svg>Right Downtown</span></h2>
   <p class="grp-dek">Park once, walk to dinner, walk back.</p>
-<ul class="drinks">
-  <li>
-    <div class="d-head"><span class="d-name">The National Exchange Hotel</span><span class="d-addr">211 Broad St.</span></div>
-    <p class="d-hours">38 rooms · (530) 362-7605</p>
-    <p class="d-note">Broad Street&#x27;s grand old hotel, built in 1856 and restored, with Lola for dinner and brunch, the historic National Bar, and a balcony over the street. <span class="d-src">Source: <a href="https://www.thenationalexchangehotel.com/rooms/">thenationalexchangehotel.com</a>.</span></p>
+<ul class="ents">
+  <li class="ent" id="national-exchange" data-c="right-downtown" data-k="hotel">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-hotel"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://www.thenationalexchangehotel.com/rooms/">The National Exchange Hotel</a></span></h3>
+    <p class="adr"><span class="d-addr">211 Broad St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=The+National+Exchange+Hotel+211+Broad+St+Nevada+City+CA" aria-label="Map to The National Exchange Hotel">Map</a> · <a class="tel" href="tel:+15303627605">(530) 362-7605</a></p>
+    <p class="d-hours">38 rooms</p>
+    <p class="d-note">Broad Street&#x27;s grand old hotel, built in 1856 and restored, with Lola for dinner and brunch, the historic National Bar, and a balcony over the street.</p>
+    <p class="tags">Hotel</p>
+    <p class="d-src">Source: <a href="https://www.thenationalexchangehotel.com/rooms/">thenationalexchangehotel.com</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">1856 Speakeasy Suites</span><span class="d-addr">233 Broad St.</span></div>
+  <li class="ent" id="speakeasy-suites" data-c="right-downtown" data-k="inn">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-bed"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://www.the1856speakeasy.com/">1856 Speakeasy Suites</a></span></h3>
+    <p class="adr"><span class="d-addr">233 Broad St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=1856+Speakeasy+Suites+233+Broad+St+Nevada+City+CA" aria-label="Map to 1856 Speakeasy Suites">Map</a></p>
     <p class="d-hours">Nine rooms, each with its own bath</p>
-    <p class="d-note">Rooms remodeled in 2023 inside a brick gold-rush building that began as a saloon and boarding house, later the U.S. Hotel B&amp;B. Book one room or all nine for a group; there&#x27;s a café downstairs. <span class="d-src">Source: <a href="https://www.the1856speakeasy.com/">the1856speakeasy.com</a>.</span></p>
+    <p class="d-note">Rooms remodeled in 2023 inside a brick gold-rush building that began as a saloon and boarding house, later the U.S. Hotel B&amp;B. Book one room or all nine for a group; there&#x27;s a café downstairs.</p>
+    <p class="tags">Inn or B&amp;B</p>
+    <p class="d-src">Source: <a href="https://www.the1856speakeasy.com/">the1856speakeasy.com</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">The Parsonage 1865</span><span class="d-addr">427 Broad St.</span></div>
-    <p class="d-hours">Ten bedrooms in the house and bungalow · (530) 798-6061</p>
-    <p class="d-note">The Methodist church&#x27;s old parsonage, once the Madison House B&amp;B and now a Victorian guest house with courtyard and tiered gardens. Rent a room or the whole place for a wedding party or reunion. Small pets only, and only in the Bungalow. <span class="d-src">Source: <a href="https://www.theparsonage1865.com">theparsonage1865.com</a>.</span></p>
+  <li class="ent" id="parsonage" data-c="right-downtown" data-k="inn house" data-x="pets">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-house"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://www.theparsonage1865.com">The Parsonage 1865</a></span></h3>
+    <p class="adr"><span class="d-addr">427 Broad St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=The+Parsonage+1865+427+Broad+St+Nevada+City+CA" aria-label="Map to The Parsonage 1865">Map</a> · <a class="tel" href="tel:+15307986061">(530) 798-6061</a></p>
+    <p class="d-hours">Ten bedrooms in the house and bungalow</p>
+    <p class="d-note">The Methodist church&#x27;s old parsonage, once the Madison House B&amp;B and now a Victorian guest house with courtyard and tiered gardens. Rent a room or the whole place for a wedding party or reunion. Small pets only, and only in the Bungalow.</p>
+    <p class="tags">Inn or B&amp;B · House or cottage · Takes pets</p>
+    <p class="d-src">Source: <a href="https://www.theparsonage1865.com">theparsonage1865.com</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">Two Room Inn</span><span class="d-addr">431 Broad St.</span></div>
+  <li class="ent" id="two-room-inn" data-c="right-downtown" data-k="house" data-x="kitchen">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-cottage"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="http://www.tworoominn.com">Two Room Inn</a></span></h3>
+    <p class="adr"><span class="d-addr">431 Broad St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Two+Room+Inn+431+Broad+St+Nevada+City+CA" aria-label="Map to Two Room Inn">Map</a></p>
     <p class="d-hours">A whole Victorian cottage · book online</p>
-    <p class="d-note">Two bedrooms behind antique stained glass, with a kitchen, washer and dryer, front porch, and private parking. Sleeps a family. <span class="d-src">Source: <a href="http://www.tworoominn.com">tworoominn.com</a>.</span></p>
+    <p class="d-note">Two bedrooms behind antique stained glass, with a kitchen, washer and dryer, front porch, and private parking. Sleeps a family.</p>
+    <p class="tags">House or cottage · Kitchen</p>
+    <p class="d-src">Source: <a href="http://www.tworoominn.com">tworoominn.com</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">Moonrise on Mill St.</span><span class="d-addr">107 Mill St.</span></div>
-    <p class="d-hours">Two houses, sleeps up to 11 · (530) 264-8810</p>
-    <p class="d-note">A restored 1890s Victorian split into The Residence and The Carriage Haus, with original trim, wide-plank floors, and a shared courtyard, a block off Broad. <span class="d-src">Source: <a href="https://moonriseonmillst.com/">moonriseonmillst.com</a>.</span></p>
+  <li class="ent" id="moonrise" data-c="right-downtown" data-k="house">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-house"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://moonriseonmillst.com/">Moonrise on Mill St.</a></span></h3>
+    <p class="adr"><span class="d-addr">107 Mill St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Moonrise+on+Mill+St+107+Mill+St+Nevada+City+CA" aria-label="Map to Moonrise on Mill St.">Map</a> · <a class="tel" href="tel:+15302648810">(530) 264-8810</a></p>
+    <p class="d-hours">Two houses, sleeps up to 11</p>
+    <p class="d-note">A restored 1890s Victorian split into The Residence and The Carriage Haus, with original trim, wide-plank floors, and a shared courtyard, a block off Broad.</p>
+    <p class="tags">House or cottage</p>
+    <p class="d-src">Source: <a href="https://moonriseonmillst.com/">moonriseonmillst.com</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">Broad Street Inn</span><span class="d-addr">517 W. Broad St.</span></div>
-    <p class="d-hours">Six rooms plus a carriage house · (530) 265-2239</p>
-    <p class="d-note">A family-run 1870 inn at the quiet top of Broad, with a garden and rooms done up green and contemporary. The carriage house has a full kitchen. <span class="d-src">Source: <a href="http://www.broadstreetinn.com">broadstreetinn.com</a>.</span></p>
+  <li class="ent" id="broad-street-inn" data-c="right-downtown" data-k="inn" data-x="kitchen">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-bed"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="http://www.broadstreetinn.com">Broad Street Inn</a></span></h3>
+    <p class="adr"><span class="d-addr">517 W. Broad St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Broad+Street+Inn+517+W+Broad+St+Nevada+City+CA" aria-label="Map to Broad Street Inn">Map</a> · <a class="tel" href="tel:+15302652239">(530) 265-2239</a></p>
+    <p class="d-hours">Six rooms plus a carriage house</p>
+    <p class="d-note">A family-run 1870 inn at the quiet top of Broad, with a garden and rooms done up green and contemporary. The carriage house has a full kitchen.</p>
+    <p class="tags">Inn or B&amp;B · Kitchen</p>
+    <p class="d-src">Source: <a href="http://www.broadstreetinn.com">broadstreetinn.com</a>.</p>
+    </div>
   </li>
 </ul>
 </section>
-<section>
-  <h2 class="kicker" id="a-short-walk"><span class="label">A Short Walk Out</span></h2>
+<section class="cat" id="a-short-walk">
+  <h2 class="kicker"><span class="label"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-boot"/></svg>A Short Walk Out</span></h2>
   <p class="grp-dek">Quieter streets, ten minutes or so from Broad.</p>
-<ul class="drinks">
-  <li>
-    <div class="d-head"><span class="d-name">Piety Hill Cottages</span><span class="d-addr">523 Sacramento St.</span></div>
-    <p class="d-hours">Cottages on an acre · (530) 265-2245</p>
-    <p class="d-note">A cluster of cottages on park-like grounds up Sacramento Street, an easy walk into town. Pet policy posted on its site. <span class="d-src">Source: <a href="http://www.pietyhillcottages.com">pietyhillcottages.com</a>.</span></p>
+<ul class="ents">
+  <li class="ent" id="piety-hill" data-c="a-short-walk" data-k="house">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-cottage"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="http://www.pietyhillcottages.com">Piety Hill Cottages</a></span></h3>
+    <p class="adr"><span class="d-addr">523 Sacramento St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Piety+Hill+Cottages+523+Sacramento+St+Nevada+City+CA" aria-label="Map to Piety Hill Cottages">Map</a> · <a class="tel" href="tel:+15302652245">(530) 265-2245</a></p>
+    <p class="d-hours">Cottages on an acre</p>
+    <p class="d-note">A cluster of cottages on park-like grounds up Sacramento Street, an easy walk into town. Pet policy posted on its site.</p>
+    <p class="tags">House or cottage</p>
+    <p class="d-src">Source: <a href="http://www.pietyhillcottages.com">pietyhillcottages.com</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">Nevada City Inn</span><span class="d-addr">760 Zion St., in the Seven Hills District, about a mile from Broad</span></div>
-    <p class="d-hours">27 rooms and cottages, some with kitchens · (530) 265-2253</p>
-    <p class="d-note">A single-story inn on Zion Street, a short walk from SPD Market, the Onyx Theatre and the Seven Hills shops. <span class="d-src">Source: <a href="https://www.travelweekly.com/Hotels/Nevada-City-CA/Nevada-City-Inn-p59129041">Travel Weekly hotel listing</a>.</span></p>
+  <li class="ent" id="nevada-city-inn" data-c="a-short-walk" data-k="inn" data-x="kitchen">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-bed"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name">Nevada City Inn</span></h3>
+    <p class="adr"><span class="d-addr">760 Zion St., in the Seven Hills District, about a mile from Broad</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Nevada+City+Inn+760+Zion+St+in+the+Seven+Hills+District+about+a+mile+from+Broad+Nevada+City+CA" aria-label="Map to Nevada City Inn">Map</a> · <a class="tel" href="tel:+15302652253">(530) 265-2253</a></p>
+    <p class="d-hours">27 rooms and cottages, some with kitchens</p>
+    <p class="d-note">A single-story inn on Zion Street, a short walk from SPD Market, the Onyx Theatre and the Seven Hills shops.</p>
+    <p class="tags">Inn or B&amp;B · Kitchen</p>
+    <p class="d-src">Source: <a href="https://www.travelweekly.com/Hotels/Nevada-City-CA/Nevada-City-Inn-p59129041">Travel Weekly hotel listing</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">Outside Inn</span><span class="d-addr">575 E. Broad St.</span></div>
-    <p class="d-hours">15 rooms, a cabin and a cottage · (530) 265-2233</p>
-    <p class="d-note">A family-owned small hotel with themed rooms, a summer pool, a creekside patio, and free trail and swimming-hole maps at the office. Dogs welcome in 14 of 15 rooms ($25 a dog a night, posted). <span class="d-src">Source: <a href="https://www.outsideinn.com/">outsideinn.com</a>.</span></p>
+  <li class="ent" id="outside-inn" data-c="a-short-walk" data-k="hotel house" data-x="pets pool">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-bed"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://www.outsideinn.com/">Outside Inn</a></span></h3>
+    <p class="adr"><span class="d-addr">575 E. Broad St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Outside+Inn+575+E+Broad+St+Nevada+City+CA" aria-label="Map to Outside Inn">Map</a> · <a class="tel" href="tel:+15302652233">(530) 265-2233</a></p>
+    <p class="d-hours">15 rooms, a cabin and a cottage</p>
+    <p class="d-note">A family-owned small hotel with themed rooms, a summer pool, a creekside patio, and free trail and swimming-hole maps at the office. Dogs welcome in 14 of 15 rooms ($25 a dog a night, posted).</p>
+    <p class="tags">Hotel · House or cottage · Takes pets · Pool</p>
+    <p class="d-src">Source: <a href="https://www.outsideinn.com/">outsideinn.com</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">Flume&#x27;s End</span><span class="d-addr">317 S. Pine St.</span></div>
-    <p class="d-hours">Five rooms, a cottage and a yurt · (510) 779-8083</p>
-    <p class="d-note">A four-story 1861 Victorian on almost two acres along Gold Run Creek, with the old water flume on the grounds, balconies, a creekside fire pit, and off-street parking. Breakfast offered. <span class="d-src">Source: <a href="https://www.flumesend.com/">flumesend.com</a>.</span></p>
+  <li class="ent" id="flumes-end" data-c="a-short-walk" data-k="inn" data-x="breakfast">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-house"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://www.flumesend.com/">Flume&#x27;s End</a></span></h3>
+    <p class="adr"><span class="d-addr">317 S. Pine St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Flumes+End+317+S+Pine+St+Nevada+City+CA" aria-label="Map to Flume&#x27;s End">Map</a> · <a class="tel" href="tel:+15107798083">(510) 779-8083</a></p>
+    <p class="d-hours">Five rooms, a cottage and a yurt</p>
+    <p class="d-note">A four-story 1861 Victorian on almost two acres along Gold Run Creek, with the old water flume on the grounds, balconies, a creekside fire pit, and off-street parking. Breakfast offered.</p>
+    <p class="tags">Inn or B&amp;B · Breakfast</p>
+    <p class="d-src">Source: <a href="https://www.flumesend.com/">flumesend.com</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">Northern Queen Inn</span><span class="d-addr">400 Railroad Ave.</span></div>
-    <p class="d-hours">71 rooms, cabins and chalets · (530) 265-5824</p>
-    <p class="d-note">Sixteen pine-covered acres a few minutes from downtown, with motel rooms, suites, and cabins and chalets with kitchenettes and porches. Pet-friendly. <span class="d-src">Source: <a href="http://www.northernqueeninn.com">northernqueeninn.com</a>.</span></p>
+  <li class="ent" id="northern-queen" data-c="a-short-walk" data-k="hotel cabin" data-x="pets kitchen">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-cabin"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="http://www.northernqueeninn.com">Northern Queen Inn</a></span></h3>
+    <p class="adr"><span class="d-addr">400 Railroad Ave.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Northern+Queen+Inn+400+Railroad+Ave+Nevada+City+CA" aria-label="Map to Northern Queen Inn">Map</a> · <a class="tel" href="tel:+15302655824">(530) 265-5824</a></p>
+    <p class="d-hours">71 rooms, cabins and chalets</p>
+    <p class="d-note">Sixteen pine-covered acres a few minutes from downtown, with motel rooms, suites, and cabins and chalets with kitchenettes and porches. Pet-friendly.</p>
+    <p class="tags">Hotel · Cabins · Takes pets · Kitchen</p>
+    <p class="d-src">Source: <a href="http://www.northernqueeninn.com">northernqueeninn.com</a>.</p>
+    </div>
   </li>
 </ul>
 </section>
-<section>
-  <h2 class="kicker" id="camp-rv"><span class="label">Camp &amp; RV</span></h2>
+<section class="cat" id="camp-rv">
+  <h2 class="kicker"><span class="label"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-tent"/></svg>Camp &amp; RV</span></h2>
   <p class="grp-dek">Pitch a tent or back in the rig. Fire rules change with the season; ask when you book.</p>
-<ul class="drinks">
-  <li>
-    <div class="d-head"><span class="d-name">Inn Town Campground</span><span class="d-addr">9 Kidder Ct., about two miles from downtown</span></div>
-    <p class="d-hours">Tents, RV hookups, glamping tents · (530) 265-9900</p>
-    <p class="d-note">Locally owned, on 15 forested acres, with hot showers, laundry, a camp store, a communal kitchen, Wi-Fi, and a pool. Dog friendly. <span class="d-src">Source: <a href="http://www.inntowncampground.com">inntowncampground.com</a>.</span></p>
+<ul class="ents">
+  <li class="ent" id="inn-town" data-c="camp-rv" data-k="tent rv" data-x="pets pool kitchen">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-tent"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="http://www.inntowncampground.com">Inn Town Campground</a></span></h3>
+    <p class="adr"><span class="d-addr">9 Kidder Ct., about two miles from downtown</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Inn+Town+Campground+9+Kidder+Ct+about+two+miles+from+downtown+Nevada+City+CA" aria-label="Map to Inn Town Campground">Map</a> · <a class="tel" href="tel:+15302659900">(530) 265-9900</a></p>
+    <p class="d-hours">Tents, RV hookups, glamping tents</p>
+    <p class="d-note">Locally owned, on 15 forested acres, with hot showers, laundry, a camp store, a communal kitchen, Wi-Fi, and a pool. Dog friendly.</p>
+    <p class="tags">Tent sites · RV sites · Takes pets · Pool · Kitchen</p>
+    <p class="d-src">Source: <a href="http://www.inntowncampground.com">inntowncampground.com</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">Scotts Flat Lake</span><span class="d-addr">23333 Scotts Flat Rd., about nine miles east off Highway 20</span></div>
-    <p class="d-hours">Open year-round · (530) 265-5302</p>
-    <p class="d-note">The Nevada Irrigation District&#x27;s lake campground at 3,100 feet. Posted 2026 rates: tent sites $57 a night, RV sites $68, more on the water; two leashed pets per site. Wood and charcoal fires are banned in fire season. Reservations for 2027 open January 2. <span class="d-src">Source: <a href="https://www.nidwater.com/scotts-flat-lake">Nevada Irrigation District</a>.</span></p>
+  <li class="ent" id="scotts-flat" data-c="camp-rv" data-k="tent rv" data-x="pets">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-tent"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://www.nidwater.com/scotts-flat-lake">Scotts Flat Lake</a></span></h3>
+    <p class="adr"><span class="d-addr">23333 Scotts Flat Rd., about nine miles east off Highway 20</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Scotts+Flat+Lake+23333+Scotts+Flat+Rd+about+nine+miles+east+off+Highway+20+Nevada+City+CA" aria-label="Map to Scotts Flat Lake">Map</a> · <a class="tel" href="tel:+15302655302">(530) 265-5302</a></p>
+    <p class="d-hours">Open year-round</p>
+    <p class="d-note">The Nevada Irrigation District&#x27;s lake campground at 3,100 feet. Posted 2026 rates: tent sites $57 a night, RV sites $68, more on the water; two leashed pets per site. Wood and charcoal fires are banned in fire season. Reservations for 2027 open January 2.</p>
+    <p class="tags">Tent sites · RV sites · Takes pets</p>
+    <p class="d-src">Source: <a href="https://www.nidwater.com/scotts-flat-lake">Nevada Irrigation District</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">South Yuba Campground</span><span class="d-addr">North Bloomfield Rd., about ten miles north</span></div>
-    <p class="d-hours">16 sites · first come, first served · closed for winter</p>
-    <p class="d-note">A small Bureau of Land Management campground above the South Yuba River, $15 a night at the self-pay box, with piped water. Closed for the season on October 15, 2026; reservations through Recreation.gov begin with summer 2027. Big rigs take the Tyler Foote route; the Edwards Crossing bridge has a 4-ton limit. <span class="d-src">Source: <a href="https://www.blm.gov/visit/south-yuba-recreation-area">Bureau of Land Management</a>.</span></p>
+  <li class="ent" id="south-yuba-campground" data-c="camp-rv" data-k="tent">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-tent"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://www.blm.gov/visit/south-yuba-recreation-area">South Yuba Campground</a></span></h3>
+    <p class="adr"><span class="d-addr">North Bloomfield Rd., about ten miles north</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=South+Yuba+Campground+BLM+Nevada+City+CA" aria-label="Map to South Yuba Campground">Map</a></p>
+    <p class="now w">Closed for winter</p>
+    <p class="d-hours">16 sites · first come, first served</p>
+    <p class="d-note">A small Bureau of Land Management campground above the South Yuba River, $15 a night at the self-pay box, with piped water. Closed for the season on October 15, 2026; reservations through Recreation.gov begin with summer 2027. Big rigs take the Tyler Foote route; the Edwards Crossing bridge has a 4-ton limit.</p>
+    <p class="tags">Tent sites</p>
+    <p class="d-src">Source: <a href="https://www.blm.gov/visit/south-yuba-recreation-area">Bureau of Land Management</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">Malakoff Diggins State Historic Park</span><span class="d-addr">Chute Hill Campground, 26 miles northeast</span></div>
-    <p class="d-hours">Reservation only · park office (530) 265-2740</p>
-    <p class="d-note">Camp beside the hydraulic-mining moonscape, or book one of the cabins in the old town of North Bloomfield. No showers; trailers 19 feet and under. Book through ReserveCalifornia; the park listed no open reservations when we checked. <span class="d-src">Source: <a href="https://www.parks.ca.gov/?page_id=494">California State Parks</a>.</span></p>
+  <li class="ent" id="malakoff-camp" data-c="camp-rv" data-k="tent rv cabin">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-cabin"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://www.parks.ca.gov/?page_id=494">Malakoff Diggins State Historic Park</a></span></h3>
+    <p class="adr"><span class="d-addr">Chute Hill Campground, 26 miles northeast</span> · <a class="tel" href="tel:+15302652740">(530) 265-2740</a></p>
+    <p class="d-hours">Reservation only · park office</p>
+    <p class="d-note">Camp beside the hydraulic-mining moonscape, or book one of the cabins in the old town of North Bloomfield. No showers; trailers 19 feet and under. Book through ReserveCalifornia; the park listed no open reservations when we checked.</p>
+    <p class="tags">Tent sites · RV sites · Cabins</p>
+    <p class="d-src">Source: <a href="https://www.parks.ca.gov/?page_id=494">California State Parks</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">Harmony Ridge Resort</span><span class="d-addr">10492 Harmony Ridge Rd., three miles out</span></div>
-    <p class="d-hours">Members-only resort · open year-round</p>
-    <p class="d-note">A family-owned private campground since 1985, with RV hookups, tent sites, log cabins, a pool and hot tub. It bills itself as members-only, so ask before you drive up. <span class="d-src">Source: <a href="http://www.harmonyridgeresort.com">harmonyridgeresort.com</a>.</span></p>
+  <li class="ent" id="harmony-ridge-resort" data-c="camp-rv" data-k="tent rv cabin" data-x="pool">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-rv"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="http://www.harmonyridgeresort.com">Harmony Ridge Resort</a></span></h3>
+    <p class="adr"><span class="d-addr">10492 Harmony Ridge Rd., three miles out</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Harmony+Ridge+Resort+10492+Harmony+Ridge+Rd+three+miles+out+Nevada+City+CA" aria-label="Map to Harmony Ridge Resort">Map</a></p>
+    <p class="now w">Members only, ask first</p>
+    <p class="d-hours">Open year-round</p>
+    <p class="d-note">A family-owned private campground since 1985, with RV hookups, tent sites, log cabins, a pool and hot tub. It bills itself as members-only, so ask before you drive up.</p>
+    <p class="tags">Tent sites · RV sites · Cabins · Pool</p>
+    <p class="d-src">Source: <a href="http://www.harmonyridgeresort.com">harmonyridgeresort.com</a>.</p>
+    </div>
   </li>
 </ul>
 </section>
-<section>
-  <h2 class="kicker" id="a-short-drive"><span class="label">A Short Drive Out</span></h2>
+<section class="cat" id="a-short-drive">
+  <h2 class="kicker"><span class="label"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-pine"/></svg>A Short Drive Out</span></h2>
   <p class="grp-dek">Up Highway 20 into the pines, or down to Grass Valley when town is full.</p>
-<ul class="drinks">
-  <li>
-    <div class="d-head"><span class="d-name">Harmony Ridge Lodge</span><span class="d-addr">18883 Highway 20</span></div>
-    <p class="d-hours">B&amp;B suites · (530) 478-0615</p>
-    <p class="d-note">Rustic-luxury guest suites on three and a half wooded acres up the ridge east of town, with a continental breakfast. <span class="d-src">Source: <a href="https://www.nevadacitychamber.com/m/hotels-inns/">Nevada City Chamber lodging listings</a>.</span></p>
+<ul class="ents">
+  <li class="ent" id="harmony-ridge-lodge" data-c="a-short-drive" data-k="inn" data-x="breakfast">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-pine"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name">Harmony Ridge Lodge</span></h3>
+    <p class="adr"><span class="d-addr">18883 Highway 20</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Harmony+Ridge+Lodge+18883+Highway+20+Nevada+City+CA" aria-label="Map to Harmony Ridge Lodge">Map</a> · <a class="tel" href="tel:+15304780615">(530) 478-0615</a></p>
+    <p class="d-hours">B&amp;B suites</p>
+    <p class="d-note">Rustic-luxury guest suites on three and a half wooded acres up the ridge east of town, with a continental breakfast.</p>
+    <p class="tags">Inn or B&amp;B · Breakfast</p>
+    <p class="d-src">Source: <a href="https://www.nevadacitychamber.com/m/hotels-inns/">Nevada City Chamber lodging listings</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">Gold Miners Inn</span><span class="d-addr">121 Bank St., Grass Valley</span></div>
-    <p class="d-hours">(530) 477-1700</p>
-    <p class="d-note">A downtown Grass Valley hotel set up for business travel, conferences and events. <span class="d-src">Source: <a href="https://www.nevadacitychamber.com/m/hotels-inns/">Nevada City Chamber lodging listings</a>.</span></p>
+  <li class="ent" id="gold-miners-inn" data-c="a-short-drive" data-k="hotel">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-hotel"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name">Gold Miners Inn</span></h3>
+    <p class="adr"><span class="d-addr">121 Bank St., Grass Valley</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Gold+Miners+Inn+121+Bank+St+Grass+Valley+CA" aria-label="Map to Gold Miners Inn">Map</a> · <a class="tel" href="tel:+15304771700">(530) 477-1700</a></p>
+    <p class="d-note">A downtown Grass Valley hotel set up for business travel, conferences and events.</p>
+    <p class="tags">Hotel</p>
+    <p class="d-src">Source: <a href="https://www.nevadacitychamber.com/m/hotels-inns/">Nevada City Chamber lodging listings</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">Grass Valley Courtyard Suites</span><span class="d-addr">210 N. Auburn St., Grass Valley</span></div>
-    <p class="d-hours">42 rooms and suites · (530) 272-7696</p>
-    <p class="d-note">A boutique inn with an events center in an old brewery building and a poolside day spa. <span class="d-src">Source: <a href="https://www.nevadacitychamber.com/m/hotels-inns/">Nevada City Chamber lodging listings</a>.</span></p>
+  <li class="ent" id="courtyard-suites" data-c="a-short-drive" data-k="hotel" data-x="pool">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-hotel"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name">Grass Valley Courtyard Suites</span></h3>
+    <p class="adr"><span class="d-addr">210 N. Auburn St., Grass Valley</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Grass+Valley+Courtyard+Suites+210+N+Auburn+St+Grass+Valley+CA" aria-label="Map to Grass Valley Courtyard Suites">Map</a> · <a class="tel" href="tel:+15302727696">(530) 272-7696</a></p>
+    <p class="d-hours">42 rooms and suites</p>
+    <p class="d-note">A boutique inn with an events center in an old brewery building and a poolside day spa.</p>
+    <p class="tags">Hotel · Pool</p>
+    <p class="d-src">Source: <a href="https://www.nevadacitychamber.com/m/hotels-inns/">Nevada City Chamber lodging listings</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">Best Western Gold Country Inn</span><span class="d-addr">972 Sutton Way, Grass Valley</span></div>
-    <p class="d-hours">(530) 273-1393</p>
-    <p class="d-note">The chain option between the two towns, with breakfast, a fitness room, and an outdoor pool and spa. <span class="d-src">Source: <a href="https://www.nevadacitychamber.com/m/hotels-inns/">Nevada City Chamber lodging listings</a>.</span></p>
+  <li class="ent" id="best-western" data-c="a-short-drive" data-k="hotel" data-x="breakfast pool">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-hotel"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name">Best Western Gold Country Inn</span></h3>
+    <p class="adr"><span class="d-addr">972 Sutton Way, Grass Valley</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Best+Western+Gold+Country+Inn+972+Sutton+Way+Grass+Valley+CA" aria-label="Map to Best Western Gold Country Inn">Map</a> · <a class="tel" href="tel:+15302731393">(530) 273-1393</a></p>
+    <p class="d-note">The chain option between the two towns, with breakfast, a fitness room, and an outdoor pool and spa.</p>
+    <p class="tags">Hotel · Breakfast · Pool</p>
+    <p class="d-src">Source: <a href="https://www.nevadacitychamber.com/m/hotels-inns/">Nevada City Chamber lodging listings</a>.</p>
+    </div>
   </li>
 </ul>
 </section>
@@ -278,16 +462,16 @@ ul.drinks li:first-child{border-top:1px solid var(--rule)}
 <section id="vacation-rentals">
   <h2 class="kicker"><span class="label">Vacation Rentals &amp; Measure Q</span></h2>
   <article class="story">
-    <h3>How Many Vacation Rentals Does Nevada City Have, and What Would Measure Q Change?</h3>
-    <p class="subdeck">About 71 permitted short-term rentals, most of them whole houses · Measure Q, which would cap them, leads in the unofficial count</p>
+    <h3>How Many Vacation Rentals Does Nevada City Have, and What Does Measure Q Change?</h3>
+    <p class="subdeck">About 71 permitted short-term rentals, most of them whole houses · voters passed Measure Q, which caps them, 994 to 659</p>
     <p>Plenty of visitors skip the inns and book a house. In Nevada City that means a short-term rental registered with the city, and how many of those there should be was the one city question on the November 3, 2026 ballot.</p>
     <p><b>How many there are.</b> City staff counted about 71 permitted short-term rentals this summer: 53 whole houses and 18 hosted rentals, where the owner lives on site, The Union reported in July. (In May, city officials had put the count of permitted hosted rentals at 62, with 62 to 73 likely operating, so the count depends on who is counting and when.) The city's software estimates the rentals bring in about $300,000 a year in hotel tax, the transient occupancy tax every overnight guest pays.</p>
-    <p><b>The rules today.</b> A host registers with the city each year, holds a business license, files the hotel tax every quarter (Airbnb collects and pays it automatically; VRBO hosts pay it themselves), notifies the neighbors, and posts the city's Good Neighbor guidelines inside. Because voters enacted those rules by initiative, only voters can change them. The city planner told the council there are "no operational standards to enforce" beyond whether a rental is registered.</p>
-    <p><b>What Measure Q would do.</b> According to the city attorney's impartial analysis, a yes vote repeals the registration rules and requires a permit to advertise or run any short-term rental, in two kinds: whole-home rentals and hosted rentals. New permits could not go within 300 feet of another permitted property. New whole-home permits would stop at 2 percent of the city's housing stock for main houses and 1 percent for accessory units, a cap the analysis expects to block new whole-home permits for main houses for now. Permits would end when a property sells or sits unused, a contact within 15 miles must answer the phone around the clock, and events, camping and subletting would be barred. Today's registrations get a one-time chance to convert, even past the cap. Unlike today's rules, the council could amend the new ones. A no vote keeps the current rules.</p>
+    <p><b>The rules before the vote.</b> A host registers with the city each year, holds a business license, files the hotel tax every quarter (Airbnb collects and pays it automatically; VRBO hosts pay it themselves), notifies the neighbors, and posts the city's Good Neighbor guidelines inside. Because voters enacted those rules by initiative, only voters can change them. The city planner told the council there are "no operational standards to enforce" beyond whether a rental is registered.</p>
+    <p><b>What Measure Q does.</b> According to the city attorney's impartial analysis, the measure repeals the registration rules and requires a permit to advertise or run any short-term rental, in two kinds: whole-home rentals and hosted rentals. New permits cannot go within 300 feet of another permitted property. New whole-home permits stop at 2 percent of the city's housing stock for main houses and 1 percent for accessory units, a cap the analysis expects to block new whole-home permits for main houses for now. Permits end when a property sells or sits unused, a contact within 15 miles must answer the phone around the clock, and events, camping and subletting are barred. Existing registrations get a one-time chance to convert, even past the cap. Unlike the old rules, the council can amend the new ones.</p>
     <p><b>Where it leads.</b> City staff told the council whole-house rentals would drift down from 53 to about 43 over time, and that the hotel-tax take would fall with them. The council put the measure on the ballot 4-0 in July, with Council Member Doug Fleming absent. Mayor Daniela Fernández and Council Member Adam Kline signed the ballot rebuttal in favor, which says the measure follows nearly three years of workshops and is not a ban. A part-time resident who rents out her Boulder Street home told the council the cap leaves no workable path to a new permit, The Union reported, and Council Member Micayla Sortland, a former rental operator who voted to send the measure to the ballot, called rental income a "safety net" for owners. The Nugget could not read the scanned text of the official argument against.</p>
-    <p><b>For visitors.</b> Whichever way the vote goes, the rentals already registered keep operating while they stay in good standing, and every stay in town carries the city's hotel tax. Nothing changes until the result is certified.</p>
-    <p><b>The result so far.</b> In Nevada County's final election-night count, current as of 12:24 AM on November 4, Yes led No 602 to 378, or 61.4 percent to 38.6 percent, with all four city precincts reporting. A simple majority decides it. The count is unofficial and incomplete: mail ballots postmarked by Election Day still count if they arrive by November 10, the county posts updates Tuesdays and Fridays at 4:30 PM, and certification comes no sooner than November 25. This page will be updated when the result is final.</p>
-    <p class="src">Sources: <a href="https://www.nevadacountyca.gov/DocumentCenter/View/70397/Final-Impartial-Analysis">City Attorney's impartial analysis of Measure Q</a>; <a href="https://www.nevadacityca.gov/302/Short-Term-Rentals">City of Nevada City, Short-Term Rentals</a>; <a href="https://www.nevadacountyca.gov/DocumentCenter/View/70239/Signed-Resolution-Nevada-City">Nevada City resolution placing the measure, July 23, 2026</a>; <a href="https://www.nevadacountyca.gov/DocumentCenter/View/70523/Rebuttal-to-Argument-Against-Measure-Q-Online">Rebuttal to Argument Against Measure Q</a>; <a href="https://www.nevadacountyca.gov/DocumentCenter/View/70392/Argument-Against-Measure-Q-without-Signatures">Argument Against Measure Q</a>; The Union, <a href="https://www.theunion.com/news/nevada-city-drafting-short-term-rental-ballot-measure-in-time-for-november-election/article_98cada22-2d1f-401c-bba4-cfb146e84034.html">May 19</a>, <a href="https://www.theunion.com/news/short-term-rental-ballot-measure-for-nevada-city-possible-water-rate-increases-to-come-before/article_3f211f80-1e7b-435c-b2c0-a9952661d9bc.html">July 22</a> and <a href="https://www.theunion.com/news/nevada-city-residents-to-decide-on-stricter-short-term-rental-ordinance-in-november/article_c12f1840-17c5-4be5-af42-f18cf2e1c859.html">July 25, 2026</a>; <a href="https://app.enhancedvoting.com/results/public/nevada-county-ca/elections/2026StatewideGeneral">Nevada County Elections results, as of 12:24 AM Nov. 4</a>; <a href="https://nevadacountyca.gov/4249/November-3-2026-General-Election">Nevada County Elections, November 3, 2026 General Election</a>.</p>
+    <p><b>For visitors.</b> Ask your host whether the house is registered with the city. Every stay in town carries the city's hotel tax.</p>
+    <p><b>The result.</b> Measure Q passed, 994 to 659, in the count Nevada County certified on November 25, 2026. On December 17, city staff told the Planning Commission how the new permits will work: whole-home rentals capped at 2 percent of the housing, hosted rooms unlimited.</p>
+    <p class="src">Sources: <a href="https://www.nevadacountyca.gov/DocumentCenter/View/70397/Final-Impartial-Analysis">City Attorney's impartial analysis of Measure Q</a>; <a href="https://www.nevadacityca.gov/302/Short-Term-Rentals">City of Nevada City, Short-Term Rentals</a>; <a href="https://www.nevadacountyca.gov/DocumentCenter/View/70239/Signed-Resolution-Nevada-City">Nevada City resolution placing the measure, July 23, 2026</a>; <a href="https://www.nevadacountyca.gov/DocumentCenter/View/70523/Rebuttal-to-Argument-Against-Measure-Q-Online">Rebuttal to Argument Against Measure Q</a>; <a href="https://www.nevadacountyca.gov/DocumentCenter/View/70392/Argument-Against-Measure-Q-without-Signatures">Argument Against Measure Q</a>; The Union, <a href="https://www.theunion.com/news/nevada-city-drafting-short-term-rental-ballot-measure-in-time-for-november-election/article_98cada22-2d1f-401c-bba4-cfb146e84034.html">May 19</a>, <a href="https://www.theunion.com/news/short-term-rental-ballot-measure-for-nevada-city-possible-water-rate-increases-to-come-before/article_3f211f80-1e7b-435c-b2c0-a9952661d9bc.html">July 22</a> and <a href="https://www.theunion.com/news/nevada-city-residents-to-decide-on-stricter-short-term-rental-ordinance-in-november/article_c12f1840-17c5-4be5-af42-f18cf2e1c859.html">July 25, 2026</a>; <a href="https://yubanet.com/regional/nevada-countys-november-2026-general-election-results-certified/">certified results, Nevada County Elections via YubaNet</a>; <a href="https://nevadacountyca.gov/4249/November-3-2026-General-Election">Nevada County Elections, November 3, 2026 General Election</a>.</p>
   </article>
 </section>
 
@@ -311,5 +495,95 @@ ul.drinks li:first-child{border-top:1px solid var(--rule)}
 </footer>
 
 </main>
+<script>(function(){
+var SH=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+var HOL={"12-24":1,"12-25":1,"12-31":1,"01-01":1,"07-04":1};
+var $=function(i){return document.getElementById(i)};
+var F=$("filt"),B=$("bar"),Q=$("q"),X=$("clear"),K=$("pick"),N=$("none");
+var ents=[].slice.call(document.querySelectorAll("li.ent")),secs=[].slice.call(document.querySelectorAll("section.cat")),chips=[].slice.call(F.querySelectorAll(".chip"));
+var S={},q="",C;
+// The clock in Nevada City, wherever the reader is.
+function clock(){
+  var o={};new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",weekday:"short",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()).forEach(function(p){o[p.type]=p.value});
+  return {i:SH.indexOf(o.weekday),n:(+o.hour%24)*60+ +o.minute,t:Date.UTC(+o.year,o.month-1,+o.day)};
+}
+function iso(off){return new Date(C.t+off*864e5).toISOString().slice(0,10)}
+// Hours for the date `off` days from today: posted holiday hours first, then the regular week.
+function on(h,off){return h.s&&h.s[iso(off)]||h.w[(C.i+off+7)%7]}
+function T(m){m%=1440;if(m===0)return"midnight";if(m===720)return"noon";var h=Math.floor(m/60);return ((h+11)%12+1)+(m%60?":"+("0"+m%60).slice(-2):"")+(h<12?" AM":" PM")}
+function till(h){
+  var r=on(h,0),y=on(h,-1),i;
+  for(i=0;i<y.length;i++)if(C.n+1440<y[i][1])return y[i][1];
+  for(i=0;i<r.length;i++)if(C.n>=r[i][0]&&C.n<r[i][1])return r[i][1];
+  return 0;
+}
+function status(h){
+  var t=till(h),r=on(h,0),i,d;
+  if(t)return ["Open now, until "+T(t),"y"];
+  for(i=0;i<r.length;i++)if(r[i][0]>C.n)return ["Opens at "+T(r[i][0])+" today","s"];
+  for(i=1;i<8;i++){d=on(h,i);if(d.length)return [(r.length?"Closed for the day":"Closed today")+", back "+(i===1?"tomorrow":SH[(C.i+i)%7])+" at "+T(d[0][0]),"n"]}
+  return ["Call for hours","c"];
+}
+function norm(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[\u2018\u2019]/g,"'")}
+ents.forEach(function(el){
+  el._t=norm(el.textContent);el._g={};
+  ["c","a","k","x"].forEach(function(g){el._g[g]=(el.getAttribute("data-"+g)||"").split(" ")});
+  var h=el.getAttribute("data-h");el._h=h?JSON.parse(h):null;
+});
+chips.forEach(function(c){S[c.dataset.g]=[]});
+function yes(el,g,v){
+  if(v==="open")return !!el._h&&till(el._h)>0;
+  if(v==="today")return !!el._h&&on(el._h,0).length>0;
+  return el._g[g].indexOf(v)>=0;
+}
+// Buttons in one row widen the list; the "Must have" row narrows it.
+function fits(el){
+  return Object.keys(S).every(function(g){
+    var l=S[g];if(!l.length)return true;
+    return g==="x"||g==="w"?l.every(function(v){return yes(el,g,v)}):l.some(function(v){return yes(el,g,v)});
+  })&&(!q||q.split(/\s+/).every(function(w){return el._t.indexOf(w)>=0}));
+}
+function draw(){
+  C=clock();var n=0,one=$("count").dataset.one,many=$("count").dataset.many;
+  ents.forEach(function(el){
+    var ok=fits(el),w=el.querySelector(".now.st"),s;
+    el.hidden=!ok;el.classList.remove("picked");if(ok)n++;
+    if(w&&el._h){
+      s=status(el._h);
+      w.textContent=s[0]+(HOL[iso(0).slice(5)]&&!(el._h.s&&el._h.s[iso(0)])&&s[1]!=="n"?" (holiday, call first)":"");
+      w.className="now st "+s[1];w.hidden=false;
+    }
+  });
+  secs.forEach(function(s){s.hidden=!s.querySelector("li.ent:not([hidden])")});
+  chips.forEach(function(c){c.setAttribute("aria-pressed",String(S[c.dataset.g].indexOf(c.dataset.v)>=0))});
+  var any=q||Object.keys(S).some(function(k){return S[k].length});
+  $("count").textContent=any?n+" of "+ents.length+" "+many:"All "+n+" "+(n===1?one:many);
+  X.hidden=!any;K.disabled=!n;N.hidden=n>0;
+  var h=Object.keys(S).filter(function(k){return S[k].length}).map(function(k){return k+"="+S[k].join(".")});
+  if(h.length||location.hash.indexOf("=")>0)try{history.replaceState(null,"",h.length?"#"+h.join("&"):location.pathname+location.search)}catch(e){}
+}
+function load(){
+  Object.keys(S).forEach(function(k){S[k]=[]});
+  location.hash.slice(1).split("&").forEach(function(kv){
+    var k=kv.split("=")[0];if(!S[k])return;
+    S[k]=(kv.split("=")[1]||"").split(".").filter(function(v){return chips.some(function(c){return c.dataset.g===k&&c.dataset.v===v})});
+  });
+}
+chips.forEach(function(c){c.addEventListener("click",function(){
+  var l=S[c.dataset.g],i=l.indexOf(c.dataset.v);if(i<0)l.push(c.dataset.v);else l.splice(i,1);draw()})});
+Q.addEventListener("input",function(){q=norm(Q.value.trim());draw()});
+X.addEventListener("click",function(){Object.keys(S).forEach(function(k){S[k]=[]});q="";Q.value="";draw();chips[0].focus()});
+K.addEventListener("click",function(){
+  var l=ents.filter(function(c){return !c.hidden&&!c.classList.contains("picked")});if(!l.length)return;
+  ents.forEach(function(c){c.classList.remove("picked")});
+  var c=l[Math.floor(Math.random()*l.length)],h=c.querySelector("h3");c.classList.add("picked");
+  h.tabIndex=-1;h.focus({preventScroll:true});
+  c.scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})});
+window.addEventListener("hashchange",function(){if(location.hash.indexOf("=")>0){load();draw()}});
+F.hidden=false;B.hidden=false;
+var jump=location.hash.length>1&&location.hash.indexOf("=")<0&&$(location.hash.slice(1));
+load();draw();if(jump)jump.scrollIntoView();
+setInterval(function(){if(!document.hidden)draw()},300000);
+})();</script>
 </body>
 </html>

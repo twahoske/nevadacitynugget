@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-tUmtHB+XmKYyjvyhwAcuqgkbM7u8PBqUWORQosjpCmg=' 'sha256-zfO0k3Bix33VS0GyW/Ua4nzhISuGIGUnT2MAcFLj6wk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="description" content="Nevada City wellness guide: yoga and Pilates, herbal apothecaries, tea and elixir bars, Ayurvedic spa, healers, crystal shops, pottery classes and the licensed dispensary, with addresses and sources.">
 <link rel="canonical" href="https://nevadacitynugget.com/wellness.html">
 <link rel="icon" href="/favicon.ico?v=2" sizes="32x32">
@@ -104,216 +105,356 @@ footer{border-top:3px double var(--ink);padding-top:14px;font-size:13px;color:va
 .notebox h3 + p{margin-top:0}
 .notebox p + h3,.notebox ul + h3{margin-top:12px}
 .policynav{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:center;margin:8px 0 0}
-
-ul.drinks{list-style:none;margin:0;padding:0}
-ul.drinks li{padding:12px 2px;border-bottom:1px solid var(--rule-soft);display:flex;flex-direction:column;gap:3px}
-ul.drinks li:first-child{border-top:1px solid var(--rule)}
-.d-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;align-items:baseline}
-.d-name{font-family:var(--display);font-weight:800;font-size:17px}
-.d-addr{font-size:13.5px;font-style:italic;color:var(--ink-mid)}
-.d-hours{font-family:var(--display);font-weight:600;font-size:13.5px;letter-spacing:.02em}
-.d-barker{font-family:var(--display);font-style:italic;font-weight:600;font-size:15.5px;color:var(--red)}
-.d-barker:before{content:"\261E  ";font-style:normal}
-.d-note{font-size:15px}
-.d-help{font-size:14px}
-.d-help b{font-family:var(--display);color:var(--red);letter-spacing:.04em}
+ul.drinks{list-style:none}
+/* GUIDE LOOK (Dec 29, 2026): parade, filters and two-column cards, shared by the older guides. Built by guide-redesign/build.py. */
+.wrap{max-width:1000px}
+[hidden]{display:none!important}
+.lede{font-size:16px;text-align:center;font-style:italic;margin:0 auto;max-width:44em}
+.grp-dek{font-style:italic;color:var(--ink-mid);text-align:center}
 .d-src{font-size:13px;color:var(--ink-mid)}
-.d-disc{font-size:13px;font-style:italic;color:var(--ink-mid);border-left:3px solid var(--rule);padding-left:8px}
-.lede{font-size:16px;text-align:center;font-style:italic;margin:0}
-.chk{font-size:13px;color:var(--red);border-left:3px solid var(--red);padding-left:8px}
-.draft{border:2px dashed var(--red);color:var(--red);font-family:var(--display);font-weight:600;font-size:13px;padding:8px 10px}
-.draft b{display:block;text-align:center;margin-bottom:4px}
-.draft ol{margin:0;padding-left:20px}
 .kicker .label{white-space:normal;text-align:center}
-.grp-dek{font-style:italic;color:var(--ink-mid);font-size:14.5px;text-align:center}
-.jump{text-align:center;font-size:14px;margin:0;line-height:1.9}
-.jump a{white-space:nowrap}
-.bottle{background:var(--ink);color:var(--paper);padding:20px 16px 18px;text-align:center;position:relative;overflow:hidden;border:6px double #c9a24a}
-.bottle .pre{font-family:var(--display);font-weight:600;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:#c9a24a;margin:0}
-.bottle .big{font-family:var(--display);font-weight:900;font-size:clamp(44px,12.5vw,84px);line-height:.92;letter-spacing:-.01em;margin:8px 0 0}
-.bottle .big span{color:#e0533d;font-style:italic}
-.bottle .sub{font-family:var(--display);font-weight:600;font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;margin:12px 0 0}
-.bottle .cures{font-family:var(--display);font-style:italic;font-size:15px;margin:10px auto 0;max-width:30em;color:#e9dfc8}
-.bottle .star{display:inline-block;color:#c9a24a;animation:twinkle 3s ease-in-out infinite}
-@keyframes twinkle{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
-@media (prefers-reduced-motion:reduce){.bottle .star{animation:none}}
-.wagon{border:3px double var(--ink);padding:12px 14px;font-size:14.5px}
-.wagon h3{font-family:var(--display);font-weight:900;font-size:19px;text-align:center;margin:0 0 6px;color:var(--red);letter-spacing:.04em}
-.wagon p{margin:6px 0 0}
+.hero{display:block;width:100%;height:auto;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--red);box-sizing:border-box}
+.quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:4px 0 0}
+.quick>*{display:flex;gap:10px;align-items:center;border:2px solid var(--ink);background:var(--panel);padding:10px 12px;text-decoration:none;color:var(--ink);font:800 15px/1.25 var(--display)}
+.quick a:hover{box-shadow:3px 3px 0 var(--red)}
+.quick a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.quick svg{width:30px;height:30px;flex:none;color:var(--red)}
+.quick small{display:block;font:400 13px/1.3 var(--body);color:var(--ink-mid)}
+.filt{border:2px solid var(--ink);background:var(--panel);padding:14px 14px 12px;display:flex;flex-direction:column;gap:12px}
+.f-row{display:flex;gap:6px 12px;align-items:baseline}
+.f-k{font:900 12px/1.2 var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--red);flex:0 0 74px}
+.f-c{display:flex;flex-wrap:wrap;gap:7px}
+.chip,.bar button{font:700 14px/1.2 var(--display);color:var(--ink);background:var(--paper);border:1.5px solid var(--ink);border-radius:0;padding:8px 11px;min-height:36px;cursor:pointer}
+.chip:hover,.bar button:hover{border-color:var(--red);color:var(--red)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);box-shadow:3px 3px 0 var(--red)}
+.chip[aria-pressed="true"]::before{content:"\2713\00a0"}
+.chip:focus-visible,.bar button:focus-visible,#q:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+#q{flex:1;min-width:0;font:16px var(--body);color:var(--ink);background:var(--paper);border:1.5px solid var(--ink);border-radius:0;padding:8px 10px}
+#q::placeholder{color:var(--ink-soft);opacity:1}
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;background:var(--paper);border-block:3px solid var(--ink);padding:9px 0;margin-top:-8px}
+#count{flex:1;font:900 clamp(17px,4.6vw,24px)/1.15 var(--display);margin:0}
+.bar #pick{background:var(--red);color:var(--paper);border-color:var(--red)}
+.bar #pick:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+#pick:disabled{opacity:.45;cursor:default}
+.none{border:2px solid var(--red);text-align:center;font:700 18px/1.4 var(--display);padding:22px 14px}
+.cat{scroll-margin-top:70px}
+.cat .kicker svg{width:26px;height:26px;margin-right:2px;color:var(--red);flex:none}
+ul.ents{list-style:none;margin:0;padding:0;display:grid;gap:0 34px}
+.ent{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;padding:16px 4px;border-bottom:1px solid var(--rule);scroll-margin-top:76px;align-content:start}
+.ent .bd{display:flex;flex-direction:column;gap:4px}
+.ic{width:52px;height:52px;border:2px solid var(--ink);border-radius:50%;background:var(--panel);display:grid;place-items:center;color:var(--ink);box-sizing:border-box}
+.ic svg{width:36px;height:36px}
+.ent h3{margin:0;line-height:1.15}
+.ent h3:focus{outline:0}
+.ent .d-name{font-family:var(--display);font-weight:900;font-size:19px;line-height:1.15}
+.ent .d-name a{text-decoration-thickness:1px}
+.adr,.ent .d-addr{font-size:14px;color:var(--ink-mid);font-style:normal}
+.tel{white-space:nowrap}
+.now{align-self:flex-start;font:800 13px/1.25 var(--display);padding:3px 8px;margin:4px 0 2px;border:1.5px solid var(--ink)}
+.now.y{background:#2f5a35;border-color:#2f5a35;color:#fff}
+.now.s,.now.c{background:var(--panel)}
+.now.n{border-color:var(--rule);color:var(--ink-mid)}
+.now.w{background:var(--red);border-color:var(--red);color:var(--paper)}
+.ent .d-hours{font-family:var(--display);font-weight:600;font-size:13.5px;line-height:1.45;letter-spacing:0}
+.ent .d-note{font-size:15.5px;line-height:1.45}
+.ent .d-help{font-size:14.5px;line-height:1.45}
+.d-help b{font-family:var(--display);color:var(--red)}
+.d-barker{font:italic 600 15px/1.4 var(--display);color:var(--red)}
+.d-barker::before{content:"\261E\00a0";font-style:normal}
+.d-disc{font-size:13px;font-style:italic;color:var(--ink-mid);border-left:3px solid var(--rule);padding-left:8px}
+.ent .d-src{font-size:12.5px;line-height:1.4;overflow-wrap:anywhere}
+.tags{font:700 12.5px/1.45 var(--display);color:var(--ink-mid)}
+.picked{background:var(--panel);box-shadow:0 0 0 3px var(--red);border-bottom-color:transparent}
+.picked .ic{animation:hop .5s ease-in-out 2}
+@keyframes hop{50%{transform:translateY(-9px) rotate(-8deg)}}
+@media (min-width:860px){ul.ents{grid-template-columns:1fr 1fr}.ent .d-name{font-size:21px}}
+@media (max-width:560px){.f-row{flex-direction:column}.f-k{flex:none}#q{width:100%;box-sizing:border-box;flex:none}.chip{min-height:40px}.bar button{padding:8px 9px;font-size:13px}}
+@media (prefers-reduced-motion:reduce){.picked .ic,.hero *{animation:none!important}}
+@media print{.filt,.bar,p.now:not(.w){display:none!important}}
+.cures{font:italic 600 17px/1.45 var(--display);text-align:center;border:3px double var(--ink);padding:14px 18px;max-width:36em;margin:0 auto;box-sizing:border-box}.wagon{border:3px double var(--ink);padding:14px 16px;font-size:15px}.wagon h3{font-family:var(--display);font-weight:900;font-size:21px;text-align:center;margin:0 0 6px;color:var(--red);letter-spacing:.04em}.wagon p{margin:8px 0 0}
 </style>
 <link rel="stylesheet" href="guide-bold.css">
 <!-- OUTSIDE LINKS (Dec 3, 2026): links to other sites open in a new tab. Carry unchanged. -->
 <script>(function(){var H=/(^|\.)nevadacitynugget\.com$/i;function f(a){if(!a||!a.href)return;var p=a.protocol;if((p==="http:"||p==="https:")&&!H.test(a.hostname)&&a.hostname!==location.hostname){a.target="_blank";if(!/noopener/.test(a.rel))a.rel=(a.rel?a.rel+" ":"")+"noopener"}}document.addEventListener("click",function(e){var t=e.target;f(t&&t.closest&&t.closest("a[href]"))},true);document.addEventListener("DOMContentLoaded",function(){var l=document.querySelectorAll("a[href]"),i;for(i=0;i<l.length;i++)f(l[i])})})();</script>
-<style>/* DARK CONTRAST (Dec 8, 2026): accents on panels that turn cream in dark mode stay readable. */@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .bottle .pre,.bottle .star{color:#7d5a14}:root:not([data-theme="light"]) .bottle .big span{color:#a33520}:root:not([data-theme="light"]) .bottle .cures{color:var(--paper)}}</style>
+<script type="application/ld+json" id="ld-places">
+{"@context":"https://schema.org","@type":"ItemList","@id":"https://nevadacitynugget.com/wellness.html#places","name":"Tonics &amp; Tinctures","numberOfItems":16,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"LocalBusiness","name":"Remedy Garden","telephone":"(530) 470-6157","url":"https://remedygarden.com/"}},{"@type":"ListItem","position":2,"item":{"@type":"LocalBusiness","name":"Elixart","url":"https://elixart.com/"}},{"@type":"ListItem","position":3,"item":{"@type":"LocalBusiness","name":"Jade Mountain Tea","telephone":"(530) 264-6954","url":"https://www.jademountaintea.com/"}},{"@type":"ListItem","position":4,"item":{"@type":"LocalBusiness","name":"Inner Path Yoga & Meditation","telephone":"(530) 470-6057","url":"https://nevadacity.innerpath.org/classes/"}},{"@type":"ListItem","position":5,"item":{"@type":"LocalBusiness","name":"Heart & Soul Pilates & Bodycare Studio","telephone":"(530) 277-7299","url":"https://heartandsoulpilates.com"}},{"@type":"ListItem","position":6,"item":{"@type":"LocalBusiness","name":"The Ayurvedic Day Spa at the California College of Ayurveda","telephone":"(530) 478-9100","url":"https://www.ayurvedacollege.com/ayurvedic-spa-retreats/"}},{"@type":"ListItem","position":7,"item":{"@type":"LocalBusiness","name":"The Golden Bee Holistic Center","telephone":"(530) 264-7383","url":"https://goldenbeeholisticcenter.com/"}},{"@type":"ListItem","position":8,"item":{"@type":"LocalBusiness","name":"Namaste Madre","telephone":"(530) 448-2745","url":"https://namastemadre.com/"}},{"@type":"ListItem","position":9,"item":{"@type":"LocalBusiness","name":"Crystal Rainbow Rock Shop","telephone":"(530) 687-2323"}},{"@type":"ListItem","position":10,"item":{"@type":"LocalBusiness","name":"Rubicon Crystals","telephone":"(805) 296-0955"}},{"@type":"ListItem","position":11,"item":{"@type":"LocalBusiness","name":"Omari"}},{"@type":"ListItem","position":12,"item":{"@type":"LocalBusiness","name":"Wolf Craft Pottery Studio & Art Cafe","telephone":"(530) 557-3727","url":"https://wolfcraftcollective.com/collections/pottery-classes"}},{"@type":"ListItem","position":13,"item":{"@type":"LocalBusiness","name":"Elevation 2477'","telephone":"(530) 264-7684","url":"https://elevationcannabis.co/dispensaries/elevation-2477/"}},{"@type":"ListItem","position":14,"item":{"@type":"LocalBusiness","name":"The Expanding Light Retreat at Ananda Village","url":"https://meditationretreat.org/"}},{"@type":"ListItem","position":15,"item":{"@type":"LocalBusiness","name":"Wild Mountain Yoga Center","url":"https://wildmtyoga.com/#class-schedule"}},{"@type":"ListItem","position":16,"item":{"@type":"LocalBusiness","name":"MushBarn","url":"https://mushbarn.com/pages/about-1"}}]}
+</script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="g-tonic" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5h10v9q8 3 8 11v14q0 4-4 4H15q-4 0-4-4V25q0-8 8-11ZM19 10h10M11 26h26v10H11Z"/></g></symbol><symbol id="g-mortar" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 22h34q0 14-11 17v4H18v-4Q7 36 7 22ZM26 22 37 5l4 3-9 14"/></g></symbol><symbol id="g-cup" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 20h24v9q0 10-12 10T9 29Z"/><path d="M33 22q8-1 7 5t-9 5M6 43h30M16 15q-3-3 0-6M24 15q-3-3 0-6"/></g></symbol><symbol id="g-glass" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8h24l-4 34H16ZM13 18h22M28 8l5-6M20 27h1M27 32h1"/></g></symbol><symbol id="g-yoga" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="9" r="5"/><path d="M24 15v13M24 18 9 30M24 18l15 12M6 40q10-1 18-12 8 11 18 12-9 4-18-2-9 6-18 2Z"/></g></symbol><symbol id="g-ring" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="30" width="38" height="7" rx="2"/><path d="M9 37v6M39 37v6M9 30V10h30v20M9 16h30M20 10v8M28 10v8"/></g></symbol><symbol id="g-oil" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5Q37 21 37 30a13 13 0 0 1-26 0Q11 21 24 5Z"/><path d="M18 31q1 5 6 6"/></g></symbol><symbol id="g-bee" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="24" cy="29" rx="12" ry="9"/><path d="M20 21v17M28 21v17M20 20Q8 14 14 7q9 0 10 13Q26 7 35 7q5 7-7 13M12 29H7"/></g></symbol><symbol id="g-drum" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="24" cy="15" rx="16" ry="7"/><path d="M8 15v20q0 7 16 7t16-7V15M8 28l8 12 8-13 8 13 8-12"/></g></symbol><symbol id="g-gem" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8h20l10 12-20 23L4 20ZM4 20h40M14 8l10 12L34 8M18 20l6 23 6-23"/></g></symbol><symbol id="g-shell" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 42Q6 36 8 20 14 6 24 6t16 14Q42 36 24 42ZM24 42V6M24 42 13 12M24 42l11-30"/></g></symbol><symbol id="g-moon" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M30 6Q14 10 14 25t17 17Q8 45 7 25 8 6 30 6ZM36 13v8M32 17h8M39 29v5M36 31.500h5"/></g></symbol><symbol id="g-pottery" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 7h14v5q10 6 10 16 0 14-12 14H19Q7 42 7 28q0-10 10-16ZM17 12h14M9 24h30M8 31h32"/></g></symbol><symbol id="g-herb" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 44V20M24 32Q8 34 5 22q13-2 19 10ZM24 32q16 2 19-10-13-2-19 10ZM24 24Q12 14 24 4q12 10 0 20Z"/></g></symbol><symbol id="g-hill" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 40q12-22 21-10 10-20 21 10ZM30 14a6 6 0 1 0-.1 0"/></g></symbol><symbol id="g-mushroom" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 24Q7 7 24 7t19 17Q24 30 5 24ZM18 27l-2 13q8 5 16 0l-2-13M16 15h1M27 13h1M33 19h1"/></g></symbol><symbol id="g-pen" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 40l3-11L33 7l8 8-22 22ZM29 11l8 8"/></g></symbol></defs></svg>
 <main class="wrap">
 
-<h1 class="banner">The Nevada City Wellness Guide</h1>
-<div class="bottle">
-  <p class="pre"><span class="star">✶</span> The Nugget's Celebrated <span class="star">✶</span></p>
-  <p class="big">Tonics <span>&amp;</span> Tinctures</p>
-  <p class="sub">Restoratives · Elixirs · Limberings · Curiosities</p>
-  <p class="cures">Recommended for the weary traveler, the stiff of neck, the pale of spirit, and anyone who has climbed Broad Street twice in one afternoon.</p>
+<div class="banner">The Nevada City Wellness Guide</div>
+<div>
+  <h1>Tonics &amp; Tinctures</h1>
+  <p class="motto">Restoratives · Elixirs · Limberings · Curiosities</p>
 </div>
+<svg class="hero" viewBox="0 0 1000 236" role="img" aria-label="Cartoon: an amber tonic bottle, a teapot, a mushroom, a crystal, a rolled yoga mat, a honey pot with a bee and a candle, all with faces and big shoes, march down Broad Street under a red banner reading Good for What Ails You"><style>.mk{animation:mk 1.1s ease-in-out infinite alternate}@keyframes mk{from{transform:translateY(2px)}to{transform:translateY(-5px)}}</style><rect width="1000" height="236" fill="#f0ead9"/><g fill="#ead6a0" opacity=".75"><path d="M500 210 L1399 165 L1391 84Z"/><path d="M500 210 L1376 5 L1354 -73Z"/><path d="M500 210 L1325 -149 L1290 -221Z"/><path d="M500 210 L1248 -291 L1200 -356Z"/><path d="M500 210 L1146 -417 L1087 -472Z"/><path d="M500 210 L1024 -522 L956 -566Z"/><path d="M500 210 L884 -604 L809 -635Z"/><path d="M500 210 L732 -660 L653 -677Z"/><path d="M500 210 L573 -687 L492 -690Z"/><path d="M500 210 L411 -686 L331 -674Z"/><path d="M500 210 L252 -655 L175 -629Z"/><path d="M500 210 L101 -597 L30 -558Z"/><path d="M500 210 L-37 -512 L-100 -461Z"/><path d="M500 210 L-158 -405 L-210 -343Z"/><path d="M500 210 L-257 -277 L-298 -207Z"/><path d="M500 210 L-332 -133 L-359 -57Z"/><path d="M500 210 L-380 21 L-393 101Z"/></g><g fill="none" stroke="#201c13" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 80 l20 32 h-8 l17 38 h-56 l17 -38 h-8Z" fill="#b9b295" stroke="none"/><path d="M66 54 l27 43 h-12 l23 53 h-77 l23 -53 h-12Z" fill="#b9b295" stroke="none"/><path d="M118 86 l18 29 h-8 l15 35 h-51 l15 -35 h-8Z" fill="#b9b295" stroke="none"/><path d="M890 76 l21 33 h-9 l18 41 h-59 l18 -41 h-9Z" fill="#b9b295" stroke="none"/><path d="M938 50 l28 45 h-12 l24 55 h-80 l24 -55 h-12Z" fill="#b9b295" stroke="none"/><path d="M985 84 l18 30 h-8 l16 36 h-53 l16 -36 h-8Z" fill="#b9b295" stroke="none"/><path d="M480 90 l17 27 h-7 l14 33 h-48 l14 -33 h-7Z" fill="#b9b295" stroke="none"/><path d="M520 72 l22 35 h-9 l19 43 h-62 l19 -43 h-9Z" fill="#b9b295" stroke="none"/><path d="M700 88 l17 28 h-7 l15 34 h-50 l15 -34 h-7Z" fill="#b9b295" stroke="none"/><path d="M330 84 l18 30 h-8 l16 36 h-53 l16 -36 h-8Z" fill="#b9b295" stroke="none"/><g stroke="#8d8468" stroke-width="2"><rect x="150" y="92" width="96" height="104" fill="#d9d0b4"/><path d="M146 92 h104 v-8 h-104Z" fill="#d9d0b4"/><path d="M162 126 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M192 126 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M222 126 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M154 142 h88 l6 18 h-100Z" fill="#d8bf80"/><rect x="252" y="108" width="70" height="88" fill="#d9d0b4"/><path d="M248 108 h78 v-8 h-78Z" fill="#d9d0b4"/><path d="M264 142 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M294 142 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M256 158 h62 l6 18 h-74Z" fill="#c9a28c"/><rect x="328" y="74" width="104" height="122" fill="#d9d0b4"/><path d="M324 74 h112 v-8 h-112Z" fill="#d9d0b4"/><path d="M340 108 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M370 108 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M400 108 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M332 124 h96 l6 18 h-108Z" fill="#d8bf80"/><rect x="440" y="104" width="72" height="92" fill="#d9d0b4"/><path d="M436 104 h80 v-8 h-80Z" fill="#d9d0b4"/><path d="M452 138 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M482 138 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M444 154 h64 l6 18 h-76Z" fill="#c9a28c"/><rect x="518" y="84" width="98" height="112" fill="#d9d0b4"/><path d="M514 84 h106 v-8 h-106Z" fill="#d9d0b4"/><path d="M530 118 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M560 118 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M590 118 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M522 134 h90 l6 18 h-102Z" fill="#d8bf80"/><rect x="622" y="110" width="74" height="86" fill="#d9d0b4"/><path d="M618 110 h82 v-8 h-82Z" fill="#d9d0b4"/><path d="M634 144 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M664 144 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M626 160 h66 l6 18 h-78Z" fill="#c9a28c"/><rect x="702" y="78" width="106" height="118" fill="#d9d0b4"/><path d="M698 78 h114 v-8 h-114Z" fill="#d9d0b4"/><path d="M714 112 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M744 112 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M774 112 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M706 128 h98 l6 18 h-110Z" fill="#d8bf80"/><rect x="814" y="102" width="74" height="94" fill="#d9d0b4"/><path d="M810 102 h82 v-8 h-82Z" fill="#d9d0b4"/><path d="M826 136 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M856 136 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M818 152 h66 l6 18 h-78Z" fill="#c9a28c"/></g><path d="M0 196 H1000 V236 H0Z" fill="#cfc4a2" stroke="none"/><path d="M0 196 H1000" stroke-width="2.5"/><path d="M30 224 h50 M190 226 h40 M330 222 h60 M480 227 h44 M620 223 h56 M770 227 h40 M900 223 h50" stroke="#a89c78" stroke-width="2.5"/><path d="M118 16 Q500 62 882 16 L882 44 Q500 90 118 44Z" fill="#a63c22"/><path id="gbn" d="M130 39 Q500 84 870 39" stroke="none"/><text fill="#fbf8ee" stroke="none" style="font:900 23px Besley,Georgia,serif;letter-spacing:.17em"><textPath href="#gbn" startOffset="50%" text-anchor="middle">GOOD FOR WHAT AILS YOU</textPath></text><g class="mk" style="animation-delay:-0.0s"><g transform="translate(78 204) scale(0.86) translate(-78 -204)"><path d="M68 176 Q65.0 192.0 53 201" stroke-width="4.5"/><path d="M46 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M88 176 Q91.0 192.0 103 201" stroke-width="4.5"/><path d="M96 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M48 134 Q24 132 28 106" stroke-width="4.5"/><circle cx="28" cy="106" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M25 103v5M30 103v5" stroke-width="1.6"/><path d="M108 134 Q128 142 122 164" stroke-width="4.5"/><circle cx="122" cy="164" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M119 161v5M124 161v5" stroke-width="1.6"/><path d="M68 66 h20 v20 q20 6 20 24 v60 q0 8 -8 8 h-44 q-8 0 -8 -8 v-60 q0 -18 20 -24Z" fill="#9c5a26"/><path d="M70 52 h16 v15 h-16Z" fill="#c98f4e"/><path d="M64 66 h28 v8 h-28Z" fill="#9c5a26"/><rect x="52" y="104" width="52" height="60" fill="#fbf8ee"/><path d="M60 152 h36 M66 158 h24" stroke="#a63c22" stroke-width="2.6"/><ellipse cx="71.35" cy="120" rx="5.6" ry="8.8" fill="#fbf8ee" stroke-width="2.5"/><path d="M71.35 121 L75.7 114.8 A4.3 6.6 0 1 1 72.0 113.6 Z" fill="#201c13" stroke="none"/><ellipse cx="84.65" cy="120" rx="5.6" ry="8.8" fill="#fbf8ee" stroke-width="2.5"/><path d="M84.65 121 L89.0 114.8 A4.3 6.6 0 1 1 85.4 113.6 Z" fill="#201c13" stroke="none"/><path d="M67.5 131.2 Q78 143.1 88.5 131.2 Z" fill="#a63c22" stroke-width="2.5"/></g></g><g class="mk" style="animation-delay:-0.37s"><g transform="translate(214 204) scale(0.86) translate(-214 -204)"><path d="M204 164 Q201.0 186.0 189 201" stroke-width="4.5"/><path d="M182 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M224 164 Q227.0 186.0 239 201" stroke-width="4.5"/><path d="M232 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M252 140 Q276 138 272 112" stroke-width="4.5"/><circle cx="272" cy="112" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M269 109v5M274 109v5" stroke-width="1.6"/><path d="M176 140 Q156 148 162 170" stroke-width="4.5"/><circle cx="162" cy="170" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M159 167v5M164 167v5" stroke-width="1.6"/><path d="M174 118 q-30 -6 -26 20 q4 18 30 14" stroke-width="7"/><path d="M250 138 q18 0 18 -26 l12 -4 q2 40 -28 52Z" fill="#6f8a52"/><path d="M172 132 Q172 96 214 96 Q256 96 256 132 Q256 172 214 172 Q172 172 172 132Z" fill="#6f8a52"/><path d="M188 100 Q214 78 240 100 Q214 108 188 100Z" fill="#8fae63"/><circle cx="214" cy="82" r="6" fill="#a63c22"/><path d="M278 94 q-6 -8 0 -15 q6 -7 0 -13" stroke-width="3"/><ellipse cx="214" cy="134" rx="27" ry="24" fill="#cbdcb0" stroke="none"/><ellipse cx="206.875" cy="126" rx="6.0" ry="9.4" fill="#fbf8ee" stroke-width="2.5"/><path d="M206.875 127 L211.5 120.4 A4.7 7.1 0 1 1 207.6 119.1 Z" fill="#201c13" stroke="none"/><ellipse cx="221.125" cy="126" rx="6.0" ry="9.4" fill="#fbf8ee" stroke-width="2.5"/><path d="M221.125 127 L225.8 120.4 A4.7 7.1 0 1 1 221.9 119.1 Z" fill="#201c13" stroke="none"/><path d="M202.8 138.0 Q214 150.8 225.2 138.0 Z" fill="#a63c22" stroke-width="2.5"/></g></g><g class="mk" style="animation-delay:-0.74s"><g transform="translate(356 204) scale(0.86) translate(-356 -204)"><path d="M346 172 Q343.0 190.0 331 201" stroke-width="4.5"/><path d="M324 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M366 172 Q369.0 190.0 381 201" stroke-width="4.5"/><path d="M374 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M336 146 Q312 144 316 118" stroke-width="4.5"/><circle cx="316" cy="118" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M313 115v5M318 115v5" stroke-width="1.6"/><path d="M376 146 Q396 154 390 176" stroke-width="4.5"/><circle cx="390" cy="176" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M387 173v5M392 173v5" stroke-width="1.6"/><path d="M336 122 h40 q-4 24 6 46 q-26 12 -52 0 q10 -22 6 -46Z" fill="#fbf8ee"/><path d="M300 124 Q306 66 356 66 Q406 66 412 124 Q356 138 300 124Z" fill="#a63c22"/><circle cx="330" cy="98" r="8" fill="#fbf8ee" stroke-width="2.4"/><circle cx="362" cy="84" r="7" fill="#fbf8ee" stroke-width="2.4"/><circle cx="388" cy="106" r="7" fill="#fbf8ee" stroke-width="2.4"/><ellipse cx="349.825" cy="142" rx="5.2" ry="8.1" fill="#fbf8ee" stroke-width="2.5"/><path d="M349.825 143 L353.9 137.1 A4.0 6.2 0 1 1 350.5 136.0 Z" fill="#201c13" stroke="none"/><ellipse cx="362.175" cy="142" rx="5.2" ry="8.1" fill="#fbf8ee" stroke-width="2.5"/><path d="M362.175 143 L366.2 137.1 A4.0 6.2 0 1 1 362.8 136.0 Z" fill="#201c13" stroke="none"/><path d="M346.2 152.4 Q356 163.4 365.8 152.4 Z" fill="#a63c22" stroke-width="2.5"/></g></g><g class="mk" style="animation-delay:-1.11s"><g transform="translate(500 204) scale(0.86) translate(-500 -204)"><path d="M490 172 Q487.0 190.0 475 201" stroke-width="4.5"/><path d="M468 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M510 172 Q513.0 190.0 525 201" stroke-width="4.5"/><path d="M518 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M530 136 Q554 134 550 108" stroke-width="4.5"/><circle cx="550" cy="108" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M547 105v5M552 105v5" stroke-width="1.6"/><path d="M470 136 Q450 144 456 166" stroke-width="4.5"/><circle cx="456" cy="166" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M453 163v5M458 163v5" stroke-width="1.6"/><path d="M466 116 l12 -20 l10 14 v66 h-14 q-8 -20 -8 -60Z M534 124 l-12 -18 l-10 12 v58 h14 q8 -18 8 -52Z" fill="#a895bd"/><path d="M500 60 L524 92 V170 L500 180 L476 170 V92Z" fill="#c3b3d6"/><path d="M500 60 V84 M476 92 L500 84 L524 92" stroke-width="2.4"/><path d="M542 74 v14 M535 81 h14 M456 82 v10 M451 87 h10" stroke="#dcb869" stroke-width="3"/><ellipse cx="492.875" cy="118" rx="6.0" ry="9.4" fill="#fbf8ee" stroke-width="2.5"/><path d="M492.875 119 L497.5 112.4 A4.7 7.1 0 1 1 493.6 111.1 Z" fill="#201c13" stroke="none"/><ellipse cx="507.125" cy="118" rx="6.0" ry="9.4" fill="#fbf8ee" stroke-width="2.5"/><path d="M507.125 119 L511.8 112.4 A4.7 7.1 0 1 1 507.9 111.1 Z" fill="#201c13" stroke="none"/><path d="M488.8 130.0 Q500 142.8 511.2 130.0 Z" fill="#a63c22" stroke-width="2.5"/></g></g><g class="mk" style="animation-delay:-1.48s"><g transform="translate(644 204) scale(0.86) translate(-644 -204)"><path d="M634 172 Q631.0 190.0 619 201" stroke-width="4.5"/><path d="M612 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M654 172 Q657.0 190.0 669 201" stroke-width="4.5"/><path d="M662 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M616 134 Q592 132 596 106" stroke-width="4.5"/><circle cx="596" cy="106" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M593 103v5M598 103v5" stroke-width="1.6"/><path d="M672 134 Q692 142 686 164" stroke-width="4.5"/><circle cx="686" cy="164" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M683 161v5M688 161v5" stroke-width="1.6"/><path d="M616 84 V170 Q644 184 672 170 V84Z" fill="#3d5f7a"/><ellipse cx="644" cy="84" rx="28" ry="13" fill="#7f9db4"/><path d="M644 84 q8 -4 10 2 q-2 7 -14 5 q-10 -4 -4 -11 q10 -7 22 0" stroke-width="2.6"/><path d="M616 150 Q644 164 672 150 v8 Q644 172 616 158Z" fill="#dcb869"/><ellipse cx="644" cy="124" rx="22" ry="18" fill="#c7d6de" stroke="none"/><ellipse cx="637.35" cy="117" rx="5.6" ry="8.8" fill="#fbf8ee" stroke-width="2.5"/><path d="M637.35 118 L641.7 111.8 A4.3 6.6 0 1 1 638.1 110.6 Z" fill="#201c13" stroke="none"/><ellipse cx="650.65" cy="117" rx="5.6" ry="8.8" fill="#fbf8ee" stroke-width="2.5"/><path d="M650.65 118 L655.0 111.8 A4.3 6.6 0 1 1 651.4 110.6 Z" fill="#201c13" stroke="none"/><path d="M633.5 128.2 Q644 140.1 654.5 128.2 Z" fill="#a63c22" stroke-width="2.5"/></g></g><g class="mk" style="animation-delay:-1.85s"><g transform="translate(786 204) scale(0.86) translate(-786 -204)"><path d="M776 168 Q773.0 188.0 761 201" stroke-width="4.5"/><path d="M754 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M796 168 Q799.0 188.0 811 201" stroke-width="4.5"/><path d="M804 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M826 138 Q850 136 846 110" stroke-width="4.5"/><circle cx="846" cy="110" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M843 107v5M848 107v5" stroke-width="1.6"/><path d="M746 138 Q726 146 732 168" stroke-width="4.5"/><circle cx="732" cy="168" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M729 165v5M734 165v5" stroke-width="1.6"/><path d="M792 92 L812 48" stroke-width="7"/><path d="M792 92 L812 48" stroke="#c98f4e" stroke-width="3"/><path d="M756 96 Q736 116 746 152 Q754 174 786 174 Q818 174 826 152 Q836 116 816 96Z" fill="#eeb63c"/><path d="M752 86 h68 v12 h-68Z" fill="#c98f4e"/><path d="M758 98 q0 14 7 14 q7 0 7 -14 M794 98 q0 9 6 9 q6 0 6 -9" fill="#f8d778" stroke-width="2.4"/><g transform="translate(740 74) rotate(-14)"><ellipse cx="-3" cy="-8" rx="6" ry="8" fill="#fbf8ee" stroke-width="2"/><ellipse cx="6" cy="-8" rx="6" ry="8" fill="#fbf8ee" stroke-width="2"/><ellipse cx="0" cy="2" rx="12" ry="8" fill="#eeb63c" stroke-width="2.4"/><path d="M-3 -5 v14 M4 -5 v14" stroke-width="3"/></g><ellipse cx="778.875" cy="130" rx="6.0" ry="9.4" fill="#fbf8ee" stroke-width="2.5"/><path d="M778.875 131 L783.5 124.4 A4.7 7.1 0 1 1 779.6 123.1 Z" fill="#201c13" stroke="none"/><ellipse cx="793.125" cy="130" rx="6.0" ry="9.4" fill="#fbf8ee" stroke-width="2.5"/><path d="M793.125 131 L797.8 124.4 A4.7 7.1 0 1 1 793.9 123.1 Z" fill="#201c13" stroke="none"/><path d="M774.8 142.0 Q786 154.8 797.2 142.0 Z" fill="#a63c22" stroke-width="2.5"/></g></g><g class="mk" style="animation-delay:-2.22s"><g transform="translate(922 204) scale(0.86) translate(-922 -204)"><path d="M912 170 Q909.0 189.0 897 201" stroke-width="4.5"/><path d="M890 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M932 170 Q935.0 189.0 947 201" stroke-width="4.5"/><path d="M940 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M898 138 Q874 136 878 110" stroke-width="4.5"/><circle cx="878" cy="110" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M875 107v5M880 107v5" stroke-width="1.6"/><path d="M946 138 Q966 146 960 168" stroke-width="4.5"/><circle cx="960" cy="168" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M957 165v5M962 165v5" stroke-width="1.6"/><path d="M922 78 Q907 66 922 42 Q937 66 922 78Z" fill="#eeb63c"/><path d="M922 90 v-14"/><path d="M898 94 q6 -8 14 -3 q10 -6 18 1 q10 -4 16 4 V162 h-48Z" fill="#fbf8ee"/><path d="M898 94 v18 q5 6 9 0 v-10 M946 96 v26 q-6 6 -9 -1 v-14" stroke-width="2.4"/><path d="M884 160 h76 l-8 14 h-60Z" fill="#dcb869"/><path d="M960 162 q18 -6 14 8 q-4 8 -16 4"/><ellipse cx="915.35" cy="126" rx="5.6" ry="8.8" fill="#fbf8ee" stroke-width="2.5"/><path d="M915.35 127 L919.7 120.8 A4.3 6.6 0 1 1 916.1 119.6 Z" fill="#201c13" stroke="none"/><ellipse cx="928.65" cy="126" rx="5.6" ry="8.8" fill="#fbf8ee" stroke-width="2.5"/><path d="M928.65 127 L933.0 120.8 A4.3 6.6 0 1 1 929.4 119.6 Z" fill="#201c13" stroke="none"/><path d="M911.5 137.2 Q922 149.1 932.5 137.2 Z" fill="#a63c22" stroke-width="2.5"/></g></g></g></svg>
+<a class="back" href="visitor.html">◂ Back to the Visitor Guide</a>
 
-<a class="back" href="./">◂ Back to Today's Paper</a>
-
-<p class="lede">Gather 'round, friends. Nevada City has always drawn seekers: first for gold, now for balance, breath, and a really good cup of something. Here are 17 of the town's apothecaries, elixir bars, limbering parlors, healers and rock shops, described in their own words, with the Nugget's affectionate commentary in red.</p>
-<p class="jump"><a href="#tonics-elixirs">Tonics, Elixirs &amp; Tinctures</a> · <a href="#limbering-parlors">Limbering Parlors</a> · <a href="#restoratives-for">Restoratives for Body &amp; Spirit</a> · <a href="#stones-crystals">Stones, Crystals &amp; Curiosities</a> · <a href="#handicrafts-for">Handicrafts for the Nerves</a> · <a href="#the-licensed">The Licensed Herb</a> · <a href="#up-the">Up the Ridge &amp; Down the Hill</a></p>
+<p class="lede">Gather &#8217;round, friends. Nevada City has always drawn seekers: first for gold, now for balance, breath, and a really good cup of something. Here are 16 of the town&#8217;s apothecaries, elixir bars, limbering parlors, healers and rock shops, described in their own words, with the Nugget&#8217;s affectionate commentary in red.</p>
 <p class="eff">Last checked November 16, 2026</p>
-
+<p class="cures">Recommended for the weary traveler, the stiff of neck, the pale of spirit, and anyone who has climbed Broad Street twice in one afternoon.</p>
 <section>
-  <h2 class="kicker" id="tonics-elixirs"><span class="label">Tonics, Elixirs &amp; Tinctures</span></h2>
+  <h2 class="kicker"><span class="label">Other Remedies</span></h2>
+  <div class="quick"><a href="trails.html"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-hill"/></svg><span>Walk it off<small>Trails &amp; Vistas, from Broad Street to the river</small></span></a><a href="eat.html#f=healthy"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-cup"/></svg><span>Eat something green<small>Healthy plates, in Where to Eat</small></span></a><a href="stay.html"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-moon"/></svg><span>Sleep on it<small>Where to Stay</small></span></a><a href="services.html#health"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-mortar"/></svg><span>Actually ill?<small>Pharmacy and doctors, in At Your Service</small></span></a></div>
+</section>
+
+<div class="filt" id="filt" role="search" aria-label="Find a restorative" hidden>
+  <div class="f-row" role="group" aria-label="I need"><span class="f-k" aria-hidden="true">I need</span><span class="f-c"><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="sip">A sip</button><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="class">A class</button><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="spa">A treatment</button><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="shop">A shop</button><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="retreat">A retreat</button><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="event">A gathering</button></span></div><div class="f-row" role="group" aria-label="Where"><span class="f-k" aria-hidden="true">Where</span><span class="f-c"><button type="button" class="chip" aria-pressed="false" data-g="a" data-v="downtown">Downtown</button><button type="button" class="chip" aria-pressed="false" data-g="a" data-v="sevenhills">Seven Hills</button><button type="button" class="chip" aria-pressed="false" data-g="a" data-v="out">Farther Out</button><button type="button" class="chip" aria-pressed="false" data-g="a" data-v="gv">Grass Valley</button></span></div>
+  <div class="f-row"><label class="f-k" for="q">Search</label><input id="q" type="search" autocomplete="off" placeholder="Kava, crystals, pottery…"></div>
+</div>
+<div class="bar" id="bar" hidden>
+  <p id="count" role="status" aria-live="polite" data-one="establishment" data-many="establishments"></p>
+  <button type="button" id="pick">Prescribe one</button>
+  <button type="button" id="clear" hidden>Clear all</button>
+</div>
+<p class="none" id="none" hidden>The wagon carries no such cure. Drop a filter and try again.</p>
+
+<section class="cat" id="tonics-elixirs">
+  <h2 class="kicker"><span class="label"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-tonic"/></svg>Tonics, Elixirs &amp; Tinctures</span></h2>
   <p class="grp-dek">Bottled, brewed and steeped right here in town. Not one drop from a traveling wagon.</p>
-<ul class="drinks">
-  <li id="remedy-garden">
-    <div class="d-head"><span class="d-name">Remedy Garden</span><span class="d-addr">412 Commercial St.</span></div>
-    <p class="d-hours">Organic herbal apothecary · (530) 470-6157</p>
-    <p class="d-barker">Jars, tins and bundles aplenty. Grandmother's remedy cabinet, if Grandmother had gone into business.</p>
+<ul class="ents">
+  <li class="ent" id="remedy-garden" data-c="tonics-elixirs" data-a="downtown" data-x="shop class">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-mortar"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://remedygarden.com/">Remedy Garden</a></span></h3>
+    <p class="adr"><span class="d-addr">412 Commercial St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Remedy+Garden+412+Commercial+St+Nevada+City+CA" aria-label="Map to Remedy Garden">Map</a> · <a class="tel" href="tel:+15304706157">(530) 470-6157</a></p>
+    <p class="d-hours">Organic herbal apothecary</p>
+    <p class="d-barker">Jars, tins and bundles aplenty. Grandmother&#x27;s remedy cabinet, if Grandmother had gone into business.</p>
     <p class="d-note">Shelves of "high quality medicinal herbs, tinctures, essential oils," as the shop puts it, plus tea blends, elixirs, medicinal mushrooms, salves, balms, incense and resins, all "organic and sustainably wildcrafted." Its herbalists teach classes and workshops on herbalism, too.</p>
-    <p class="d-help"><b>Pay a call:</b> Shop and class calendar at <a href="https://remedygarden.com/">remedygarden.com</a>. <span class="d-src">Source: <a href="https://remedygarden.com/">remedygarden.com</a>.</span></p>
+    <p class="d-help"><b>Pay a call:</b> Shop and class calendar at <a href="https://remedygarden.com/">remedygarden.com</a>.</p>
+    <p class="tags">Shop · Classes</p>
+    <p class="d-src">Source: <a href="https://remedygarden.com/">remedygarden.com</a>.</p>
+    </div>
   </li>
-  <li id="elixart">
-    <div class="d-head"><span class="d-name">Elixart</span><span class="d-addr">203 York St.</span></div>
+  <li class="ent" id="elixart" data-c="tonics-elixirs" data-a="downtown" data-x="sip event">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-glass"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://elixart.com/">Elixart</a></span></h3>
+    <p class="adr"><span class="d-addr">203 York St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Elixart+203+York+St+Nevada+City+CA" aria-label="Map to Elixart">Map</a></p>
     <p class="d-hours">Alcohol-free elixir bar since 2012</p>
     <p class="d-barker">A saloon where the bartender asks how your spirit is, and means the other kind.</p>
     <p class="d-note">"Alcohol-free elixirs, kava, jun and tea," plus plant-spirit drink mixes, mushroom blends and tinctures. It began in 2012 as a five-seat tea bar inside a Nevada City art gallery and now bills itself as "nightlife without alcohol at the center," with a mobile bar for weddings and festivals.</p>
-    <p class="d-help"><b>Pay a call:</b> Menu, hours and events at <a href="https://elixart.com/">elixart.com</a>. <span class="d-src">Source: <a href="https://elixart.com/">elixart.com</a>; <a href="https://holbrooke.com/?p=24192">Holbrooke Hotel wellness list</a>.</span></p>
+    <p class="d-help"><b>Pay a call:</b> Menu, hours and events at <a href="https://elixart.com/">elixart.com</a>.</p>
+    <p class="tags">Something to sip · Gatherings</p>
+    <p class="d-src">Source: <a href="https://elixart.com/">elixart.com</a>; <a href="https://holbrooke.com/?p=24192">Holbrooke Hotel wellness list</a>.</p>
+    </div>
   </li>
-  <li id="jade-mountain-tea">
-    <div class="d-head"><span class="d-name">Jade Mountain Tea</span><span class="d-addr">Jade Valley, about 8 minutes from downtown</span></div>
-    <p class="d-hours">Tea school &amp; cultural center · by booking only · (530) 264-6954</p>
+  <li class="ent" id="jade-mountain-tea" data-c="tonics-elixirs" data-a="out" data-x="sip class appt">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-cup"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://www.jademountaintea.com/">Jade Mountain Tea</a></span></h3>
+    <p class="adr"><span class="d-addr">Jade Valley, about 8 minutes from downtown</span> · <a class="tel" href="tel:+15302646954">(530) 264-6954</a></p>
+    <p class="d-hours">Tea school &amp; cultural center · by booking only</p>
     <p class="d-barker">Tea poured slowly enough that you may forget what you were in a hurry about.</p>
     <p class="d-note">A private retreat for classical Asian tea culture and Zen meditation, led by tea and Zen teacher MJ Greenmountain: Gong Fu tea ceremonies with antique tea wares, Zen &amp; Tea micro-sessions and mini-retreats, and Asian tea classes. The grounds are "digi-free," so leave the telephone in the buggy.</p>
-    <p class="d-help"><b>Pay a call:</b> Check availability before booking at <a href="https://www.jademountaintea.com/">jademountaintea.com</a>. <span class="d-src">Source: <a href="https://www.jademountaintea.com/">jademountaintea.com</a>.</span></p>
+    <p class="d-help"><b>Pay a call:</b> Check availability before booking at <a href="https://www.jademountaintea.com/">jademountaintea.com</a>.</p>
+    <p class="tags">Something to sip · Classes · By appointment</p>
+    <p class="d-src">Source: <a href="https://www.jademountaintea.com/">jademountaintea.com</a>.</p>
+    </div>
   </li>
 </ul>
 </section>
-<section>
-  <h2 class="kicker" id="limbering-parlors"><span class="label">Limbering Parlors</span></h2>
+<section class="cat" id="limbering-parlors">
+  <h2 class="kicker"><span class="label"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-yoga"/></svg>Limbering Parlors</span></h2>
   <p class="grp-dek">Yoga, Pilates and breathing, where the town goes to touch its toes.</p>
-<ul class="drinks">
-  <li id="inner-path">
-    <div class="d-head"><span class="d-name">Inner Path Yoga &amp; Meditation</span><span class="d-addr">200 Commercial St.</span></div>
-    <p class="d-hours">Open daily 10 AM to 6 PM, as posted · (530) 470-6057</p>
+<ul class="ents">
+  <li class="ent" id="inner-path" data-c="limbering-parlors" data-a="downtown" data-x="class">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-yoga"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://nevadacity.innerpath.org/classes/">Inner Path Yoga &amp; Meditation</a></span></h3>
+    <p class="adr"><span class="d-addr">200 Commercial St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Inner+Path+Yoga+Meditation+200+Commercial+St+Nevada+City+CA" aria-label="Map to Inner Path Yoga &amp; Meditation">Map</a> · <a class="tel" href="tel:+15304706057">(530) 470-6057</a></p>
+    <p class="d-hours">Open daily 10 AM to 6 PM, as posted</p>
     <p class="d-barker">Pay what the spirit moves you to. The Nugget suggests more than a nickel.</p>
     <p class="d-note">"Resources for yoga, meditation and a spiritual life," run by a nonprofit (Valley Light Center, doing business as Inner Path). Classes include Bhakti Yoga Flow, Kundalini, Gentle and Restorative yoga, and Qi Gong held outdoors at Robinson Plaza when the weather allows. Several classes are by donation; others are drop-in or sliding scale.</p>
-    <p class="d-help"><b>Pay a call:</b> Class calendar at <a href="https://nevadacity.innerpath.org/classes/">nevadacity.innerpath.org</a>. <span class="d-src">Source: <a href="https://nevadacity.innerpath.org/classes/">nevadacity.innerpath.org</a>.</span></p>
+    <p class="d-help"><b>Pay a call:</b> Class calendar at <a href="https://nevadacity.innerpath.org/classes/">nevadacity.innerpath.org</a>.</p>
+    <p class="tags">Classes</p>
+    <p class="d-src">Source: <a href="https://nevadacity.innerpath.org/classes/">nevadacity.innerpath.org</a>.</p>
+    </div>
   </li>
-  <li id="heart-soul-pilates">
-    <div class="d-head"><span class="d-name">Heart &amp; Soul Pilates &amp; Bodycare Studio</span><span class="d-addr">580 Searls Ave.</span></div>
-    <p class="d-hours">(530) 277-7299</p>
+  <li class="ent" id="heart-soul-pilates" data-c="limbering-parlors" data-a="sevenhills" data-x="class">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-ring"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://heartandsoulpilates.com">Heart &amp; Soul Pilates &amp; Bodycare Studio</a></span></h3>
+    <p class="adr"><span class="d-addr">580 Searls Ave.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Heart+Soul+Pilates+Bodycare+Studio+580+Searls+Ave+Nevada+City+CA" aria-label="Map to Heart &amp; Soul Pilates &amp; Bodycare Studio">Map</a> · <a class="tel" href="tel:+15302777299">(530) 277-7299</a></p>
     <p class="d-barker">Contraptions of springs and straps that would have alarmed a Victorian, used here strictly for good.</p>
     <p class="d-note">A Pilates studio for "every age, background, and fitness level," its listing says, built on strength, flexibility and "inner balance" with personal instruction.</p>
-    <p class="d-help"><b>Pay a call:</b> Schedule at <a href="https://heartandsoulpilates.com">heartandsoulpilates.com</a>. <span class="d-src">Source: <a href="https://www.nevadacitychamber.com/members/heart-soul-pilates/">Nevada City Chamber listing</a>.</span></p>
+    <p class="d-help"><b>Pay a call:</b> Schedule at <a href="https://heartandsoulpilates.com">heartandsoulpilates.com</a>.</p>
+    <p class="tags">Classes</p>
+    <p class="d-src">Source: <a href="https://www.nevadacitychamber.com/members/heart-soul-pilates/">Nevada City Chamber listing</a>.</p>
+    </div>
   </li>
 </ul>
 </section>
-<section>
-  <h2 class="kicker" id="restoratives-for"><span class="label">Restoratives for Body &amp; Spirit</span></h2>
+<section class="cat" id="restoratives-for">
+  <h2 class="kicker"><span class="label"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-oil"/></svg>Restoratives for Body &amp; Spirit</span></h2>
   <p class="grp-dek">Oils, steams, facials and the laying on of hands.</p>
-<ul class="drinks">
-  <li id="ayurvedic-spa">
-    <div class="d-head"><span class="d-name">The Ayurvedic Day Spa at the California College of Ayurveda</span><span class="d-addr">700 Zion St.</span></div>
-    <p class="d-hours">(530) 478-9100 · book online</p>
+<ul class="ents">
+  <li class="ent" id="ayurvedic-spa" data-c="restoratives-for" data-a="sevenhills" data-x="spa retreat">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-oil"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://www.ayurvedacollege.com/ayurvedic-spa-retreats/">The Ayurvedic Day Spa at the California College of Ayurveda</a></span></h3>
+    <p class="adr"><span class="d-addr">700 Zion St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=The+Ayurvedic+Day+Spa+at+the+California+College+of+Ayurveda+700+Zion+St+Nevada+City+CA" aria-label="Map to The Ayurvedic Day Spa at the California College of Ayurveda">Map</a> · <a class="tel" href="tel:+15304789100">(530) 478-9100</a></p>
+    <p class="d-hours">book online</p>
     <p class="d-barker">Warm oil poured on the forehead. Our forefathers would have called it a scandal; we call it Tuesday.</p>
     <p class="d-note">Traditional Ayurvedic treatments to "restore your sense of balance and well-being": full-body oil massage, a warm oil stream over the forehead, herbal steam, marma therapy, raw-silk glove exfoliation, and an Ayurvedic facial. It also offers stays of "four to thirty-day" retreats with private cottages and prepared meals.</p>
-    <p class="d-help"><b>Pay a call:</b> Treatments and booking at <a href="https://www.ayurvedacollege.com/ayurvedic-spa-retreats/">ayurvedacollege.com</a>. <span class="d-src">Source: <a href="https://www.ayurvedacollege.com/ayurvedic-spa-retreats/">ayurvedacollege.com</a>; <a href="https://holbrooke.com/?p=24192">Holbrooke Hotel wellness list</a>.</span></p>
+    <p class="d-help"><b>Pay a call:</b> Treatments and booking at <a href="https://www.ayurvedacollege.com/ayurvedic-spa-retreats/">ayurvedacollege.com</a>.</p>
+    <p class="tags">Treatments · Retreats</p>
+    <p class="d-src">Source: <a href="https://www.ayurvedacollege.com/ayurvedic-spa-retreats/">ayurvedacollege.com</a>; <a href="https://holbrooke.com/?p=24192">Holbrooke Hotel wellness list</a>.</p>
+    </div>
   </li>
-  <li id="golden-bee">
-    <div class="d-head"><span class="d-name">The Golden Bee Holistic Center</span><span class="d-addr">310 1/2 Broad St.</span></div>
-    <p class="d-hours">By appointment, Mon-Fri 9:30 AM to 6 PM, weekends available, as posted · (530) 264-7383</p>
+  <li class="ent" id="golden-bee" data-c="restoratives-for" data-a="downtown" data-x="spa shop appt">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-bee"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://goldenbeeholisticcenter.com/">The Golden Bee Holistic Center</a></span></h3>
+    <p class="adr"><span class="d-addr">310 1/2 Broad St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=The+Golden+Bee+Holistic+Center+310+12+Broad+St+Nevada+City+CA" aria-label="Map to The Golden Bee Holistic Center">Map</a> · <a class="tel" href="tel:+15302647383">(530) 264-7383</a></p>
+    <p class="d-hours">By appointment, Mon-Fri 9:30 AM to 6 PM, weekends available, as posted</p>
     <p class="d-barker">The only shop on Broad Street where you can buy local honey and have your stars read in one stop.</p>
     <p class="d-note">A holistic center offering, by its own list, health coaching, reflexology, Reiki, counseling, hypnotherapy, Emotional Freedom Technique, meditation instruction and transpersonal astrology, "and more." Its gift store sells local art, painted stones, tiles, resin art and locally sourced honey.</p>
-    <p class="d-help"><b>Pay a call:</b> Services at <a href="https://goldenbeeholisticcenter.com/">goldenbeeholisticcenter.com</a>. <span class="d-src">Source: <a href="https://goldenbeeholisticcenter.com/">goldenbeeholisticcenter.com</a>; <a href="https://www.nevadacitychamber.com/members/golden-bee-holistic-center/">Nevada City Chamber listing</a>.</span></p>
+    <p class="d-help"><b>Pay a call:</b> Services at <a href="https://goldenbeeholisticcenter.com/">goldenbeeholisticcenter.com</a>.</p>
+    <p class="tags">Treatments · Shop · By appointment</p>
+    <p class="d-src">Source: <a href="https://goldenbeeholisticcenter.com/">goldenbeeholisticcenter.com</a>; <a href="https://www.nevadacitychamber.com/members/golden-bee-holistic-center/">Nevada City Chamber listing</a>.</p>
+    </div>
   </li>
-  <li id="namaste-madre">
-    <div class="d-head"><span class="d-name">Namaste Madre</span><span class="d-addr">Nevada City</span></div>
-    <p class="d-hours">(530) 448-2745</p>
+  <li class="ent" id="namaste-madre" data-c="restoratives-for" data-a="out" data-x="class event">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-drum"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://namastemadre.com/">Namaste Madre</a></span></h3>
+    <p class="adr"><span class="d-addr">Nevada City</span> · <a class="tel" href="tel:+15304482745">(530) 448-2745</a></p>
     <p class="d-barker">Bring your own drum, or make one. Ceremony provided.</p>
     <p class="d-note">"Shamanic Energy Healing, Motivational Teachings, Sound Healing, Gatherings, Ceremonial Circles, Nutrition, Yoga, &amp; more," in its own words, with shamanic circle gatherings, a drum-making ceremony, breathwork and guided meditations.</p>
-    <p class="d-help"><b>Pay a call:</b> Gatherings at <a href="https://namastemadre.com/">namastemadre.com</a>. <span class="d-src">Source: <a href="https://namastemadre.com/">namastemadre.com</a>.</span></p>
+    <p class="d-help"><b>Pay a call:</b> Gatherings at <a href="https://namastemadre.com/">namastemadre.com</a>.</p>
+    <p class="tags">Classes · Gatherings</p>
+    <p class="d-src">Source: <a href="https://namastemadre.com/">namastemadre.com</a>.</p>
+    </div>
   </li>
 </ul>
 </section>
-<section>
-  <h2 class="kicker" id="stones-crystals"><span class="label">Stones, Crystals &amp; Curiosities</span></h2>
+<section class="cat" id="stones-crystals">
+  <h2 class="kicker"><span class="label"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-gem"/></svg>Stones, Crystals &amp; Curiosities</span></h2>
   <p class="grp-dek">For the shelf, the pocket, or the windowsill that catches the morning.</p>
-<ul class="drinks">
-  <li id="crystal-rainbow">
-    <div class="d-head"><span class="d-name">Crystal Rainbow Rock Shop</span><span class="d-addr">310 Commercial St.</span></div>
-    <p class="d-hours">(530) 687-2323</p>
+<ul class="ents">
+  <li class="ent" id="crystal-rainbow" data-c="stones-crystals" data-a="downtown" data-x="shop">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-gem"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name">Crystal Rainbow Rock Shop</span></h3>
+    <p class="adr"><span class="d-addr">310 Commercial St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Crystal+Rainbow+Rock+Shop+310+Commercial+St+Nevada+City+CA" aria-label="Map to Crystal Rainbow Rock Shop">Map</a> · <a class="tel" href="tel:+15306872323">(530) 687-2323</a></p>
     <p class="d-barker">In a gold town, the rocks were always the point. Some of these just happen to be prettier.</p>
     <p class="d-note">A small rock and mineral shop in a cabin on Commercial Street: crystals, minerals, fossils, geodes and polished stones, with gifts at a range of prices.</p>
-    <p class="d-help"><b>Pay a call:</b> No website found; stop in. <span class="d-src">Source: <a href="https://www.giftly.com/gift-card/crystal-rainbow-rock-shop-nevada-city">Giftly listing</a>.</span></p>
+    <p class="d-help"><b>Pay a call:</b> No website found; stop in.</p>
+    <p class="tags">Shop</p>
+    <p class="d-src">Source: <a href="https://www.giftly.com/gift-card/crystal-rainbow-rock-shop-nevada-city">Giftly listing</a>.</p>
+    </div>
   </li>
-  <li id="rubicon-crystals">
-    <div class="d-head"><span class="d-name">Rubicon Crystals</span><span class="d-addr">312 Broad St.</span></div>
-    <p class="d-hours">Thu-Sun noon to 5 PM, as listed · 805-296-0955</p>
+  <li class="ent" id="rubicon-crystals" data-c="stones-crystals" data-a="downtown" data-x="shop">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-gem"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name">Rubicon Crystals</span></h3>
+    <p class="adr"><span class="d-addr">312 Broad St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Rubicon+Crystals+312+Broad+St+Nevada+City+CA" aria-label="Map to Rubicon Crystals">Map</a> · <a class="tel" href="tel:+18052960955">(805) 296-0955</a></p>
+    <p class="d-hours">Thu-Sun noon to 5 PM, as listed</p>
     <p class="d-barker">Polished, rough, or rare. The Nugget has no opinion on your aura but approves of your taste.</p>
     <p class="d-note">Affordable crystals, gemstones, minerals and jewelry, its Chamber listing says: carvings, specimens, polished and rough stones, rare pieces and stones found locally.</p>
-    <p class="d-help"><b>Pay a call:</b> Stop in Thursday through Sunday. <span class="d-src">Source: <a href="https://www.nevadacitychamber.com/members/rubicon-crystals/">Nevada City Chamber listing</a>.</span></p>
+    <p class="d-help"><b>Pay a call:</b> Stop in Thursday through Sunday.</p>
+    <p class="tags">Shop</p>
+    <p class="d-src">Source: <a href="https://www.nevadacitychamber.com/members/rubicon-crystals/">Nevada City Chamber listing</a>.</p>
+    </div>
   </li>
-  <li id="omari">
-    <div class="d-head"><span class="d-name">Omari</span><span class="d-addr">318 Broad St.</span></div>
+  <li class="ent" id="omari" data-c="stones-crystals" data-a="downtown" data-x="shop event">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-moon"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name">Omari</span></h3>
+    <p class="adr"><span class="d-addr">318 Broad St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Omari+318+Broad+St+Nevada+City+CA" aria-label="Map to Omari">Map</a></p>
     <p class="d-hours">Wed-Sun 11 AM to 4 PM, as listed</p>
     <p class="d-barker">A sacred space with a shop counter. The medicine shows had the counter; Omari added the sacred.</p>
     <p class="d-note">"More than a store," its Chamber listing says, "a sacred space where creativity, community" and more come together: ritual craft goods and local artisan wares, with visiting artists, musicians and teachers.</p>
-    <p class="d-help"><b>Pay a call:</b> Stop in Wednesday through Sunday afternoons. <span class="d-src">Source: <a href="https://www.nevadacitychamber.com/members/omari-space/">Nevada City Chamber listing</a>; <a href="https://business.nevadacitychamber.com/member-directory/Details/omari-space-4505217">Chamber member page</a>.</span></p>
+    <p class="d-help"><b>Pay a call:</b> Stop in Wednesday through Sunday afternoons.</p>
+    <p class="tags">Shop · Gatherings</p>
+    <p class="d-src">Source: <a href="https://www.nevadacitychamber.com/members/omari-space/">Nevada City Chamber listing</a>; <a href="https://business.nevadacitychamber.com/member-directory/Details/omari-space-4505217">Chamber member page</a>.</p>
+    </div>
   </li>
 </ul>
 </section>
-<section>
-  <h2 class="kicker" id="handicrafts-for"><span class="label">Handicrafts for the Nerves</span></h2>
+<section class="cat" id="handicrafts-for">
+  <h2 class="kicker"><span class="label"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-pottery"/></svg>Handicrafts for the Nerves</span></h2>
   <p class="grp-dek">The oldest cure for a modern fret: get your hands in some clay.</p>
-<ul class="drinks">
-  <li id="wolf-craft">
-    <div class="d-head"><span class="d-name">Wolf Craft Pottery Studio &amp; Art Cafe</span><span class="d-addr">244 Commercial St.</span></div>
-    <p class="d-hours">Opened fall 2026 · classes also at The Tinnery, 205C York St. · 530-557-3727</p>
+<ul class="ents">
+  <li class="ent" id="wolf-craft" data-c="handicrafts-for" data-a="downtown" data-x="class sip">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-pottery"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://wolfcraftcollective.com/collections/pottery-classes">Wolf Craft Pottery Studio &amp; Art Cafe</a></span></h3>
+    <p class="adr"><span class="d-addr">244 Commercial St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Wolf+Craft+Pottery+Studio+Art+Cafe+244+Commercial+St+Nevada+City+CA" aria-label="Map to Wolf Craft Pottery Studio &amp; Art Cafe">Map</a> · <a class="tel" href="tel:+15305573727">(530) 557-3727</a></p>
+    <p class="d-hours">Opened fall 2026 · classes also at The Tinnery, 205C York St.</p>
     <p class="d-barker">The finest nerve tonic the Nugget knows: a lump of wet clay and nowhere to be.</p>
     <p class="d-note">Owner Leslie Barbazette's studio has nine pottery wheels, three kilns and an art cafe pouring coffee, tea, spritzers, beer and wine. Six-week wheel and hand-building classes, a Friday date-night wheel class, teen hand-building, and memberships for those who'd rather throw clay of an afternoon, as The Union reported in October.</p>
-    <p class="d-help"><b>Pay a call:</b> Classes at <a href="https://wolfcraftcollective.com/collections/pottery-classes">wolfcraftcollective.com</a>. <span class="d-src">Source: <a href="https://www.theunion.com/news/creativity-and-connection-wolf-craft-pottery-studio-and-cafe-in-nevada-city-now-open/article_0cfd25b7-56e5-4e8a-a902-3323e5075573.html">The Union, Oct. 10, 2026</a>; <a href="https://wolfcraftcollective.com/collections/pottery-classes">wolfcraftcollective.com</a>.</span></p>
+    <p class="d-help"><b>Pay a call:</b> Classes at <a href="https://wolfcraftcollective.com/collections/pottery-classes">wolfcraftcollective.com</a>.</p>
+    <p class="tags">Classes · Something to sip</p>
+    <p class="d-src">Source: <a href="https://www.theunion.com/news/creativity-and-connection-wolf-craft-pottery-studio-and-cafe-in-nevada-city-now-open/article_0cfd25b7-56e5-4e8a-a902-3323e5075573.html">The Union, Oct. 10, 2026</a>; <a href="https://wolfcraftcollective.com/collections/pottery-classes">wolfcraftcollective.com</a>.</p>
+    </div>
   </li>
 </ul>
 </section>
-<section>
-  <h2 class="kicker" id="the-licensed"><span class="label">The Licensed Herb</span></h2>
-  <p class="grp-dek">Lawful, state licensed, 21 and over, ID in hand. Checked against the state's own rolls.</p>
-<ul class="drinks">
-  <li id="elevation-2477">
-    <div class="d-head"><span class="d-name">Elevation 2477'</span><span class="d-addr">569 Searls Ave., Suite D</span></div>
-    <p class="d-hours">State retail license C10-0000138-LIC, active · daily 9 AM to 9 PM, as posted · (530) 264-7684</p>
-    <p class="d-barker">Named for the town's elevation in feet. The Nugget makes no further jokes about getting high in Nevada City.</p>
+<section class="cat" id="the-licensed">
+  <h2 class="kicker"><span class="label"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-herb"/></svg>The Licensed Herb</span></h2>
+  <p class="grp-dek">Lawful, state licensed, 21 and over, ID in hand. Checked against the state&#x27;s own rolls.</p>
+<ul class="ents">
+  <li class="ent" id="elevation-2477" data-c="the-licensed" data-a="sevenhills" data-x="shop">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-herb"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://elevationcannabis.co/dispensaries/elevation-2477/">Elevation 2477&#x27;</a></span></h3>
+    <p class="adr"><span class="d-addr">569 Searls Ave., Suite D</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Elevation+2477+569+Searls+Ave+Suite+D+Nevada+City+CA" aria-label="Map to Elevation 2477&#x27;">Map</a> · <a class="tel" href="tel:+15302647684">(530) 264-7684</a></p>
+    <p class="d-hours">State retail license C10-0000138-LIC, active · daily 9 AM to 9 PM, as posted</p>
+    <p class="d-barker">Named for the town&#x27;s elevation in feet. The Nugget makes no further jokes about getting high in Nevada City.</p>
     <p class="d-note">Nevada City's licensed cannabis retailer, for adult use and medicinal customers. Adults 21 and over with valid ID; California does not honor out-of-state medical cards. Online orders for express pickup.</p>
-    <p class="d-help"><b>Pay a call:</b> Menu at <a href="https://elevationcannabis.co/dispensaries/elevation-2477/">elevationcannabis.co</a>. <span class="d-src">Source: <a href="https://real.cannabis.ca.gov/premises/elevation-2477-llc-nevada-city-c10-0000138">Department of Cannabis Control license record</a>; <a href="https://elevationcannabis.co/dispensaries/elevation-2477/">elevationcannabis.co</a>.</span></p>
+    <p class="d-help"><b>Pay a call:</b> Menu at <a href="https://elevationcannabis.co/dispensaries/elevation-2477/">elevationcannabis.co</a>.</p>
+    <p class="tags">Shop</p>
+    <p class="d-src">Source: <a href="https://real.cannabis.ca.gov/premises/elevation-2477-llc-nevada-city-c10-0000138">Department of Cannabis Control license record</a>; <a href="https://elevationcannabis.co/dispensaries/elevation-2477/">elevationcannabis.co</a>.</p>
+    </div>
   </li>
 </ul>
 </section>
-<section>
-  <h2 class="kicker" id="up-the"><span class="label">Up the Ridge &amp; Down the Hill</span></h2>
+<section class="cat" id="up-the">
+  <h2 class="kicker"><span class="label"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-hill"/></svg>Up the Ridge &amp; Down the Hill</span></h2>
   <p class="grp-dek">Worth the buggy ride.</p>
-<ul class="drinks">
-  <li id="expanding-light">
-    <div class="d-head"><span class="d-name">The Expanding Light Retreat at Ananda Village</span><span class="d-addr">13930 Expanding Light Dr., up the San Juan Ridge</span></div>
+<ul class="ents">
+  <li class="ent" id="expanding-light" data-c="up-the" data-a="out" data-x="class retreat">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-hill"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://meditationretreat.org/">The Expanding Light Retreat at Ananda Village</a></span></h3>
+    <p class="adr"><span class="d-addr">13930 Expanding Light Dr., up the San Juan Ridge</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=The+Expanding+Light+Retreat+at+Ananda+Village+13930+Expanding+Light+Dr+up+the+San+Juan+Ridge+Nevada+City+CA" aria-label="Map to The Expanding Light Retreat at Ananda Village">Map</a></p>
     <p class="d-hours">Year-round personal retreats</p>
     <p class="d-barker">A silent retreat: the one place in Nevada County nobody will ask about parking.</p>
     <p class="d-note">Yoga and meditation retreats inspired by Paramhansa Yogananda and Swami Kriyananda, "nestled in a vibrant spiritual community." Book a personal retreat with flexible dates, or a program; December lists a first-Kriya course and a supported silent retreat.</p>
-    <p class="d-help"><b>Pay a call:</b> Programs at <a href="https://meditationretreat.org/">meditationretreat.org</a>. <span class="d-src">Source: <a href="https://meditationretreat.org/">meditationretreat.org</a>.</span></p>
+    <p class="d-help"><b>Pay a call:</b> Programs at <a href="https://meditationretreat.org/">meditationretreat.org</a>.</p>
+    <p class="tags">Classes · Retreats</p>
+    <p class="d-src">Source: <a href="https://meditationretreat.org/">meditationretreat.org</a>.</p>
+    </div>
   </li>
-  <li id="wild-mountain-yoga">
-    <div class="d-head"><span class="d-name">Wild Mountain Yoga Center</span><span class="d-addr">121 S. Church St., Grass Valley</span></div>
+  <li class="ent" id="wild-mountain-yoga" data-c="up-the" data-a="gv" data-x="class">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-yoga"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://wildmtyoga.com/#class-schedule">Wild Mountain Yoga Center</a></span></h3>
+    <p class="adr"><span class="d-addr">121 S. Church St., Grass Valley</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Wild+Mountain+Yoga+Center+121+S+Church+St+Grass+Valley+CA" aria-label="Map to Wild Mountain Yoga Center">Map</a></p>
     <p class="d-hours">Above Yuba Blue</p>
     <p class="d-barker">Down the hill, up the stairs, and into the pose.</p>
     <p class="d-note">Owner-director Amanda Sarene Dozal teaches a "Creative Hatha Blend," along with Medicinal Movement, Somatic Sundays and therapeutic private sessions. She has taught since 2001.</p>
-    <p class="d-help"><b>Pay a call:</b> Schedule at <a href="https://wildmtyoga.com/#class-schedule">wildmtyoga.com</a>. <span class="d-src">Source: <a href="https://wildmtyoga.com/#class-schedule">wildmtyoga.com</a>.</span></p>
+    <p class="d-help"><b>Pay a call:</b> Schedule at <a href="https://wildmtyoga.com/#class-schedule">wildmtyoga.com</a>.</p>
+    <p class="tags">Classes</p>
+    <p class="d-src">Source: <a href="https://wildmtyoga.com/#class-schedule">wildmtyoga.com</a>.</p>
+    </div>
   </li>
-  <li id="mushbarn">
-    <div class="d-head"><span class="d-name">MushBarn</span><span class="d-addr">Inside Make Local Habit, 112 W. Main St., Grass Valley</span></div>
+  <li class="ent" id="mushbarn" data-c="up-the" data-a="gv" data-x="shop class appt">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-mushroom"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://mushbarn.com/pages/about-1">MushBarn</a></span></h3>
+    <p class="adr"><span class="d-addr">Inside Make Local Habit, 112 W. Main St., Grass Valley</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=112+W+Main+St+Grass+Valley+CA" aria-label="Map to MushBarn">Map</a></p>
     <p class="d-hours">Farm visits by appointment</p>
     <p class="d-barker">Mushrooms, honestly labeled. In this town, that counts as a public service.</p>
     <p class="d-note">A Grass Valley mushroom farm and maker: sun-grown fresh mushrooms from a barn lab and greenhouse, mushroom products, foraged native Sierra mushrooms in the rainy season, and classes on fungi.</p>
-    <p class="d-help"><b>Pay a call:</b> Shop and visits at <a href="https://mushbarn.com/pages/about-1">mushbarn.com</a>. <span class="d-src">Source: <a href="https://healerhive.com/providers/mushbarn">Healer Hive listing</a>.</span></p>
+    <p class="d-help"><b>Pay a call:</b> Shop and visits at <a href="https://mushbarn.com/pages/about-1">mushbarn.com</a>.</p>
+    <p class="tags">Shop · Classes · By appointment</p>
+    <p class="d-src">Source: <a href="https://healerhive.com/providers/mushbarn">Healer Hive listing</a>.</p>
+    </div>
   </li>
 </ul>
 </section>
@@ -339,5 +480,95 @@ ul.drinks li:first-child{border-top:1px solid var(--rule)}
 </footer>
 
 </main>
+<script>(function(){
+var SH=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+var HOL={"12-24":1,"12-25":1,"12-31":1,"01-01":1,"07-04":1};
+var $=function(i){return document.getElementById(i)};
+var F=$("filt"),B=$("bar"),Q=$("q"),X=$("clear"),K=$("pick"),N=$("none");
+var ents=[].slice.call(document.querySelectorAll("li.ent")),secs=[].slice.call(document.querySelectorAll("section.cat")),chips=[].slice.call(F.querySelectorAll(".chip"));
+var S={},q="",C;
+// The clock in Nevada City, wherever the reader is.
+function clock(){
+  var o={};new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",weekday:"short",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()).forEach(function(p){o[p.type]=p.value});
+  return {i:SH.indexOf(o.weekday),n:(+o.hour%24)*60+ +o.minute,t:Date.UTC(+o.year,o.month-1,+o.day)};
+}
+function iso(off){return new Date(C.t+off*864e5).toISOString().slice(0,10)}
+// Hours for the date `off` days from today: posted holiday hours first, then the regular week.
+function on(h,off){return h.s&&h.s[iso(off)]||h.w[(C.i+off+7)%7]}
+function T(m){m%=1440;if(m===0)return"midnight";if(m===720)return"noon";var h=Math.floor(m/60);return ((h+11)%12+1)+(m%60?":"+("0"+m%60).slice(-2):"")+(h<12?" AM":" PM")}
+function till(h){
+  var r=on(h,0),y=on(h,-1),i;
+  for(i=0;i<y.length;i++)if(C.n+1440<y[i][1])return y[i][1];
+  for(i=0;i<r.length;i++)if(C.n>=r[i][0]&&C.n<r[i][1])return r[i][1];
+  return 0;
+}
+function status(h){
+  var t=till(h),r=on(h,0),i,d;
+  if(t)return ["Open now, until "+T(t),"y"];
+  for(i=0;i<r.length;i++)if(r[i][0]>C.n)return ["Opens at "+T(r[i][0])+" today","s"];
+  for(i=1;i<8;i++){d=on(h,i);if(d.length)return [(r.length?"Closed for the day":"Closed today")+", back "+(i===1?"tomorrow":SH[(C.i+i)%7])+" at "+T(d[0][0]),"n"]}
+  return ["Call for hours","c"];
+}
+function norm(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[\u2018\u2019]/g,"'")}
+ents.forEach(function(el){
+  el._t=norm(el.textContent);el._g={};
+  ["c","a","k","x"].forEach(function(g){el._g[g]=(el.getAttribute("data-"+g)||"").split(" ")});
+  var h=el.getAttribute("data-h");el._h=h?JSON.parse(h):null;
+});
+chips.forEach(function(c){S[c.dataset.g]=[]});
+function yes(el,g,v){
+  if(v==="open")return !!el._h&&till(el._h)>0;
+  if(v==="today")return !!el._h&&on(el._h,0).length>0;
+  return el._g[g].indexOf(v)>=0;
+}
+// Buttons in one row widen the list; the "Must have" row narrows it.
+function fits(el){
+  return Object.keys(S).every(function(g){
+    var l=S[g];if(!l.length)return true;
+    return g==="x"||g==="w"?l.every(function(v){return yes(el,g,v)}):l.some(function(v){return yes(el,g,v)});
+  })&&(!q||q.split(/\s+/).every(function(w){return el._t.indexOf(w)>=0}));
+}
+function draw(){
+  C=clock();var n=0,one=$("count").dataset.one,many=$("count").dataset.many;
+  ents.forEach(function(el){
+    var ok=fits(el),w=el.querySelector(".now.st"),s;
+    el.hidden=!ok;el.classList.remove("picked");if(ok)n++;
+    if(w&&el._h){
+      s=status(el._h);
+      w.textContent=s[0]+(HOL[iso(0).slice(5)]&&!(el._h.s&&el._h.s[iso(0)])&&s[1]!=="n"?" (holiday, call first)":"");
+      w.className="now st "+s[1];w.hidden=false;
+    }
+  });
+  secs.forEach(function(s){s.hidden=!s.querySelector("li.ent:not([hidden])")});
+  chips.forEach(function(c){c.setAttribute("aria-pressed",String(S[c.dataset.g].indexOf(c.dataset.v)>=0))});
+  var any=q||Object.keys(S).some(function(k){return S[k].length});
+  $("count").textContent=any?n+" of "+ents.length+" "+many:"All "+n+" "+(n===1?one:many);
+  X.hidden=!any;K.disabled=!n;N.hidden=n>0;
+  var h=Object.keys(S).filter(function(k){return S[k].length}).map(function(k){return k+"="+S[k].join(".")});
+  if(h.length||location.hash.indexOf("=")>0)try{history.replaceState(null,"",h.length?"#"+h.join("&"):location.pathname+location.search)}catch(e){}
+}
+function load(){
+  Object.keys(S).forEach(function(k){S[k]=[]});
+  location.hash.slice(1).split("&").forEach(function(kv){
+    var k=kv.split("=")[0];if(!S[k])return;
+    S[k]=(kv.split("=")[1]||"").split(".").filter(function(v){return chips.some(function(c){return c.dataset.g===k&&c.dataset.v===v})});
+  });
+}
+chips.forEach(function(c){c.addEventListener("click",function(){
+  var l=S[c.dataset.g],i=l.indexOf(c.dataset.v);if(i<0)l.push(c.dataset.v);else l.splice(i,1);draw()})});
+Q.addEventListener("input",function(){q=norm(Q.value.trim());draw()});
+X.addEventListener("click",function(){Object.keys(S).forEach(function(k){S[k]=[]});q="";Q.value="";draw();chips[0].focus()});
+K.addEventListener("click",function(){
+  var l=ents.filter(function(c){return !c.hidden&&!c.classList.contains("picked")});if(!l.length)return;
+  ents.forEach(function(c){c.classList.remove("picked")});
+  var c=l[Math.floor(Math.random()*l.length)],h=c.querySelector("h3");c.classList.add("picked");
+  h.tabIndex=-1;h.focus({preventScroll:true});
+  c.scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})});
+window.addEventListener("hashchange",function(){if(location.hash.indexOf("=")>0){load();draw()}});
+F.hidden=false;B.hidden=false;
+var jump=location.hash.length>1&&location.hash.indexOf("=")<0&&$(location.hash.slice(1));
+load();draw();if(jump)jump.scrollIntoView();
+setInterval(function(){if(!document.hidden)draw()},300000);
+})();</script>
 </body>
 </html>
