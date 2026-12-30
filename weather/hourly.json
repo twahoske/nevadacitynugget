@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-30T08:01:33.730893+00:00",
- "ok": "2026-12-30T08:01:33.730893+00:00",
+ "generated": "2026-12-30T09:01:18.673387+00:00",
+ "ok": "2026-12-30T09:01:18.673387+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-30T06:31:43+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-30T06:55:00+00:00",
-  "temp": 37,
-  "text": "Fog/Mist",
-  "sky_from_forecast": false,
-  "sensor": "Fog/Mist",
-  "wind": null,
-  "gust": 29,
-  "dir": "",
+  "t": "2026-12-30T08:15:00+00:00",
+  "temp": 41,
+  "text": "Cloudy",
+  "sky_from_forecast": true,
+  "sensor": "",
+  "wind": 10,
+  "gust": null,
+  "dir": "S",
   "rh": 100
  },
  "hours": [
-  {
-   "t": "2026-12-30T00:00:00-08:00",
-   "temp": 44,
-   "pop": 92,
-   "rh": 100,
-   "wind": "16",
-   "dir": "SSE",
-   "short": "Rain",
-   "kind": "rain",
-   "night": true,
-   "rain_in": 0.117,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-30T01:00:00-08:00",
    "temp": 44,
@@ -2032,18 +2019,44 @@
    "night": false,
    "rain_in": 0.007,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-05T11:00:00-08:00",
+   "temp": 46,
+   "pop": 39,
+   "rh": 78,
+   "wind": "2",
+   "dir": "SE",
+   "short": "Chance Light Rain",
+   "kind": "rain",
+   "night": false,
+   "rain_in": 0.007,
+   "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-05T12:00:00-08:00",
+   "temp": 48,
+   "pop": 39,
+   "rh": 73,
+   "wind": "2",
+   "dir": "SE",
+   "short": "Chance Light Rain",
+   "kind": "rain",
+   "night": false,
+   "rain_in": 0.007,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
-   "name": "Tonight",
-   "t": "2026-12-29T23:00:00-08:00",
+   "name": "Overnight",
+   "t": "2026-12-30T00:00:00-08:00",
    "day": false,
    "temp": 41,
-   "pop": 97,
-   "short": "Rain then Showers And Thunderstorms",
-   "detail": "Rain before 1am, then showers and thunderstorms. Cloudy. Low around 41, with temperatures rising to around 45 overnight. South wind around 16 mph, with gusts as high as 45 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
-   "kind": "rain"
+   "pop": 92,
+   "short": "Showers And Thunderstorms",
+   "detail": "Rain before 1am, then showers and thunderstorms. Cloudy. Low around 41, with temperatures rising to around 45 overnight. South wind around 16 mph, with gusts as high as 45 mph. Chance of precipitation is 90%. New rainfall amounts between 1 and 2 inches possible.",
+   "kind": "thunder"
   },
   {
    "name": "Wednesday",
