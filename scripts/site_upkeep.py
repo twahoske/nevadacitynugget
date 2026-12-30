@@ -284,7 +284,7 @@ def bar_guide():
         return
     html = path.read_text(encoding="utf-8")
     bars = []
-    for li in re.findall(r"<li>(.*?)</li>", html, re.S):
+    for li in re.findall(r"<li\b[^>]*>(.*?)</li>", html, re.S):
         name = re.search(r'<span class="d-name">(.*?)</span>', li, re.S)
         addr = re.search(r'<span class="d-addr">(.*?)</span>', li, re.S)
         if not name:
@@ -457,6 +457,10 @@ def main():
         urls.append((f"{SITE}shop.html", None, "monthly", "0.7"))
     if (ROOT / "wear.html").exists():
         urls.append((f"{SITE}wear.html", None, "monthly", "0.7"))
+    if (ROOT / "nightlife.html").exists():
+        urls.append((f"{SITE}nightlife.html", None, "monthly", "0.7"))
+    if (ROOT / "arts.html").exists():
+        urls.append((f"{SITE}arts.html", None, "monthly", "0.7"))
     if (ROOT / "services.html").exists():
         urls.append((f"{SITE}services.html", None, "monthly", "0.7"))
     if (ROOT / "trails.html").exists():

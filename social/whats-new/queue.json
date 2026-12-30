@@ -720,6 +720,66 @@
    "body": "Readers asked, so the Wheel of ... Lunch! learned two new tricks. Press Veggie & vegan or Gluten-free and the wheel fills with only the kitchens whose menus say they serve it. Then spin, and let the wheel settle the argument. nevadacitynugget.com/eat.html#wheel",
    "link": "eat.html#wheel",
    "alt": "A cartoon carrot with pie eyes, white gloves and big shoes, in a black derby, giving a little lunch wheel a spin, while a stalk of wheat behind a red no sign floats overhead"
+  },
+  {
+   "id": "0.9.52-shop-signs",
+   "version": "0.9.52",
+   "art": "0.9.52-shop-signs",
+   "head": "The Signs Are Up!",
+   "deck": "The Visitor Guide has hung out its shingles.",
+   "body": "A flapjack with a fork, a moon in a top hat, and an outhouse that really cannot wait. The Visitor Guide's buttons are now a row of painted shop signs, so you can find supper, a trail, a parking spot or a restroom at a glance. nevadacitynugget.com/visitor.html",
+   "link": "visitor.html",
+   "alt": "A cartoon shop sign that reads Howdy, with pie eyes, white gloves and big shoes, swinging from an iron bar and waving"
+  },
+  {
+   "id": "0.9.52-bar-guide",
+   "version": "0.9.52",
+   "art": "0.9.52-bar-guide",
+   "head": "Belly Up!",
+   "deck": "The Bar Guide now knows who is open right now.",
+   "body": "A mug, a martini, a whiskey jug and a lime in a derby walk into a bar. The Nugget's Bar Guide has a new parade and a new trick: it tells you who is open this minute. Sort by saloons, cocktails, beer or wine, by live music, a patio or late hours, or press Pick for me and blame us. Please drink responsibly. nevadacitynugget.com/drinks.html",
+   "link": "drinks.html",
+   "alt": "A cartoon barrel with pie eyes, white gloves and big shoes, raising a foaming mug in one glove while a second mug flies past in a toast"
+  },
+  {
+   "id": "0.9.52-guide-parade",
+   "version": "0.9.52",
+   "art": "0.9.52-guide-parade",
+   "head": "All Aboard!",
+   "deck": "Six more Nugget guides join the parade.",
+   "body": "Where to sleep, where to walk, where to lend a hand, what to sip for what ails you, and how to do Nevada City in a day from Sacramento or Truckee. Six guides, freshly painted, with marching suitcases, acorns and one very cheerful roadster. Sort for a bed that takes pets or an easy walk, or press the button and let the paper choose. nevadacitynugget.com/visitor.html",
+   "link": "visitor.html",
+   "alt": "A cartoon red roadster with headlight eyes, white gloves and big shoes, waving, with a suitcase and a rolled bedroll strapped to its roof"
+  },
+  {
+   "id": "0.9.52-after-dark",
+   "version": "0.9.52",
+   "art": "0.9.52-after-dark",
+   "head": "Stay Out Late!",
+   "deck": "The Nugget has a nightlife guide.",
+   "body": "Trivia on Tuesday, karaoke on Wednesday, a piano, a movie house and a lounge with no alcohol at all. After Dark lists the places to be out in Nevada City. Pick your night of the week and see who has something on, or press Surprise Me. nevadacitynugget.com/nightlife.html",
+   "link": "nightlife.html",
+   "alt": "A cartoon crescent moon in a top hat, with white gloves and big shoes, stepping out between two music notes"
+  },
+  {
+   "id": "0.9.52-galleries",
+   "version": "0.9.52",
+   "art": "0.9.52-galleries",
+   "head": "Come See The Pictures!",
+   "deck": "A full guide to Nevada City's art.",
+   "body": "Galleries, stages, pottery wheels, three free museums and one art show inside City Hall. Galleries & Stages lists them all, with hours and who is open right now. Sort by free, by classes, or by good with kids. nevadacitynugget.com/arts.html",
+   "link": "arts.html",
+   "alt": "A cartoon framed landscape painting with a smiling face, white gloves and big shoes, strolling beside two paintbrushes"
+  },
+  {
+   "id": "0.9.52-front-desk",
+   "version": "0.9.52",
+   "art": "0.9.52-front-desk",
+   "head": "Ring For Service!",
+   "deck": "The Visitor Guide is now a proper front desk.",
+   "body": "Every sign on the Nevada City Visitor Guide now opens a full guide: eat, drink, nightlife, arts, walk, shop, wear, services and stay. The page itself is short, with what's on, where to park, where the restrooms are and how to get here. nevadacitynugget.com/visitor.html",
+   "link": "visitor.html",
+   "alt": "A cartoon brass hotel desk bell with a smiling face, white gloves and big shoes, waving hello and ringing"
   }
  ]
 }

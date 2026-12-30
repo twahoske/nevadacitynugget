@@ -1059,6 +1059,17 @@ Todd's new batch, grouped. Each item waits on his answers to the open questions 
     `python3 build.py <repo>`); never hand-edit `services.html`, its script is pinned by hash in index.html's CSP.
     Recheck listings each quarter; directory listings go stale.
 
+45. **The older guides get the new look.** (Todd, Dec 29, 2026: "I love how you redesigned the Eat, Services pages so
+    much that I would enjoy the same treatment for all the other guides.") A cartoon parade, filter buttons, search,
+    "Pick for me" and two-column cards on the Bar Guide, Where to Stay, Trails & Vistas, Good Works and
+    Tonics & Tinctures, and the same parade and cards on the two day trips (**built**). Victorian Christmas can get it
+    before the 2027 season. One shared build (`guide-redesign/` in the project files) with one
+    shared script.
+46. **The Visitor Guide as a front desk.** (Todd, Dec 29, 2026, on the shop signs still opening old on-page boxes: "Do
+    we need to rework how the Visitor Guide base page works now?") Full Nightlife (`nightlife.html`) and Arts
+    (`arts.html`) guides (**built**), unlisted Spotlight places moved into Services and Wellness (**built**), then a short
+    base page: signs, today's boxes, parking, restrooms, getting here, more guides (**live Dec 29, 2026**).
+
 ## Standing rules that don't change
 Accuracy over speed. Real sources, linked. Corrections printed, never silently rewritten.
 The horoscope is the only invented content in the paper. No relation to the historical
