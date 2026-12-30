@@ -457,6 +457,10 @@ def main():
         urls.append((f"{SITE}shop.html", None, "monthly", "0.7"))
     if (ROOT / "wear.html").exists():
         urls.append((f"{SITE}wear.html", None, "monthly", "0.7"))
+    if (ROOT / "nightlife.html").exists():
+        urls.append((f"{SITE}nightlife.html", None, "monthly", "0.7"))
+    if (ROOT / "arts.html").exists():
+        urls.append((f"{SITE}arts.html", None, "monthly", "0.7"))
     if (ROOT / "services.html").exists():
         urls.append((f"{SITE}services.html", None, "monthly", "0.7"))
     if (ROOT / "trails.html").exists():
