@@ -236,6 +236,32 @@
     "snow_next": {},
     "captured": "2026-12-29T04:53-08:00"
    }
+  },
+  "2026-12-30": {
+   "fc": {
+    "src": "point",
+    "issued": "2026-12-30T09:00:49+00:00",
+    "hi": 46,
+    "lo": 38,
+    "pop": 98,
+    "sky": "Showers And Thunderstorms",
+    "sky_night": "Rain",
+    "text": "Showers and thunderstorms before 1pm, then rain. Cloudy. High near 46, with temperatures falling to around 42 in the afternoon. South wind 12 to 16 mph, with gusts as high as 44 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible. Tonight: Rain. Cloudy. Low around 38, with temperatures rising to around 40 overnight. South wind 10 to 14 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+    "qpf": 1.95,
+    "snow": 0.0,
+    "qpf_next": {
+     "2026-12-30": 1.95,
+     "2026-12-31": 0.84,
+     "2027-01-01": 0.92,
+     "2027-01-02": 0.25,
+     "2027-01-03": 1.46,
+     "2027-01-04": 0.17,
+     "2027-01-05": 0.3,
+     "2027-01-06": 0.87
+    },
+    "snow_next": {},
+    "captured": "2026-12-30T05:56-08:00"
+   }
   }
  },
  "storms": [
@@ -265,7 +291,7 @@
   "hits": 11,
   "hi_bias": -2.8
  },
- "updated": "2026-12-29T16:23-08:00",
+ "updated": "2026-12-30T05:56-08:00",
  "storms_view": [
   {
    "id": "storm-2026-12-28",
