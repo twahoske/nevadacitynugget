@@ -103,10 +103,10 @@
   },
   "2026-12-30": {
    "obs_final": false,
-   "obs_hi": 41,
+   "obs_hi": 43,
    "obs_lo": 41,
-   "obs_n": 2,
-   "obs_precip_in": null,
+   "obs_n": 4,
+   "obs_precip_in": 0.04,
    "obs_station": "KGOO"
   }
  }
