@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-30T13:01:16.247428+00:00",
- "ok": "2026-12-30T13:01:16.247428+00:00",
+ "generated": "2026-12-30T14:01:34.337441+00:00",
+ "ok": "2026-12-30T14:01:34.337441+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-30T09:00:49+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-30T12:35:00+00:00",
+  "t": "2026-12-30T13:35:00+00:00",
   "temp": 43,
-  "text": "Fog/Mist",
-  "sky_from_forecast": false,
-  "sensor": "Fog/Mist",
-  "wind": 6,
-  "gust": 17,
+  "text": "Cloudy",
+  "sky_from_forecast": true,
+  "sensor": "",
+  "wind": 7,
+  "gust": null,
   "dir": "",
   "rh": 100
  },
  "hours": [
-  {
-   "t": "2026-12-30T05:00:00-08:00",
-   "temp": 45,
-   "pop": 48,
-   "rh": 98,
-   "wind": "15",
-   "dir": "S",
-   "short": "Chance Showers And Thunderstorms",
-   "kind": "thunder",
-   "night": true,
-   "rain_in": 0.123,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-30T06:00:00-08:00",
    "temp": 46,
@@ -2045,21 +2032,24 @@
    "night": false,
    "rain_in": 0.01,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-05T17:00:00-08:00",
+   "temp": 47,
+   "pop": 49,
+   "rh": 82,
+   "wind": "1",
+   "dir": "SE",
+   "short": "Chance Light Rain",
+   "kind": "rain",
+   "night": false,
+   "rain_in": 0.01,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
-   "name": "Overnight",
-   "t": "2026-12-30T01:00:00-08:00",
-   "day": false,
-   "temp": 41,
-   "pop": 89,
-   "short": "Showers And Thunderstorms",
-   "detail": "Showers and thunderstorms. Cloudy. Low around 41, with temperatures rising to around 45 overnight. South wind around 15 mph, with gusts as high as 43 mph. Chance of precipitation is 90%. New rainfall amounts between 1 and 2 inches possible.",
-   "kind": "thunder"
-  },
-  {
-   "name": "Wednesday",
+   "name": "Today",
    "t": "2026-12-30T06:00:00-08:00",
    "day": true,
    "temp": 46,
@@ -2069,7 +2059,7 @@
    "kind": "thunder"
   },
   {
-   "name": "Wednesday Night",
+   "name": "Tonight",
    "t": "2026-12-30T18:00:00-08:00",
    "day": false,
    "temp": 38,
@@ -2095,7 +2085,7 @@
    "temp": 37,
    "pop": 83,
    "short": "Light Rain",
-   "detail": "Rain. Mostly cloudy, with a low around 37. East wind around 3 mph. Chance of precipitation is 80%.",
+   "detail": "Rain. Mostly cloudy, with a low around 37. East wind around 3 mph. Chance of precipitation is 80%. New rainfall amounts between a half and three quarters of an inch possible.",
    "kind": "rain"
   },
   {
@@ -2105,7 +2095,7 @@
    "temp": 46,
    "pop": 85,
    "short": "Rain",
-   "detail": "Rain. Cloudy, with a high near 46. Chance of precipitation is 90%.",
+   "detail": "Rain. Cloudy, with a high near 46. East wind around 5 mph. Chance of precipitation is 90%.",
    "kind": "rain"
   },
   {
@@ -2115,7 +2105,7 @@
    "temp": 37,
    "pop": 71,
    "short": "Light Rain Likely",
-   "detail": "Rain likely. Mostly cloudy, with a low around 37.",
+   "detail": "Rain likely. Mostly cloudy, with a low around 37. Chance of precipitation is 70%.",
    "kind": "rain"
   },
   {
@@ -2186,6 +2176,16 @@
    "pop": 49,
    "short": "Chance Light Rain",
    "detail": "A chance of rain. Mostly cloudy, with a high near 49.",
+   "kind": "rain"
+  },
+  {
+   "name": "Tuesday Night",
+   "t": "2027-01-05T18:00:00-08:00",
+   "day": false,
+   "temp": 41,
+   "pop": 57,
+   "short": "Light Rain Likely",
+   "detail": "Rain likely. Mostly cloudy, with a low around 41.",
    "kind": "rain"
   }
  ],
