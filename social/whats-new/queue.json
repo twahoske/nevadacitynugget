@@ -740,6 +740,16 @@
    "body": "A mug, a martini, a whiskey jug and a lime in a derby walk into a bar. The Nugget's Bar Guide has a new parade and a new trick: it tells you who is open this minute. Sort by saloons, cocktails, beer or wine, by live music, a patio or late hours, or press Pick for me and blame us. Please drink responsibly. nevadacitynugget.com/drinks.html",
    "link": "drinks.html",
    "alt": "A cartoon barrel with pie eyes, white gloves and big shoes, raising a foaming mug in one glove while a second mug flies past in a toast"
+  },
+  {
+   "id": "0.9.52-guide-parade",
+   "version": "0.9.52",
+   "art": "0.9.52-guide-parade",
+   "head": "All Aboard!",
+   "deck": "Six more Nugget guides join the parade.",
+   "body": "Where to sleep, where to walk, where to lend a hand, what to sip for what ails you, and how to do Nevada City in a day from Sacramento or Truckee. Six guides, freshly painted, with marching suitcases, acorns and one very cheerful roadster. Sort for a bed that takes pets or an easy walk, or press the button and let the paper choose. nevadacitynugget.com/visitor.html",
+   "link": "visitor.html",
+   "alt": "A cartoon red roadster with headlight eyes, white gloves and big shoes, waving, with a suitcase and a rolled bedroll strapped to its roof"
   }
  ]
 }
