@@ -1068,7 +1068,7 @@ Todd's new batch, grouped. Each item waits on his answers to the open questions 
 46. **The Visitor Guide as a front desk.** (Todd, Dec 29, 2026, on the shop signs still opening old on-page boxes: "Do
     we need to rework how the Visitor Guide base page works now?") Full Nightlife (`nightlife.html`) and Arts
     (`arts.html`) guides (**built**), unlisted Spotlight places moved into Services and Wellness (**built**), then a short
-    base page: signs, today's boxes, parking, restrooms, getting here, more guides (waiting on Todd's look).
+    base page: signs, today's boxes, parking, restrooms, getting here, more guides (**live Dec 29, 2026**).
 
 ## Standing rules that don't change
 Accuracy over speed. Real sources, linked. Corrections printed, never silently rewritten.

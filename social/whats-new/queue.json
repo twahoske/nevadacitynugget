@@ -770,6 +770,16 @@
    "body": "Galleries, stages, pottery wheels, three free museums and one art show inside City Hall. Galleries & Stages lists them all, with hours and who is open right now. Sort by free, by classes, or by good with kids. nevadacitynugget.com/arts.html",
    "link": "arts.html",
    "alt": "A cartoon framed landscape painting with a smiling face, white gloves and big shoes, strolling beside two paintbrushes"
+  },
+  {
+   "id": "0.9.52-front-desk",
+   "version": "0.9.52",
+   "art": "0.9.52-front-desk",
+   "head": "Ring For Service!",
+   "deck": "The Visitor Guide is now a proper front desk.",
+   "body": "Every sign on the Nevada City Visitor Guide now opens a full guide: eat, drink, nightlife, arts, walk, shop, wear, services and stay. The page itself is short, with what's on, where to park, where the restrooms are and how to get here. nevadacitynugget.com/visitor.html",
+   "link": "visitor.html",
+   "alt": "A cartoon brass hotel desk bell with a smiling face, white gloves and big shoes, waving hello and ringing"
   }
  ]
 }
