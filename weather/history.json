@@ -111,8 +111,8 @@
    "obs_final": false,
    "obs_hi": 45,
    "obs_lo": 41,
-   "obs_n": 29,
-   "obs_precip_in": 0.28,
+   "obs_n": 33,
+   "obs_precip_in": 0.67,
    "obs_station": "KGOO"
   }
  }
