@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-30T11:01:22.627938+00:00",
- "ok": "2026-12-30T11:01:22.627938+00:00",
+ "generated": "2026-12-30T12:01:22.834088+00:00",
+ "ok": "2026-12-30T12:01:22.834088+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-30T09:00:49+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-30T10:35:00+00:00",
+  "t": "2026-12-30T11:15:00+00:00",
   "temp": 43,
-  "text": "Cloudy",
+  "text": "Fog/Mist",
   "sky_from_forecast": false,
-  "sensor": "Cloudy",
-  "wind": 11,
-  "gust": 28,
+  "sensor": "Fog/Mist",
+  "wind": 10,
+  "gust": 20,
   "dir": "S",
   "rh": 100
  },
  "hours": [
-  {
-   "t": "2026-12-30T03:00:00-08:00",
-   "temp": 42,
-   "pop": 67,
-   "rh": 100,
-   "wind": "15",
-   "dir": "S",
-   "short": "Showers And Thunderstorms Likely",
-   "kind": "thunder",
-   "night": true,
-   "rain_in": 0.117,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-30T04:00:00-08:00",
    "temp": 45,
@@ -2045,17 +2032,30 @@
    "night": false,
    "rain_in": 0.007,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-05T15:00:00-08:00",
+   "temp": 49,
+   "pop": 39,
+   "rh": 76,
+   "wind": "2",
+   "dir": "SSE",
+   "short": "Chance Light Rain",
+   "kind": "rain",
+   "night": false,
+   "rain_in": 0.007,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
    "name": "Overnight",
-   "t": "2026-12-30T02:00:00-08:00",
+   "t": "2026-12-30T04:00:00-08:00",
    "day": false,
    "temp": 41,
-   "pop": 78,
-   "short": "Showers And Thunderstorms",
-   "detail": "Showers and thunderstorms. Cloudy. Low around 41, with temperatures rising to around 45 overnight. South wind around 15 mph, with gusts as high as 43 mph. Chance of precipitation is 80%. New rainfall amounts between 1 and 2 inches possible.",
+   "pop": 53,
+   "short": "Chance Showers And Thunderstorms",
+   "detail": "A chance of showers and thunderstorms. Cloudy. Low around 41, with temperatures rising to around 45 overnight. South wind around 15 mph, with gusts as high as 43 mph. Chance of precipitation is 50%. New rainfall amounts between a half and three quarters of an inch possible.",
    "kind": "thunder"
   },
   {
@@ -2210,11 +2210,6 @@
  "alerts_ok": true,
  "amounts_ok": true,
  "rain_spans": [
-  {
-   "t": "2026-12-30T06:00:00+00:00",
-   "end": "2026-12-30T12:00:00+00:00",
-   "in": 0.7
-  },
   {
    "t": "2026-12-30T12:00:00+00:00",
    "end": "2026-12-30T18:00:00+00:00",
@@ -2372,11 +2367,6 @@
   }
  ],
  "snow_spans": [
-  {
-   "t": "2026-12-30T06:00:00+00:00",
-   "end": "2026-12-30T12:00:00+00:00",
-   "in": 0.0
-  },
   {
    "t": "2026-12-30T12:00:00+00:00",
    "end": "2026-12-30T18:00:00+00:00",
