@@ -1059,6 +1059,12 @@ Todd's new batch, grouped. Each item waits on his answers to the open questions 
     `python3 build.py <repo>`); never hand-edit `services.html`, its script is pinned by hash in index.html's CSP.
     Recheck listings each quarter; directory listings go stale.
 
+45. **The older guides get the new look.** (Todd, Dec 29, 2026: "I love how you redesigned the Eat, Services pages so
+    much that I would enjoy the same treatment for all the other guides.") A cartoon parade, filter buttons, search,
+    "Pick for me" and two-column cards on the Bar Guide (**built**), then Where to Stay, Trails & Vistas, Good Works,
+    Tonics & Tinctures and the two day trips. One shared build (`guide-redesign/` in the project files) with one
+    shared script.
+
 ## Standing rules that don't change
 Accuracy over speed. Real sources, linked. Corrections printed, never silently rewritten.
 The horoscope is the only invented content in the paper. No relation to the historical

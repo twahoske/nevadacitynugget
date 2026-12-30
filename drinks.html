@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-tUmtHB+XmKYyjvyhwAcuqgkbM7u8PBqUWORQosjpCmg=' 'sha256-zfO0k3Bix33VS0GyW/Ua4nzhISuGIGUnT2MAcFLj6wk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="description" content="Where to get a drink in Nevada City, California: saloons, cocktail lounges, brewpubs and wine tasting rooms, with hours as each place posts them.">
 <link rel="canonical" href="https://nevadacitynugget.com/drinks.html">
 <link rel="icon" href="/favicon.ico?v=2" sizes="32x32">
@@ -107,30 +108,83 @@ footer{border-top:3px double var(--ink);padding-top:14px;font-size:13px;color:va
 .notebox h3 + p{margin-top:0}
 .notebox p + h3,.notebox ul + h3{margin-top:12px}
 .policynav{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:center;margin:8px 0 0}
-
-ul.drinks{list-style:none;margin:0;padding:0}
-ul.drinks li{padding:11px 2px;border-bottom:1px solid var(--rule-soft);display:flex;flex-direction:column;gap:3px}
-ul.drinks li:first-child{border-top:1px solid var(--rule)}
-.d-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;align-items:baseline}
-.d-name{font-family:var(--display);font-weight:800;font-size:17px}
-.d-addr{font-size:13.5px;font-style:italic;color:var(--ink-mid)}
-.d-hours{font-family:var(--display);font-weight:600;font-size:13.5px;letter-spacing:.02em}
-.d-note{font-size:15px}
+ul.drinks{list-style:none}
+/* GUIDE LOOK (Dec 29, 2026): parade, filters and two-column cards, shared by the older guides. Built by guide-redesign/build.py. */
+.wrap{max-width:1000px}
+[hidden]{display:none!important}
+.lede{font-size:16px;text-align:center;font-style:italic;margin:0 auto;max-width:44em}
+.grp-dek{font-style:italic;color:var(--ink-mid);text-align:center}
 .d-src{font-size:13px;color:var(--ink-mid)}
-.lede{font-size:16px;text-align:center;font-style:italic;margin:0}
-.chk{font-size:13px;color:var(--red);border-left:3px solid var(--red);padding-left:8px}
-.draft{border:2px dashed var(--red);color:var(--red);text-align:center;font-family:var(--display);font-weight:700;font-size:13px;padding:6px}
 .kicker .label{white-space:normal;text-align:center}
-.grp-dek{font-style:italic;color:var(--ink-mid);font-size:14.5px;text-align:center}
+.hero{display:block;width:100%;height:auto;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--red);box-sizing:border-box}
+.quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:4px 0 0}
+.quick>*{display:flex;gap:10px;align-items:center;border:2px solid var(--ink);background:var(--panel);padding:10px 12px;text-decoration:none;color:var(--ink);font:800 15px/1.25 var(--display)}
+.quick a:hover{box-shadow:3px 3px 0 var(--red)}
+.quick a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.quick svg{width:30px;height:30px;flex:none;color:var(--red)}
+.quick small{display:block;font:400 13px/1.3 var(--body);color:var(--ink-mid)}
+.filt{border:2px solid var(--ink);background:var(--panel);padding:14px 14px 12px;display:flex;flex-direction:column;gap:12px}
+.f-row{display:flex;gap:6px 12px;align-items:baseline}
+.f-k{font:900 12px/1.2 var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--red);flex:0 0 74px}
+.f-c{display:flex;flex-wrap:wrap;gap:7px}
+.chip,.bar button{font:700 14px/1.2 var(--display);color:var(--ink);background:var(--paper);border:1.5px solid var(--ink);border-radius:0;padding:8px 11px;min-height:36px;cursor:pointer}
+.chip:hover,.bar button:hover{border-color:var(--red);color:var(--red)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);box-shadow:3px 3px 0 var(--red)}
+.chip[aria-pressed="true"]::before{content:"\2713\00a0"}
+.chip:focus-visible,.bar button:focus-visible,#q:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+#q{flex:1;min-width:0;font:16px var(--body);color:var(--ink);background:var(--paper);border:1.5px solid var(--ink);border-radius:0;padding:8px 10px}
+#q::placeholder{color:var(--ink-soft);opacity:1}
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;background:var(--paper);border-block:3px solid var(--ink);padding:9px 0;margin-top:-8px}
+#count{flex:1;font:900 clamp(17px,4.6vw,24px)/1.15 var(--display);margin:0}
+.bar #pick{background:var(--red);color:var(--paper);border-color:var(--red)}
+.bar #pick:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+#pick:disabled{opacity:.45;cursor:default}
+.none{border:2px solid var(--red);text-align:center;font:700 18px/1.4 var(--display);padding:22px 14px}
+.cat{scroll-margin-top:70px}
+.cat .kicker svg{width:26px;height:26px;margin-right:2px;color:var(--red);flex:none}
+ul.ents{list-style:none;margin:0;padding:0;display:grid;gap:0 34px}
+.ent{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;padding:16px 4px;border-bottom:1px solid var(--rule);scroll-margin-top:76px;align-content:start}
+.ent .bd{display:flex;flex-direction:column;gap:4px}
+.ic{width:52px;height:52px;border:2px solid var(--ink);border-radius:50%;background:var(--panel);display:grid;place-items:center;color:var(--ink);box-sizing:border-box}
+.ic svg{width:36px;height:36px}
+.ent h3{margin:0;line-height:1.15}
+.ent h3:focus{outline:0}
+.ent .d-name{font-family:var(--display);font-weight:900;font-size:19px;line-height:1.15}
+.ent .d-name a{text-decoration-thickness:1px}
+.adr,.ent .d-addr{font-size:14px;color:var(--ink-mid);font-style:normal}
+.tel{white-space:nowrap}
+.now{align-self:flex-start;font:800 13px/1.25 var(--display);padding:3px 8px;margin:4px 0 2px;border:1.5px solid var(--ink)}
+.now.y{background:#2f5a35;border-color:#2f5a35;color:#fff}
+.now.s,.now.c{background:var(--panel)}
+.now.n{border-color:var(--rule);color:var(--ink-mid)}
+.now.w{background:var(--red);border-color:var(--red);color:var(--paper)}
+.ent .d-hours{font-family:var(--display);font-weight:600;font-size:13.5px;line-height:1.45;letter-spacing:0}
+.ent .d-note{font-size:15.5px;line-height:1.45}
+.ent .d-help{font-size:14.5px;line-height:1.45}
+.d-help b{font-family:var(--display);color:var(--red)}
+.d-barker{font:italic 600 15px/1.4 var(--display);color:var(--red)}
+.d-barker::before{content:"\261E\00a0";font-style:normal}
+.d-disc{font-size:13px;font-style:italic;color:var(--ink-mid);border-left:3px solid var(--rule);padding-left:8px}
+.ent .d-src{font-size:12.5px;line-height:1.4;overflow-wrap:anywhere}
+.tags{font:700 12.5px/1.45 var(--display);color:var(--ink-mid)}
+.picked{background:var(--panel);box-shadow:0 0 0 3px var(--red);border-bottom-color:transparent}
+.picked .ic{animation:hop .5s ease-in-out 2}
+@keyframes hop{50%{transform:translateY(-9px) rotate(-8deg)}}
+@media (min-width:860px){ul.ents{grid-template-columns:1fr 1fr}.ent .d-name{font-size:21px}}
+@media (max-width:560px){.f-row{flex-direction:column}.f-k{flex:none}#q{width:100%;box-sizing:border-box;flex:none}.chip{min-height:40px}.bar button{padding:8px 9px;font-size:13px}}
+@media (prefers-reduced-motion:reduce){.picked .ic,.hero *{animation:none!important}}
+@media print{.filt,.bar,p.now:not(.w){display:none!important}}
+#history .kicker svg{width:26px;height:26px;color:var(--red);flex:none}
 </style>
 <script type="application/ld+json" id="bar-guide-ld">
-{"@context":"https://schema.org","@graph":[{"@type":"ItemList","@id":"https://nevadacitynugget.com/drinks.html#bars","name":"Where to get a drink in Nevada City","url":"https://nevadacitynugget.com/drinks.html","numberOfItems":17,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"BarOrPub","name":"Crazy Horse Saloon & Grill","address":{"@type":"PostalAddress","streetAddress":"230 Commercial St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"}}},{"@type":"ListItem","position":2,"item":{"@type":"BarOrPub","name":"Mine Shaft Saloon","address":{"@type":"PostalAddress","streetAddress":"222 Broad St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"telephone":"(530) 265-6310"}},{"@type":"ListItem","position":3,"item":{"@type":"BarOrPub","name":"The Fern","address":{"@type":"PostalAddress","streetAddress":"235 Commercial St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"telephone":"(530) 817-9919"}},{"@type":"ListItem","position":4,"item":{"@type":"BarOrPub","name":"Trailhead Tavern","address":{"@type":"PostalAddress","streetAddress":"315 Broad St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"url":"https://www.trailheadtavernnc.com/"}},{"@type":"ListItem","position":5,"item":{"@type":"BarOrPub","name":"Golden Era","address":{"@type":"PostalAddress","streetAddress":"309 Broad St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"telephone":"(530) 264-7048","url":"https://www.goldeneralounge.com"}},{"@type":"ListItem","position":6,"item":{"@type":"BarOrPub","name":"The National Bar","address":{"@type":"PostalAddress","streetAddress":"211 Broad St., National Exchange Hotel","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"url":"https://thenationalexchangehotel.com/dining/national-bar/"}},{"@type":"ListItem","position":7,"item":{"@type":"BarOrPub","name":"The River Downtown","address":{"@type":"PostalAddress","streetAddress":"232 Commercial St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"url":"https://www.theriverdowntown.com/"}},{"@type":"ListItem","position":8,"item":{"@type":"BarOrPub","name":"Friar Tuck's Restaurant & Bar","address":{"@type":"PostalAddress","streetAddress":"111 N. Pine St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"telephone":"(530) 265-9093","url":"https://friartucks.com/pages/visit"}},{"@type":"ListItem","position":9,"item":{"@type":"BarOrPub","name":"Deer Creek Bar & Grill","address":{"@type":"PostalAddress","streetAddress":"101 Broad St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"telephone":"(530) 298-6778","url":"https://www.dcbargrill.com/"}},{"@type":"ListItem","position":10,"item":{"@type":"BarOrPub","name":"Three Forks Bakery & Brewing","address":{"@type":"PostalAddress","streetAddress":"211 Commercial St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"url":"https://www.threeforksnc.com"}},{"@type":"ListItem","position":11,"item":{"@type":"BarOrPub","name":"Good Bones Biergarten","address":{"@type":"PostalAddress","streetAddress":"300 Spring St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"telephone":"(530) 208-9776","url":"https://www.good-bones-nc.com/"}},{"@type":"ListItem","position":12,"item":{"@type":"BarOrPub","name":"Jernigan's Tap House & Grill","address":{"@type":"PostalAddress","streetAddress":"123 Argall Way","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"url":"https://jernigansgrill.com/"}},{"@type":"ListItem","position":13,"item":{"@type":"BarOrPub","name":"Northridge","address":{"@type":"PostalAddress","streetAddress":"773 Nevada St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"url":"https://www.northridgenevadacity.com/"}},{"@type":"ListItem","position":14,"item":{"@type":"BarOrPub","name":"Nevada City Winery","address":{"@type":"PostalAddress","streetAddress":"321 Spring St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"url":"http://www.ncwinery.com"}},{"@type":"ListItem","position":15,"item":{"@type":"BarOrPub","name":"Szabo Vineyards","address":{"@type":"PostalAddress","streetAddress":"316 Broad St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"url":"https://www.szabovineyards.com/tastingroom"}},{"@type":"ListItem","position":16,"item":{"@type":"BarOrPub","name":"The Willo","address":{"@type":"PostalAddress","streetAddress":"16898 Hwy. 49","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"telephone":"(530) 265-9902","url":"https://thewillo.com/"}},{"@type":"ListItem","position":17,"item":{"@type":"BarOrPub","name":"Unit J","address":{"@type":"PostalAddress","streetAddress":"124 Argall Way, the old Ol' Republic space","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"}}}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"ItemList","@id":"https://nevadacitynugget.com/drinks.html#bars","name":"Where to get a drink in Nevada City","url":"https://nevadacitynugget.com/drinks.html","numberOfItems":17,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"BarOrPub","name":"Crazy Horse Saloon & Grill","address":{"@type":"PostalAddress","streetAddress":"230 Commercial St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"}}},{"@type":"ListItem","position":2,"item":{"@type":"BarOrPub","name":"Mine Shaft Saloon","address":{"@type":"PostalAddress","streetAddress":"222 Broad St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"telephone":"(530) 265-6310"}},{"@type":"ListItem","position":3,"item":{"@type":"BarOrPub","name":"The Fern","address":{"@type":"PostalAddress","streetAddress":"235 Commercial St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"telephone":"(530) 817-9919"}},{"@type":"ListItem","position":4,"item":{"@type":"BarOrPub","name":"Trailhead Tavern","address":{"@type":"PostalAddress","streetAddress":"315 Broad St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"telephone":"(530) 537-3458","url":"https://www.trailheadtavernnc.com/"}},{"@type":"ListItem","position":5,"item":{"@type":"BarOrPub","name":"Golden Era","address":{"@type":"PostalAddress","streetAddress":"309 Broad St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"telephone":"(530) 264-7048","url":"https://www.goldeneralounge.com"}},{"@type":"ListItem","position":6,"item":{"@type":"BarOrPub","name":"The National Bar","address":{"@type":"PostalAddress","streetAddress":"211 Broad St., National Exchange Hotel","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"telephone":"(530) 362-7605","url":"https://thenationalexchangehotel.com/dining/national-bar/"}},{"@type":"ListItem","position":7,"item":{"@type":"BarOrPub","name":"The River Downtown","address":{"@type":"PostalAddress","streetAddress":"232 Commercial St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"telephone":"(530) 273-0000","url":"https://www.theriverdowntown.com/"}},{"@type":"ListItem","position":8,"item":{"@type":"BarOrPub","name":"Friar Tuck's Restaurant & Bar","address":{"@type":"PostalAddress","streetAddress":"111 N. Pine St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"telephone":"(530) 265-9093","url":"https://friartucks.com/pages/visit"}},{"@type":"ListItem","position":9,"item":{"@type":"BarOrPub","name":"Deer Creek Bar & Grill","address":{"@type":"PostalAddress","streetAddress":"101 Broad St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"telephone":"(530) 298-6778","url":"https://www.dcbargrill.com/"}},{"@type":"ListItem","position":10,"item":{"@type":"BarOrPub","name":"Three Forks Bakery & Brewing","address":{"@type":"PostalAddress","streetAddress":"211 Commercial St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"telephone":"(530) 470-8333","url":"https://www.threeforksnc.com"}},{"@type":"ListItem","position":11,"item":{"@type":"BarOrPub","name":"Good Bones Biergarten","address":{"@type":"PostalAddress","streetAddress":"300 Spring St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"telephone":"(530) 208-9776","url":"https://www.good-bones-nc.com/"}},{"@type":"ListItem","position":12,"item":{"@type":"BarOrPub","name":"Jernigan's Tap House & Grill","address":{"@type":"PostalAddress","streetAddress":"123 Argall Way","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"telephone":"(530) 265-6999","url":"https://jernigansgrill.com/"}},{"@type":"ListItem","position":13,"item":{"@type":"BarOrPub","name":"Northridge","address":{"@type":"PostalAddress","streetAddress":"773 Nevada St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"url":"https://www.northridgenevadacity.com/"}},{"@type":"ListItem","position":14,"item":{"@type":"BarOrPub","name":"Nevada City Winery","address":{"@type":"PostalAddress","streetAddress":"321 Spring St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"url":"http://www.ncwinery.com"}},{"@type":"ListItem","position":15,"item":{"@type":"BarOrPub","name":"Szabo Vineyards","address":{"@type":"PostalAddress","streetAddress":"316 Broad St.","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"url":"https://www.szabovineyards.com/tastingroom"}},{"@type":"ListItem","position":16,"item":{"@type":"BarOrPub","name":"The Willo","address":{"@type":"PostalAddress","streetAddress":"16898 Hwy. 49","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"},"telephone":"(530) 265-9902","url":"https://thewillo.com/"}},{"@type":"ListItem","position":17,"item":{"@type":"BarOrPub","name":"Unit J","address":{"@type":"PostalAddress","streetAddress":"124 Argall Way, the old Ol' Republic space","addressLocality":"Nevada City","addressRegion":"CA","postalCode":"95959","addressCountry":"US"}}}]}]}
 </script>
 <link rel="stylesheet" href="guide-bold.css">
 <!-- OUTSIDE LINKS (Dec 3, 2026): links to other sites open in a new tab. Carry unchanged. -->
 <script>(function(){var H=/(^|\.)nevadacitynugget\.com$/i;function f(a){if(!a||!a.href)return;var p=a.protocol;if((p==="http:"||p==="https:")&&!H.test(a.hostname)&&a.hostname!==location.hostname){a.target="_blank";if(!/noopener/.test(a.rel))a.rel=(a.rel?a.rel+" ":"")+"noopener"}}document.addEventListener("click",function(e){var t=e.target;f(t&&t.closest&&t.closest("a[href]"))},true);document.addEventListener("DOMContentLoaded",function(){var l=document.querySelectorAll("a[href]"),i;for(i=0;i<l.length;i++)f(l[i])})})();</script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="g-mug" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h22v23H9Z"/><path d="M31 23h6q4 0 4 5v3q0 5-4 5h-6M16 25v10M24 25v10M8 18q-3-7 4-8 3-6 9-3 6-3 9 3 5 1 2 8"/></g></symbol><symbol id="g-wine" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6h20q3 20-10 21Q11 26 14 6ZM24 27v14M15 42h18M14 15h20"/></g></symbol><symbol id="g-martini" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9h36L24 28ZM24 28v13M15 42h18M20 17 32 4"/><circle cx="19" cy="18" r="2.5"/></g></symbol><symbol id="g-whiskey" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 13h30l-3 28H12Z"/><path d="M11 26h26M18 27l7-4 6 5-6 6-7-2Z"/></g></symbol><symbol id="g-barrel" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6h20q9 18 0 36H14Q5 24 14 6ZM11 15h26M11 33h26M24 6v36"/></g></symbol><symbol id="g-hop" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 10q-12 6-12 18t12 14q12-2 12-14T24 10ZM24 10V4M14 22q5 4 10 0 5 4 10 0M12 31q6 4 12 0 6 4 12 0M24 22v20"/></g></symbol><symbol id="g-key" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="9"/><circle cx="16" cy="16" r="2.5"/><path d="M22 22l18 18M34 34l5-5M29 29l4-4"/></g></symbol><symbol id="g-music" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 37V10l21-4v27"/><circle cx="12" cy="37" r="5"/><circle cx="33" cy="33" r="5"/><path d="M17 17l21-4"/></g></symbol><symbol id="g-plate" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="25" r="12"/><circle cx="24" cy="25" r="6.5"/><path d="M6 8v8q0 4 0 4v20M3 8v7q0 3 3 3t3-3V8M42 40V8q-5 4-4 17h4"/></g></symbol><symbol id="g-clock" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="18"/><path d="M24 12v12l9 5"/></g></symbol><symbol id="g-book" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 10q9-3 18 3 9-6 18-3v29q-9-3-18 3-9-6-18-3Z"/><path d="M24 13v29"/></g></symbol><symbol id="g-pump" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="8" width="20" height="34" rx="2"/><rect x="13" y="13" width="12" height="9"/><path d="M29 18q9 2 8 11v8q0 4 4 4M6 42h26"/></g></symbol></defs></svg>
 <main class="wrap">
 
 <div class="banner">The Visitor's Bar Guide</div>
@@ -138,131 +192,261 @@ ul.drinks li:first-child{border-top:1px solid var(--rule)}
   <h1>Where Can I Get a Damn Drink Around Here?</h1>
   <p class="motto">Nevada City Nugget · Saloons, Lounges, Taps &amp; Tastings</p>
 </div>
+<svg class="hero" viewBox="0 0 1000 236" role="img" aria-label="Cartoon: a beer mug, a wine bottle, a martini, a barrel, a whiskey jug, a hop and a slice of lime in a derby, all with faces and big shoes, march down Broad Street under a red banner reading Belly Up, Nevada City"><style>.mk{animation:mk 1.1s ease-in-out infinite alternate}@keyframes mk{from{transform:translateY(2px)}to{transform:translateY(-5px)}}</style><rect width="1000" height="236" fill="#f0ead9"/><g fill="#ead6a0" opacity=".75"><path d="M500 210 L1399 165 L1391 84Z"/><path d="M500 210 L1376 5 L1354 -73Z"/><path d="M500 210 L1325 -149 L1290 -221Z"/><path d="M500 210 L1248 -291 L1200 -356Z"/><path d="M500 210 L1146 -417 L1087 -472Z"/><path d="M500 210 L1024 -522 L956 -566Z"/><path d="M500 210 L884 -604 L809 -635Z"/><path d="M500 210 L732 -660 L653 -677Z"/><path d="M500 210 L573 -687 L492 -690Z"/><path d="M500 210 L411 -686 L331 -674Z"/><path d="M500 210 L252 -655 L175 -629Z"/><path d="M500 210 L101 -597 L30 -558Z"/><path d="M500 210 L-37 -512 L-100 -461Z"/><path d="M500 210 L-158 -405 L-210 -343Z"/><path d="M500 210 L-257 -277 L-298 -207Z"/><path d="M500 210 L-332 -133 L-359 -57Z"/><path d="M500 210 L-380 21 L-393 101Z"/></g><g fill="none" stroke="#201c13" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 80 l20 32 h-8 l17 38 h-56 l17 -38 h-8Z" fill="#b9b295" stroke="none"/><path d="M66 54 l27 43 h-12 l23 53 h-77 l23 -53 h-12Z" fill="#b9b295" stroke="none"/><path d="M118 86 l18 29 h-8 l15 35 h-51 l15 -35 h-8Z" fill="#b9b295" stroke="none"/><path d="M890 76 l21 33 h-9 l18 41 h-59 l18 -41 h-9Z" fill="#b9b295" stroke="none"/><path d="M938 50 l28 45 h-12 l24 55 h-80 l24 -55 h-12Z" fill="#b9b295" stroke="none"/><path d="M985 84 l18 30 h-8 l16 36 h-53 l16 -36 h-8Z" fill="#b9b295" stroke="none"/><path d="M480 90 l17 27 h-7 l14 33 h-48 l14 -33 h-7Z" fill="#b9b295" stroke="none"/><path d="M520 72 l22 35 h-9 l19 43 h-62 l19 -43 h-9Z" fill="#b9b295" stroke="none"/><path d="M700 88 l17 28 h-7 l15 34 h-50 l15 -34 h-7Z" fill="#b9b295" stroke="none"/><path d="M330 84 l18 30 h-8 l16 36 h-53 l16 -36 h-8Z" fill="#b9b295" stroke="none"/><g stroke="#8d8468" stroke-width="2"><rect x="150" y="92" width="96" height="104" fill="#d9d0b4"/><path d="M146 92 h104 v-8 h-104Z" fill="#d9d0b4"/><path d="M162 126 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M192 126 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M222 126 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M154 142 h88 l6 18 h-100Z" fill="#d8bf80"/><rect x="252" y="108" width="70" height="88" fill="#d9d0b4"/><path d="M248 108 h78 v-8 h-78Z" fill="#d9d0b4"/><path d="M264 142 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M294 142 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M256 158 h62 l6 18 h-74Z" fill="#c9a28c"/><rect x="328" y="74" width="104" height="122" fill="#d9d0b4"/><path d="M324 74 h112 v-8 h-112Z" fill="#d9d0b4"/><path d="M340 108 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M370 108 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M400 108 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M332 124 h96 l6 18 h-108Z" fill="#d8bf80"/><rect x="440" y="104" width="72" height="92" fill="#d9d0b4"/><path d="M436 104 h80 v-8 h-80Z" fill="#d9d0b4"/><path d="M452 138 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M482 138 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M444 154 h64 l6 18 h-76Z" fill="#c9a28c"/><rect x="518" y="84" width="98" height="112" fill="#d9d0b4"/><path d="M514 84 h106 v-8 h-106Z" fill="#d9d0b4"/><path d="M530 118 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M560 118 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M590 118 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M522 134 h90 l6 18 h-102Z" fill="#d8bf80"/><rect x="622" y="110" width="74" height="86" fill="#d9d0b4"/><path d="M618 110 h82 v-8 h-82Z" fill="#d9d0b4"/><path d="M634 144 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M664 144 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M626 160 h66 l6 18 h-78Z" fill="#c9a28c"/><rect x="702" y="78" width="106" height="118" fill="#d9d0b4"/><path d="M698 78 h114 v-8 h-114Z" fill="#d9d0b4"/><path d="M714 112 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M744 112 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M774 112 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M706 128 h98 l6 18 h-110Z" fill="#d8bf80"/><rect x="814" y="102" width="74" height="94" fill="#d9d0b4"/><path d="M810 102 h82 v-8 h-82Z" fill="#d9d0b4"/><path d="M826 136 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M856 136 v-14 q6 -9 12 0 v14Z" fill="#efe7cf"/><path d="M818 152 h66 l6 18 h-78Z" fill="#c9a28c"/></g><path d="M0 196 H1000 V236 H0Z" fill="#cfc4a2" stroke="none"/><path d="M0 196 H1000" stroke-width="2.5"/><path d="M30 224 h50 M190 226 h40 M330 222 h60 M480 227 h44 M620 223 h56 M770 227 h40 M900 223 h50" stroke="#a89c78" stroke-width="2.5"/><path d="M118 16 Q500 62 882 16 L882 44 Q500 90 118 44Z" fill="#a63c22"/><path id="gbn" d="M130 39 Q500 84 870 39" stroke="none"/><text fill="#fbf8ee" stroke="none" style="font:900 23px Besley,Georgia,serif;letter-spacing:.17em"><textPath href="#gbn" startOffset="50%" text-anchor="middle">BELLY UP, NEVADA CITY</textPath></text><g class="mk" style="animation-delay:-0.0s"><g transform="translate(78 204) scale(0.86) translate(-78 -204)"><path d="M68 168 Q65.0 188.0 53 201" stroke-width="4.5"/><path d="M46 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M88 168 Q91.0 188.0 103 201" stroke-width="4.5"/><path d="M96 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M46 132 Q22 130 26 104" stroke-width="4.5"/><circle cx="26" cy="104" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M23 101v5M28 101v5" stroke-width="1.6"/><path d="M110 132 Q130 140 124 162" stroke-width="4.5"/><circle cx="124" cy="162" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M121 159v5M126 159v5" stroke-width="1.6"/><path d="M110 108 q30 -2 26 26 q-4 24 -27 20" stroke-width="8"/><path d="M110 108 q30 -2 26 26 q-4 24 -27 20" stroke="#fbf8ee" stroke-width="3"/><path d="M44 96 H112 L109 172 H47Z" fill="#eeb63c"/><path d="M56 152 v12 M78 154 v12 M100 152 v12" stroke="#b97f1e"/><path d="M40 100 q-8 -20 12 -20 q4 -16 22 -10 q12 -12 24 0 q20 -4 18 14 q8 10 -4 18 q-6 14 -14 0 q-10 8 -18 0 q-10 14 -20 0 q-12 8 -20 -2Z" fill="#fbf8ee"/><ellipse cx="70.875" cy="120" rx="6.0" ry="9.4" fill="#fbf8ee" stroke-width="2.5"/><path d="M70.875 121 L75.5 114.4 A4.7 7.1 0 1 1 71.6 113.1 Z" fill="#201c13" stroke="none"/><ellipse cx="85.125" cy="120" rx="6.0" ry="9.4" fill="#fbf8ee" stroke-width="2.5"/><path d="M85.125 121 L89.8 114.4 A4.7 7.1 0 1 1 85.9 113.1 Z" fill="#201c13" stroke="none"/><path d="M66.8 132.0 Q78 144.8 89.2 132.0 Z" fill="#a63c22" stroke-width="2.5"/></g></g><g class="mk" style="animation-delay:-0.37s"><g transform="translate(214 204) scale(0.86) translate(-214 -204)"><path d="M204 176 Q201.0 192.0 189 201" stroke-width="4.5"/><path d="M182 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M224 176 Q227.0 192.0 239 201" stroke-width="4.5"/><path d="M232 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M238 134 Q262 132 258 106" stroke-width="4.5"/><circle cx="258" cy="106" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M255 103v5M260 103v5" stroke-width="1.6"/><path d="M190 134 Q170 142 176 164" stroke-width="4.5"/><circle cx="176" cy="164" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M173 161v5M178 161v5" stroke-width="1.6"/><path d="M205 62 h18 v26 q17 10 17 28 v60 q0 6 -6 6 h-40 q-6 0 -6 -6 v-60 q0 -18 17 -28Z" fill="#4c6540"/><path d="M204 62 h20 v18 h-20Z" fill="#a63c22"/><path d="M204 56 h20 v7 h-20Z" fill="#c98f4e"/><path d="M188 116 h52 v42 h-52Z" fill="#fbf8ee"/><ellipse cx="207.825" cy="128" rx="5.2" ry="8.1" fill="#fbf8ee" stroke-width="2.5"/><path d="M207.825 129 L211.9 123.1 A4.0 6.2 0 1 1 208.5 122.0 Z" fill="#201c13" stroke="none"/><ellipse cx="220.175" cy="128" rx="5.2" ry="8.1" fill="#fbf8ee" stroke-width="2.5"/><path d="M220.175 129 L224.2 123.1 A4.0 6.2 0 1 1 220.8 122.0 Z" fill="#201c13" stroke="none"/><path d="M204.2 138.4 Q214 149.4 223.8 138.4 Z" fill="#a63c22" stroke-width="2.5"/></g></g><g class="mk" style="animation-delay:-0.74s"><g transform="translate(356 204) scale(0.86) translate(-356 -204)"><path d="M353 170 Q349.0 189.0 333 201" stroke-width="4.5"/><path d="M326 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M359 170 Q363.0 189.0 379 201" stroke-width="4.5"/><path d="M372 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M322 118 Q296 122 296 96" stroke-width="4.5"/><circle cx="296" cy="96" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M293 93v5M298 93v5" stroke-width="1.6"/><path d="M390 118 Q414 126 410 150" stroke-width="4.5"/><circle cx="410" cy="150" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M407 147v5M412 147v5" stroke-width="1.6"/><path d="M302 88 H410 L356 158Z" fill="#fbf8ee"/><path d="M314 100 H398 L356 154Z" fill="#c9d8a8" stroke="none"/><path d="M302 88 H410 L356 158Z"/><path d="M356 156 V174 M340 175 h32" stroke-width="5"/><path d="M366 100 L398 62" stroke-width="3" stroke="#7a4b2a"/><circle cx="392" cy="70" r="9" fill="#6f8a52"/><circle cx="395" cy="68" r="3" fill="#a63c22" stroke-width="1.8"/><ellipse cx="347.35" cy="106" rx="5.6" ry="8.8" fill="#fbf8ee" stroke-width="2.5"/><path d="M347.35 107 L351.7 100.8 A4.3 6.6 0 1 1 348.1 99.6 Z" fill="#201c13" stroke="none"/><ellipse cx="360.65" cy="106" rx="5.6" ry="8.8" fill="#fbf8ee" stroke-width="2.5"/><path d="M360.65 107 L365.0 100.8 A4.3 6.6 0 1 1 361.3 99.6 Z" fill="#201c13" stroke="none"/><path d="M343.5 117.2 Q354 129.1 364.5 117.2 Z" fill="#a63c22" stroke-width="2.5"/></g></g><g class="mk" style="animation-delay:-1.11s"><g transform="translate(500 204) scale(0.86) translate(-500 -204)"><path d="M490 168 Q486.4 188.0 472 201" stroke-width="4.5"/><path d="M465 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M510 168 Q513.6 188.0 528 201" stroke-width="4.5"/><path d="M521 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M458 134 Q434 132 438 106" stroke-width="4.5"/><circle cx="438" cy="106" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M435 103v5M440 103v5" stroke-width="1.6"/><path d="M542 134 Q562 142 556 164" stroke-width="4.5"/><circle cx="556" cy="164" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M553 161v5M558 161v5" stroke-width="1.6"/><path d="M466 84 H534 Q556 128 534 172 H466 Q444 128 466 84Z" fill="#c98f4e"/><path d="M484 84 Q474 128 484 172 M516 84 Q526 128 516 172" stroke="#8d5c2c" stroke-width="2.2"/><path d="M459 98 Q500 106 541 98 l3 10 Q500 116 456 108Z M456 148 Q500 156 544 148 l-4 11 Q500 167 460 159Z" fill="#b8b6ad"/><ellipse cx="492.875" cy="122" rx="6.0" ry="9.4" fill="#fbf8ee" stroke-width="2.5"/><path d="M492.875 123 L497.5 116.4 A4.7 7.1 0 1 1 493.6 115.1 Z" fill="#201c13" stroke="none"/><ellipse cx="507.125" cy="122" rx="6.0" ry="9.4" fill="#fbf8ee" stroke-width="2.5"/><path d="M507.125 123 L511.8 116.4 A4.7 7.1 0 1 1 507.9 115.1 Z" fill="#201c13" stroke="none"/><path d="M488.8 134.0 Q500 146.8 511.2 134.0 Z" fill="#a63c22" stroke-width="2.5"/></g></g><g class="mk" style="animation-delay:-1.48s"><g transform="translate(644 204) scale(0.86) translate(-644 -204)"><path d="M634 172 Q631.0 190.0 619 201" stroke-width="4.5"/><path d="M612 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M654 172 Q657.0 190.0 669 201" stroke-width="4.5"/><path d="M662 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M678 140 Q702 138 698 112" stroke-width="4.5"/><circle cx="698" cy="112" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M695 109v5M700 109v5" stroke-width="1.6"/><path d="M610 140 Q590 148 596 170" stroke-width="4.5"/><circle cx="596" cy="170" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M593 167v5M598 167v5" stroke-width="1.6"/><path d="M630 88 q-26 -6 -22 16 q2 12 16 10" stroke-width="6"/><path d="M633 76 h22 v14 q28 12 28 46 v26 q0 12 -12 12 h-54 q-12 0 -12 -12 v-26 q0 -34 28 -46Z" fill="#d8c6a0"/><path d="M633 76 h22 v14 h0 q10 5 17 14 h-56 q7 -9 17 -14Z" fill="#7a4b2a"/><path d="M636 66 h16 v10 h-16Z" fill="#c98f4e"/><path d="M621 156 l8 11 m0 -11 l-8 11 M640 156 l8 11 m0 -11 l-8 11 M659 156 l8 11 m0 -11 l-8 11" stroke-width="3"/><ellipse cx="637.35" cy="122" rx="5.6" ry="8.8" fill="#fbf8ee" stroke-width="2.5"/><path d="M637.35 123 L641.7 116.8 A4.3 6.6 0 1 1 638.1 115.6 Z" fill="#201c13" stroke="none"/><ellipse cx="650.65" cy="122" rx="5.6" ry="8.8" fill="#fbf8ee" stroke-width="2.5"/><path d="M650.65 123 L655.0 116.8 A4.3 6.6 0 1 1 651.4 115.6 Z" fill="#201c13" stroke="none"/><path d="M633.5 133.2 Q644 145.1 654.5 133.2 Z" fill="#a63c22" stroke-width="2.5"/></g></g><g class="mk" style="animation-delay:-1.85s"><g transform="translate(786 204) scale(0.86) translate(-786 -204)"><path d="M776 174 Q773.0 191.0 761 201" stroke-width="4.5"/><path d="M754 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M796 174 Q799.0 191.0 811 201" stroke-width="4.5"/><path d="M804 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M758 132 Q734 130 738 104" stroke-width="4.5"/><circle cx="738" cy="104" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M735 101v5M740 101v5" stroke-width="1.6"/><path d="M814 132 Q834 140 828 162" stroke-width="4.5"/><circle cx="828" cy="162" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M825 159v5M830 159v5" stroke-width="1.6"/><path d="M786 78 q-4 -16 10 -20" stroke-width="4"/><path d="M792 62 q18 -14 30 2 q-16 12 -30 -2Z" fill="#6f8a52"/><path d="M765.2 150 q8.4 -8 16.8 0 q0 18 -8.4 26 q-8.4 -8 -8.4 -26Z" fill="#6f8a52" stroke-width="2.5"/><path d="M790.0 150 q8.4 -8 16.8 0 q0 18 -8.4 26 q-8.4 -8 -8.4 -26Z" fill="#8fae63" stroke-width="2.5"/><path d="M777.6 150 q8.4 -8 16.8 0 q0 18 -8.4 26 q-8.4 -8 -8.4 -26Z" fill="#6f8a52" stroke-width="2.5"/><path d="M754.8 134 q12.6 -8 25.2 0 q0 18 -12.6 26 q-12.6 -8 -12.6 -26Z" fill="#6f8a52" stroke-width="2.5"/><path d="M792.0 134 q12.6 -8 25.2 0 q0 18 -12.6 26 q-12.6 -8 -12.6 -26Z" fill="#8fae63" stroke-width="2.5"/><path d="M773.4 134 q12.6 -8 25.2 0 q0 18 -12.6 26 q-12.6 -8 -12.6 -26Z" fill="#6f8a52" stroke-width="2.5"/><path d="M748.6 116 q15.1 -8 30.2 0 q0 18 -15.1 26 q-15.1 -8 -15.1 -26Z" fill="#6f8a52" stroke-width="2.5"/><path d="M793.2 116 q15.1 -8 30.2 0 q0 18 -15.1 26 q-15.1 -8 -15.1 -26Z" fill="#8fae63" stroke-width="2.5"/><path d="M770.9 116 q15.1 -8 30.2 0 q0 18 -15.1 26 q-15.1 -8 -15.1 -26Z" fill="#6f8a52" stroke-width="2.5"/><path d="M748.6 96 q15.1 -8 30.2 0 q0 18 -15.1 26 q-15.1 -8 -15.1 -26Z" fill="#6f8a52" stroke-width="2.5"/><path d="M793.2 96 q15.1 -8 30.2 0 q0 18 -15.1 26 q-15.1 -8 -15.1 -26Z" fill="#8fae63" stroke-width="2.5"/><path d="M770.9 96 q15.1 -8 30.2 0 q0 18 -15.1 26 q-15.1 -8 -15.1 -26Z" fill="#6f8a52" stroke-width="2.5"/><path d="M756.9 78 q11.8 -8 23.5 0 q0 18 -11.8 26 q-11.8 -8 -11.8 -26Z" fill="#6f8a52" stroke-width="2.5"/><path d="M791.6 78 q11.8 -8 23.5 0 q0 18 -11.8 26 q-11.8 -8 -11.8 -26Z" fill="#8fae63" stroke-width="2.5"/><path d="M774.2 78 q11.8 -8 23.5 0 q0 18 -11.8 26 q-11.8 -8 -11.8 -26Z" fill="#6f8a52" stroke-width="2.5"/><ellipse cx="786" cy="124" rx="22" ry="19" fill="#a9c47c" stroke="none"/><ellipse cx="779.825" cy="119" rx="5.2" ry="8.1" fill="#fbf8ee" stroke-width="2.5"/><path d="M779.825 120 L783.9 114.1 A4.0 6.2 0 1 1 780.5 113.0 Z" fill="#201c13" stroke="none"/><ellipse cx="792.175" cy="119" rx="5.2" ry="8.1" fill="#fbf8ee" stroke-width="2.5"/><path d="M792.175 120 L796.2 114.1 A4.0 6.2 0 1 1 792.8 113.0 Z" fill="#201c13" stroke="none"/><path d="M776.2 129.4 Q786 140.4 795.8 129.4 Z" fill="#a63c22" stroke-width="2.5"/></g></g><g class="mk" style="animation-delay:-2.22s"><g transform="translate(922 204) scale(0.86) translate(-922 -204)"><path d="M912 164 Q909.0 186.0 897 201" stroke-width="4.5"/><path d="M890 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M932 164 Q935.0 186.0 947 201" stroke-width="4.5"/><path d="M940 208 q0 -13 11 -12 q15 1 16 12 Z" fill="#201c13"/><path d="M962 134 Q986 132 982 106" stroke-width="4.5"/><circle cx="982" cy="106" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M979 103v5M984 103v5" stroke-width="1.6"/><path d="M882 134 Q862 142 868 164" stroke-width="4.5"/><circle cx="868" cy="164" r="8" fill="#fbf8ee" stroke-width="2.5"/><path d="M865 161v5M870 161v5" stroke-width="1.6"/><circle cx="922" cy="128" r="44" fill="#6f8a52"/><circle cx="922" cy="128" r="36" fill="#dfe8b4" stroke-width="2.2"/><path d="M929.4 131.0 L952.9 130.8 A31 31 0 0 1 945.9 147.7Z" fill="#a9c566" stroke="none"/><path d="M925.1 135.4 L941.9 151.8 A31 31 0 0 1 925.0 158.9Z" fill="#a9c566" stroke="none"/><path d="M919.0 135.4 L919.2 158.9 A31 31 0 0 1 902.3 151.9Z" fill="#a9c566" stroke="none"/><path d="M914.6 131.1 L898.2 147.9 A31 31 0 0 1 891.1 131.0Z" fill="#a9c566" stroke="none"/><path d="M914.6 125.0 L891.1 125.2 A31 31 0 0 1 898.1 108.3Z" fill="#a9c566" stroke="none"/><path d="M918.9 120.6 L902.1 104.2 A31 31 0 0 1 919.0 97.1Z" fill="#a9c566" stroke="none"/><path d="M925.0 120.6 L924.8 97.1 A31 31 0 0 1 941.7 104.1Z" fill="#a9c566" stroke="none"/><path d="M929.4 124.9 L945.8 108.1 A31 31 0 0 1 952.9 125.0Z" fill="#a9c566" stroke="none"/><ellipse cx="922" cy="128" rx="21" ry="20" fill="#dfe8b4" stroke="none"/><path d="M892 90 q30 12 60 0 q-8 -6 -14 -6 q-2 -20 -16 -20 q-14 0 -16 20 q-8 0 -14 6Z" fill="#201c13"/><path d="M907 82 q15 6 30 0" stroke="#a63c22" stroke-width="4"/><ellipse cx="915.35" cy="122" rx="5.6" ry="8.8" fill="#fbf8ee" stroke-width="2.5"/><path d="M915.35 123 L919.7 116.8 A4.3 6.6 0 1 1 916.1 115.6 Z" fill="#201c13" stroke="none"/><ellipse cx="928.65" cy="122" rx="5.6" ry="8.8" fill="#fbf8ee" stroke-width="2.5"/><path d="M928.65 123 L933.0 116.8 A4.3 6.6 0 1 1 929.4 115.6 Z" fill="#201c13" stroke="none"/><path d="M911.5 133.2 Q922 145.1 932.5 133.2 Z" fill="#a63c22" stroke-width="2.5"/></g></g></g></svg>
+<a class="back" href="visitor.html">◂ Back to the Visitor Guide</a>
 
-<a class="back" href="./">◂ Back to Today's Paper</a>
-
-<p class="lede">Most of Nevada City's bars sit within a short walk of Broad Street, so park the car once and leave it. Hours are as each place posts them; call ahead, because foothill hours shift with the season.</p>
-<p class="eff">Last checked October 28, 2026; The River Downtown and Friar Tuck&#x27;s, December 28</p>
-<p class="eff">Hungry, too? <a href="eat.html">Where to Eat in Nevada City</a> shows who is cooking today.</p>
+<p class="lede">17 places to wet your whistle, most of them a short walk from Broad Street, so park the car once and leave it. Tell us when you&#8217;re thirsty and we&#8217;ll show who&#8217;s pouring.</p>
+<p class="eff">Last checked December 28, 2026; Mine Shaft, The Fern, Golden Era, Unit J and the wine rooms, October 28</p>
 
 <section>
-  <h2 class="kicker" id="saloons"><span class="label">Saloons &amp; Late Bars</span></h2>
+  <h2 class="kicker"><span class="label">Before You Order</span></h2>
+  <div class="quick"><a href="eat.html"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-plate"/></svg><span>Hungry, too?<small>Where to Eat shows who is cooking today</small></span></a><a href="visitor.html#after-dark"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-music"/></svg><span>Out for the night?<small>After Dark, in the Visitor Guide</small></span></a><a href="stay.html"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-key"/></svg><span>Not driving home?<small>Good. See Where to Stay</small></span></a><a href="#history"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-book"/></svg><span>Saloon history<small>About thirty saloons in 1855</small></span></a></div>
+</section>
+
+<div class="filt" id="filt" role="search" aria-label="Find a bar" hidden>
+  <div class="f-row" role="group" aria-label="When"><span class="f-k" aria-hidden="true">When</span><span class="f-c"><button type="button" class="chip" aria-pressed="false" data-g="w" data-v="open">Open right now</button><button type="button" class="chip" aria-pressed="false" data-g="w" data-v="today">Open today</button></span></div><div class="f-row" role="group" aria-label="Pour"><span class="f-k" aria-hidden="true">Pour</span><span class="f-c"><button type="button" class="chip" aria-pressed="false" data-g="c" data-v="saloons">Saloons</button><button type="button" class="chip" aria-pressed="false" data-g="c" data-v="cocktail">Cocktails</button><button type="button" class="chip" aria-pressed="false" data-g="c" data-v="brewpubs">Beer &amp; taps</button><button type="button" class="chip" aria-pressed="false" data-g="c" data-v="wine">Wine</button><button type="button" class="chip" aria-pressed="false" data-g="c" data-v="out">Roadhouse</button><button type="button" class="chip" aria-pressed="false" data-g="c" data-v="members">Members only</button></span></div><div class="f-row" role="group" aria-label="Where"><span class="f-k" aria-hidden="true">Where</span><span class="f-c"><button type="button" class="chip" aria-pressed="false" data-g="a" data-v="downtown">Downtown</button><button type="button" class="chip" aria-pressed="false" data-g="a" data-v="sevenhills">Seven Hills</button><button type="button" class="chip" aria-pressed="false" data-g="a" data-v="out">Farther Out</button></span></div><div class="f-row" role="group" aria-label="Must have"><span class="f-k" aria-hidden="true">Must have</span><span class="f-c"><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="music">Live music</button><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="patio">Patio</button><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="food">Food</button><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="dog">Dog-friendly</button><button type="button" class="chip" aria-pressed="false" data-g="x" data-v="late">Open late</button></span></div>
+  <div class="f-row"><label class="f-k" for="q">Search</label><input id="q" type="search" autocomplete="off" placeholder="Whiskey, karaoke, patio…"></div>
+</div>
+<div class="bar" id="bar" hidden>
+  <p id="count" role="status" aria-live="polite" data-one="bar" data-many="bars"></p>
+  <button type="button" id="pick">Pick for me</button>
+  <button type="button" id="clear" hidden>Clear all</button>
+</div>
+<p class="none" id="none" hidden>Dry as a creek in August. Drop a filter and try again.</p>
+
+<section class="cat" id="saloons">
+  <h2 class="kicker"><span class="label"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-mug"/></svg>Saloons &amp; Late Bars</span></h2>
   <p class="grp-dek">Where the night runs long, some of it past 1 AM.</p>
-<ul class="drinks">
-  <li>
-    <div class="d-head"><span class="d-name">Crazy Horse Saloon &amp; Grill</span><span class="d-addr">230 Commercial St.</span></div>
+<ul class="ents">
+  <li class="ent" id="crazy-horse" data-c="saloons" data-a="downtown" data-h='{"w":[[[720,1440]],[[720,1440]],[[720,1440]],[[720,1440]],[[720,1440]],[[720,1560]],[[600,1560]]]}' data-x="music food late">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-mug"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name">Crazy Horse Saloon &amp; Grill</span></h3>
+    <p class="adr"><span class="d-addr">230 Commercial St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Crazy+Horse+Saloon+Grill+230+Commercial+St+Nevada+City+CA" aria-label="Map to Crazy Horse Saloon &amp; Grill">Map</a></p>
+    <p class="now st" hidden></p>
     <p class="d-hours">Mon-Fri noon-midnight · Sat noon-2 AM · Sun 10 AM-2 AM</p>
-    <p class="d-note">Pub grub in a 19th-century building, full bar, live bands and the game on. The publisher vouches for the wings and the tater tots. <span class="d-src">Source: Google listing.</span></p>
+    <p class="d-note">Pub grub in a 19th-century building, full bar, live bands and the game on. The publisher vouches for the wings and the tater tots.</p>
+    <p class="tags">Live music · Food · Open to midnight or later</p>
+    <p class="d-src">Source: Google listing.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">Mine Shaft Saloon</span><span class="d-addr">222 Broad St.</span></div>
-    <p class="d-hours">Mon-Thu 7 AM-1 AM · Fri-Sat 7 AM-1:30 AM · Sun 10 AM-1 AM · (530) 265-6310</p>
-    <p class="d-note">The publisher calls it the best dive bar in town: small, no-frills, with a patio and a reputation for strong, cheap drinks. Same owners as Fred&#x27;s Chinese next door, and you can eat Fred&#x27;s right at the bar. <span class="d-src">Source: <a href="https://localwiki.org/nevada-county/Mineshaft">Google listing, the publisher, and the Nevada County LocalWiki</a>.</span></p>
+  <li class="ent" id="mine-shaft" data-c="saloons" data-a="downtown" data-h='{"w":[[[420,1500]],[[420,1500]],[[420,1500]],[[420,1500]],[[420,1530]],[[420,1530]],[[600,1500]]]}' data-x="patio food late">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-whiskey"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name">Mine Shaft Saloon</span></h3>
+    <p class="adr"><span class="d-addr">222 Broad St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Mine+Shaft+Saloon+222+Broad+St+Nevada+City+CA" aria-label="Map to Mine Shaft Saloon">Map</a> · <a class="tel" href="tel:+15302656310">(530) 265-6310</a></p>
+    <p class="now st" hidden></p>
+    <p class="d-hours">Mon-Thu 7 AM-1 AM · Fri-Sat 7 AM-1:30 AM · Sun 10 AM-1 AM</p>
+    <p class="d-note">The publisher calls it the best dive bar in town: small, no-frills, with a patio and a reputation for strong, cheap drinks. Same owners as Fred&#x27;s Chinese next door, and you can eat Fred&#x27;s right at the bar.</p>
+    <p class="tags">Patio or outdoor seats · Food · Open to midnight or later</p>
+    <p class="d-src">Source: <a href="https://localwiki.org/nevada-county/Mineshaft">Google listing, the publisher, and the Nevada County LocalWiki</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">The Fern</span><span class="d-addr">235 Commercial St.</span></div>
-    <p class="d-hours">Mon &amp; Wed 4 PM-2 AM · Tue 4:30 PM-2 AM · Thu-Sun 3 PM-2 AM · (530) 817-9919</p>
-    <p class="d-note">Late-night cocktail bar in the old Cooper&#x27;s space, with outdoor seating and live music; shows and DJ nights usually start at 9 PM on Fridays and Saturdays. <span class="d-src">Source: Google listing.</span></p>
+  <li class="ent" id="fern" data-c="saloons" data-a="downtown" data-h='{"w":[[[960,1560]],[[990,1560]],[[960,1560]],[[900,1560]],[[900,1560]],[[900,1560]],[[900,1560]]]}' data-x="music patio late">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-martini"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name">The Fern</span></h3>
+    <p class="adr"><span class="d-addr">235 Commercial St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=The+Fern+235+Commercial+St+Nevada+City+CA" aria-label="Map to The Fern">Map</a> · <a class="tel" href="tel:+15308179919">(530) 817-9919</a></p>
+    <p class="now st" hidden></p>
+    <p class="d-hours">Mon &amp; Wed 4 PM-2 AM · Tue 4:30 PM-2 AM · Thu-Sun 3 PM-2 AM</p>
+    <p class="d-note">Late-night cocktail bar in the old Cooper&#x27;s space, with outdoor seating and live music; shows and DJ nights usually start at 9 PM on Fridays and Saturdays.</p>
+    <p class="tags">Live music · Patio or outdoor seats · Open to midnight or later</p>
+    <p class="d-src">Source: Google listing.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">Trailhead Tavern</span><span class="d-addr">315 Broad St.</span></div>
-    <p class="d-hours">Mon-Thu &amp; Sun 11 AM-midnight · Fri-Sat 11 AM-1 AM · Grand opening Nov. 13-14, 2026</p>
-    <p class="d-note">Amy and Jamie Barber&#x27;s mountain-town tavern in the old McGee&#x27;s space: eight TVs for the game, local craft beer, whiskey, and a bar menu, with trivia Tuesdays, karaoke Wednesdays, Jeopardy Thursdays, live acoustic music Fridays, a DJ Saturdays, and Music Bingo Sundays. <span class="d-src">Source: <a href="https://www.trailheadtavernnc.com/">trailheadtavernnc.com</a>; <a href="https://www.theunion.com/news/a-new-adventure-begins-on-broad-street-trailhead-tavern-celebrates-grand-opening-nov-13-14/article_340ec98a-abe3-4c1e-b530-7cd6cf385a8d.html">The Union</a>.</span></p>
+  <li class="ent" id="trailhead-tavern" data-c="saloons" data-a="downtown" data-h='{"w":[[[660,1440]],[[660,1440]],[[660,1440]],[[660,1440]],[[660,1500]],[[660,1500]],[[660,1440]]],"s":{"2026-12-31":[[660,1500]],"2027-01-01":[[660,1500]]}}' data-x="music food late">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-mug"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://www.trailheadtavernnc.com/">Trailhead Tavern</a></span></h3>
+    <p class="adr"><span class="d-addr">315 Broad St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Trailhead+Tavern+315+Broad+St+Nevada+City+CA" aria-label="Map to Trailhead Tavern">Map</a> · <a class="tel" href="tel:+15305373458">(530) 537-3458</a></p>
+    <p class="now st" hidden></p>
+    <p class="d-hours">Mon-Thu &amp; Sun 11 AM-midnight · Fri-Sat 11 AM-1 AM</p>
+    <p class="d-note">Amy and Jamie Barber&#x27;s mountain-town tavern in the old McGee&#x27;s space: eight TVs for the game, local craft beer, whiskey, and a bar menu, with trivia Tuesdays, karaoke Wednesdays, Jeopardy Thursdays, live acoustic music Fridays, a DJ Saturdays, and Music Bingo Sundays.</p>
+    <p class="tags">Live music · Food · Open to midnight or later</p>
+    <p class="d-src">Source: <a href="https://www.trailheadtavernnc.com/">trailheadtavernnc.com</a>; <a href="https://www.theunion.com/news/a-new-adventure-begins-on-broad-street-trailhead-tavern-celebrates-grand-opening-nov-13-14/article_340ec98a-abe3-4c1e-b530-7cd6cf385a8d.html">The Union</a>.</p>
+    </div>
   </li>
 </ul>
 </section>
-<section>
-  <h2 class="kicker" id="cocktail"><span class="label">Cocktail Lounges &amp; Hotel Bars</span></h2>
+<section class="cat" id="cocktail">
+  <h2 class="kicker"><span class="label"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-martini"/></svg>Cocktail Lounges &amp; Hotel Bars</span></h2>
   <p class="grp-dek">Stirred, not shaken, under old ceilings.</p>
-<ul class="drinks">
-  <li>
-    <div class="d-head"><span class="d-name">Golden Era</span><span class="d-addr">309 Broad St.</span></div>
-    <p class="d-hours">Wed 4-10 PM · Thu 4-11 PM · Fri-Sat 4 PM-midnight · Sun from 4 PM · Mon-Tue closed · (530) 264-7048</p>
-    <p class="d-note">Saloon-style cocktail lounge in the old Cirino&#x27;s building: a golden ceiling, a piano, an 1890s back bar, house-made syrups and bitters, and live music most weekends. No reservations; outside food is welcome. <span class="d-src">Source: <a href="https://www.goldeneralounge.com">goldeneralounge.com</a>.</span></p>
+<ul class="ents">
+  <li class="ent" id="golden-era" data-c="cocktail" data-a="downtown" data-h='{"w":[[],[],[[960,1320]],[[960,1380]],[[960,1440]],[[960,1440]],[[960,1260]]]}' data-x="music late">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-music"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://www.goldeneralounge.com">Golden Era</a></span></h3>
+    <p class="adr"><span class="d-addr">309 Broad St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Golden+Era+309+Broad+St+Nevada+City+CA" aria-label="Map to Golden Era">Map</a> · <a class="tel" href="tel:+15302647048">(530) 264-7048</a></p>
+    <p class="now st" hidden></p>
+    <p class="d-hours">Wed 4-10 PM · Thu 4-11 PM · Fri-Sat 4 PM-midnight · Sun from 4 PM · Mon-Tue closed</p>
+    <p class="d-note">Saloon-style cocktail lounge in the old Cirino&#x27;s building: a golden ceiling, a piano, an 1890s back bar, house-made syrups and bitters, and live music most weekends. No reservations; outside food is welcome.</p>
+    <p class="tags">Live music · Open to midnight or later</p>
+    <p class="d-src">Source: <a href="https://www.goldeneralounge.com">goldeneralounge.com</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">The National Bar</span><span class="d-addr">211 Broad St., National Exchange Hotel</span></div>
+  <li class="ent" id="national-bar" data-c="cocktail" data-a="downtown" data-h='{"w":[[[720,1320]],[[720,1320]],[[720,1320]],[[720,1320]],[[720,1380]],[[540,1380]],[[540,1320]]]}' data-x="food">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-whiskey"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://thenationalexchangehotel.com/dining/national-bar/">The National Bar</a></span></h3>
+    <p class="adr"><span class="d-addr">211 Broad St., National Exchange Hotel</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=The+National+Bar+211+Broad+St+National+Exchange+Hotel+Nevada+City+CA" aria-label="Map to The National Bar">Map</a> · <a class="tel" href="tel:+15303627605">(530) 362-7605</a></p>
+    <p class="now st" hidden></p>
     <p class="d-hours">Mon-Thu noon-10 PM · Fri noon-11 PM · Sat 9 AM-11 PM · Sun 9 AM-10 PM</p>
-    <p class="d-note">The hotel&#x27;s historic, dark-paneled tavern, which calls itself &quot;a Legendary Haunt&quot;: draft and bottled beer, wine, classic and craft cocktails, small bites. <span class="d-src">Source: <a href="https://thenationalexchangehotel.com/dining/national-bar/">thenationalexchangehotel.com</a>.</span></p>
+    <p class="d-note">The hotel&#x27;s historic, dark-paneled tavern, which calls itself &quot;a Legendary Haunt&quot;: draft and bottled beer, wine, classic and craft cocktails, small bites.</p>
+    <p class="tags">Food</p>
+    <p class="d-src">Source: <a href="https://thenationalexchangehotel.com/dining/national-bar/">thenationalexchangehotel.com</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">The River Downtown</span><span class="d-addr">232 Commercial St.</span></div>
+  <li class="ent" id="river-downtown" data-c="cocktail" data-a="downtown" data-h='{"w":[[[960,1200]],[],[[960,1260]],[[960,1200]],[[960,1260]],[[960,1260]],[[690,1200]]],"s":{"2026-12-31":[[960,1260]],"2027-01-01":[]}}' data-x="patio food">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-martini"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://www.theriverdowntown.com/">The River Downtown</a></span></h3>
+    <p class="adr"><span class="d-addr">232 Commercial St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=The+River+Downtown+232+Commercial+St+Nevada+City+CA" aria-label="Map to The River Downtown">Map</a> · <a class="tel" href="tel:+15302730000">(530) 273-0000</a></p>
+    <p class="now st" hidden></p>
     <p class="d-hours">Mon &amp; Thu 4-8 PM · Wed, Fri-Sat 4-9 PM · Sun 11:30 AM-8 PM · Tue closed</p>
-    <p class="d-note">Family-owned, self-described &quot;neighborhood watering hole&quot;: cocktails, local craft drinks, shareable plates, a patio. <span class="d-src">Source: <a href="https://www.theriverdowntown.com/">theriverdowntown.com</a>.</span></p>
+    <p class="d-note">Family-owned, self-described &quot;neighborhood watering hole&quot;: cocktails, local craft drinks, shareable plates, a patio.</p>
+    <p class="tags">Patio or outdoor seats · Food</p>
+    <p class="d-src">Source: <a href="https://www.theriverdowntown.com/">theriverdowntown.com</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">Friar Tuck&#x27;s Restaurant &amp; Bar</span><span class="d-addr">111 N. Pine St.</span></div>
-    <p class="d-hours">Bar from 4 PM daily · Dinner Mon-Sat 5-9 PM · Sun 5-8:30 PM · (530) 265-9093</p>
-    <p class="d-note">Old-timey chophouse with a proper bar: cocktails, happy hour bites, live music, and fondue if you stay for dinner. <span class="d-src">Source: <a href="https://friartucks.com/pages/visit">friartucks.com</a>.</span></p>
+  <li class="ent" id="friar-tucks" data-c="cocktail" data-a="downtown" data-h='{"w":[[[960,1260]],[[960,1260]],[[960,1260]],[[960,1260]],[[960,1260]],[[960,1260]],[[960,1230]]]}' data-x="music food">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-martini"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://friartucks.com/pages/visit">Friar Tuck&#x27;s Restaurant &amp; Bar</a></span></h3>
+    <p class="adr"><span class="d-addr">111 N. Pine St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Friar+Tucks+Restaurant+Bar+111+N+Pine+St+Nevada+City+CA" aria-label="Map to Friar Tuck&#x27;s Restaurant &amp; Bar">Map</a> · <a class="tel" href="tel:+15302659093">(530) 265-9093</a></p>
+    <p class="now st" hidden></p>
+    <p class="d-hours">Bar from 4 PM daily · Dinner Mon-Sat 5-9 PM · Sun 5-8:30 PM</p>
+    <p class="d-note">Old-timey chophouse with a proper bar: cocktails, happy hour bites, live music, and fondue if you stay for dinner.</p>
+    <p class="tags">Live music · Food</p>
+    <p class="d-src">Source: <a href="https://friartucks.com/pages/visit">friartucks.com</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">Deer Creek Bar &amp; Grill</span><span class="d-addr">101 Broad St.</span></div>
-    <p class="d-hours">Daily 9 AM-9 PM · (530) 298-6778</p>
-    <p class="d-note">Casual bar and grill at the foot of Broad with a patio overlooking Deer Creek: cocktails, burgers and sandwiches, and breakfast from 9 AM. The old Lefty&#x27;s spot. <span class="d-src">Source: <a href="https://www.dcbargrill.com/">dcbargrill.com</a>.</span></p>
+  <li class="ent" id="deer-creek" data-c="cocktail" data-a="downtown" data-h='{"w":[[[540,1260]],[[540,1260]],[[540,1260]],[[540,1260]],[[540,1260]],[[540,1260]],[[540,1260]]]}' data-x="patio food">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-plate"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://www.dcbargrill.com/">Deer Creek Bar &amp; Grill</a></span></h3>
+    <p class="adr"><span class="d-addr">101 Broad St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Deer+Creek+Bar+Grill+101+Broad+St+Nevada+City+CA" aria-label="Map to Deer Creek Bar &amp; Grill">Map</a> · <a class="tel" href="tel:+15302986778">(530) 298-6778</a></p>
+    <p class="now st" hidden></p>
+    <p class="d-hours">Daily 9 AM-9 PM</p>
+    <p class="d-note">Casual bar and grill at the foot of Broad with a patio overlooking Deer Creek: cocktails, burgers and sandwiches, and breakfast from 9 AM. The old Lefty&#x27;s spot.</p>
+    <p class="tags">Patio or outdoor seats · Food</p>
+    <p class="d-src">Source: <a href="https://www.dcbargrill.com/">dcbargrill.com</a>.</p>
+    </div>
   </li>
 </ul>
 </section>
-<section>
-  <h2 class="kicker" id="brewpubs"><span class="label">Brewpubs &amp; Taprooms</span></h2>
+<section class="cat" id="brewpubs">
+  <h2 class="kicker"><span class="label"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-hop"/></svg>Brewpubs &amp; Taprooms</span></h2>
   <p class="grp-dek">Beer made here, or poured by the people who care.</p>
-<ul class="drinks">
-  <li>
-    <div class="d-head"><span class="d-name">Three Forks Bakery &amp; Brewing</span><span class="d-addr">211 Commercial St.</span></div>
+<ul class="ents">
+  <li class="ent" id="three-forks" data-c="brewpubs" data-a="downtown" data-h='{"w":[[[480,1260]],[],[[480,1260]],[[480,1260]],[[480,1320]],[[480,1320]],[[480,1260]]],"s":{"2026-12-31":[[480,1140]],"2027-01-01":[]}}' data-x="food">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-hop"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://www.threeforksnc.com">Three Forks Bakery &amp; Brewing</a></span></h3>
+    <p class="adr"><span class="d-addr">211 Commercial St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Three+Forks+Bakery+Brewing+211+Commercial+St+Nevada+City+CA" aria-label="Map to Three Forks Bakery &amp; Brewing">Map</a> · <a class="tel" href="tel:+15304708333">(530) 470-8333</a></p>
+    <p class="now st" hidden></p>
     <p class="d-hours">Sun, Mon, Wed, Thu 8 AM-9 PM · Fri-Sat 8 AM-10 PM · Tue closed (winter hours)</p>
-    <p class="d-note">House-brewed IPAs, lagers and seasonal ales with wood-fired sourdough pizza. Family-friendly. <span class="d-src">Source: <a href="https://www.threeforksnc.com">threeforksnc.com</a>.</span></p>
+    <p class="d-note">House-brewed IPAs, lagers and seasonal ales with wood-fired sourdough pizza. Family-friendly.</p>
+    <p class="tags">Food</p>
+    <p class="d-src">Source: <a href="https://www.threeforksnc.com">threeforksnc.com</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">Good Bones Biergarten</span><span class="d-addr">300 Spring St.</span></div>
-    <p class="d-hours">Mon-Sat 11 AM-8 PM · Sun 11 AM-7 PM · (530) 208-9776</p>
-    <p class="d-note">Now open: a beer garden pouring craft beer with German-inspired food and a dog-friendly patio, in the old BrewBilt Brewhaus space. <span class="d-src">Source: <a href="https://www.good-bones-nc.com/">good-bones-nc.com</a>.</span></p>
+  <li class="ent" id="good-bones" data-c="brewpubs" data-a="downtown" data-h='{"w":[[[660,1200]],[[660,1200]],[[660,1200]],[[660,1200]],[[660,1200]],[[660,1200]],[[660,1140]]],"s":{"2027-01-01":[[720,1200]]}}' data-x="patio food dog">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-mug"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://www.good-bones-nc.com/">Good Bones Biergarten</a></span></h3>
+    <p class="adr"><span class="d-addr">300 Spring St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Good+Bones+Biergarten+300+Spring+St+Nevada+City+CA" aria-label="Map to Good Bones Biergarten">Map</a> · <a class="tel" href="tel:+15302089776">(530) 208-9776</a></p>
+    <p class="now st" hidden></p>
+    <p class="d-hours">Mon-Sat 11 AM-8 PM · Sun 11 AM-7 PM</p>
+    <p class="d-note">A beer garden pouring craft beer with German-inspired food and a dog-friendly patio, in the old BrewBilt Brewhaus space.</p>
+    <p class="tags">Patio or outdoor seats · Food · Dog-friendly patio</p>
+    <p class="d-src">Source: <a href="https://www.good-bones-nc.com/">good-bones-nc.com</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">Jernigan&#x27;s Tap House &amp; Grill</span><span class="d-addr">123 Argall Way</span></div>
+  <li class="ent" id="jernigans" data-c="brewpubs" data-a="sevenhills" data-h='{"w":[[[900,1200]],[[690,1260]],[[690,1260]],[[690,1260]],[[690,1260]],[[690,1260]],[[690,1200]]]}' data-x="food">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-mug"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://jernigansgrill.com/">Jernigan&#x27;s Tap House &amp; Grill</a></span></h3>
+    <p class="adr"><span class="d-addr">123 Argall Way</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Jernigans+Tap+House+Grill+123+Argall+Way+Nevada+City+CA" aria-label="Map to Jernigan&#x27;s Tap House &amp; Grill">Map</a> · <a class="tel" href="tel:+15302656999">(530) 265-6999</a></p>
+    <p class="now st" hidden></p>
     <p class="d-hours">Mon 3-8 PM · Tue-Sat 11:30 AM-9 PM · Sun 11:30 AM-8 PM</p>
-    <p class="d-note">Taps and burgers out on Argall Way, a short drive from downtown. <span class="d-src">Source: <a href="https://jernigansgrill.com/">jernigansgrill.com</a>.</span></p>
+    <p class="d-note">Taps and burgers out on Argall Way, a short drive from downtown.</p>
+    <p class="tags">Food</p>
+    <p class="d-src">Source: <a href="https://jernigansgrill.com/">jernigansgrill.com</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">Northridge</span><span class="d-addr">773 Nevada St.</span></div>
-    <p class="d-hours">Mon-Thu 11 AM-8:30 PM · Fri 11-9 · Sat 11-8:30 · Sun 11-8 · Happy hour 2-4 PM</p>
-    <p class="d-note">Casual, family-style comfort food and fresh pizza, sports on the screens, and an afternoon happy hour. <span class="d-src">Source: <a href="https://www.northridgenevadacity.com/">northridgenevadacity.com</a>.</span></p>
+  <li class="ent" id="northridge" data-c="brewpubs" data-a="out" data-h='{"w":[[[660,1230]],[[660,1230]],[[660,1230]],[[660,1230]],[[660,1260]],[[660,1230]],[[660,1200]]]}' data-x="food">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-plate"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://www.northridgenevadacity.com/">Northridge</a></span></h3>
+    <p class="adr"><span class="d-addr">773 Nevada St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Northridge+773+Nevada+St+Nevada+City+CA" aria-label="Map to Northridge">Map</a></p>
+    <p class="now st" hidden></p>
+    <p class="d-hours">Mon-Thu &amp; Sat 11 AM-8:30 PM · Fri 11 AM-9 PM · Sun 11 AM-8 PM · Happy hour 2-4 PM</p>
+    <p class="d-note">Casual, family-style comfort food and fresh pizza, sports on the screens, and an afternoon happy hour.</p>
+    <p class="tags">Food</p>
+    <p class="d-src">Source: <a href="https://www.northridgenevadacity.com/">northridgenevadacity.com</a>.</p>
+    </div>
   </li>
 </ul>
 </section>
-<section>
-  <h2 class="kicker" id="wine"><span class="label">Wine Tasting Rooms</span></h2>
+<section class="cat" id="wine">
+  <h2 class="kicker"><span class="label"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-wine"/></svg>Wine Tasting Rooms</span></h2>
   <p class="grp-dek">Sierra Foothills wine, poured in town. Afternoons only.</p>
-<ul class="drinks">
-  <li>
-    <div class="d-head"><span class="d-name">Nevada City Winery</span><span class="d-addr">321 Spring St.</span></div>
+<ul class="ents">
+  <li class="ent" id="nc-winery" data-c="wine" data-a="downtown" data-h='{"w":[[[840,1080]],[[840,1080]],[[840,1080]],[[840,1140]],[[720,1140]],[[720,1140]],[[720,1080]]]}'>
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-barrel"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="http://www.ncwinery.com">Nevada City Winery</a></span></h3>
+    <p class="adr"><span class="d-addr">321 Spring St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Nevada+City+Winery+321+Spring+St+Nevada+City+CA" aria-label="Map to Nevada City Winery">Map</a></p>
+    <p class="now st" hidden></p>
     <p class="d-hours">Mon-Wed 2-6 PM · Thu 2-7 PM · Fri-Sat noon-7 PM · Sun noon-6 PM</p>
-    <p class="d-note">Downtown winery with a walk-in tasting bar; closed Sat., Nov. 14 for a private event. <span class="d-src">Source: <a href="http://www.ncwinery.com">ncwinery.com</a>.</span></p>
+    <p class="d-note">Downtown winery with a walk-in tasting bar.</p>
+    <p class="d-src">Source: <a href="http://www.ncwinery.com">ncwinery.com</a>.</p>
+    </div>
   </li>
-  <li>
-    <div class="d-head"><span class="d-name">Szabo Vineyards</span><span class="d-addr">316 Broad St.</span></div>
+  <li class="ent" id="szabo" data-c="wine" data-a="downtown" data-h='{"w":[[],[],[],[],[[840,1170]],[[780,1140]],[[780,1140]]]}'>
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-wine"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://www.szabovineyards.com/tastingroom">Szabo Vineyards</a></span></h3>
+    <p class="adr"><span class="d-addr">316 Broad St.</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Szabo+Vineyards+316+Broad+St+Nevada+City+CA" aria-label="Map to Szabo Vineyards">Map</a></p>
+    <p class="now st" hidden></p>
     <p class="d-hours">Fri 2-7:30 PM · Sat-Sun 1-7 PM · Mon-Thu closed</p>
-    <p class="d-note">Small-production Rhône-style wines &quot;with Hungarian roots,&quot; poured by the tasting, glass or bottle. (Szabo is next door to The Hat Store, which the publisher owns; there is no business tie.) <span class="d-src">Source: <a href="https://www.szabovineyards.com/tastingroom">szabovineyards.com</a>.</span></p>
+    <p class="d-note">Small-production Rhône-style wines &quot;with Hungarian roots,&quot; poured by the tasting, glass or bottle. (Szabo is next door to The Hat Store, which the publisher owns; there is no business tie.)</p>
+    <p class="d-src">Source: <a href="https://www.szabovineyards.com/tastingroom">szabovineyards.com</a>.</p>
+    </div>
   </li>
 </ul>
 </section>
-<section>
-  <h2 class="kicker" id="out"><span class="label">Out on the Highway</span></h2>
+<section class="cat" id="out">
+  <h2 class="kicker"><span class="label"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-pump"/></svg>Out on the Highway</span></h2>
   <p class="grp-dek">Worth the drive. Pick a driver.</p>
-<ul class="drinks">
-  <li>
-    <div class="d-head"><span class="d-name">The Willo</span><span class="d-addr">16898 Hwy. 49</span></div>
-    <p class="d-hours">Thu-Mon: bar from 1 PM, dining room 5-9 PM · Tue-Wed closed · (530) 265-9902</p>
-    <p class="d-note">Classic roadhouse bar beside the steakhouse: cocktails, whiskey, the game on TV, full menu at the bar after 5. A local favorite. <span class="d-src">Source: <a href="https://thewillo.com/">thewillo.com</a>.</span></p>
+<ul class="ents">
+  <li class="ent" id="willo" data-c="out" data-a="out" data-h='{"w":[[[780,1260]],[],[],[[780,1260]],[[780,1260]],[[780,1260]],[[780,1260]]],"s":{"2027-01-01":[]}}' data-x="food">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-whiskey"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name"><a href="https://thewillo.com/">The Willo</a></span></h3>
+    <p class="adr"><span class="d-addr">16898 Hwy. 49</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=The+Willo+16898+Hwy+49+Nevada+City+CA" aria-label="Map to The Willo">Map</a> · <a class="tel" href="tel:+15302659902">(530) 265-9902</a></p>
+    <p class="now st" hidden></p>
+    <p class="d-hours">Thu-Mon: bar from 1 PM, dining room 5-9 PM · Tue-Wed closed</p>
+    <p class="d-note">Classic roadhouse bar beside the steakhouse: cocktails, whiskey, the game on TV, full menu at the bar after 5. A local favorite.</p>
+    <p class="tags">Food</p>
+    <p class="d-src">Source: <a href="https://thewillo.com/">thewillo.com</a>.</p>
+    </div>
   </li>
 </ul>
 </section>
-<section>
-  <h2 class="kicker" id="members"><span class="label">Members Only</span></h2>
+<section class="cat" id="members">
+  <h2 class="kicker"><span class="label"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-key"/></svg>Members Only</span></h2>
   <p class="grp-dek">Mysteriously inviting. You will need a friend on the inside.</p>
-<ul class="drinks">
-  <li>
-    <div class="d-head"><span class="d-name">Unit J</span><span class="d-addr">124 Argall Way, the old Ol&#x27; Republic space</span></div>
+<ul class="ents">
+  <li class="ent" id="unit-j" data-c="members" data-a="sevenhills">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#g-key"/></svg></span>
+    <div class="bd">
+    <h3><span class="d-name">Unit J</span></h3>
+    <p class="adr"><span class="d-addr">124 Argall Way, the old Ol&#x27; Republic space</span> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Unit+J+124+Argall+Way+the+old+Ol+Republic+space+Nevada+City+CA" aria-label="Map to Unit J">Map</a></p>
     <p class="d-hours">Fridays 5 PM-midnight · members only</p>
-    <p class="d-note">A private social club, and a spectacular one, says the publisher: pinball, games, karaoke, and walls hung with retired signs from local businesses. It is a nonprofit members&#x27; club, not a bar you can walk into: an existing member sponsors you, the board votes, and dues run $25 a month, cancel anytime. Now and then it throws a public show in the parking lot. <span class="d-src">Source: <a href="https://www.theunion.com/news/lookin-for-a-good-time-unit-j-social-club-opens-up-for-public-show/article_1155ef73-755c-4ba6-a050-6919229bcc60.html">The Union, Aug. 28, 2025</a>.</span></p>
+    <p class="d-note">A private social club, and a spectacular one, says the publisher: pinball, games, karaoke, and walls hung with retired signs from local businesses. It is a nonprofit members&#x27; club, not a bar you can walk into: an existing member sponsors you, the board votes, and dues run $25 a month, cancel anytime. Now and then it throws a public show in the parking lot.</p>
+    <p class="d-src">Source: <a href="https://www.theunion.com/news/lookin-for-a-good-time-unit-j-social-club-opens-up-for-public-show/article_1155ef73-755c-4ba6-a050-6919229bcc60.html">The Union, Aug. 28, 2025</a>.</p>
+    </div>
   </li>
 </ul>
 </section>
@@ -272,10 +456,8 @@ ul.drinks li:first-child{border-top:1px solid var(--rule)}
   <p><b>Bar owners:</b> missing, closed, or wrong hours? Write <a href="mailto:news@nevadacitynugget.com">news@nevadacitynugget.com</a>. Nobody pays to be listed here.</p>
 </div>
 
-<p class="stars" aria-hidden="true">★ ★ ★</p>
-
-<section>
-  <h2 class="kicker" id="history"><span class="label">Saloon History</span></h2>
+<section id="history">
+  <h2 class="kicker"><span class="label"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-book"/></svg>Saloon History</span></h2>
   <p class="grp-dek">Before you order: this town has been pouring since the gold rush.</p>
   <div class="notebox">
     <h3>The first count: about thirty</h3>
@@ -307,5 +489,95 @@ ul.drinks li:first-child{border-top:1px solid var(--rule)}
 </footer>
 
 </main>
+<script>(function(){
+var SH=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+var HOL={"12-24":1,"12-25":1,"12-31":1,"01-01":1,"07-04":1};
+var $=function(i){return document.getElementById(i)};
+var F=$("filt"),B=$("bar"),Q=$("q"),X=$("clear"),K=$("pick"),N=$("none");
+var ents=[].slice.call(document.querySelectorAll("li.ent")),secs=[].slice.call(document.querySelectorAll("section.cat")),chips=[].slice.call(F.querySelectorAll(".chip"));
+var S={},q="",C;
+// The clock in Nevada City, wherever the reader is.
+function clock(){
+  var o={};new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",weekday:"short",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()).forEach(function(p){o[p.type]=p.value});
+  return {i:SH.indexOf(o.weekday),n:(+o.hour%24)*60+ +o.minute,t:Date.UTC(+o.year,o.month-1,+o.day)};
+}
+function iso(off){return new Date(C.t+off*864e5).toISOString().slice(0,10)}
+// Hours for the date `off` days from today: posted holiday hours first, then the regular week.
+function on(h,off){return h.s&&h.s[iso(off)]||h.w[(C.i+off+7)%7]}
+function T(m){m%=1440;if(m===0)return"midnight";if(m===720)return"noon";var h=Math.floor(m/60);return ((h+11)%12+1)+(m%60?":"+("0"+m%60).slice(-2):"")+(h<12?" AM":" PM")}
+function till(h){
+  var r=on(h,0),y=on(h,-1),i;
+  for(i=0;i<y.length;i++)if(C.n+1440<y[i][1])return y[i][1];
+  for(i=0;i<r.length;i++)if(C.n>=r[i][0]&&C.n<r[i][1])return r[i][1];
+  return 0;
+}
+function status(h){
+  var t=till(h),r=on(h,0),i,d;
+  if(t)return ["Open now, until "+T(t),"y"];
+  for(i=0;i<r.length;i++)if(r[i][0]>C.n)return ["Opens at "+T(r[i][0])+" today","s"];
+  for(i=1;i<8;i++){d=on(h,i);if(d.length)return [(r.length?"Closed for the day":"Closed today")+", back "+(i===1?"tomorrow":SH[(C.i+i)%7])+" at "+T(d[0][0]),"n"]}
+  return ["Call for hours","c"];
+}
+function norm(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[\u2018\u2019]/g,"'")}
+ents.forEach(function(el){
+  el._t=norm(el.textContent);el._g={};
+  ["c","a","k","x"].forEach(function(g){el._g[g]=(el.getAttribute("data-"+g)||"").split(" ")});
+  var h=el.getAttribute("data-h");el._h=h?JSON.parse(h):null;
+});
+chips.forEach(function(c){S[c.dataset.g]=[]});
+function yes(el,g,v){
+  if(v==="open")return !!el._h&&till(el._h)>0;
+  if(v==="today")return !!el._h&&on(el._h,0).length>0;
+  return el._g[g].indexOf(v)>=0;
+}
+// Buttons in one row widen the list; the "Must have" row narrows it.
+function fits(el){
+  return Object.keys(S).every(function(g){
+    var l=S[g];if(!l.length)return true;
+    return g==="x"||g==="w"?l.every(function(v){return yes(el,g,v)}):l.some(function(v){return yes(el,g,v)});
+  })&&(!q||q.split(/\s+/).every(function(w){return el._t.indexOf(w)>=0}));
+}
+function draw(){
+  C=clock();var n=0,one=$("count").dataset.one,many=$("count").dataset.many;
+  ents.forEach(function(el){
+    var ok=fits(el),w=el.querySelector(".now.st"),s;
+    el.hidden=!ok;el.classList.remove("picked");if(ok)n++;
+    if(w&&el._h){
+      s=status(el._h);
+      w.textContent=s[0]+(HOL[iso(0).slice(5)]&&!(el._h.s&&el._h.s[iso(0)])&&s[1]!=="n"?" (holiday, call first)":"");
+      w.className="now st "+s[1];w.hidden=false;
+    }
+  });
+  secs.forEach(function(s){s.hidden=!s.querySelector("li.ent:not([hidden])")});
+  chips.forEach(function(c){c.setAttribute("aria-pressed",String(S[c.dataset.g].indexOf(c.dataset.v)>=0))});
+  var any=q||Object.keys(S).some(function(k){return S[k].length});
+  $("count").textContent=any?n+" of "+ents.length+" "+many:"All "+n+" "+(n===1?one:many);
+  X.hidden=!any;K.disabled=!n;N.hidden=n>0;
+  var h=Object.keys(S).filter(function(k){return S[k].length}).map(function(k){return k+"="+S[k].join(".")});
+  if(h.length||location.hash.indexOf("=")>0)try{history.replaceState(null,"",h.length?"#"+h.join("&"):location.pathname+location.search)}catch(e){}
+}
+function load(){
+  Object.keys(S).forEach(function(k){S[k]=[]});
+  location.hash.slice(1).split("&").forEach(function(kv){
+    var k=kv.split("=")[0];if(!S[k])return;
+    S[k]=(kv.split("=")[1]||"").split(".").filter(function(v){return chips.some(function(c){return c.dataset.g===k&&c.dataset.v===v})});
+  });
+}
+chips.forEach(function(c){c.addEventListener("click",function(){
+  var l=S[c.dataset.g],i=l.indexOf(c.dataset.v);if(i<0)l.push(c.dataset.v);else l.splice(i,1);draw()})});
+Q.addEventListener("input",function(){q=norm(Q.value.trim());draw()});
+X.addEventListener("click",function(){Object.keys(S).forEach(function(k){S[k]=[]});q="";Q.value="";draw();chips[0].focus()});
+K.addEventListener("click",function(){
+  var l=ents.filter(function(c){return !c.hidden&&!c.classList.contains("picked")});if(!l.length)return;
+  ents.forEach(function(c){c.classList.remove("picked")});
+  var c=l[Math.floor(Math.random()*l.length)],h=c.querySelector("h3");c.classList.add("picked");
+  h.tabIndex=-1;h.focus({preventScroll:true});
+  c.scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})});
+window.addEventListener("hashchange",function(){if(location.hash.indexOf("=")>0){load();draw()}});
+F.hidden=false;B.hidden=false;
+var jump=location.hash.length>1&&location.hash.indexOf("=")<0&&$(location.hash.slice(1));
+load();draw();if(jump)jump.scrollIntoView();
+setInterval(function(){if(!document.hidden)draw()},300000);
+})();</script>
 </body>
 </html>

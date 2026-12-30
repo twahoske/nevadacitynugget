@@ -284,7 +284,7 @@ def bar_guide():
         return
     html = path.read_text(encoding="utf-8")
     bars = []
-    for li in re.findall(r"<li>(.*?)</li>", html, re.S):
+    for li in re.findall(r"<li\b[^>]*>(.*?)</li>", html, re.S):
         name = re.search(r'<span class="d-name">(.*?)</span>', li, re.S)
         addr = re.search(r'<span class="d-addr">(.*?)</span>', li, re.S)
         if not name:
