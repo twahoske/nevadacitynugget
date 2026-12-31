@@ -95,11 +95,11 @@
    "fc_set": "2026-12-29T05:20",
    "fc_snow_in": 0.0,
    "obs_final": true,
-   "obs_hi": 41,
-   "obs_lo": 37,
-   "obs_n": 61,
-   "obs_precip_in": 1.42,
-   "obs_station": "KGOO"
+   "obs_hi": 44,
+   "obs_lo": 41,
+   "obs_n": 21,
+   "obs_precip_in": null,
+   "obs_station": "RRRC1"
   },
   "2026-12-30": {
    "fc_hi": 46,
@@ -109,11 +109,11 @@
    "fc_set": "2026-12-30T05:01",
    "fc_snow_in": 0.0,
    "obs_final": false,
-   "obs_hi": 45,
-   "obs_lo": 39,
-   "obs_n": 42,
-   "obs_precip_in": 0.81,
-   "obs_station": "KGOO"
+   "obs_hi": 50,
+   "obs_lo": 43,
+   "obs_n": 15,
+   "obs_precip_in": null,
+   "obs_station": "RRRC1"
   }
  }
 }

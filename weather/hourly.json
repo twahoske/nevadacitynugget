@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-31T01:01:20.471026+00:00",
- "ok": "2026-12-31T01:01:20.471026+00:00",
+ "generated": "2026-12-31T02:01:21.305148+00:00",
+ "ok": "2026-12-31T02:01:21.305148+00:00",
  "office": "STO",
  "grid": "STO 63,95",
- "updated": "2026-12-30T23:51:32+00:00",
+ "updated": "2026-12-31T01:41:32+00:00",
  "now": {
-  "station": "KGOO",
-  "where": "Nevada County Air Park",
-  "t": "2026-12-30T23:35:00+00:00",
-  "temp": 39,
-  "text": "Cloudy",
-  "sky_from_forecast": false,
-  "sensor": "Cloudy",
-  "wind": 9,
-  "gust": 16,
+  "station": "RRRC1",
+  "where": "READER RANCH",
+  "t": "2026-12-31T01:13:00+00:00",
+  "temp": 44,
+  "text": "Mostly Cloudy",
+  "sky_from_forecast": true,
+  "sensor": "",
+  "wind": 6,
+  "gust": 17,
   "dir": "SSW",
   "rh": 93
  },
  "hours": [
-  {
-   "t": "2026-12-30T17:00:00-08:00",
-   "temp": 41,
-   "pop": 77,
-   "rh": 100,
-   "wind": "10",
-   "dir": "SSW",
-   "short": "Light Rain",
-   "kind": "rain",
-   "night": false,
-   "rain_in": 0.042,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-30T18:00:00-08:00",
    "temp": 40,
@@ -2045,19 +2032,22 @@
    "night": true,
    "rain_in": 0.052,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-06T05:00:00-08:00",
+   "temp": 45,
+   "pop": 72,
+   "rh": 86,
+   "wind": "2",
+   "dir": "SSE",
+   "short": "Light Rain Likely",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.052,
+   "snow_in": 0.0
   }
  ],
  "days": [
-  {
-   "name": "This Afternoon",
-   "t": "2026-12-30T16:00:00-08:00",
-   "day": true,
-   "temp": 46,
-   "pop": 97,
-   "short": "Light Rain",
-   "detail": "Rain. Cloudy. High near 46, with temperatures falling to around 41 in the afternoon. South southwest wind around 10 mph, with gusts as high as 24 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
-   "kind": "rain"
-  },
   {
    "name": "Tonight",
    "t": "2026-12-30T18:00:00-08:00",
@@ -2085,7 +2075,7 @@
    "temp": 35,
    "pop": 51,
    "short": "Chance Showers And Thunderstorms then Chance Light Rain",
-   "detail": "A chance of showers and thunderstorms before 7pm, then a chance of rain. Mostly cloudy, with a low around 35. East wind 1 to 5 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible.",
+   "detail": "A chance of showers and thunderstorms before 7pm, then a chance of rain. Mostly cloudy. Low around 35, with temperatures rising to around 37 overnight. East wind 1 to 5 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible.",
    "kind": "thunder"
   },
   {
@@ -2095,7 +2085,7 @@
    "temp": 46,
    "pop": 67,
    "short": "Light Rain Likely",
-   "detail": "Rain likely. Mostly cloudy, with a high near 46. Northeast wind around 3 mph. Chance of precipitation is 70%.",
+   "detail": "Rain likely. Mostly cloudy, with a high near 46. Northeast wind around 3 mph. Chance of precipitation is 70%. New rainfall amounts between a half and three quarters of an inch possible.",
    "kind": "rain"
   },
   {
@@ -2105,7 +2095,7 @@
    "temp": 36,
    "pop": 60,
    "short": "Light Rain Likely",
-   "detail": "Rain likely. Mostly cloudy, with a low around 36. Chance of precipitation is 60%.",
+   "detail": "Rain likely. Mostly cloudy, with a low around 36. East wind around 2 mph. Chance of precipitation is 60%.",
    "kind": "rain"
   },
   {
@@ -2115,7 +2105,7 @@
    "temp": 44,
    "pop": 48,
    "short": "Chance Light Rain",
-   "detail": "A chance of rain. Partly sunny, with a high near 44.",
+   "detail": "A chance of rain. Partly sunny, with a high near 44. Chance of precipitation is 50%.",
    "kind": "rain"
   },
   {
@@ -2187,6 +2177,16 @@
    "short": "Light Rain Likely",
    "detail": "Rain likely. Mostly cloudy, with a low around 43.",
    "kind": "rain"
+  },
+  {
+   "name": "Wednesday",
+   "t": "2027-01-06T06:00:00-08:00",
+   "day": true,
+   "temp": 52,
+   "pop": 83,
+   "short": "Light Rain",
+   "detail": "Rain before 5pm. Mostly cloudy, with a high near 52.",
+   "kind": "rain"
   }
  ],
  "alerts": [
@@ -2196,14 +2196,6 @@
    "ends": "2027-01-02T04:00:00-08:00",
    "onset": "2026-12-30T14:46:00-08:00",
    "what": "Flooding caused by excessive rainfall continues to be possible.",
-   "sender": "NWS Sacramento CA"
-  },
-  {
-   "event": "Wind Advisory",
-   "severity": "Moderate",
-   "ends": "2026-12-30T19:00:00-08:00",
-   "onset": "2026-12-30T13:00:00-08:00",
-   "what": "South winds 10 to 20 mph with gusts up to 40 mph expected. Locally up to 45 mph possible.",
    "sender": "NWS Sacramento CA"
   }
  ],
