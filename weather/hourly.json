@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-31T12:01:16.976361+00:00",
- "ok": "2026-12-31T12:01:16.976361+00:00",
+ "generated": "2026-12-31T13:01:21.221095+00:00",
+ "ok": "2026-12-31T13:01:21.221095+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-31T09:00:46+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-31T11:15:00+00:00",
-  "temp": 39,
+  "t": "2026-12-31T12:35:00+00:00",
+  "temp": 41,
   "text": "Cloudy",
-  "sky_from_forecast": false,
-  "sensor": "Cloudy",
-  "wind": 8,
-  "gust": 16,
-  "dir": "SE",
+  "sky_from_forecast": true,
+  "sensor": "",
+  "wind": 10,
+  "gust": null,
+  "dir": "SSE",
   "rh": 100
  },
  "hours": [
-  {
-   "t": "2026-12-31T04:00:00-08:00",
-   "temp": 39,
-   "pop": 93,
-   "rh": 93,
-   "wind": "13",
-   "dir": "S",
-   "short": "Rain",
-   "kind": "rain",
-   "night": true,
-   "rain_in": 0.117,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-31T05:00:00-08:00",
    "temp": 41,
@@ -2032,17 +2019,43 @@
    "night": false,
    "rain_in": 0.068,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-06T15:00:00-08:00",
+   "temp": 53,
+   "pop": 77,
+   "rh": 83,
+   "wind": "5",
+   "dir": "S",
+   "short": "Rain",
+   "kind": "rain",
+   "night": false,
+   "rain_in": 0.068,
+   "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-06T16:00:00-08:00",
+   "temp": 52,
+   "pop": 76,
+   "rh": 86,
+   "wind": "3",
+   "dir": "S",
+   "short": "Light Rain",
+   "kind": "rain",
+   "night": false,
+   "rain_in": 0.053,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
    "name": "Overnight",
-   "t": "2026-12-31T02:00:00-08:00",
+   "t": "2026-12-31T01:00:00-08:00",
    "day": false,
    "temp": 38,
    "pop": 98,
    "short": "Rain",
-   "detail": "Rain. Cloudy. Low around 38, with temperatures rising to around 41 overnight. South southeast wind around 13 mph, with gusts as high as 28 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+   "detail": "Rain. Cloudy. Low around 38, with temperatures rising to around 41 overnight. South southeast wind 9 to 13 mph, with gusts as high as 28 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
    "kind": "rain"
   },
   {
