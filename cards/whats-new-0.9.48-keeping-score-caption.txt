@@ -1,0 +1,12 @@
+WHAT'S NEW AT THE NUGGET ✱ v0.9.48
+
+THE FORECAST HAS MET ITS UMPIRE!
+
+Every morning we write down the National Weather Service forecast for Nevada City. Once the observer in town has read the thermometer and rain gauge, we print what happened right beside it, misses in red. There's a batting average and a storm ledger, too. nevadacitynugget.com/weather/scorecard.html
+
+See it: nevadacitynugget.com/weather/scorecard.html
+Every change, big and small: nevadacitynugget.com/release-notes.html
+
+The Nevada City Nugget is free, every morning by 6. Still in beta, still adding things.
+
+#NevadaCity #NevadaCityCA #NevadaCounty #GoldCountry #LocalNews
