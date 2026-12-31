@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T00:01:19.907444+00:00",
- "ok": "2026-12-31T00:01:19.907444+00:00",
+ "generated": "2026-12-31T01:01:20.471026+00:00",
+ "ok": "2026-12-31T01:01:20.471026+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-30T23:51:32+00:00",
@@ -10,27 +10,14 @@
   "t": "2026-12-30T23:35:00+00:00",
   "temp": 39,
   "text": "Cloudy",
-  "sky_from_forecast": true,
-  "sensor": "",
+  "sky_from_forecast": false,
+  "sensor": "Cloudy",
   "wind": 9,
-  "gust": null,
+  "gust": 16,
   "dir": "SSW",
   "rh": 93
  },
  "hours": [
-  {
-   "t": "2026-12-30T16:00:00-08:00",
-   "temp": 41,
-   "pop": 97,
-   "rh": 99,
-   "wind": "10",
-   "dir": "SSW",
-   "short": "Light Rain",
-   "kind": "rain",
-   "night": false,
-   "rain_in": 0.042,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-30T17:00:00-08:00",
    "temp": 41,
@@ -2044,6 +2031,19 @@
    "kind": "rain",
    "night": true,
    "rain_in": 0.038,
+   "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-06T04:00:00-08:00",
+   "temp": 45,
+   "pop": 72,
+   "rh": 86,
+   "wind": "2",
+   "dir": "SSE",
+   "short": "Light Rain Likely",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.052,
    "snow_in": 0.0
   }
  ],
