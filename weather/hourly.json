@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-31T17:01:35.094572+00:00",
- "ok": "2026-12-31T17:01:35.094572+00:00",
+ "generated": "2026-12-31T18:01:18.987938+00:00",
+ "ok": "2026-12-31T18:01:18.987938+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-31T09:00:46+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-31T16:15:00+00:00",
+  "t": "2026-12-31T17:15:00+00:00",
   "temp": 39,
   "text": "Cloudy",
   "sky_from_forecast": true,
   "sensor": "",
-  "wind": 7,
+  "wind": 0,
   "gust": null,
-  "dir": "SSW",
+  "dir": "N",
   "rh": 100
  },
  "hours": [
-  {
-   "t": "2026-12-31T09:00:00-08:00",
-   "temp": 40,
-   "pop": 87,
-   "rh": 100,
-   "wind": "12",
-   "dir": "S",
-   "short": "Rain",
-   "kind": "rain",
-   "night": false,
-   "rain_in": 0.117,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-31T10:00:00-08:00",
    "temp": 41,
@@ -2032,17 +2019,43 @@
    "night": true,
    "rain_in": 0.053,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-06T20:00:00-08:00",
+   "temp": 48,
+   "pop": 76,
+   "rh": 88,
+   "wind": "3",
+   "dir": "SSE",
+   "short": "Light Rain",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.053,
+   "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-06T21:00:00-08:00",
+   "temp": 48,
+   "pop": 76,
+   "rh": 87,
+   "wind": "3",
+   "dir": "SSE",
+   "short": "Light Rain",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.053,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
    "name": "Today",
-   "t": "2026-12-31T08:00:00-08:00",
+   "t": "2026-12-31T10:00:00-08:00",
    "day": true,
    "temp": 42,
-   "pop": 99,
-   "short": "Rain",
-   "detail": "Rain. Cloudy, with a high near 42. South wind 3 to 13 mph, with gusts as high as 26 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+   "pop": 97,
+   "short": "Light Rain",
+   "detail": "Rain. Mostly cloudy, with a high near 42. South wind 3 to 9 mph, with gusts as high as 23 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
    "kind": "rain"
   },
   {
@@ -2189,11 +2202,6 @@
  "alerts_ok": true,
  "amounts_ok": true,
  "rain_spans": [
-  {
-   "t": "2026-12-31T12:00:00+00:00",
-   "end": "2026-12-31T18:00:00+00:00",
-   "in": 0.7
-  },
   {
    "t": "2026-12-31T18:00:00+00:00",
    "end": "2027-01-01T00:00:00+00:00",
@@ -2346,11 +2354,6 @@
   }
  ],
  "snow_spans": [
-  {
-   "t": "2026-12-31T12:00:00+00:00",
-   "end": "2026-12-31T18:00:00+00:00",
-   "in": 0.0
-  },
   {
    "t": "2026-12-31T18:00:00+00:00",
    "end": "2027-01-01T00:00:00+00:00",
