@@ -1,36 +1,23 @@
 {
- "generated": "2026-12-31T22:01:16.216982+00:00",
- "ok": "2026-12-31T22:01:16.216982+00:00",
+ "generated": "2026-12-31T23:01:17.484522+00:00",
+ "ok": "2026-12-31T23:01:17.484522+00:00",
  "office": "STO",
  "grid": "STO 63,95",
- "updated": "2026-12-31T21:41:23+00:00",
+ "updated": "2026-12-31T22:51:54+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-31T20:55:00+00:00",
+  "t": "2026-12-31T21:55:00+00:00",
   "temp": 39,
-  "text": "Fog/Mist",
-  "sky_from_forecast": false,
-  "sensor": "Fog/Mist",
-  "wind": 6,
-  "gust": 14,
-  "dir": "",
+  "text": "Mostly Cloudy",
+  "sky_from_forecast": true,
+  "sensor": "",
+  "wind": 0,
+  "gust": null,
+  "dir": "N",
   "rh": 100
  },
  "hours": [
-  {
-   "t": "2026-12-31T14:00:00-08:00",
-   "temp": 41,
-   "pop": 66,
-   "rh": 100,
-   "wind": "7",
-   "dir": "S",
-   "short": "Showers And Thunderstorms Likely",
-   "kind": "thunder",
-   "night": false,
-   "rain_in": 0.045,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-31T15:00:00-08:00",
    "temp": 41,
@@ -2045,17 +2032,30 @@
    "night": true,
    "rain_in": 0.048,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-07T02:00:00-08:00",
+   "temp": 47,
+   "pop": 72,
+   "rh": 88,
+   "wind": "2",
+   "dir": "SSE",
+   "short": "Light Rain Likely",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.048,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
    "name": "This Afternoon",
-   "t": "2026-12-31T14:00:00-08:00",
+   "t": "2026-12-31T15:00:00-08:00",
    "day": true,
    "temp": 42,
-   "pop": 66,
+   "pop": 64,
    "short": "Showers And Thunderstorms Likely",
-   "detail": "Showers and thunderstorms likely before 5pm, then a chance of rain. Mostly cloudy, with a high near 42. South southeast wind 3 to 7 mph. Chance of precipitation is 70%. New rainfall amounts between a quarter and half of an inch possible.",
+   "detail": "Showers and thunderstorms likely before 5pm, then a chance of rain. Mostly cloudy, with a high near 42. Southeast wind around 6 mph. Chance of precipitation is 60%. New rainfall amounts between a quarter and half of an inch possible.",
    "kind": "thunder"
   },
   {
@@ -2194,7 +2194,7 @@
    "event": "Flood Watch",
    "severity": "Severe",
    "ends": "2027-01-02T04:00:00-08:00",
-   "onset": "2026-12-30T14:46:00-08:00",
+   "onset": "2026-12-31T14:49:00-08:00",
    "what": "Flooding caused by excessive rainfall continues to be possible.",
    "sender": "NWS Sacramento CA"
   }
