@@ -1,0 +1,18 @@
+{
+ "date": "2027-01-01",
+ "leads": [
+  {
+   "headline": "Three New County Officials Take Office Monday",
+   "key": "c3f0a18467",
+   "made": "2027-01-01T13:56:55+00:00",
+   "clara": {
+    "file": "lead-c3f0a18467-clara.mp3",
+    "seconds": 102
+   },
+   "walt": {
+    "file": "lead-c3f0a18467-walt.mp3",
+    "seconds": 110
+   }
+  }
+ ]
+}
