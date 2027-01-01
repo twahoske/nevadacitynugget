@@ -1,36 +1,23 @@
 {
- "generated": "2027-01-01T21:01:17.687264+00:00",
- "ok": "2027-01-01T21:01:17.687264+00:00",
+ "generated": "2027-01-01T22:01:18.634508+00:00",
+ "ok": "2027-01-01T22:01:18.634508+00:00",
  "office": "STO",
  "grid": "STO 63,95",
- "updated": "2027-01-01T20:11:23+00:00",
+ "updated": "2027-01-01T21:01:03+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2027-01-01T20:15:00+00:00",
-  "temp": 39,
+  "t": "2027-01-01T21:15:00+00:00",
+  "temp": 37,
   "text": "Mostly Cloudy",
-  "sky_from_forecast": true,
-  "sensor": "",
-  "wind": 6,
-  "gust": null,
-  "dir": "",
-  "rh": 93
+  "sky_from_forecast": false,
+  "sensor": "Mostly Cloudy",
+  "wind": 9,
+  "gust": 17,
+  "dir": "ESE",
+  "rh": 100
  },
  "hours": [
-  {
-   "t": "2027-01-01T13:00:00-08:00",
-   "temp": 42,
-   "pop": 76,
-   "rh": 97,
-   "wind": "2",
-   "dir": "SE",
-   "short": "Light Rain",
-   "kind": "rain",
-   "night": false,
-   "rain_in": 0.043,
-   "snow_in": 0.0
-  },
   {
    "t": "2027-01-01T14:00:00-08:00",
    "temp": 41,
@@ -2032,17 +2019,43 @@
    "night": true,
    "rain_in": 0.015,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-08T00:00:00-08:00",
+   "temp": 44,
+   "pop": 53,
+   "rh": 90,
+   "wind": "2",
+   "dir": "SSE",
+   "short": "Chance Light Rain",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.015,
+   "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-08T01:00:00-08:00",
+   "temp": 44,
+   "pop": 53,
+   "rh": 89,
+   "wind": "2",
+   "dir": "SSE",
+   "short": "Chance Light Rain",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.015,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
    "name": "New Year's Day",
-   "t": "2027-01-01T12:00:00-08:00",
+   "t": "2027-01-01T13:00:00-08:00",
    "day": true,
    "temp": 45,
-   "pop": 85,
+   "pop": 76,
    "short": "Light Rain",
-   "detail": "Rain before 5pm, then rain likely and patchy fog. Mostly cloudy. High near 45, with temperatures falling to around 40 in the afternoon. South southeast wind around 3 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible.",
+   "detail": "Rain before 5pm, then rain likely and patchy fog. Mostly cloudy. High near 45, with temperatures falling to around 40 in the afternoon. South southeast wind around 2 mph. Chance of precipitation is 80%. New rainfall amounts between a quarter and half of an inch possible.",
    "kind": "rain"
   },
   {
