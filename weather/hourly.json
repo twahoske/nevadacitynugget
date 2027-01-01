@@ -1,36 +1,23 @@
 {
- "generated": "2027-01-01T03:01:20.258927+00:00",
- "ok": "2027-01-01T03:01:20.258927+00:00",
+ "generated": "2027-01-01T04:01:15.241364+00:00",
+ "ok": "2027-01-01T04:01:15.241364+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-31T22:51:54+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2027-01-01T02:15:00+00:00",
-  "temp": 39,
+  "t": "2027-01-01T02:55:00+00:00",
+  "temp": 37,
   "text": "Mostly Cloudy",
   "sky_from_forecast": true,
-  "sensor": "Partly Cloudy",
-  "wind": 6,
+  "sensor": "",
+  "wind": 7,
   "gust": null,
-  "dir": "SE",
-  "rh": 93
+  "dir": "ESE",
+  "rh": 100
  },
  "hours": [
-  {
-   "t": "2026-12-31T19:00:00-08:00",
-   "temp": 39,
-   "pop": 18,
-   "rh": 95,
-   "wind": "2",
-   "dir": "SE",
-   "short": "Slight Chance Light Rain",
-   "kind": "rain",
-   "night": true,
-   "rain_in": 0.012,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-31T20:00:00-08:00",
    "temp": 39,
@@ -2045,17 +2032,30 @@
    "night": false,
    "rain_in": 0.083,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-07T07:00:00-08:00",
+   "temp": 46,
+   "pop": 81,
+   "rh": 89,
+   "wind": "8",
+   "dir": "S",
+   "short": "Rain",
+   "kind": "rain",
+   "night": false,
+   "rain_in": 0.083,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
    "name": "Tonight",
-   "t": "2026-12-31T18:00:00-08:00",
+   "t": "2026-12-31T19:00:00-08:00",
    "day": false,
    "temp": 35,
-   "pop": 30,
-   "short": "Chance Light Rain then Mostly Cloudy",
-   "detail": "A chance of rain before 11pm. Mostly cloudy. Low around 35, with temperatures rising to around 37 overnight. East wind around 3 mph. Chance of precipitation is 30%. New rainfall amounts between a tenth and quarter of an inch possible.",
+   "pop": 18,
+   "short": "Slight Chance Light Rain then Mostly Cloudy",
+   "detail": "A slight chance of rain before 11pm. Mostly cloudy. Low around 35, with temperatures rising to around 37 overnight. East wind around 2 mph. Chance of precipitation is 20%. New rainfall amounts between a tenth and quarter of an inch possible.",
    "kind": "rain"
   },
   {
