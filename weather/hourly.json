@@ -1,36 +1,23 @@
 {
- "generated": "2027-01-01T16:01:16.704294+00:00",
- "ok": "2027-01-01T16:01:16.704294+00:00",
+ "generated": "2027-01-01T17:01:27.632986+00:00",
+ "ok": "2027-01-01T17:01:27.632986+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2027-01-01T09:00:41+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2027-01-01T14:55:00+00:00",
-  "temp": 43,
+  "t": "2027-01-01T16:35:00+00:00",
+  "temp": 37,
   "text": "Mostly Cloudy",
   "sky_from_forecast": true,
   "sensor": "",
-  "wind": 10,
+  "wind": 5,
   "gust": null,
-  "dir": "ENE",
-  "rh": 70
+  "dir": "N",
+  "rh": 93
  },
  "hours": [
-  {
-   "t": "2027-01-01T08:00:00-08:00",
-   "temp": 37,
-   "pop": 24,
-   "rh": 88,
-   "wind": "5",
-   "dir": "NE",
-   "short": "Slight Chance Light Rain",
-   "kind": "rain",
-   "night": false,
-   "rain_in": 0.005,
-   "snow_in": 0.0
-  },
   {
    "t": "2027-01-01T09:00:00-08:00",
    "temp": 38,
@@ -2045,17 +2032,30 @@
    "night": true,
    "rain_in": 0.025,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-07T20:00:00-08:00",
+   "temp": 45,
+   "pop": 68,
+   "rh": 89,
+   "wind": "2",
+   "dir": "SSE",
+   "short": "Light Rain Likely",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.025,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
    "name": "New Year's Day",
-   "t": "2027-01-01T08:00:00-08:00",
+   "t": "2027-01-01T06:00:00-08:00",
    "day": true,
    "temp": 45,
    "pop": 73,
    "short": "Light Rain Likely",
-   "detail": "Rain likely before 5pm, then a chance of rain and patchy fog. Mostly cloudy. High near 45, with temperatures falling to around 42 in the afternoon. North northeast wind 1 to 5 mph. Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch possible.",
+   "detail": "Rain likely before 5pm, then a chance of rain and patchy fog. Mostly cloudy. High near 45, with temperatures falling to around 42 in the afternoon. Northeast wind 1 to 5 mph. Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch possible.",
    "kind": "rain"
   },
   {
