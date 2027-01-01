@@ -1,36 +1,23 @@
 {
- "generated": "2027-01-01T07:01:22.279600+00:00",
- "ok": "2027-01-01T07:01:22.279600+00:00",
+ "generated": "2027-01-01T08:01:19.069140+00:00",
+ "ok": "2027-01-01T08:01:19.069140+00:00",
  "office": "STO",
  "grid": "STO 63,95",
- "updated": "2027-01-01T06:31:52+00:00",
+ "updated": "2027-01-01T07:26:20+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2027-01-01T06:15:00+00:00",
+  "t": "2027-01-01T07:35:00+00:00",
   "temp": 39,
   "text": "Mostly Cloudy",
   "sky_from_forecast": true,
-  "sensor": "Clear",
-  "wind": 7,
+  "sensor": "",
+  "wind": 6,
   "gust": null,
   "dir": "E",
-  "rh": 87
+  "rh": 81
  },
  "hours": [
-  {
-   "t": "2026-12-31T23:00:00-08:00",
-   "temp": 38,
-   "pop": 4,
-   "rh": 95,
-   "wind": "2",
-   "dir": "E",
-   "short": "Mostly Cloudy",
-   "kind": "mostly",
-   "night": true,
-   "rain_in": 0.002,
-   "snow_in": 0.0
-  },
   {
    "t": "2027-01-01T00:00:00-08:00",
    "temp": 37,
@@ -41,7 +28,7 @@
    "short": "Mostly Cloudy",
    "kind": "mostly",
    "night": true,
-   "rain_in": 0.002,
+   "rain_in": 0.0,
    "snow_in": 0.0
   },
   {
@@ -54,7 +41,7 @@
    "short": "Mostly Cloudy",
    "kind": "mostly",
    "night": true,
-   "rain_in": 0.002,
+   "rain_in": 0.0,
    "snow_in": 0.0
   },
   {
@@ -67,7 +54,7 @@
    "short": "Mostly Cloudy",
    "kind": "mostly",
    "night": true,
-   "rain_in": 0.002,
+   "rain_in": 0.0,
    "snow_in": 0.0
   },
   {
@@ -80,7 +67,7 @@
    "short": "Mostly Cloudy",
    "kind": "mostly",
    "night": true,
-   "rain_in": 0.002,
+   "rain_in": 0.0,
    "snow_in": 0.0
   },
   {
@@ -93,7 +80,7 @@
    "short": "Mostly Cloudy",
    "kind": "mostly",
    "night": true,
-   "rain_in": 0.01,
+   "rain_in": 0.005,
    "snow_in": 0.0
   },
   {
@@ -106,7 +93,7 @@
    "short": "Mostly Cloudy",
    "kind": "mostly",
    "night": true,
-   "rain_in": 0.01,
+   "rain_in": 0.005,
    "snow_in": 0.0
   },
   {
@@ -119,7 +106,7 @@
    "short": "Slight Chance Light Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.01,
+   "rain_in": 0.005,
    "snow_in": 0.0
   },
   {
@@ -132,7 +119,7 @@
    "short": "Slight Chance Light Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.01,
+   "rain_in": 0.005,
    "snow_in": 0.0
   },
   {
@@ -145,7 +132,7 @@
    "short": "Slight Chance Light Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.01,
+   "rain_in": 0.005,
    "snow_in": 0.0
   },
   {
@@ -158,7 +145,7 @@
    "short": "Chance Light Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.01,
+   "rain_in": 0.005,
    "snow_in": 0.0
   },
   {
@@ -171,7 +158,7 @@
    "short": "Chance Light Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.017,
+   "rain_in": 0.023,
    "snow_in": 0.0
   },
   {
@@ -184,7 +171,7 @@
    "short": "Chance Light Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.017,
+   "rain_in": 0.023,
    "snow_in": 0.0
   },
   {
@@ -197,7 +184,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.017,
+   "rain_in": 0.023,
    "snow_in": 0.0
   },
   {
@@ -210,7 +197,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.017,
+   "rain_in": 0.023,
    "snow_in": 0.0
   },
   {
@@ -223,7 +210,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.017,
+   "rain_in": 0.023,
    "snow_in": 0.0
   },
   {
@@ -236,7 +223,7 @@
    "short": "Chance Light Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.017,
+   "rain_in": 0.023,
    "snow_in": 0.0
   },
   {
@@ -249,7 +236,7 @@
    "short": "Chance Light Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.022,
+   "rain_in": 0.007,
    "snow_in": 0.0
   },
   {
@@ -262,7 +249,7 @@
    "short": "Chance Light Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.022,
+   "rain_in": 0.007,
    "snow_in": 0.0
   },
   {
@@ -275,7 +262,7 @@
    "short": "Chance Light Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.022,
+   "rain_in": 0.007,
    "snow_in": 0.0
   },
   {
@@ -288,7 +275,7 @@
    "short": "Chance Light Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.022,
+   "rain_in": 0.007,
    "snow_in": 0.0
   },
   {
@@ -301,7 +288,7 @@
    "short": "Patchy Fog",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.022,
+   "rain_in": 0.007,
    "snow_in": 0.0
   },
   {
@@ -314,7 +301,7 @@
    "short": "Patchy Fog",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.022,
+   "rain_in": 0.007,
    "snow_in": 0.0
   },
   {
@@ -327,7 +314,7 @@
    "short": "Patchy Fog",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.005,
+   "rain_in": 0.003,
    "snow_in": 0.0
   },
   {
@@ -340,7 +327,7 @@
    "short": "Patchy Fog",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.005,
+   "rain_in": 0.003,
    "snow_in": 0.0
   },
   {
@@ -353,7 +340,7 @@
    "short": "Patchy Fog",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.005,
+   "rain_in": 0.003,
    "snow_in": 0.0
   },
   {
@@ -366,7 +353,7 @@
    "short": "Patchy Fog",
    "kind": "fog",
    "night": true,
-   "rain_in": 0.005,
+   "rain_in": 0.003,
    "snow_in": 0.0
   },
   {
@@ -379,7 +366,7 @@
    "short": "Patchy Frost",
    "kind": "fog",
    "night": true,
-   "rain_in": 0.005,
+   "rain_in": 0.003,
    "snow_in": 0.0
   },
   {
@@ -392,7 +379,7 @@
    "short": "Areas Of Frost",
    "kind": "fog",
    "night": true,
-   "rain_in": 0.005,
+   "rain_in": 0.003,
    "snow_in": 0.0
   },
   {
@@ -483,7 +470,7 @@
    "short": "Mostly Sunny",
    "kind": "partly",
    "night": false,
-   "rain_in": 0.002,
+   "rain_in": 0.0,
    "snow_in": 0.0
   },
   {
@@ -496,7 +483,7 @@
    "short": "Mostly Sunny",
    "kind": "partly",
    "night": false,
-   "rain_in": 0.002,
+   "rain_in": 0.0,
    "snow_in": 0.0
   },
   {
@@ -509,7 +496,7 @@
    "short": "Mostly Sunny",
    "kind": "partly",
    "night": false,
-   "rain_in": 0.002,
+   "rain_in": 0.0,
    "snow_in": 0.0
   },
   {
@@ -522,7 +509,7 @@
    "short": "Partly Sunny",
    "kind": "mostly",
    "night": false,
-   "rain_in": 0.002,
+   "rain_in": 0.0,
    "snow_in": 0.0
   },
   {
@@ -535,7 +522,7 @@
    "short": "Partly Sunny",
    "kind": "mostly",
    "night": false,
-   "rain_in": 0.002,
+   "rain_in": 0.0,
    "snow_in": 0.0
   },
   {
@@ -548,7 +535,7 @@
    "short": "Partly Sunny",
    "kind": "mostly",
    "night": false,
-   "rain_in": 0.002,
+   "rain_in": 0.0,
    "snow_in": 0.0
   },
   {
@@ -561,7 +548,7 @@
    "short": "Mostly Sunny",
    "kind": "partly",
    "night": false,
-   "rain_in": 0.003,
+   "rain_in": 0.0,
    "snow_in": 0.0
   },
   {
@@ -574,7 +561,7 @@
    "short": "Mostly Sunny",
    "kind": "partly",
    "night": false,
-   "rain_in": 0.003,
+   "rain_in": 0.0,
    "snow_in": 0.0
   },
   {
@@ -587,7 +574,7 @@
    "short": "Partly Cloudy",
    "kind": "partly",
    "night": true,
-   "rain_in": 0.003,
+   "rain_in": 0.0,
    "snow_in": 0.0
   },
   {
@@ -600,7 +587,7 @@
    "short": "Mostly Cloudy",
    "kind": "mostly",
    "night": true,
-   "rain_in": 0.003,
+   "rain_in": 0.0,
    "snow_in": 0.0
   },
   {
@@ -613,7 +600,7 @@
    "short": "Mostly Cloudy",
    "kind": "mostly",
    "night": true,
-   "rain_in": 0.003,
+   "rain_in": 0.0,
    "snow_in": 0.0
   },
   {
@@ -626,7 +613,7 @@
    "short": "Mostly Cloudy",
    "kind": "mostly",
    "night": true,
-   "rain_in": 0.003,
+   "rain_in": 0.0,
    "snow_in": 0.0
   },
   {
@@ -639,7 +626,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.052,
+   "rain_in": 0.047,
    "snow_in": 0.0
   },
   {
@@ -652,7 +639,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.052,
+   "rain_in": 0.047,
    "snow_in": 0.0
   },
   {
@@ -665,7 +652,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.052,
+   "rain_in": 0.047,
    "snow_in": 0.0
   },
   {
@@ -678,7 +665,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.052,
+   "rain_in": 0.047,
    "snow_in": 0.0
   },
   {
@@ -691,7 +678,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.052,
+   "rain_in": 0.047,
    "snow_in": 0.0
   },
   {
@@ -704,7 +691,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.052,
+   "rain_in": 0.047,
    "snow_in": 0.0
   },
   {
@@ -717,7 +704,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.097,
+   "rain_in": 0.072,
    "snow_in": 0.0
   },
   {
@@ -730,7 +717,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.097,
+   "rain_in": 0.072,
    "snow_in": 0.0
   },
   {
@@ -743,7 +730,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.097,
+   "rain_in": 0.072,
    "snow_in": 0.0
   },
   {
@@ -756,7 +743,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.097,
+   "rain_in": 0.072,
    "snow_in": 0.0
   },
   {
@@ -769,7 +756,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.097,
+   "rain_in": 0.072,
    "snow_in": 0.0
   },
   {
@@ -782,7 +769,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.097,
+   "rain_in": 0.072,
    "snow_in": 0.0
   },
   {
@@ -795,7 +782,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.052,
+   "rain_in": 0.035,
    "snow_in": 0.0
   },
   {
@@ -808,7 +795,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.052,
+   "rain_in": 0.035,
    "snow_in": 0.0
   },
   {
@@ -821,7 +808,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.052,
+   "rain_in": 0.035,
    "snow_in": 0.0
   },
   {
@@ -834,7 +821,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.052,
+   "rain_in": 0.035,
    "snow_in": 0.0
   },
   {
@@ -847,7 +834,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.052,
+   "rain_in": 0.035,
    "snow_in": 0.0
   },
   {
@@ -860,7 +847,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.052,
+   "rain_in": 0.035,
    "snow_in": 0.0
   },
   {
@@ -873,7 +860,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.02,
+   "rain_in": 0.01,
    "snow_in": 0.0
   },
   {
@@ -886,7 +873,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.02,
+   "rain_in": 0.01,
    "snow_in": 0.0
   },
   {
@@ -899,7 +886,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.02,
+   "rain_in": 0.01,
    "snow_in": 0.0
   },
   {
@@ -912,7 +899,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.02,
+   "rain_in": 0.01,
    "snow_in": 0.0
   },
   {
@@ -925,7 +912,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.02,
+   "rain_in": 0.01,
    "snow_in": 0.0
   },
   {
@@ -938,7 +925,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.02,
+   "rain_in": 0.01,
    "snow_in": 0.0
   },
   {
@@ -951,7 +938,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.013,
+   "rain_in": 0.007,
    "snow_in": 0.0
   },
   {
@@ -964,7 +951,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.013,
+   "rain_in": 0.007,
    "snow_in": 0.0
   },
   {
@@ -977,7 +964,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.013,
+   "rain_in": 0.007,
    "snow_in": 0.0
   },
   {
@@ -990,7 +977,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.013,
+   "rain_in": 0.007,
    "snow_in": 0.0
   },
   {
@@ -1003,7 +990,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.013,
+   "rain_in": 0.007,
    "snow_in": 0.0
   },
   {
@@ -1016,7 +1003,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.013,
+   "rain_in": 0.007,
    "snow_in": 0.0
   },
   {
@@ -1029,7 +1016,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.028,
+   "rain_in": 0.013,
    "snow_in": 0.0
   },
   {
@@ -1042,7 +1029,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.028,
+   "rain_in": 0.013,
    "snow_in": 0.0
   },
   {
@@ -1055,7 +1042,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.028,
+   "rain_in": 0.013,
    "snow_in": 0.0
   },
   {
@@ -1068,7 +1055,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.028,
+   "rain_in": 0.013,
    "snow_in": 0.0
   },
   {
@@ -1081,7 +1068,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.028,
+   "rain_in": 0.013,
    "snow_in": 0.0
   },
   {
@@ -1094,7 +1081,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.028,
+   "rain_in": 0.013,
    "snow_in": 0.0
   },
   {
@@ -1107,7 +1094,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.018,
+   "rain_in": 0.017,
    "snow_in": 0.0
   },
   {
@@ -1120,7 +1107,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.018,
+   "rain_in": 0.017,
    "snow_in": 0.0
   },
   {
@@ -1133,7 +1120,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.018,
+   "rain_in": 0.017,
    "snow_in": 0.0
   },
   {
@@ -1146,7 +1133,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.018,
+   "rain_in": 0.017,
    "snow_in": 0.0
   },
   {
@@ -1159,7 +1146,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.018,
+   "rain_in": 0.017,
    "snow_in": 0.0
   },
   {
@@ -1172,7 +1159,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.018,
+   "rain_in": 0.017,
    "snow_in": 0.0
   },
   {
@@ -1185,7 +1172,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.02,
+   "rain_in": 0.017,
    "snow_in": 0.0
   },
   {
@@ -1198,7 +1185,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.02,
+   "rain_in": 0.017,
    "snow_in": 0.0
   },
   {
@@ -1211,7 +1198,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.02,
+   "rain_in": 0.017,
    "snow_in": 0.0
   },
   {
@@ -1224,7 +1211,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.02,
+   "rain_in": 0.017,
    "snow_in": 0.0
   },
   {
@@ -1237,7 +1224,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.02,
+   "rain_in": 0.017,
    "snow_in": 0.0
   },
   {
@@ -1250,7 +1237,7 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.02,
+   "rain_in": 0.017,
    "snow_in": 0.0
   },
   {
@@ -1263,7 +1250,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.067,
+   "rain_in": 0.057,
    "snow_in": 0.0
   },
   {
@@ -1276,7 +1263,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.067,
+   "rain_in": 0.057,
    "snow_in": 0.0
   },
   {
@@ -1289,7 +1276,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.067,
+   "rain_in": 0.057,
    "snow_in": 0.0
   },
   {
@@ -1302,7 +1289,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.067,
+   "rain_in": 0.057,
    "snow_in": 0.0
   },
   {
@@ -1315,7 +1302,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.067,
+   "rain_in": 0.057,
    "snow_in": 0.0
   },
   {
@@ -1328,7 +1315,7 @@
    "short": "Light Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.067,
+   "rain_in": 0.057,
    "snow_in": 0.0
   },
   {
@@ -1341,7 +1328,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.105,
+   "rain_in": 0.103,
    "snow_in": 0.0
   },
   {
@@ -1354,7 +1341,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.105,
+   "rain_in": 0.103,
    "snow_in": 0.0
   },
   {
@@ -1367,7 +1354,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.105,
+   "rain_in": 0.103,
    "snow_in": 0.0
   },
   {
@@ -1380,7 +1367,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.105,
+   "rain_in": 0.103,
    "snow_in": 0.0
   },
   {
@@ -1393,7 +1380,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.105,
+   "rain_in": 0.103,
    "snow_in": 0.0
   },
   {
@@ -1406,7 +1393,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.105,
+   "rain_in": 0.103,
    "snow_in": 0.0
   },
   {
@@ -1419,7 +1406,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.15,
+   "rain_in": 0.122,
    "snow_in": 0.0
   },
   {
@@ -1432,7 +1419,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.15,
+   "rain_in": 0.122,
    "snow_in": 0.0
   },
   {
@@ -1445,7 +1432,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.15,
+   "rain_in": 0.122,
    "snow_in": 0.0
   },
   {
@@ -1458,7 +1445,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.15,
+   "rain_in": 0.122,
    "snow_in": 0.0
   },
   {
@@ -1471,7 +1458,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.15,
+   "rain_in": 0.122,
    "snow_in": 0.0
   },
   {
@@ -1484,7 +1471,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.15,
+   "rain_in": 0.122,
    "snow_in": 0.0
   },
   {
@@ -1497,7 +1484,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.11,
+   "rain_in": 0.117,
    "snow_in": 0.0
   },
   {
@@ -1510,7 +1497,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.11,
+   "rain_in": 0.117,
    "snow_in": 0.0
   },
   {
@@ -1523,7 +1510,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.11,
+   "rain_in": 0.117,
    "snow_in": 0.0
   },
   {
@@ -1536,7 +1523,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.11,
+   "rain_in": 0.117,
    "snow_in": 0.0
   },
   {
@@ -1549,7 +1536,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.11,
+   "rain_in": 0.117,
    "snow_in": 0.0
   },
   {
@@ -1562,7 +1549,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.11,
+   "rain_in": 0.117,
    "snow_in": 0.0
   },
   {
@@ -1575,7 +1562,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.105,
+   "rain_in": 0.143,
    "snow_in": 0.0
   },
   {
@@ -1588,7 +1575,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.105,
+   "rain_in": 0.143,
    "snow_in": 0.0
   },
   {
@@ -1601,7 +1588,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.105,
+   "rain_in": 0.143,
    "snow_in": 0.0
   },
   {
@@ -1614,7 +1601,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.105,
+   "rain_in": 0.143,
    "snow_in": 0.0
   },
   {
@@ -1627,7 +1614,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.105,
+   "rain_in": 0.143,
    "snow_in": 0.0
   },
   {
@@ -1640,7 +1627,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.105,
+   "rain_in": 0.143,
    "snow_in": 0.0
   },
   {
@@ -1653,7 +1640,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.093,
+   "rain_in": 0.12,
    "snow_in": 0.0
   },
   {
@@ -1666,7 +1653,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.093,
+   "rain_in": 0.12,
    "snow_in": 0.0
   },
   {
@@ -1679,7 +1666,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.093,
+   "rain_in": 0.12,
    "snow_in": 0.0
   },
   {
@@ -1692,7 +1679,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.093,
+   "rain_in": 0.12,
    "snow_in": 0.0
   },
   {
@@ -1705,7 +1692,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.093,
+   "rain_in": 0.12,
    "snow_in": 0.0
   },
   {
@@ -1718,7 +1705,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.093,
+   "rain_in": 0.12,
    "snow_in": 0.0
   },
   {
@@ -1731,7 +1718,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.113,
+   "rain_in": 0.152,
    "snow_in": 0.0
   },
   {
@@ -1744,7 +1731,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.113,
+   "rain_in": 0.152,
    "snow_in": 0.0
   },
   {
@@ -1757,7 +1744,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.113,
+   "rain_in": 0.152,
    "snow_in": 0.0
   },
   {
@@ -1770,7 +1757,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.113,
+   "rain_in": 0.152,
    "snow_in": 0.0
   },
   {
@@ -1783,7 +1770,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.113,
+   "rain_in": 0.152,
    "snow_in": 0.0
   },
   {
@@ -1796,7 +1783,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.113,
+   "rain_in": 0.152,
    "snow_in": 0.0
   },
   {
@@ -1809,7 +1796,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.093,
+   "rain_in": 0.127,
    "snow_in": 0.0
   },
   {
@@ -1822,7 +1809,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.093,
+   "rain_in": 0.127,
    "snow_in": 0.0
   },
   {
@@ -1835,7 +1822,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.093,
+   "rain_in": 0.127,
    "snow_in": 0.0
   },
   {
@@ -1848,7 +1835,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.093,
+   "rain_in": 0.127,
    "snow_in": 0.0
   },
   {
@@ -1861,7 +1848,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.093,
+   "rain_in": 0.127,
    "snow_in": 0.0
   },
   {
@@ -1874,7 +1861,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.093,
+   "rain_in": 0.127,
    "snow_in": 0.0
   },
   {
@@ -1887,7 +1874,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.048,
+   "rain_in": 0.117,
    "snow_in": 0.0
   },
   {
@@ -1900,7 +1887,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.048,
+   "rain_in": 0.117,
    "snow_in": 0.0
   },
   {
@@ -1913,7 +1900,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.048,
+   "rain_in": 0.117,
    "snow_in": 0.0
   },
   {
@@ -1926,7 +1913,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.048,
+   "rain_in": 0.117,
    "snow_in": 0.0
   },
   {
@@ -1939,7 +1926,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.048,
+   "rain_in": 0.117,
    "snow_in": 0.0
   },
   {
@@ -1952,7 +1939,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.048,
+   "rain_in": 0.117,
    "snow_in": 0.0
   },
   {
@@ -1965,7 +1952,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.083,
+   "rain_in": 0.148,
    "snow_in": 0.0
   },
   {
@@ -1978,7 +1965,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": true,
-   "rain_in": 0.083,
+   "rain_in": 0.148,
    "snow_in": 0.0
   },
   {
@@ -1991,7 +1978,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.083,
+   "rain_in": 0.148,
    "snow_in": 0.0
   },
   {
@@ -2004,7 +1991,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.083,
+   "rain_in": 0.148,
    "snow_in": 0.0
   },
   {
@@ -2017,7 +2004,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.083,
+   "rain_in": 0.148,
    "snow_in": 0.0
   },
   {
@@ -2030,7 +2017,7 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.083,
+   "rain_in": 0.148,
    "snow_in": 0.0
   },
   {
@@ -2043,29 +2030,42 @@
    "short": "Rain",
    "kind": "rain",
    "night": false,
-   "rain_in": 0.083,
+   "rain_in": 0.068,
+   "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-07T11:00:00-08:00",
+   "temp": 49,
+   "pop": 88,
+   "rh": 86,
+   "wind": "8",
+   "dir": "S",
+   "short": "Rain",
+   "kind": "rain",
+   "night": false,
+   "rain_in": 0.068,
    "snow_in": 0.0
   }
  ],
  "days": [
   {
-   "name": "Tonight",
-   "t": "2026-12-31T18:00:00-08:00",
+   "name": "Overnight",
+   "t": "2027-01-01T00:00:00-08:00",
    "day": false,
    "temp": 35,
-   "pop": 30,
-   "short": "Chance Light Rain then Mostly Cloudy",
-   "detail": "A chance of rain before 11pm. Mostly cloudy. Low around 35, with temperatures rising to around 37 overnight. East wind around 3 mph. Chance of precipitation is 30%. New rainfall amounts between a tenth and quarter of an inch possible.",
-   "kind": "rain"
+   "pop": 11,
+   "short": "Mostly Cloudy",
+   "detail": "Mostly cloudy. Low around 35, with temperatures rising to around 37 overnight. East northeast wind around 2 mph. New rainfall amounts less than a tenth of an inch possible.",
+   "kind": "mostly"
   },
   {
    "name": "New Year's Day",
    "t": "2027-01-01T06:00:00-08:00",
    "day": true,
-   "temp": 46,
-   "pop": 60,
-   "short": "Rain Likely",
-   "detail": "Rain likely. Mostly cloudy. High near 46, with temperatures falling to around 43 in the afternoon. North wind 1 to 5 mph. Chance of precipitation is 60%. New rainfall amounts between a quarter and half of an inch possible.",
+   "temp": 45,
+   "pop": 73,
+   "short": "Light Rain Likely",
+   "detail": "Rain likely before 5pm, then a chance of rain and patchy fog. Mostly cloudy. High near 45, with temperatures falling to around 42 in the afternoon. Northeast wind 1 to 5 mph. Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch possible.",
    "kind": "rain"
   },
   {
@@ -2073,19 +2073,19 @@
    "t": "2027-01-01T18:00:00-08:00",
    "day": false,
    "temp": 34,
-   "pop": 36,
-   "short": "Chance Light Rain",
-   "detail": "Patchy fog before 7pm, then a slight chance of rain between 7pm and 8pm, then patchy fog between 8pm and 10pm, then a chance of rain and patchy fog between 10pm and 2am. Mostly cloudy. Low around 34, with temperatures rising to around 36 overnight. Northeast wind around 1 mph. Chance of precipitation is 40%. New rainfall amounts between a tenth and quarter of an inch possible.",
+   "pop": 33,
+   "short": "Chance Light Rain then Patchy Fog",
+   "detail": "A chance of rain before 7pm, then a chance of rain and patchy fog between 7pm and 8pm, then patchy fog and a slight chance of rain between 8pm and 2am, then areas of frost and patchy fog. Mostly cloudy, with a low around 34. Northeast wind around 2 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
    "kind": "rain"
   },
   {
    "name": "Saturday",
    "t": "2027-01-02T06:00:00-08:00",
    "day": true,
-   "temp": 44,
-   "pop": 14,
-   "short": "Patchy Fog then Mostly Sunny",
-   "detail": "Patchy fog between 9am and 10am. Mostly sunny, with a high near 44. South southeast wind around 3 mph. New rainfall amounts less than a tenth of an inch possible.",
+   "temp": 45,
+   "pop": 5,
+   "short": "Areas Of Frost then Mostly Sunny",
+   "detail": "Areas of frost before 8am, then areas of frost and patchy fog between 8am and 10am. Mostly sunny, with a high near 45. South southeast wind 0 to 3 mph.",
    "kind": "fog"
   },
   {
@@ -2094,28 +2094,28 @@
    "day": false,
    "temp": 36,
    "pop": 100,
-   "short": "Light Rain then Rain And Snow",
-   "detail": "Rain between 10pm and 1am, then rain and snow. Mostly cloudy, with a low around 36. South southeast wind 3 to 10 mph, with gusts as high as 29 mph. Chance of precipitation is 100%.",
+   "short": "Rain",
+   "detail": "Rain after 10pm. Mostly cloudy, with a low around 36. South southeast wind 3 to 12 mph, with gusts as high as 26 mph. Chance of precipitation is 100%.",
    "kind": "rain"
   },
   {
    "name": "Sunday",
    "t": "2027-01-03T06:00:00-08:00",
    "day": true,
-   "temp": 43,
+   "temp": 42,
    "pop": 100,
    "short": "Rain",
-   "detail": "Rain. Cloudy, with a high near 43. Chance of precipitation is 100%.",
+   "detail": "Rain. Cloudy, with a high near 42. Chance of precipitation is 100%.",
    "kind": "rain"
   },
   {
    "name": "Sunday Night",
    "t": "2027-01-03T18:00:00-08:00",
    "day": false,
-   "temp": 39,
-   "pop": 92,
+   "temp": 38,
+   "pop": 81,
    "short": "Light Rain",
-   "detail": "Rain. Mostly cloudy, with a low around 39.",
+   "detail": "Rain. Mostly cloudy, with a low around 38.",
    "kind": "rain"
   },
   {
@@ -2123,7 +2123,7 @@
    "t": "2027-01-04T06:00:00-08:00",
    "day": true,
    "temp": 47,
-   "pop": 73,
+   "pop": 69,
    "short": "Light Rain Likely",
    "detail": "Rain likely. Mostly cloudy, with a high near 47.",
    "kind": "rain"
@@ -2132,10 +2132,10 @@
    "name": "Monday Night",
    "t": "2027-01-04T18:00:00-08:00",
    "day": false,
-   "temp": 42,
-   "pop": 83,
+   "temp": 41,
+   "pop": 88,
    "short": "Rain",
-   "detail": "Rain. Mostly cloudy, with a low around 42.",
+   "detail": "Rain. Cloudy, with a low around 41.",
    "kind": "rain"
   },
   {
@@ -2143,7 +2143,7 @@
    "t": "2027-01-05T06:00:00-08:00",
    "day": true,
    "temp": 50,
-   "pop": 90,
+   "pop": 93,
    "short": "Rain",
    "detail": "Rain. Cloudy, with a high near 50.",
    "kind": "rain"
@@ -2152,40 +2152,40 @@
    "name": "Tuesday Night",
    "t": "2027-01-05T18:00:00-08:00",
    "day": false,
-   "temp": 46,
-   "pop": 87,
+   "temp": 45,
+   "pop": 93,
    "short": "Rain",
-   "detail": "Rain. Cloudy, with a low around 46.",
+   "detail": "Rain. Cloudy, with a low around 45.",
    "kind": "rain"
   },
   {
    "name": "Wednesday",
    "t": "2027-01-06T06:00:00-08:00",
    "day": true,
-   "temp": 53,
-   "pop": 84,
+   "temp": 52,
+   "pop": 87,
    "short": "Rain",
-   "detail": "Rain. Cloudy, with a high near 53.",
+   "detail": "Rain. Cloudy, with a high near 52.",
    "kind": "rain"
   },
   {
    "name": "Wednesday Night",
    "t": "2027-01-06T18:00:00-08:00",
    "day": false,
-   "temp": 46,
-   "pop": 81,
+   "temp": 45,
+   "pop": 88,
    "short": "Rain",
-   "detail": "Rain. Mostly cloudy, with a low around 46.",
+   "detail": "Rain. Cloudy, with a low around 45.",
    "kind": "rain"
   },
   {
    "name": "Thursday",
    "t": "2027-01-07T06:00:00-08:00",
    "day": true,
-   "temp": 52,
-   "pop": 91,
+   "temp": 53,
+   "pop": 88,
    "short": "Rain",
-   "detail": "Rain before 5pm. Cloudy, with a high near 52.",
+   "detail": "Rain. Mostly cloudy, with a high near 53.",
    "kind": "rain"
   }
  ],
@@ -2205,27 +2205,27 @@
   {
    "t": "2027-01-01T06:00:00+00:00",
    "end": "2027-01-01T12:00:00+00:00",
-   "in": 0.01
+   "in": 0.0
   },
   {
    "t": "2027-01-01T12:00:00+00:00",
    "end": "2027-01-01T18:00:00+00:00",
-   "in": 0.06
+   "in": 0.03
   },
   {
    "t": "2027-01-01T18:00:00+00:00",
    "end": "2027-01-02T00:00:00+00:00",
-   "in": 0.1
+   "in": 0.14
   },
   {
    "t": "2027-01-02T00:00:00+00:00",
    "end": "2027-01-02T06:00:00+00:00",
-   "in": 0.13
+   "in": 0.04
   },
   {
    "t": "2027-01-02T06:00:00+00:00",
    "end": "2027-01-02T12:00:00+00:00",
-   "in": 0.03
+   "in": 0.02
   },
   {
    "t": "2027-01-02T12:00:00+00:00",
@@ -2235,112 +2235,132 @@
   {
    "t": "2027-01-02T18:00:00+00:00",
    "end": "2027-01-03T00:00:00+00:00",
-   "in": 0.01
+   "in": 0.0
   },
   {
    "t": "2027-01-03T00:00:00+00:00",
    "end": "2027-01-03T06:00:00+00:00",
-   "in": 0.02
+   "in": 0.0
   },
   {
    "t": "2027-01-03T06:00:00+00:00",
    "end": "2027-01-03T12:00:00+00:00",
-   "in": 0.31
+   "in": 0.28
   },
   {
    "t": "2027-01-03T12:00:00+00:00",
    "end": "2027-01-03T18:00:00+00:00",
-   "in": 0.58
+   "in": 0.43
   },
   {
    "t": "2027-01-03T18:00:00+00:00",
    "end": "2027-01-04T00:00:00+00:00",
-   "in": 0.31
+   "in": 0.21
   },
   {
    "t": "2027-01-04T00:00:00+00:00",
    "end": "2027-01-04T06:00:00+00:00",
-   "in": 0.12
+   "in": 0.06
   },
   {
    "t": "2027-01-04T06:00:00+00:00",
    "end": "2027-01-04T12:00:00+00:00",
-   "in": 0.08
+   "in": 0.04
   },
   {
    "t": "2027-01-04T12:00:00+00:00",
    "end": "2027-01-04T18:00:00+00:00",
-   "in": 0.17
+   "in": 0.08
   },
   {
    "t": "2027-01-04T18:00:00+00:00",
    "end": "2027-01-05T00:00:00+00:00",
-   "in": 0.11
+   "in": 0.1
   },
   {
    "t": "2027-01-05T00:00:00+00:00",
    "end": "2027-01-05T06:00:00+00:00",
-   "in": 0.12
+   "in": 0.1
   },
   {
    "t": "2027-01-05T06:00:00+00:00",
    "end": "2027-01-05T12:00:00+00:00",
-   "in": 0.4
+   "in": 0.34
   },
   {
    "t": "2027-01-05T12:00:00+00:00",
    "end": "2027-01-05T18:00:00+00:00",
-   "in": 0.63
+   "in": 0.62
   },
   {
    "t": "2027-01-05T18:00:00+00:00",
    "end": "2027-01-06T00:00:00+00:00",
-   "in": 0.9
+   "in": 0.73
   },
   {
    "t": "2027-01-06T00:00:00+00:00",
    "end": "2027-01-06T06:00:00+00:00",
-   "in": 0.66
+   "in": 0.7
   },
   {
    "t": "2027-01-06T06:00:00+00:00",
    "end": "2027-01-06T12:00:00+00:00",
-   "in": 0.63
+   "in": 0.86
   },
   {
    "t": "2027-01-06T12:00:00+00:00",
    "end": "2027-01-06T18:00:00+00:00",
-   "in": 0.56
+   "in": 0.72
   },
   {
    "t": "2027-01-06T18:00:00+00:00",
    "end": "2027-01-07T00:00:00+00:00",
-   "in": 0.68
+   "in": 0.91
   },
   {
    "t": "2027-01-07T00:00:00+00:00",
    "end": "2027-01-07T06:00:00+00:00",
-   "in": 0.56
+   "in": 0.76
   },
   {
    "t": "2027-01-07T06:00:00+00:00",
    "end": "2027-01-07T12:00:00+00:00",
-   "in": 0.29
+   "in": 0.7
   },
   {
    "t": "2027-01-07T12:00:00+00:00",
    "end": "2027-01-07T18:00:00+00:00",
-   "in": 0.5
+   "in": 0.89
   },
   {
    "t": "2027-01-07T18:00:00+00:00",
    "end": "2027-01-08T00:00:00+00:00",
-   "in": 0.5
+   "in": 0.41
   },
   {
    "t": "2027-01-08T00:00:00+00:00",
    "end": "2027-01-08T06:00:00+00:00",
    "in": 0.15
+  },
+  {
+   "t": "2027-01-08T06:00:00+00:00",
+   "end": "2027-01-08T12:00:00+00:00",
+   "in": 0.06
+  },
+  {
+   "t": "2027-01-08T12:00:00+00:00",
+   "end": "2027-01-08T18:00:00+00:00",
+   "in": 0.05
+  },
+  {
+   "t": "2027-01-08T18:00:00+00:00",
+   "end": "2027-01-09T00:00:00+00:00",
+   "in": 0.17
+  },
+  {
+   "t": "2027-01-09T00:00:00+00:00",
+   "end": "2027-01-09T06:00:00+00:00",
+   "in": 0.3
   }
  ],
  "snow_spans": [
@@ -2477,6 +2497,26 @@
   {
    "t": "2027-01-07T18:00:00+00:00",
    "end": "2027-01-08T00:00:00+00:00",
+   "in": 0.0
+  },
+  {
+   "t": "2027-01-08T00:00:00+00:00",
+   "end": "2027-01-08T06:00:00+00:00",
+   "in": 0.0
+  },
+  {
+   "t": "2027-01-08T06:00:00+00:00",
+   "end": "2027-01-08T12:00:00+00:00",
+   "in": 0.0
+  },
+  {
+   "t": "2027-01-08T12:00:00+00:00",
+   "end": "2027-01-08T18:00:00+00:00",
+   "in": 0.0
+  },
+  {
+   "t": "2027-01-08T18:00:00+00:00",
+   "end": "2027-01-09T00:00:00+00:00",
    "in": 0.0
   }
  ]
