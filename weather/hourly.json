@@ -1,36 +1,23 @@
 {
- "generated": "2027-01-01T19:01:16.049729+00:00",
- "ok": "2027-01-01T19:01:16.049729+00:00",
+ "generated": "2027-01-01T20:01:17.737033+00:00",
+ "ok": "2027-01-01T20:01:17.737033+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2027-01-01T18:31:55+00:00",
  "now": {
-  "station": "RRRC1",
-  "where": "READER RANCH",
-  "t": "2027-01-01T18:13:00+00:00",
-  "temp": 41,
+  "station": "KGOO",
+  "where": "Nevada County Air Park",
+  "t": "2027-01-01T19:15:00+00:00",
+  "temp": 39,
   "text": "Cloudy",
   "sky_from_forecast": true,
-  "sensor": "",
-  "wind": 2,
-  "gust": 8,
-  "dir": "N",
-  "rh": 96
+  "sensor": "Mostly Cloudy",
+  "wind": 6,
+  "gust": null,
+  "dir": "ESE",
+  "rh": 93
  },
  "hours": [
-  {
-   "t": "2027-01-01T11:00:00-08:00",
-   "temp": 40,
-   "pop": 88,
-   "rh": 97,
-   "wind": "3",
-   "dir": "E",
-   "short": "Light Rain",
-   "kind": "rain",
-   "night": false,
-   "rain_in": 0.043,
-   "snow_in": 0.0
-  },
   {
    "t": "2027-01-01T12:00:00-08:00",
    "temp": 42,
@@ -2045,15 +2032,28 @@
    "night": true,
    "rain_in": 0.015,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-07T23:00:00-08:00",
+   "temp": 45,
+   "pop": 53,
+   "rh": 89,
+   "wind": "2",
+   "dir": "SSE",
+   "short": "Chance Light Rain",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.015,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
    "name": "New Year's Day",
-   "t": "2027-01-01T11:00:00-08:00",
+   "t": "2027-01-01T12:00:00-08:00",
    "day": true,
    "temp": 45,
-   "pop": 88,
+   "pop": 85,
    "short": "Light Rain",
    "detail": "Rain before 5pm, then rain likely and patchy fog. Mostly cloudy. High near 45, with temperatures falling to around 40 in the afternoon. South southeast wind around 3 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible.",
    "kind": "rain"
