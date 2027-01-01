@@ -1,36 +1,23 @@
 {
- "generated": "2027-01-01T14:01:15.578567+00:00",
- "ok": "2027-01-01T14:01:15.578567+00:00",
+ "generated": "2027-01-01T15:01:22.239719+00:00",
+ "ok": "2027-01-01T15:01:22.239719+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2027-01-01T09:00:41+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2027-01-01T12:35:00+00:00",
-  "temp": 41,
+  "t": "2027-01-01T14:35:00+00:00",
+  "temp": 43,
   "text": "Cloudy",
   "sky_from_forecast": false,
   "sensor": "Cloudy",
-  "wind": 0,
-  "gust": null,
-  "dir": "N",
-  "rh": 87
+  "wind": 7,
+  "gust": 13,
+  "dir": "ENE",
+  "rh": 70
  },
  "hours": [
-  {
-   "t": "2027-01-01T06:00:00-08:00",
-   "temp": 36,
-   "pop": 17,
-   "rh": 87,
-   "wind": "3",
-   "dir": "ENE",
-   "short": "Slight Chance Light Rain",
-   "kind": "rain",
-   "night": false,
-   "rain_in": 0.005,
-   "snow_in": 0.0
-  },
   {
    "t": "2027-01-01T07:00:00-08:00",
    "temp": 37,
@@ -2043,6 +2030,19 @@
    "short": "Light Rain Likely",
    "kind": "rain",
    "night": false,
+   "rain_in": 0.025,
+   "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-07T18:00:00-08:00",
+   "temp": 48,
+   "pop": 68,
+   "rh": 88,
+   "wind": "5",
+   "dir": "S",
+   "short": "Light Rain Likely",
+   "kind": "rain",
+   "night": true,
    "rain_in": 0.025,
    "snow_in": 0.0
   }
