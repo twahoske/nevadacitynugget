@@ -1,36 +1,23 @@
 {
- "generated": "2027-01-01T00:01:20.681083+00:00",
- "ok": "2027-01-01T00:01:20.681083+00:00",
+ "generated": "2027-01-01T01:01:35.859519+00:00",
+ "ok": "2027-01-01T01:01:35.859519+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2026-12-31T22:51:54+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2026-12-31T23:35:00+00:00",
-  "temp": 41,
+  "t": "2027-01-01T00:35:00+00:00",
+  "temp": 39,
   "text": "Mostly Cloudy",
   "sky_from_forecast": true,
   "sensor": "",
-  "wind": 0,
+  "wind": 7,
   "gust": null,
-  "dir": "N",
-  "rh": 93
+  "dir": "ESE",
+  "rh": 100
  },
  "hours": [
-  {
-   "t": "2026-12-31T16:00:00-08:00",
-   "temp": 41,
-   "pop": 63,
-   "rh": 98,
-   "wind": "3",
-   "dir": "SE",
-   "short": "Showers And Thunderstorms Likely",
-   "kind": "thunder",
-   "night": false,
-   "rain_in": 0.012,
-   "snow_in": 0.0
-  },
   {
    "t": "2026-12-31T17:00:00-08:00",
    "temp": 41,
@@ -2045,18 +2032,31 @@
    "night": true,
    "rain_in": 0.048,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-07T04:00:00-08:00",
+   "temp": 47,
+   "pop": 81,
+   "rh": 86,
+   "wind": "5",
+   "dir": "SSE",
+   "short": "Rain",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.083,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
    "name": "This Afternoon",
-   "t": "2026-12-31T16:00:00-08:00",
+   "t": "2026-12-31T17:00:00-08:00",
    "day": true,
    "temp": 42,
-   "pop": 63,
-   "short": "Showers And Thunderstorms Likely",
-   "detail": "Showers and thunderstorms likely before 5pm, then a chance of rain. Mostly cloudy, with a high near 42. Southeast wind around 3 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible.",
-   "kind": "thunder"
+   "pop": 48,
+   "short": "Chance Light Rain",
+   "detail": "A chance of rain. Mostly cloudy, with a high near 42. Southeast wind around 3 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible.",
+   "kind": "rain"
   },
   {
    "name": "Tonight",
