@@ -1,36 +1,23 @@
 {
- "generated": "2027-01-01T20:01:17.737033+00:00",
- "ok": "2027-01-01T20:01:17.737033+00:00",
+ "generated": "2027-01-01T21:01:17.687264+00:00",
+ "ok": "2027-01-01T21:01:17.687264+00:00",
  "office": "STO",
  "grid": "STO 63,95",
- "updated": "2027-01-01T18:31:55+00:00",
+ "updated": "2027-01-01T20:11:23+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2027-01-01T19:15:00+00:00",
+  "t": "2027-01-01T20:15:00+00:00",
   "temp": 39,
-  "text": "Cloudy",
+  "text": "Mostly Cloudy",
   "sky_from_forecast": true,
-  "sensor": "Mostly Cloudy",
+  "sensor": "",
   "wind": 6,
   "gust": null,
-  "dir": "ESE",
+  "dir": "",
   "rh": 93
  },
  "hours": [
-  {
-   "t": "2027-01-01T12:00:00-08:00",
-   "temp": 42,
-   "pop": 85,
-   "rh": 97,
-   "wind": "3",
-   "dir": "S",
-   "short": "Light Rain",
-   "kind": "rain",
-   "night": false,
-   "rain_in": 0.043,
-   "snow_in": 0.0
-  },
   {
    "t": "2027-01-01T13:00:00-08:00",
    "temp": 42,
@@ -2194,7 +2181,7 @@
    "event": "Flood Watch",
    "severity": "Severe",
    "ends": "2027-01-02T04:00:00-08:00",
-   "onset": "2026-12-31T14:49:00-08:00",
+   "onset": "2027-01-01T12:11:00-08:00",
    "what": "Flooding caused by excessive rainfall continues to be possible.",
    "sender": "NWS Sacramento CA"
   }
