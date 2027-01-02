@@ -1,36 +1,23 @@
 {
- "generated": "2027-01-02T00:01:43.590213+00:00",
- "ok": "2027-01-02T00:01:43.590213+00:00",
+ "generated": "2027-01-02T01:01:18.048457+00:00",
+ "ok": "2027-01-02T01:01:18.048457+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2027-01-01T21:01:03+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2027-01-01T23:35:00+00:00",
+  "t": "2027-01-02T00:35:00+00:00",
   "temp": 37,
   "text": "Fog",
   "sky_from_forecast": false,
   "sensor": "Fog",
-  "wind": 3,
+  "wind": 6,
   "gust": null,
-  "dir": "",
-  "rh": 100
+  "dir": "S",
+  "rh": 93
  },
  "hours": [
-  {
-   "t": "2027-01-01T16:00:00-08:00",
-   "temp": 40,
-   "pop": 67,
-   "rh": 100,
-   "wind": "2",
-   "dir": "SSE",
-   "short": "Light Rain Likely",
-   "kind": "rain",
-   "night": false,
-   "rain_in": 0.017,
-   "snow_in": 0.0
-  },
   {
    "t": "2027-01-01T17:00:00-08:00",
    "temp": 40,
@@ -2045,17 +2032,30 @@
    "night": true,
    "rain_in": 0.015,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-08T04:00:00-08:00",
+   "temp": 44,
+   "pop": 36,
+   "rh": 82,
+   "wind": "2",
+   "dir": "SE",
+   "short": "Chance Light Rain",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.015,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
    "name": "New Year's Day",
-   "t": "2027-01-01T14:00:00-08:00",
+   "t": "2027-01-01T16:00:00-08:00",
    "day": true,
    "temp": 45,
-   "pop": 71,
+   "pop": 67,
    "short": "Light Rain Likely",
-   "detail": "Rain likely before 5pm, then rain likely and patchy fog. Mostly cloudy. High near 45, with temperatures falling to around 40 in the afternoon. South southeast wind around 2 mph. Chance of precipitation is 70%. New rainfall amounts between a quarter and half of an inch possible.",
+   "detail": "Rain likely before 5pm, then rain likely and patchy fog. Mostly cloudy. High near 45, with temperatures falling to around 40 in the afternoon. South southeast wind around 2 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
    "kind": "rain"
   },
   {
