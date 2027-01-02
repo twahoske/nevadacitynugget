@@ -1079,6 +1079,13 @@ Todd's new batch, grouped. Each item waits on his answers to the open questions 
     Airport and the Auburn and Colfax trains. Recheck prices and bus times each season, and when the county's
     transit redesign lands.
 
+48. **A page for every story, drawn as a clipping.** (Todd, Jan 2, 2027: "go", after five samples.) `scripts/story_pages.py`,
+    run by `site_upkeep.py`, clips each news story of 120 words or more out of the paper into `stories/`. One page per story,
+    dated the day it first ran; corrections shown; archived editions stay as published. Held back: weather, merchant and
+    nonprofit profiles, event notices, no-news roundups, and stories touching on arrests or accidents (`stories/desk.json`
+    is the editor's allow, skip and corrections list). Look: `stories/clipping.css`. The morning task is unchanged.
+    Next: the Clipping File, a search page for the back file, linked from the footer and archive, not the front page.
+
 ## Standing rules that don't change
 Accuracy over speed. Real sources, linked. Corrections printed, never silently rewritten.
 The horoscope is the only invented content in the paper. No relation to the historical

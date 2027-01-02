@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """feed.xml: an RSS 2.0 feed of the Nugget's stories, rebuilt by site_upkeep.py after every publish.
 
+Stories with a page of their own (scripts/story_pages.py) link to it; the rest link into the paper.
 One item per news story, from today's paper (index.html) and the last few archived editions,
 newest edition first and each edition's lead story first. Each item links to the story's own
 anchor, the same #id the paper's permalink script gives it in the browser (first six words of
@@ -130,8 +131,10 @@ def rfc822(day):
     return email.utils.format_datetime(d)
 
 
-def build(root):
+def build(root, story_pages=None):
+    """story_pages: {(edition date, headline in lower case): address} for stories with a page of their own."""
     root = pathlib.Path(root)
+    story_pages = story_pages or {}
     pages = []
     home = (root / "index.html").read_text(encoding="utf-8")
     today = folio_day(home)
@@ -149,7 +152,8 @@ def build(root):
     items = []
     for day, base, html in pages:
         for section, head, sid, desc in stories(html):
-            link = f"{base}#{sid}"
+            own = story_pages.get((day, head.lower()))
+            link = SITE.rstrip("/") + own if own else f"{base}#{sid}"
             items.append(
                 "    <item>\n"
                 f"      <title>{escape(head)}</title>\n"

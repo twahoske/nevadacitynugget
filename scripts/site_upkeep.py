@@ -18,6 +18,7 @@ It never touches index.html, which the Site Publisher owns. It:
   - links every page's footer to about.html,
   - gives every other page share-card tags (Open Graph + Twitter), a font preconnect hint,
     and WebPage + BreadcrumbList structured data (Search Console "page" upkeep),
+  - gives each full news story a page of its own in stories/ (scripts/story_pages.py),
   - rewrites sitemap.xml, with a real lastmod for each page,
   - rebuilds feed.xml, the RSS feed of recent stories (scripts/news_feed.py),
   - rebuilds lite/index.html, the text-only Lite Edition for storms and outages (scripts/lite_edition.py).
@@ -32,6 +33,7 @@ import subprocess
 
 import lite_edition
 import news_feed
+import story_pages
 
 SITE = "https://nevadacitynugget.com/"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -240,8 +242,8 @@ def write_if_changed(path, body):
         print(f"updated {path.relative_to(ROOT)}")
 
 
-def archive_page(entries):
-    """editions/index.html: every edition with its lead headline, styled like the policy pages."""
+def archive_page(entries, clipped=()):
+    """editions/index.html: every edition with its lead headline and the stories clipped from it."""
     template = (ROOT / "standards.html").read_text(encoding="utf-8")
     head = template[:template.find("</head>")]
     url = f"{SITE}editions/"
@@ -250,11 +252,21 @@ def archive_page(entries):
     head = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{desc}">', head, count=1)
     head = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">', head, count=1)
     items = []
+    by_day = {}
+    for p in clipped:
+        by_day.setdefault(p["day"], []).append(p)
     for date, day, lead in entries:
+        links = "\n".join(f'    <li><a href="/stories/{p["slug"]}.html">{htmllib.escape(p["head"])}</a></li>'
+                          for p in reversed(by_day.get(date, [])))
+        n = len(by_day.get(date, []))
+        fold = (f'\n  <details class="clips"><summary>{n} {"story" if n == 1 else "stories"} clipped</summary>'
+                f'<ul>\n{links}\n  </ul></details>') if n else ""
         name = htmllib.escape(day or date)
         what = htmllib.escape(lead or "")
         items.append(f'  <li><a class="s-name" href="/editions/{date}.html">{name}</a>'
-                     f'<span class="s-what">{what}</span></li>')
+                     f'<span class="s-what">{what}</span>{fold}</li>')
+    head += ("<style>.clips{flex-basis:100%;margin:2px 0}.clips summary{cursor:pointer;font-weight:700;font-size:.92em;padding:4px 0}"
+             ".clips ul{margin:4px 0 8px;padding-left:20px}.clips li{border:0;padding:4px 0;display:list-item;list-style:disc}</style>\n")
     footer = template[template.find("<footer>"):]
     footer = root_links(footer)
     body = f"""</head>
@@ -569,7 +581,8 @@ def main():
     tags = homepage_tags()
     entries = sorted((e for e in (fix_edition(p, editions, tags) for p in editions) if e), reverse=True)
     dated = [date for date, _, _ in entries]
-    archive_page(entries)
+    clipped = story_pages.build(ROOT)
+    archive_page(entries, clipped)
     link_neighbors(entries)
     bar_guide()
     guide_lists()
@@ -647,6 +660,8 @@ def main():
              for page in ("standards.html", "privacy.html", "terms.html") if (ROOT / page).exists()]
     urls.append((f"{SITE}editions/", dated[0] if dated else None, "daily", "0.6"))
     urls += [(f"{SITE}editions/{d}.html", d, "never", "0.6") for d in sorted(set(dated), reverse=True)]
+    stories = [(f"{SITE}stories/{p['slug']}.html", max([p["day"]] + [ran for ran, _ in p["corrections"]]), "yearly", "0.6")
+               for p in clipped]
 
     # Every page that is not an edition: share cards + breadcrumbs, and a real lastmod.
     # Pages meant for ads and print (noindex) get share cards only and stay out of the sitemap.
@@ -681,6 +696,7 @@ def main():
         urls.insert(1, (f"{SITE}weather/", None, "hourly", "0.8"))
     urls.insert(1, (f"{SITE}lite/", iso(today) if today else None, "hourly", "0.7"))
 
+    urls += stories     # scripts/story_pages.py owns these pages, tags and all
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for loc, lastmod, freq, prio in urls:
@@ -693,7 +709,7 @@ def main():
         lines.append("  </url>")
     lines.append("</urlset>")
     write_if_changed(ROOT / "sitemap.xml", "\n".join(lines) + "\n")
-    news_feed.build(ROOT)
+    news_feed.build(ROOT, story_pages.addresses(clipped))
 
 
 if __name__ == "__main__":

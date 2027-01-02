@@ -870,6 +870,16 @@
    "body": "Who publishes it, when it comes out, what it covers, what it costs (nothing), and which state we're in (California). It's all on one page. nevadacitynugget.com/about.html",
    "link": "about.html",
    "alt": "A cartoon gentleman with pie eyes and white gloves tipping his derby and holding out a calling card that reads The Nugget, Nevada City, Calif."
+  },
+  {
+   "id": "0.9.55-stories",
+   "version": "0.9.55",
+   "art": "0.9.55-stories",
+   "head": "Snip!",
+   "deck": "Every full news story now has a page of its own.",
+   "body": "Found a story a neighbor should see? Each one now has its own page, drawn like a newspaper clipping, going back to our first edition. Open The Archive and look for \"stories clipped\" under any day. nevadacitynugget.com/editions",
+   "link": "editions/",
+   "alt": "A cartoon pair of scissors with pie eyes, white gloves and big shoes, proudly holding up a story just clipped from the newspaper"
   }
  ]
 }
