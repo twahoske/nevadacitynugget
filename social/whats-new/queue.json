@@ -850,6 +850,16 @@
    "body": "Three more painted signs hang at the top of the Nevada City Visitor Guide: a tonic bottle for the wellness guide, a big-hearted fellow for local nonprofits, and a packed roadster for day trips from Sacramento and Truckee. That makes twelve, and every one opens its guide in one click. nevadacitynugget.com/visitor.html",
    "link": "visitor.html",
    "alt": "A cartoon tonic bottle with a spoon and a cartoon heart with its arms up, both with smiling faces and big shoes, standing side by side while a red roadster packed with luggage drives overhead"
+  },
+  {
+   "id": "0.9.53-getting-around",
+   "version": "0.9.53",
+   "art": "0.9.53-getting-around",
+   "head": "Going Our Way?",
+   "deck": "A new guide for getting around without a car.",
+   "body": "Airport shuttles, cabs, county buses and Dial-a-Ride, with phone numbers and posted prices, plus how to reach the Sacramento Airport and the trains at Auburn and Colfax. Times and fares change, so call before you pack. nevadacitynugget.com/rides.html",
+   "link": "rides.html",
+   "alt": "A cartoon green county bus with a smiling face, white gloves and big shoes, waving, with two suitcases riding on its roof"
   }
  ]
 }

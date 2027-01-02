@@ -461,6 +461,8 @@ def main():
         urls.append((f"{SITE}nightlife.html", None, "monthly", "0.7"))
     if (ROOT / "arts.html").exists():
         urls.append((f"{SITE}arts.html", None, "monthly", "0.7"))
+    if (ROOT / "rides.html").exists():
+        urls.append((f"{SITE}rides.html", None, "monthly", "0.7"))
     if (ROOT / "services.html").exists():
         urls.append((f"{SITE}services.html", None, "monthly", "0.7"))
     if (ROOT / "trails.html").exists():

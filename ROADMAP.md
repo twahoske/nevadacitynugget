@@ -1069,6 +1069,10 @@ Todd's new batch, grouped. Each item waits on his answers to the open questions 
     we need to rework how the Visitor Guide base page works now?") Full Nightlife (`nightlife.html`) and Arts
     (`arts.html`) guides (**built**), unlisted Spotlight places moved into Services and Wellness (**built**), then a short
     base page: signs, today's boxes, parking, restrooms, getting here, more guides (**live Dec 29, 2026**).
+47. **Getting Around, the rides guide.** (Todd, Jan 2, 2027: "research ride services for the area for the visitor
+    guide") `rides.html` (**built**): airport shuttles, cabs, county buses, Dial-a-Ride, and how to reach the Sacramento
+    Airport and the Auburn and Colfax trains. Recheck prices and bus times each season, and when the county's
+    transit redesign lands.
 
 ## Standing rules that don't change
 Accuracy over speed. Real sources, linked. Corrections printed, never silently rewritten.
