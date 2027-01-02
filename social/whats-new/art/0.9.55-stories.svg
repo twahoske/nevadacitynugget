@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A cartoon pair of scissors with pie eyes, white gloves and big shoes, proudly holding up a story just clipped from the newspaper"><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="100" cy="100" r="97" fill="#f0ead9"/>
+<path d="M30 172 H170" stroke-width="2.5"/>
+<path d="M62 142 L58 164 M86 142 L92 164" stroke-width="5"/><ellipse cx="50" cy="166" rx="13" ry="7" fill="#201c13"/><ellipse cx="47" cy="163" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/><ellipse cx="100" cy="166" rx="13" ry="7" fill="#201c13"/><ellipse cx="103" cy="163" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/>
+<path d="M68 98 L50 26 Q46 18 56 21 L82 92 Z" fill="#d9d2bd"/><path d="M80 98 L98 26 Q102 18 92 21 L66 92 Z" fill="#fbf8ee"/>
+<path d="M68 96 Q48 104 44 120 Q42 142 60 144 Q74 144 73 122 Z" fill="#7e2a18"/><path d="M80 96 Q100 104 104 120 Q106 142 88 144 Q74 144 75 122 Z" fill="#7e2a18"/>
+<ellipse cx="59" cy="124" rx="9.5" ry="12.5" fill="#fbf8ee" stroke-width="3"/><ellipse cx="89" cy="124" rx="9.5" ry="12.5" fill="#fbf8ee" stroke-width="3"/>
+<ellipse cx="62" cy="125" rx="3.4" ry="6" fill="#201c13" stroke="none"/><ellipse cx="92" cy="125" rx="3.4" ry="6" fill="#201c13" stroke="none"/><path d="M62 124 L68 119 L67 126 Z M92 124 L98 119 L97 126 Z" fill="#fbf8ee" stroke="none"/>
+<path d="M62 142 Q74 154 86 142" stroke-width="3" /><circle cx="74" cy="92" r="4.5" fill="#b8862f" stroke-width="2.5"/>
+<path d="M46 112 Q28 112 26 128" stroke-width="5"/><circle cx="26" cy="133" r="8" fill="#f0ead9" stroke-width="3"/><path d="M23 132 v4 M27 131.600 v4.400" stroke-width="1.600"/>
+<g transform="rotate(7 146 78)"><path d="M118 38 L124 35 L131 39 L139 35 L147 39 L155 35 L163 39 L172 36 L175 40 L173 62 L176 84 L173 106 L175 118 L166 121 L158 117 L149 121 L140 117 L131 121 L121 118 L119 96 L116 74 L119 54 Z" fill="#fbf8ee" stroke-width="3"/>
+<text x="146" y="54" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="12" fill="#201c13" stroke="none">SNIP!</text>
+<path d="M125 60 H167 M125 63.500 H167" stroke-width="1.300"/><path d="M125 72 H144 M125 78 H144 M125 84 H144 M125 90 H144 M125 96 H144 M125 102 H144 M125 108 H138 M149 102 H167 M149 108 H160" stroke="#8a8068" stroke-width="2"/>
+<rect x="149" y="70" width="18" height="25" fill="#e7e0cb" stroke-width="2"/><path d="M149 92 L156 80 L161 87 L164 83 L167 88" stroke-width="1.800"/><circle cx="162" cy="76" r="2" fill="#b8862f" stroke="none"/></g>
+<path d="M102 112 Q116 116 119 106" stroke-width="5"/><circle cx="121" cy="101" r="8" fill="#f0ead9" stroke-width="3"/><path d="M118 99.500 v4.400 M122 99 v4.400" stroke-width="1.600"/>
+<path d="M30 60 l4 6 M36 50 l6 4 M26 74 l7 1" stroke="#b8862f" stroke-width="3"/></g></svg>

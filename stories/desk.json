@@ -1,0 +1,18 @@
+{
+ "allow": [
+  "2026-10-27-council-puts-entheogens-bottom-police-do",
+  "2026-10-29-rv-fire-spot-fire-airport-drill",
+  "2026-11-12-first-california-lake-pines",
+  "2026-12-10-reports-federal-agents-draw-statements-city",
+  "2026-12-10-city-arrests-rose-16-november-case",
+  "2026-12-18-county-veterans-officer-cheers-bill-headed",
+  "2026-12-27-niel-locke-turns-90"
+ ],
+ "skip": [],
+ "corrections": {
+  "2026-10-29-council-meets-dispatch-dam-grant-four": ["2026-10-30 Council recording"],
+  "2026-11-06-count-resumes-this-afternoon-measure-q": ["2026-11-06 Ballots left to count"],
+  "2026-11-27-city-hall-switches-four-day-week": ["2026-12-03 Arts district"],
+  "2026-12-27-niel-locke-turns-90": ["2026-12-28 Java John's"]
+ }
+}
