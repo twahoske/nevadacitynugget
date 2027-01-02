@@ -57,6 +57,19 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
          '&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;family=Grenze:wght@800'
          '&amp;family=Grenze+Gotisch:wght@800;900&amp;display=swap">')
 
+# Changing this script means a new hash in index.html's Content-Security-Policy; content_guard.py prints it.
+TALLY = r'''<script>
+/* STORY READERS: adds one to the day's story count, once per device per Pacific day. The date note stays in this browser and is never sent; robots are skipped. */
+(function(){
+  if (!/^(www\.)?nevadacitynugget\.com$/.test(location.hostname) || !window.fetch) return;
+  if (navigator.webdriver || /bot|crawl|spider|slurp|preview|headless|lighthouse/i.test(navigator.userAgent)) return;
+  var day = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles" }).format(new Date());
+  try { if (localStorage.getItem("nugget-story") === day) return; } catch(e){ return; }
+  fetch("https://nugget-tally.todd-c0b.workers.dev/story", { method: "POST", mode: "cors", credentials: "omit" })
+    .then(function(r){ if (r.ok) localStorage.setItem("nugget-story", day); }).catch(function(){});
+})();
+</script>'''
+
 
 def esc(s):
     return htmllib.escape(s, quote=True)
@@ -290,6 +303,7 @@ def page_html(p, others, edition, security, outside):
 <footer><a href="/">Today's Paper</a><a href="/editions/">The Archive</a><a href="/about.html">About</a><a href="/standards.html">Standards &amp; Corrections</a></footer>
 </main>
 {outside}
+{TALLY}
 </body>
 </html>
 '''
