@@ -50,6 +50,11 @@ and Nugget St listings. (The historical paper was the *Nevada County* Nugget, so
   /editions/ listing every edition with its lead story, and gives the bar guide structured data for
   each bar (name, street address, phone, own website), read from the page so it never drifts.
 - **Done Oct 29:** the morning task ends the Previously list with an "All editions" link to /editions/.
+- **Done Jan 2, 2027 (being found and quoted by search assistants):** a plain-facts [about.html](about.html); "who we are,
+  and who we are not" in the homepage's structured data; listings data for the eat, shop, services, nightlife and arts
+  guides and the council roster, read from the pages; meeting pages titled "Nevada City City Council Meeting, DATE" with
+  the decisions in the description; and an IndexNow ping (scripts/index_now.py) that tells Bing and others which
+  pages changed after each publish. robots.txt already welcomes every crawler. No llms.txt on purpose: Google ignores it.
 - **Still open:** per-story pages, below.
 - **Todd's steps (only he can do these):**
   1. Google Search Console (search.google.com/search-console): add a Domain property for

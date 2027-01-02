@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The Nevada City Nugget is a free, independent daily newspaper online for Nevada City, California. Who publishes it, what it covers, when it comes out, and how to reach it.">
+<link rel="canonical" href="https://nevadacitynugget.com/about.html">
+<link rel="icon" href="/favicon.ico?v=2" sizes="32x32">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+<title>About the Nevada City Nugget, the Daily Paper of Nevada City, California</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,400;0,600;0,800;0,900;1,400;1,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+:root{
+  --paper:#f0ead9;
+  --ink:#201c13;
+  --ink-soft:#5f5743;
+  --ink-mid:#564e3b;
+  --rule:#9c927a;
+  --rule-soft:#c9c0a8;
+  --panel:#e7e0cb;
+  --red:#7e2a18;
+  --display:"Besley","Georgia",serif;
+  --body:"Source Serif 4","Georgia",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#17150f;
+    --ink:#e6dfcc;
+    --ink-soft:#a79d85;
+    --ink-mid:#bdb299;
+    --rule:#5d5440;
+    --rule-soft:#3a362a;
+    --panel:#201d14;
+    --red:#d08a6a;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#17150f;
+  --ink:#e6dfcc;
+  --ink-soft:#a79d85;
+  --ink-mid:#bdb299;
+  --rule:#5d5440;
+  --rule-soft:#3a362a;
+  --panel:#201d14;
+  --red:#d08a6a;
+  color-scheme: dark;
+}
+body{
+  background:var(--paper);
+  background-image:radial-gradient(ellipse at 50% 0%, rgba(0,0,0,0.035), transparent 60%);
+  color:var(--ink);
+  font-family:var(--body);
+  font-size:16.5px;
+  line-height:1.55;
+  margin:0;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));
+  padding-right:max(16px, env(safe-area-inset-right, 0px));
+  padding-block:0 56px;
+}
+.wrap{max-width:700px;margin:0 auto;display:flex;flex-direction:column;gap:26px}
+a{color:var(--ink);text-decoration-color:var(--rule);text-underline-offset:3px}
+a:hover{color:var(--red)}
+a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.banner{margin-top:26px;text-align:center;font-family:var(--display);font-weight:900;font-size:clamp(13px,3vw,17px);letter-spacing:.3em;text-transform:uppercase;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:5px 0}
+h1{font-family:var(--display);font-weight:900;font-size:clamp(28px,7vw,44px);line-height:1;margin:0;text-align:center;text-wrap:balance}
+.motto{font-family:var(--display);font-weight:700;font-size:11px;letter-spacing:.24em;text-transform:uppercase;margin:8px 0 0;text-align:center}
+.kicker{display:flex;align-items:center;gap:14px;margin:0}
+.kicker::before,.kicker::after{content:"";height:3px;border-block:1px solid var(--ink);flex:1}
+.kicker .label{font-family:var(--display);font-weight:800;font-size:13px;letter-spacing:.3em;text-transform:uppercase;white-space:nowrap}
+section{display:flex;flex-direction:column;gap:12px}
+h3{font-family:var(--display);font-weight:800;font-size:17px;margin:0}
+p{margin:0}
+ul.srclist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+ul.srclist li{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline;padding:8px 2px;border-bottom:1px solid var(--rule-soft)}
+ul.srclist li:first-child{border-top:1px solid var(--rule)}
+ul.srclist .s-name{font-family:var(--display);font-weight:700;min-width:210px}
+ul.srclist .s-what{font-size:14px;color:var(--ink-mid);flex:1;min-width:200px}
+.notebox{border:1px solid var(--rule);background:var(--panel);padding:12px 14px;font-size:14.5px}
+.notebox p + p{margin-top:8px}
+.stars{text-align:center;letter-spacing:1.2em;color:var(--ink-mid);font-size:13px;margin:0;padding-left:1.2em}
+.back{display:block;text-align:center;font-family:var(--display);font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;border:2px solid var(--ink);padding:7px 10px;text-decoration:none}
+.back:hover{background:var(--panel);color:var(--red)}
+footer{border-top:3px double var(--ink);padding-top:14px;font-size:13px;color:var(--ink-mid);text-align:center;font-family:var(--display)}
+.eff{text-align:center;font-style:italic;font-size:14px;color:var(--ink-mid);margin:0}
+.notebox ul{margin:6px 0 0;padding-left:20px}
+.notebox li + li{margin-top:4px}
+.notebox h3{font-size:15.5px;margin:0 0 2px}
+.notebox h3 + p{margin-top:0}
+.notebox p + h3,.notebox ul + h3{margin-top:12px}
+.policynav{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:center;margin:8px 0 0}
+.tip{display:block;width:min(230px,58vw);margin:0 auto}
+.tip svg{display:block;width:100%;height:auto}
+.lede{font-size:18px;text-align:center;text-wrap:pretty}
+.qa h3{margin:0 0 3px}
+.qa > div{padding:10px 2px;border-bottom:1px solid var(--rule-soft)}
+.qa > div:first-of-type{border-top:1px solid var(--rule)}
+</style>
+<link rel="stylesheet" href="/guide-bold.css">
+<!-- OUTSIDE LINKS (Dec 3, 2026): links to other sites open in a new tab. Carry unchanged. -->
+<script>(function(){var H=/(^|\.)nevadacitynugget\.com$/i;function f(a){if(!a||!a.href)return;var p=a.protocol;if((p==="http:"||p==="https:")&&!H.test(a.hostname)&&a.hostname!==location.hostname){a.target="_blank";if(!/noopener/.test(a.rel))a.rel=(a.rel?a.rel+" ":"")+"noopener"}}document.addEventListener("click",function(e){var t=e.target;f(t&&t.closest&&t.closest("a[href]"))},true);document.addEventListener("DOMContentLoaded",function(){var l=document.querySelectorAll("a[href]"),i;for(i=0;i<l.length;i++)f(l[i])})})();</script>
+</head>
+<body>
+<main class="wrap">
+
+<div class="banner">How Do You Do</div>
+<div>
+  <h1>About the Nevada City Nugget</h1>
+  <p class="motto">A Free Daily Paper for Nevada City, California</p>
+</div>
+
+<a class="back" href="/">◂ Back to Today's Paper</a>
+
+<div class="tip"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A cartoon gentleman with pie eyes and white gloves tipping his derby and holding out a calling card that reads The Nugget, Nevada City, Calif."><g fill="none" stroke="#201c13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="100" cy="100" r="97" fill="#f0ead9" stroke-width="3.5"/>
+<path d="M30 172 H170" stroke-width="2.5"/>
+<path d="M76 138 L74 164 M92 138 L94 164" stroke-width="6"/><ellipse cx="64" cy="166" rx="13" ry="7" fill="#201c13"/><ellipse cx="61" cy="163" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/><ellipse cx="102" cy="166" rx="13" ry="7" fill="#201c13"/><ellipse cx="105" cy="163" rx="3" ry="1.5" fill="#f0ead9" stroke="none"/>
+<path d="M65.0 92 Q84 86 103.0 92 L107.0 140 H61.0 Z" fill="#7e2a18"/>
+<path d="M84 90 V138" stroke-width="2"/><circle cx="90" cy="106" r="2.2" fill="#b8862f" stroke="none"/><circle cx="90" cy="120" r="2.2" fill="#b8862f" stroke="none"/>
+<path d="M76 91 L84 98 L92 91 L92 101 L84 97 L76 101 Z" fill="#b8862f" stroke-width="2"/>
+<path d="M66 100 Q38 92 44 56" stroke-width="6"/>
+<g transform="rotate(-24 50 40)"><path d="M33 42 Q34 20 50 20 Q66 20 67 42 Z" fill="#201c13"/><path d="M26 42 Q50 34 74 42 Q50 49 26 42 Z" fill="#201c13"/><path d="M35 37 Q50 32 65 37" stroke="#7e2a18" stroke-width="4"/></g>
+<circle cx="44" cy="52" r="8" fill="#f0ead9" stroke-width="3"/><path d="M41.2 50.8 v4.0 M44.8 50.4 v4.4" stroke-width="1.6"/>
+<path d="M102 102 Q106 122 116 127" stroke-width="6"/>
+<g transform="rotate(-6 146 112)"><rect x="118" y="94" width="58" height="38" rx="1.5" fill="#fbf8ee" stroke-width="3"/><rect x="122" y="98" width="50" height="30" stroke="#b8862f" stroke-width="1.2"/>
+<text x="149" y="111" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="8.6" fill="#7e2a18" stroke="none">The Nugget</text><text x="149" y="121" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="5.2" fill="#201c13" stroke="none">Nevada City, Calif.</text></g>
+<circle cx="117" cy="128" r="8" fill="#f0ead9" stroke-width="3"/><path d="M114.2 126.8 v4.0 M117.8 126.4 v4.4" stroke-width="1.6"/>
+<circle cx="86" cy="68" r="20" fill="#f0ead9"/><ellipse cx="83" cy="67" rx="2.8" ry="5" fill="#201c13" stroke="none"/><ellipse cx="84" cy="64.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/><ellipse cx="94" cy="67" rx="2.8" ry="5" fill="#201c13" stroke="none"/><ellipse cx="95" cy="64.6" rx="1.1" ry="1.7" fill="#f0ead9" stroke="none"/><ellipse cx="98" cy="76" rx="4.5" ry="3.3" fill="#201c13" stroke="none"/><path d="M78 79 Q87 90 96 79 Z" fill="#201c13"/><path d="M82 84 Q87 87 92 84" stroke="#7e2a18" stroke-width="2.5"/>
+<path d="M70 56 Q80 44 92 50 Q100 46 104 58" stroke-width="3"/>
+<path d="M140 53 Q140 62 149 62 Q140 62 140 71 Q140 62 131 62 Q140 62 140 53 Z" fill="#b8862f" stroke="none"/><path d="M156 73 Q156 78 161 78 Q156 78 156 83 Q156 78 151 78 Q156 78 156 73 Z" fill="#b8862f" stroke="none"/></g></svg></div>
+
+<p class="lede">The Nugget is the small, independent, Modern-Vintage daily of a small Gold Rush town. Here are the plain facts, in case we haven't been introduced.</p>
+
+<section class="qa" id="facts">
+  <h2 class="kicker"><span class="label">The Plain Facts</span></h2>
+  <div>
+    <h3>What is the Nevada City Nugget?</h3>
+    <p>The Nevada City Nugget is a free daily newspaper, published online, for Nevada City, California, the county seat of Nevada County in the Sierra Nevada foothills. The first edition came out on October 22, 2026.</p>
+  </div>
+  <div>
+    <h3>When does it come out?</h3>
+    <p>Every morning by about half past six, Pacific time. When there is news, an Evening Edition may follow after 5 PM. Every past edition is kept in <a href="/editions/">the archive</a>.</p>
+  </div>
+  <div>
+    <h3>What does it cost?</h3>
+    <p>Nothing. There is no paywall and no account to make. It also comes <a href="/subscribe.html">by email</a> and <a href="/feed.html">by feed reader</a>, both free.</p>
+  </div>
+  <div>
+    <h3>Who publishes it?</h3>
+    <p>It is published in Nevada City by the owner of The Hat Store, 314 Broad Street, as a volunteer effort. It earns no money and takes no funding, and no one pays to appear in it. <a href="/standards.html">Standards &amp; Disclosures</a> has the whole of it: ownership, how the paper is made, and how it handles mistakes.</p>
+  </div>
+  <div>
+    <h3>Where does the news come from?</h3>
+    <p>The public record, the local press, and the venues' own listings. Every story ends with a line naming its source, with a link where there is one. The standing list is on <a href="/sources.html">Sources &amp; Methods</a>.</p>
+  </div>
+  <div>
+    <h3>Is it the old Nugget?</h3>
+    <p>No. Nevada City had a paper called the Nugget in the last century. This one is new, with no relation to it beyond admiration.</p>
+  </div>
+  <div>
+    <h3>Is it part of the city or the county?</h3>
+    <p>No. It is independent, and not an official publication of the City of Nevada City or Nevada County.</p>
+  </div>
+  <div>
+    <h3>Is it in the state of Nevada?</h3>
+    <p>No, though it gets that a lot. Nevada City is a town in California. There are casinos called the Nugget over the state line; this is not one of them, and the only thing we can deal you is the news.</p>
+  </div>
+  <div>
+    <h3>May I quote or link to a story?</h3>
+    <p>Please do. Credit the "Nevada City Nugget" with the date of the edition, and link to that day's page in <a href="/editions/">the archive</a>, which stays put. Today's paper joins it once the next one is out. For anything official, go to the source named at the end of the story.</p>
+  </div>
+  <div>
+    <h3>How do I reach the paper?</h3>
+    <p>Write <a href="mailto:news@nevadacitynugget.com">news@nevadacitynugget.com</a> with news or a correction. Corrections run at the bottom of the next edition.</p>
+  </div>
+</section>
+
+<p class="stars" aria-hidden="true">✱ ✱ ✱ ✱ ✱</p>
+
+<section id="inside">
+  <h2 class="kicker"><span class="label">What's Inside</span></h2>
+  <ul class="srclist">
+    <li><a class="s-name" href="/">Today's Paper</a><span class="s-what">City Hall, the county, weather, public notices, the police blotter and what's on tonight</span></li>
+    <li><a class="s-name" href="/meetings/">Meetings on the Record</a><span class="s-what">City Council and Planning Commission meetings: what was decided, with transcripts</span></li>
+    <li><a class="s-name" href="/officials.html">Your Elected Officials</a><span class="s-what">Who sits on the Nevada City City Council, and what they have said</span></li>
+    <li><a class="s-name" href="/2026-city-hall.html">City Hall in 2026</a><span class="s-what">A year of council and commission votes</span></li>
+    <li><a class="s-name" href="/weather/">Weather, Hour by Hour</a><span class="s-what">The Weather Service forecast for Nevada City, set fresh every hour</span></li>
+    <li><a class="s-name" href="/visitor.html">Visitor Guide</a><span class="s-what">The front desk for anyone coming to town</span></li>
+    <li><a class="s-name" href="/eat.html">Where to Eat</a><span class="s-what">Restaurants, cafés, bakeries and sweets, with hours</span></li>
+    <li><a class="s-name" href="/drinks.html">Bar Guide</a><span class="s-what">Bars, taverns and tasting rooms</span></li>
+    <li><a class="s-name" href="/stay.html">Where to Stay</a><span class="s-what">Hotels, inns and campgrounds</span></li>
+    <li><a class="s-name" href="/shop.html">Where to Shop</a><span class="s-what">Shops downtown and beyond</span></li>
+    <li><a class="s-name" href="/arts.html">Galleries &amp; Stages</a><span class="s-what">Galleries, theatres, studios and museums</span></li>
+    <li><a class="s-name" href="/nightlife.html">After Dark</a><span class="s-what">Live music, trivia, karaoke and movies</span></li>
+    <li><a class="s-name" href="/trails.html">Trails &amp; Vistas</a><span class="s-what">Walks and hikes around town</span></li>
+    <li><a class="s-name" href="/rides.html">Getting Around</a><span class="s-what">Airport shuttles, buses, cabs and trains</span></li>
+    <li><a class="s-name" href="/services.html">At Your Service</a><span class="s-what">Everyday trades and services</span></li>
+    <li><a class="s-name" href="/nonprofits.html">Good Works</a><span class="s-what">Local nonprofits, and how to help</span></li>
+  </ul>
+</section>
+
+<a class="back" href="/">◂ Back to Today's Paper</a>
+
+<footer>
+  <p><b>The Nevada City Nugget</b> is an independent daily summary compiled each morning, not an official city publication, and no relation to the historical paper of the same name beyond admiration.</p>
+  <p>Write the Nugget: <a href="mailto:news@nevadacitynugget.com">news@nevadacitynugget.com</a></p>
+  <p class="follow"><b>Follow the Nugget:</b> <a href="https://www.instagram.com/nevadacitynugget/">Instagram</a> · <a href="https://www.facebook.com/nevadacitynugget">Facebook</a></p>
+  <p class="policynav">
+    <a href="/standards.html">Standards &amp; Disclosures</a>
+    <a href="/letters.html">Letters to the Editor</a>
+    <a href="/subscribe.html">Subscribe</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms of Use</a>
+    <a href="/sources.html">Sources &amp; Methods</a>
+  </p>
+</footer>
+
+</main>
+</body>
+</html>

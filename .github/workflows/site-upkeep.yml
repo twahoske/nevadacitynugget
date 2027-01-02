@@ -40,3 +40,11 @@ jobs:
           fi
       - name: Content guard
         run: python3 scripts/content_guard.py
+      # Only a guarded, clean publish is announced. The pause lets GitHub Pages put the new pages up first.
+      - name: Tell search engines what changed
+        if: github.event_name == 'push'
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          sleep 90
+          python3 scripts/index_now.py "$BEFORE"
