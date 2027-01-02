@@ -60,6 +60,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://nevadacitynugget.com/rides.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://nevadacitynugget.com/services.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -181,7 +187,7 @@
   </url>
   <url>
     <loc>https://nevadacitynugget.com/daytrip/sacramento.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -289,7 +295,7 @@
   </url>
   <url>
     <loc>https://nevadacitynugget.com/release-notes.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.3</priority>
   </url>
