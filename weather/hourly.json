@@ -1,36 +1,23 @@
 {
- "generated": "2027-01-02T14:01:21.222654+00:00",
- "ok": "2027-01-02T14:01:21.222654+00:00",
+ "generated": "2027-01-02T15:01:17.454284+00:00",
+ "ok": "2027-01-02T15:01:17.454284+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2027-01-02T09:00:52+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2027-01-02T12:55:00+00:00",
+  "t": "2027-01-02T13:55:00+00:00",
   "temp": 36,
   "text": "Partly Cloudy",
   "sky_from_forecast": true,
   "sensor": "",
-  "wind": 0,
+  "wind": 3,
   "gust": null,
-  "dir": "N",
+  "dir": "",
   "rh": 100
  },
  "hours": [
-  {
-   "t": "2027-01-02T06:00:00-08:00",
-   "temp": 34,
-   "pop": 4,
-   "rh": 97,
-   "wind": "0",
-   "dir": "",
-   "short": "Areas Of Frost",
-   "kind": "fog",
-   "night": false,
-   "rain_in": 0.0,
-   "snow_in": 0.0
-  },
   {
    "t": "2027-01-02T07:00:00-08:00",
    "temp": 34,
@@ -2045,22 +2032,25 @@
    "night": false,
    "rain_in": 0.042,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-08T18:00:00-08:00",
+   "temp": 48,
+   "pop": 52,
+   "rh": 77,
+   "wind": "2",
+   "dir": "SSE",
+   "short": "Chance Light Rain",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.042,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
-   "name": "Overnight",
-   "t": "2027-01-02T02:00:00-08:00",
-   "day": false,
-   "temp": 32,
-   "pop": 4,
-   "short": "Areas Of Fog",
-   "detail": "Areas of fog before 3am, then areas of fog and patchy frost between 3am and 5am, then areas of frost and areas of fog. Mostly cloudy. Low around 32, with temperatures rising to around 34 overnight. Wind around 0 mph.",
-   "kind": "fog"
-  },
-  {
-   "name": "Saturday",
-   "t": "2027-01-02T06:00:00-08:00",
+   "name": "Today",
+   "t": "2027-01-02T07:00:00-08:00",
    "day": true,
    "temp": 42,
    "pop": 11,
@@ -2069,7 +2059,7 @@
    "kind": "fog"
   },
   {
-   "name": "Saturday Night",
+   "name": "Tonight",
    "t": "2027-01-02T18:00:00-08:00",
    "day": false,
    "temp": 34,
@@ -2095,7 +2085,7 @@
    "temp": 37,
    "pop": 72,
    "short": "Light Rain Likely",
-   "detail": "Rain likely. Mostly cloudy, with a low around 37. South southeast wind 2 to 7 mph, with gusts as high as 23 mph. Chance of precipitation is 70%.",
+   "detail": "Rain likely. Mostly cloudy, with a low around 37. South southeast wind 2 to 7 mph, with gusts as high as 23 mph. Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch possible.",
    "kind": "rain"
   },
   {
@@ -2105,7 +2095,7 @@
    "temp": 45,
    "pop": 59,
    "short": "Light Rain Likely",
-   "detail": "Rain likely. Mostly cloudy, with a high near 45. Chance of precipitation is 60%.",
+   "detail": "Rain likely. Mostly cloudy, with a high near 45. Southeast wind around 5 mph. Chance of precipitation is 60%.",
    "kind": "rain"
   },
   {
@@ -2115,7 +2105,7 @@
    "temp": 41,
    "pop": 95,
    "short": "Rain",
-   "detail": "Rain. Cloudy, with a low around 41.",
+   "detail": "Rain. Cloudy, with a low around 41. Chance of precipitation is 100%.",
    "kind": "rain"
   },
   {
@@ -2186,6 +2176,16 @@
    "pop": 52,
    "short": "Chance Light Rain",
    "detail": "A chance of rain. Partly sunny, with a high near 54.",
+   "kind": "rain"
+  },
+  {
+   "name": "Friday Night",
+   "t": "2027-01-08T18:00:00-08:00",
+   "day": false,
+   "temp": 42,
+   "pop": 67,
+   "short": "Light Rain Likely",
+   "detail": "Rain likely. Mostly cloudy, with a low around 42.",
    "kind": "rain"
   }
  ],
