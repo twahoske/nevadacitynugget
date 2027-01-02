@@ -1,20 +1,20 @@
 {
- "generated": "2027-01-02T18:01:25.983047+00:00",
- "ok": "2027-01-02T18:01:25.983047+00:00",
+ "generated": "2027-01-02T18:17:43.937456+00:00",
+ "ok": "2027-01-02T18:17:43.937456+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2027-01-02T09:00:52+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2027-01-02T17:15:00+00:00",
-  "temp": 36,
-  "text": "Fog",
+  "t": "2027-01-02T17:35:00+00:00",
+  "temp": 37,
+  "text": "Cloudy",
   "sky_from_forecast": false,
-  "sensor": "Fog",
-  "wind": 0,
+  "sensor": "Cloudy",
+  "wind": 3,
   "gust": null,
-  "dir": "N",
+  "dir": "",
   "rh": 100
  },
  "hours": [
