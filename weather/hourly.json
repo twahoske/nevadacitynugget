@@ -1,36 +1,23 @@
 {
- "generated": "2027-01-02T19:01:23.146631+00:00",
- "ok": "2027-01-02T19:01:23.146631+00:00",
+ "generated": "2027-01-02T20:01:17.703307+00:00",
+ "ok": "2027-01-02T20:01:17.703307+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2027-01-02T18:31:47+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2027-01-02T18:35:00+00:00",
+  "t": "2027-01-02T19:35:00+00:00",
   "temp": 37,
-  "text": "Cloudy",
-  "sky_from_forecast": false,
-  "sensor": "Cloudy",
+  "text": "Partly Cloudy",
+  "sky_from_forecast": true,
+  "sensor": "",
   "wind": 0,
   "gust": null,
   "dir": "N",
   "rh": 100
  },
  "hours": [
-  {
-   "t": "2027-01-02T11:00:00-08:00",
-   "temp": 40,
-   "pop": 13,
-   "rh": 94,
-   "wind": "2",
-   "dir": "S",
-   "short": "Mostly Sunny",
-   "kind": "partly",
-   "night": false,
-   "rain_in": 0.0,
-   "snow_in": 0.0
-  },
   {
    "t": "2027-01-02T12:00:00-08:00",
    "temp": 41,
@@ -2032,18 +2019,44 @@
    "night": true,
    "rain_in": 0.005,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-08T22:00:00-08:00",
+   "temp": 44,
+   "pop": 25,
+   "rh": 76,
+   "wind": "2",
+   "dir": "E",
+   "short": "Chance Light Rain",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.005,
+   "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-08T23:00:00-08:00",
+   "temp": 44,
+   "pop": 25,
+   "rh": 76,
+   "wind": "2",
+   "dir": "E",
+   "short": "Chance Light Rain",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.005,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
    "name": "Today",
-   "t": "2027-01-02T06:00:00-08:00",
+   "t": "2027-01-02T11:00:00-08:00",
    "day": true,
    "temp": 42,
-   "pop": 11,
-   "short": "Areas Of Frost then Partly Sunny",
-   "detail": "Areas of frost and areas of fog before 10am. Partly sunny. High near 42, with temperatures falling to around 40 in the afternoon. South southeast wind 0 to 3 mph. New rainfall amounts less than a tenth of an inch possible.",
-   "kind": "fog"
+   "pop": 13,
+   "short": "Mostly Sunny",
+   "detail": "Mostly sunny. High near 42, with temperatures falling to around 40 in the afternoon. South wind around 3 mph.",
+   "kind": "partly"
   },
   {
    "name": "Tonight",
@@ -2052,27 +2065,27 @@
    "temp": 34,
    "pop": 100,
    "short": "Light Rain Likely then Rain And Snow",
-   "detail": "Rain likely between 8pm and 1am, then rain and snow. Mostly cloudy. Low around 34, with temperatures rising to around 37 overnight. South southeast wind 3 to 12 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible.",
+   "detail": "Rain likely between 10pm and 1am, then rain and snow. Mostly cloudy. Low around 34, with temperatures rising to around 37 overnight. Southeast wind 3 to 14 mph, with gusts as high as 36 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible.",
    "kind": "rain"
   },
   {
    "name": "Sunday",
    "t": "2027-01-03T06:00:00-08:00",
    "day": true,
-   "temp": 40,
+   "temp": 41,
    "pop": 100,
-   "short": "Rain",
-   "detail": "Rain. Cloudy, with a high near 40. South southeast wind 7 to 13 mph, with gusts as high as 33 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
-   "kind": "rain"
+   "short": "Rain And Snow",
+   "detail": "Rain and snow. Cloudy, with a high near 41. South wind 7 to 14 mph, with gusts as high as 36 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+   "kind": "snow"
   },
   {
    "name": "Sunday Night",
    "t": "2027-01-03T18:00:00-08:00",
    "day": false,
-   "temp": 37,
-   "pop": 72,
-   "short": "Light Rain Likely",
-   "detail": "Rain likely. Mostly cloudy, with a low around 37. South southeast wind 2 to 7 mph, with gusts as high as 23 mph. Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch possible.",
+   "temp": 38,
+   "pop": 85,
+   "short": "Light Rain",
+   "detail": "Rain. Cloudy, with a low around 38. South southeast wind 3 to 7 mph, with gusts as high as 23 mph. Chance of precipitation is 90%. New rainfall amounts between a half and three quarters of an inch possible.",
    "kind": "rain"
   },
   {
@@ -2080,9 +2093,9 @@
    "t": "2027-01-04T06:00:00-08:00",
    "day": true,
    "temp": 45,
-   "pop": 59,
-   "short": "Light Rain Likely",
-   "detail": "Rain likely. Mostly cloudy, with a high near 45. Southeast wind around 5 mph. Chance of precipitation is 60%.",
+   "pop": 87,
+   "short": "Light Rain",
+   "detail": "Rain. Cloudy, with a high near 45. Southeast wind around 5 mph. Chance of precipitation is 90%.",
    "kind": "rain"
   },
   {
@@ -2099,50 +2112,50 @@
    "name": "Tuesday",
    "t": "2027-01-05T06:00:00-08:00",
    "day": true,
-   "temp": 48,
-   "pop": 96,
+   "temp": 49,
+   "pop": 97,
    "short": "Rain",
-   "detail": "Rain. Cloudy, with a high near 48.",
+   "detail": "Rain. Cloudy, with a high near 49.",
    "kind": "rain"
   },
   {
    "name": "Tuesday Night",
    "t": "2027-01-05T18:00:00-08:00",
    "day": false,
-   "temp": 45,
-   "pop": 96,
-   "short": "Rain",
-   "detail": "Rain. Cloudy, with a low around 45.",
-   "kind": "rain"
+   "temp": 46,
+   "pop": 97,
+   "short": "Showers And Thunderstorms",
+   "detail": "Rain before 10pm, then showers and thunderstorms. Cloudy, with a low around 46.",
+   "kind": "thunder"
   },
   {
    "name": "Wednesday",
    "t": "2027-01-06T06:00:00-08:00",
    "day": true,
-   "temp": 50,
-   "pop": 97,
-   "short": "Rain",
-   "detail": "Rain. Cloudy, with a high near 50.",
-   "kind": "rain"
+   "temp": 51,
+   "pop": 100,
+   "short": "Showers And Thunderstorms then Rain",
+   "detail": "Showers and thunderstorms before 10am, then rain. Cloudy, with a high near 51.",
+   "kind": "thunder"
   },
   {
    "name": "Wednesday Night",
    "t": "2027-01-06T18:00:00-08:00",
    "day": false,
-   "temp": 45,
+   "temp": 46,
    "pop": 99,
-   "short": "Showers And Thunderstorms",
-   "detail": "Rain before 10pm, then showers and thunderstorms between 10pm and 4am, then rain. Cloudy, with a low around 45.",
-   "kind": "thunder"
+   "short": "Rain",
+   "detail": "Rain. Cloudy, with a low around 46.",
+   "kind": "rain"
   },
   {
    "name": "Thursday",
    "t": "2027-01-07T06:00:00-08:00",
    "day": true,
-   "temp": 49,
+   "temp": 51,
    "pop": 99,
    "short": "Rain",
-   "detail": "Rain. Cloudy, with a high near 49.",
+   "detail": "Rain. Cloudy, with a high near 51.",
    "kind": "rain"
   },
   {
@@ -2150,19 +2163,19 @@
    "t": "2027-01-07T18:00:00-08:00",
    "day": false,
    "temp": 41,
-   "pop": 76,
-   "short": "Light Rain",
-   "detail": "Rain. Mostly cloudy, with a low around 41.",
+   "pop": 69,
+   "short": "Light Rain Likely",
+   "detail": "Rain likely. Mostly cloudy, with a low around 41.",
    "kind": "rain"
   },
   {
    "name": "Friday",
    "t": "2027-01-08T06:00:00-08:00",
    "day": true,
-   "temp": 54,
-   "pop": 52,
-   "short": "Chance Light Rain",
-   "detail": "A chance of rain. Partly sunny, with a high near 54.",
+   "temp": 57,
+   "pop": 20,
+   "short": "Slight Chance Light Rain",
+   "detail": "A slight chance of rain. Mostly sunny, with a high near 57.",
    "kind": "rain"
   },
   {
@@ -2170,9 +2183,9 @@
    "t": "2027-01-08T18:00:00-08:00",
    "day": false,
    "temp": 42,
-   "pop": 67,
-   "short": "Light Rain Likely",
-   "detail": "Rain likely. Mostly cloudy, with a low around 42.",
+   "pop": 50,
+   "short": "Chance Light Rain",
+   "detail": "A chance of rain. Mostly cloudy, with a low around 42.",
    "kind": "rain"
   }
  ],
