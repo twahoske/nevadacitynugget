@@ -139,10 +139,17 @@
    "obs_final": true,
    "obs_hi": 43,
    "obs_lo": 36,
-   "obs_n": 65,
+   "obs_n": 68,
    "obs_precip_in": 0.06,
    "obs_station": "KGOO"
   },
-  "2027-01-02": {}
+  "2027-01-02": {
+   "obs_final": false,
+   "obs_hi": 36,
+   "obs_lo": 36,
+   "obs_n": 1,
+   "obs_precip_in": null,
+   "obs_station": "KGOO"
+  }
  }
 }

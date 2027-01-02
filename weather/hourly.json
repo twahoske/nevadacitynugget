@@ -1,36 +1,23 @@
 {
- "generated": "2027-01-02T08:01:19.121000+00:00",
- "ok": "2027-01-02T08:01:19.121000+00:00",
+ "generated": "2027-01-02T09:01:23.175031+00:00",
+ "ok": "2027-01-02T09:01:23.175031+00:00",
  "office": "STO",
  "grid": "STO 63,95",
- "updated": "2027-01-02T06:31:27+00:00",
+ "updated": "2027-01-02T08:06:26+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2027-01-02T06:55:00+00:00",
+  "t": "2027-01-02T08:15:00+00:00",
   "temp": 36,
-  "text": "Fog",
+  "text": "Fog/Mist",
   "sky_from_forecast": false,
-  "sensor": "Fog",
+  "sensor": "Fog/Mist",
   "wind": 0,
   "gust": null,
   "dir": "N",
   "rh": 100
  },
  "hours": [
-  {
-   "t": "2027-01-02T00:00:00-08:00",
-   "temp": 37,
-   "pop": 7,
-   "rh": 100,
-   "wind": "0",
-   "dir": "",
-   "short": "Areas Of Fog",
-   "kind": "fog",
-   "night": true,
-   "rain_in": 0.0,
-   "snow_in": 0.0
-  },
   {
    "t": "2027-01-02T01:00:00-08:00",
    "temp": 37,
@@ -2045,17 +2032,30 @@
    "night": false,
    "rain_in": 0.032,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-08T12:00:00-08:00",
+   "temp": 52,
+   "pop": 43,
+   "rh": 65,
+   "wind": "3",
+   "dir": "ESE",
+   "short": "Chance Light Rain",
+   "kind": "rain",
+   "night": false,
+   "rain_in": 0.032,
+   "snow_in": 0.0
   }
  ],
  "days": [
   {
-   "name": "Tonight",
-   "t": "2027-01-01T23:00:00-08:00",
+   "name": "Overnight",
+   "t": "2027-01-02T00:00:00-08:00",
    "day": false,
    "temp": 32,
    "pop": 7,
    "short": "Areas Of Fog",
-   "detail": "Areas of fog before midnight, then areas of fog and patchy frost between midnight and 5am, then areas of frost and areas of fog. Mostly cloudy. Low around 32, with temperatures rising to around 34 overnight. Wind around 0 mph.",
+   "detail": "Areas of fog and patchy frost before 5am, then areas of frost and areas of fog. Mostly cloudy. Low around 32, with temperatures rising to around 34 overnight. Wind around 0 mph.",
    "kind": "fog"
   },
   {
