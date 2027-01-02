@@ -860,6 +860,16 @@
    "body": "Airport shuttles, cabs, county buses and Dial-a-Ride, with phone numbers and posted prices, plus how to reach the Sacramento Airport and the trains at Auburn and Colfax. Times and fares change, so call before you pack. nevadacitynugget.com/rides.html",
    "link": "rides.html",
    "alt": "A cartoon green county bus with a smiling face, white gloves and big shoes, waving, with two suitcases riding on its roof"
+  },
+  {
+   "id": "0.9.54-about",
+   "version": "0.9.54",
+   "art": "0.9.54-about",
+   "head": "How Do You Do?",
+   "deck": "The Nugget finally introduces itself.",
+   "body": "Who publishes it, when it comes out, what it covers, what it costs (nothing), and which state we're in (California). It's all on one page. nevadacitynugget.com/about.html",
+   "link": "about.html",
+   "alt": "A cartoon gentleman with pie eyes and white gloves tipping his derby and holding out a calling card that reads The Nugget, Nevada City, Calif."
   }
  ]
 }

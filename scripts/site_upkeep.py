@@ -12,7 +12,10 @@ It never touches index.html, which the Site Publisher owns. It:
   - points a stray duplicate (editions/YYYY-MM-DD-N.html) at the edition it duplicates,
   - writes editions/index.html, a list of every edition,
   - links each archived edition forward to the next one (and to the archive), so crawlers reach old days,
-  - gives the bar guide (drinks.html) structured data for each bar it lists,
+  - gives the bar guide (drinks.html) structured data for each bar it lists, the eat, shop, services,
+    nightlife and arts guides the same for each place, and officials.html for each council member,
+  - titles and describes each meeting page by its body, date and decisions,
+  - links every page's footer to about.html,
   - gives every other page share-card tags (Open Graph + Twitter), a font preconnect hint,
     and WebPage + BreadcrumbList structured data (Search Console "page" upkeep),
   - rewrites sitemap.xml, with a real lastmod for each page,
@@ -317,6 +320,127 @@ def bar_guide():
     write_if_changed(path, new)
 
 
+# Town guides built from the shared guide kit: page -> (schema.org type of each place, name of the list).
+GUIDES = {"eat.html": ("FoodEstablishment", "Where to eat in Nevada City, California"),
+          "shop.html": ("Store", "Where to shop in Nevada City, California"),
+          "services.html": ("Place", "Services in and around Nevada City, California"),
+          "nightlife.html": ("Place", "Nightlife in Nevada City, California"),
+          "arts.html": ("Place", "Galleries, stages and museums in Nevada City, California")}
+# A name linked to one of these is linked to a listing about the place, not to its own website.
+NOT_OWN_SITE = ("nevadacitychamber.com", "theunion.com", "yubanet.com", "google.com", "yelp.com")
+SOCIAL = ("instagram.com", "facebook.com")
+
+
+def put_ld(html, nodes, script_id):
+    """Write or refresh one id'd JSON-LD block at the end of <head>."""
+    script = ld_script(nodes, script_id)
+    head_end = html.find("</head>")
+    pattern = rf'<script type="application/ld\+json" id="{script_id}">.*?</script>'
+    if re.search(pattern, html[:head_end], re.S):
+        return re.sub(pattern, lambda _: script, html[:head_end], count=1, flags=re.S) + html[head_end:]
+    return html[:head_end] + script + "\n" + html[head_end:]
+
+
+def guide_lists():
+    """Structured data for each place in the town guides, read from the page itself so it never drifts."""
+    for page, (kind, list_name) in GUIDES.items():
+        path = ROOT / page
+        if not path.exists():
+            continue
+        html = path.read_text(encoding="utf-8")
+        places = []
+        for anchor, li in re.findall(r'<li class="(?:eat|shop|svc|ent)" id="([^"]+)"[^>]*>(.*?)</li>', html, re.S):
+            name = (re.search(r'<h3 class="d-name">(.*?)</h3>', li, re.S)
+                    or re.search(r'<span class="d-name">(.*?)</span>', li, re.S))
+            label = text(re.sub(r'<span class="pr".*?</span>', "", name.group(1), flags=re.S)) if name else ""
+            if not label:
+                continue
+            place = {"@type": kind, "@id": f"{SITE}{page}#{anchor}", "name": label}
+            note = re.search(r'class="d-note">(.*?)</p>', li, re.S)
+            if note:
+                place["description"] = text(note.group(1))
+            addr = re.search(r'class="d-addr">(.*?)</(?:p|span)>', li, re.S)
+            street = text(addr.group(1)).split(" · ")[0] if addr else ""
+            if re.search(r"\d", street):
+                town = "Nevada City"
+                if street.endswith(", Grass Valley"):
+                    street, town = street[: -len(", Grass Valley")], "Grass Valley"
+                place["address"] = {"@type": "PostalAddress", "streetAddress": street, "addressLocality": town,
+                                    "addressRegion": "CA", "addressCountry": "US"}
+            phone = re.search(r'class="tel" href="tel:[^"]*">([^<]+)</a>', li)
+            if phone:
+                place["telephone"] = text(phone.group(1))
+            link = re.search(r'<a href="(https?://[^"]+)"', name.group(1))
+            if link:
+                href = htmllib.unescape(link.group(1))
+                host = href.split("/")[2].lower()
+                if host.endswith(SOCIAL):
+                    place["sameAs"] = href
+                elif not host.endswith(NOT_OWN_SITE):
+                    place["url"] = href
+            places.append(place)
+        if not places:
+            continue
+        node = {"@type": "ItemList", "@id": f"{SITE}{page}#places", "name": list_name, "url": f"{SITE}{page}",
+                "numberOfItems": len(places),
+                "itemListElement": [{"@type": "ListItem", "position": i, "item": p} for i, p in enumerate(places, 1)]}
+        write_if_changed(path, put_ld(html, [node], "guide-ld"))
+
+
+def council_list():
+    """Structured data for the city roster on officials.html, read from the page."""
+    path = ROOT / "officials.html"
+    if not path.exists():
+        return
+    html = path.read_text(encoding="utf-8")
+    people = [{"@type": "Person", "name": text(who), "jobTitle": text(role).split(" · ")[0],
+               "worksFor": {"@type": "GovernmentOrganization", "name": "City of Nevada City, California",
+                            "url": "https://www.nevadacityca.gov"}}
+              for who, role in re.findall(r'<span class="who">(.*?)</span>\s*<span class="role">(.*?)</span>', html, re.S)]
+    if people:
+        node = {"@type": "ItemList", "@id": f"{SITE}officials.html#roster", "name": "Nevada City City Council and city manager",
+                "numberOfItems": len(people),
+                "itemListElement": [{"@type": "ListItem", "position": i, "item": p} for i, p in enumerate(people, 1)]}
+        write_if_changed(path, put_ld(html, [node], "roster-ld"))
+
+
+def name_meeting(path):
+    """Title a meeting page by body, town and date, and describe it by what was decided."""
+    html = path.read_text(encoding="utf-8")
+    m = re.match(r"(council|planning)-(\d{4}-\d{2}-\d{2})\.html$", path.name)
+    if not m:
+        return
+    body = {"council": "City Council", "planning": "Planning Commission"}[m.group(1)]
+    day = datetime.date.fromisoformat(m.group(2)).strftime("%B %-d, %Y")
+    name = f"Nevada City {body} Meeting, {day}"
+    section = re.search(r"<h3>What they decided</h3>\s*<ul>(.*?)</ul>", html, re.S)
+    votes = [text(b) for b in re.findall(r"<li>\s*<b>(.*?)</b>", section.group(1), re.S)] if section else []
+    votes = [v for v in votes if ":" in v.rstrip(":") or re.search(r"\d-\d", v)]  # outcomes, not bare topics
+    desc = f"Nevada City, California {body}, {day}. "
+    room = len(desc)
+    for v in votes:
+        v = v.rstrip(".:, ") + ". "
+        if len(desc) + len(v) > 260 and len(desc) > room:
+            break
+        desc += v
+    desc += "Summary and unofficial transcript."
+    new = re.sub(r"<title>.*?</title>", lambda _: f"<title>{htmllib.escape(name, quote=False)} · Nevada City Nugget</title>",
+                 html, count=1, flags=re.S)
+    for attr, key, value in (("name", "description", desc), ("property", "og:title", name), ("property", "og:description", desc),
+                             ("name", "twitter:title", name), ("name", "twitter:description", desc)):
+        new = set_meta(new, attr, key, value)
+    write_if_changed(path, new)
+
+
+def link_about(html):
+    """Put About first in a page's footer policy links, if the page has them and lacks it."""
+    nav = re.search(r'<p class="policynav">.*?</p>', html, re.S)
+    if not nav or "about.html" in nav.group(0):
+        return html
+    at = nav.start() + len('<p class="policynav">')
+    return html[:at] + '\n    <a href="/about.html">About</a>' + html[at:]
+
+
 # ---- Page upkeep: share cards, breadcrumbs, last-modified dates ----------------------
 
 DEFAULT_IMAGE = (f"{SITE}og-image.png",
@@ -376,7 +500,7 @@ def fix_page(path, url, indexable=True, card=None):
     if not title:
         return
     name = re.split(r" · (?:The )?Nevada City Nugget$", title)[0]
-    new = html
+    new = link_about(html)
     if "fonts.googleapis.com" in head and "fonts.gstatic.com" not in head:
         new = re.sub(r'<link rel="stylesheet" href="https://fonts\.googleapis\.com',
                      lambda m: '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
@@ -418,6 +542,9 @@ def fix_page(path, url, indexable=True, card=None):
         modified = page_date(path)
         if modified:
             page["dateModified"] = modified
+        if path.name == "about.html":
+            page["@type"] = "AboutPage"
+            page["mainEntity"] = {"@id": f"{SITE}#organization"}
         nodes = ld_nodes() + [page, {"@type": "BreadcrumbList", "@id": f"{url}#breadcrumb",
                                      "itemListElement": crumbs}]
         script = ld_script(nodes, "ld-page")
@@ -445,10 +572,16 @@ def main():
     archive_page(entries)
     link_neighbors(entries)
     bar_guide()
+    guide_lists()
+    council_list()
+    for path in sorted((ROOT / "meetings").glob("*.html")):
+        name_meeting(path)
 
     today = folio_date((ROOT / "index.html").read_text(encoding="utf-8"))
     urls = [(SITE, iso(today) if today else None, "daily", "1.0"),
             (f"{SITE}sources.html", None, "monthly", "0.5")]
+    if (ROOT / "about.html").exists():
+        urls.append((f"{SITE}about.html", None, "monthly", "0.7"))
     if (ROOT / "drinks.html").exists():
         urls.append((f"{SITE}drinks.html", None, "monthly", "0.7"))
     if (ROOT / "eat.html").exists():

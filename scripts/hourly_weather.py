@@ -902,7 +902,7 @@ def render_page(data, now, stale_since=None):
     if data.get("updated"):
         upd = f' The Weather Service last revised this forecast at {esc(clock(iso(data["updated"]).astimezone(PT)))}.'
 
-    title = "Hour by Hour Weather · Nevada City Nugget"
+    title = "Nevada City, California Weather, Hour by Hour · Nevada City Nugget"
     desc = "Nevada City weather set fresh every hour from the National Weather Service: right now, the next 24 hours, the week ahead and any warnings."
     wi_css = wx_art.css(".wi", "var(--ink)", "var(--paper)", "var(--cloud)", "var(--cloud2)", "var(--storm)",
                         "var(--gold)", "var(--moon)", "var(--rain)", "var(--cloud)", "#c0533a")
@@ -962,6 +962,7 @@ def render_page(data, now, stale_since=None):
 <footer>
   <p>Write the Nugget: <a href="mailto:news@nevadacitynugget.com">news@nevadacitynugget.com</a></p>
   <p class="policynav">
+    <a href="/about.html">About</a>
     <a href="/standards.html">Standards &amp; Disclosures</a>
     <a href="/subscribe.html">Subscribe</a>
     <a href="/lite/">Lite Edition</a>
