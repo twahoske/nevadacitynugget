@@ -1,36 +1,23 @@
 {
- "generated": "2027-01-02T01:01:18.048457+00:00",
- "ok": "2027-01-02T01:01:18.048457+00:00",
+ "generated": "2027-01-02T02:01:22.856408+00:00",
+ "ok": "2027-01-02T02:01:22.856408+00:00",
  "office": "STO",
  "grid": "STO 63,95",
  "updated": "2027-01-01T21:01:03+00:00",
  "now": {
   "station": "KGOO",
   "where": "Nevada County Air Park",
-  "t": "2027-01-02T00:35:00+00:00",
-  "temp": 37,
-  "text": "Fog",
-  "sky_from_forecast": false,
-  "sensor": "Fog",
-  "wind": 6,
+  "t": "2027-01-02T01:35:00+00:00",
+  "temp": 36,
+  "text": "Mostly Cloudy",
+  "sky_from_forecast": true,
+  "sensor": "",
+  "wind": 0,
   "gust": null,
-  "dir": "S",
-  "rh": 93
+  "dir": "N",
+  "rh": 100
  },
  "hours": [
-  {
-   "t": "2027-01-01T17:00:00-08:00",
-   "temp": 40,
-   "pop": 56,
-   "rh": 100,
-   "wind": "2",
-   "dir": "S",
-   "short": "Light Rain Likely",
-   "kind": "rain",
-   "night": false,
-   "rain_in": 0.017,
-   "snow_in": 0.0
-  },
   {
    "t": "2027-01-01T18:00:00-08:00",
    "temp": 39,
@@ -2045,19 +2032,22 @@
    "night": true,
    "rain_in": 0.015,
    "snow_in": 0.0
+  },
+  {
+   "t": "2027-01-08T05:00:00-08:00",
+   "temp": 43,
+   "pop": 36,
+   "rh": 82,
+   "wind": "2",
+   "dir": "SE",
+   "short": "Chance Light Rain",
+   "kind": "rain",
+   "night": true,
+   "rain_in": 0.015,
+   "snow_in": 0.0
   }
  ],
  "days": [
-  {
-   "name": "New Year's Day",
-   "t": "2027-01-01T16:00:00-08:00",
-   "day": true,
-   "temp": 45,
-   "pop": 67,
-   "short": "Light Rain Likely",
-   "detail": "Rain likely before 5pm, then rain likely and patchy fog. Mostly cloudy. High near 45, with temperatures falling to around 40 in the afternoon. South southeast wind around 2 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
-   "kind": "rain"
-  },
   {
    "name": "Tonight",
    "t": "2027-01-01T18:00:00-08:00",
@@ -2085,7 +2075,7 @@
    "temp": 35,
    "pop": 100,
    "short": "Patchy Frost then Rain And Snow",
-   "detail": "Patchy frost before 10pm, then rain between midnight and 1am, then rain and snow. Mostly cloudy, with a low around 35. South southeast wind 3 to 12 mph, with gusts as high as 29 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible.",
+   "detail": "Patchy frost before 10pm, then rain between midnight and 1am, then rain and snow. Mostly cloudy. Low around 35, with temperatures rising to around 37 overnight. South southeast wind 3 to 12 mph, with gusts as high as 29 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible.",
    "kind": "mostly"
   },
   {
@@ -2095,7 +2085,7 @@
    "temp": 41,
    "pop": 100,
    "short": "Rain And Snow",
-   "detail": "Rain and snow. Cloudy, with a high near 41. South southeast wind 8 to 13 mph, with gusts as high as 32 mph. Chance of precipitation is 100%.",
+   "detail": "Rain and snow. Cloudy, with a high near 41. South southeast wind 8 to 13 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible.",
    "kind": "snow"
   },
   {
@@ -2105,7 +2095,7 @@
    "temp": 38,
    "pop": 90,
    "short": "Light Rain",
-   "detail": "Rain. Mostly cloudy, with a low around 38. Chance of precipitation is 90%.",
+   "detail": "Rain. Mostly cloudy, with a low around 38. Southeast wind 2 to 8 mph, with gusts as high as 24 mph. Chance of precipitation is 90%.",
    "kind": "rain"
   },
   {
@@ -2115,7 +2105,7 @@
    "temp": 45,
    "pop": 67,
    "short": "Light Rain Likely",
-   "detail": "Rain likely. Mostly cloudy, with a high near 45.",
+   "detail": "Rain likely. Mostly cloudy, with a high near 45. Chance of precipitation is 70%.",
    "kind": "rain"
   },
   {
@@ -2186,6 +2176,16 @@
    "pop": 80,
    "short": "Light Rain",
    "detail": "Rain. Mostly cloudy, with a low around 42.",
+   "kind": "rain"
+  },
+  {
+   "name": "Friday",
+   "t": "2027-01-08T06:00:00-08:00",
+   "day": true,
+   "temp": 54,
+   "pop": 44,
+   "short": "Chance Light Rain",
+   "detail": "A chance of rain before 5pm. Partly sunny, with a high near 54.",
    "kind": "rain"
   }
  ],
